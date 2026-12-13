@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { FrameSwitcher } from './components/FrameSwitcher';
 import { SnapshotButton } from './components/SnapshotButton';
-import { TryOnCanvas, type TryOnHandle, type TryOnStatus } from './components/TryOnCanvas';
+import { TryOnCanvas, type TryOnHandle, type TryOnStats, type TryOnStatus } from './components/TryOnCanvas';
 import type { Catalog, CatalogItem } from './types/eyewear';
 
 const STATUS_TEXT: Record<TryOnStatus, string> = {
@@ -17,7 +17,7 @@ export default function App() {
   const [debug, setDebug] = useState(false);
   const [status, setStatus] = useState<TryOnStatus>('loading');
   const [error, setError] = useState<string | null>(null);
-  const [fps, setFps] = useState(0);
+  const [stats, setStats] = useState<TryOnStats | null>(null);
   const tryOn = useRef<TryOnHandle>(null);
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function App() {
         item={selected}
         debug={debug}
         handleRef={tryOn}
-        onFps={setFps}
+        onStats={setStats}
         onStatus={(s, message) => {
           setStatus(s);
           if (message) setError(message);
@@ -53,7 +53,25 @@ export default function App() {
       <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between p-4">
         <div className="pointer-events-auto rounded-xl bg-black/50 px-3 py-2 text-sm backdrop-blur">
           <div className="font-semibold">3D Try-On</div>
-          {status === 'running' && <div className="text-xs text-white/70">{fps} fps tracking</div>}
+          {status === 'running' && stats && (
+            <div className="text-xs text-white/70">{stats.fps} fps tracking</div>
+          )}
+          {debug && stats && (
+            <div className="mt-1 font-mono text-[11px] leading-4 text-emerald-300">
+              <div>cam fov {stats.cameraFovDeg}° (?fov=)</div>
+              {stats.pose ? (
+                <>
+                  <div>depth {stats.pose.depthCm.toFixed(1)} cm</div>
+                  <div>
+                    yaw {stats.pose.yawDeg.toFixed(0)}° pitch {stats.pose.pitchDeg.toFixed(0)}° roll{' '}
+                    {stats.pose.rollDeg.toFixed(0)}°
+                  </div>
+                </>
+              ) : (
+                <div>no face</div>
+              )}
+            </div>
+          )}
         </div>
         <button
           type="button"

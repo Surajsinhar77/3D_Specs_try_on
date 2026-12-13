@@ -13,6 +13,7 @@ export const FRAME_WIDTH = 1.5;
 
 const LENS_CENTER_Y = -0.12;
 const BRIDGE_GAP = 0.17;
+export const TEMPLE_SPLAY_DEG = 7;
 
 interface StyleSpec {
   halfW: number;
@@ -162,9 +163,13 @@ export function createProceduralGlasses(item: CatalogItem): THREE.Group {
   const hingeY = (LENS_CENTER_Y + spec.halfH * 0.55) * k;
   const armW = Math.max(spec.rimThickness * 0.6, 0.02);
   const armH = Math.max(spec.rimThickness, 0.035);
-  const armLen = 1.3;
-  const tipLen = 0.35;
-  const tipAngle = THREE.MathUtils.degToRad(35);
+  // ~10 cm hinge-to-ear and ~4 cm ear bend, for an eye span of ~9 cm.
+  const armLen = 1.12;
+  const tipLen = 0.4;
+  const tipAngle = THREE.MathUtils.degToRad(30);
+  // Temples splay outward so they run along the sides of the head (the head is wider at the ears
+  // than at the hinges) instead of cutting across the cheeks.
+  const splay = THREE.MathUtils.degToRad(TEMPLE_SPLAY_DEG);
 
   for (const side of [1, -1] as const) {
     const endPiece = new THREE.Mesh(new THREE.BoxGeometry(0.05, armH * 1.3, 0.07), frameMat);
@@ -173,6 +178,7 @@ export function createProceduralGlasses(item: CatalogItem): THREE.Group {
 
     const temple = new THREE.Group();
     temple.position.set(side * hingeX, hingeY, -0.06);
+    temple.rotation.y = -side * splay; // rotating about Y swings the -Z arm toward ±X
     const arm = new THREE.Mesh(new THREE.BoxGeometry(armW, armH, armLen), frameMat);
     arm.position.z = -armLen / 2;
     temple.add(arm);
