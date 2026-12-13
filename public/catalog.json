@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "frames": [
+    {
+      "id": "wayfarer-black",
+      "name": "Wayfarer",
+      "style": "wayfarer",
+      "frameColor": "#151515",
+      "lensColor": "#2a3a4a",
+      "lensOpacity": 0.35,
+      "metalness": 0.1,
+      "roughness": 0.35,
+      "scaleOffset": 1.0,
+      "yOffset": 0.0
+    },
+    {
+      "id": "aviator-gold",
+      "name": "Aviator",
+      "style": "aviator",
+      "frameColor": "#c9a24a",
+      "lensColor": "#3b4d3a",
+      "lensOpacity": 0.55,
+      "metalness": 0.9,
+      "roughness": 0.25,
+      "scaleOffset": 1.0,
+      "yOffset": -0.03
+    },
+    {
+      "id": "round-tortoise",
+      "name": "Round",
+      "style": "round",
+      "frameColor": "#6b3b1f",
+      "lensColor": "#ffffff",
+      "lensOpacity": 0.12,
+      "metalness": 0.2,
+      "roughness": 0.4,
+      "scaleOffset": 0.95,
+      "yOffset": 0.0
+    }
+  ]
+}

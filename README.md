@@ -1,1 +1,58 @@
 # 3D_Specs_try_on
+
+Real-time, browser-based 3D eyewear try-on. Everything runs on the user's device: the camera feed never leaves the browser.
+See [`lenskart_3d_try_on_blueprint.md`](./lenskart_3d_try_on_blueprint.md) for the full vision and roadmap.
+
+**Stack:** React 19 + TypeScript + Vite, Tailwind CSS v4, Three.js, MediaPipe Face Landmarker (`@mediapipe/tasks-vision`).
+
+## Getting started
+
+Requires Node `^20.19` or `>=22.12`.
+
+```bash
+npm install
+npm run dev        # http://localhost:5173 (also exposed on your LAN)
+```
+
+Other scripts: `npm run build`, `npm run preview`, `npm run typecheck`.
+
+> The camera only works in a **secure context**: `localhost` or HTTPS. To test on a phone over the LAN you need HTTPS,
+> for example a tunnel (ngrok, cloudflared) or `@vitejs/plugin-basic-ssl`.
+
+On first load the app downloads the MediaPipe WASM runtime (jsDelivr) and the `face_landmarker.task` model (Google storage).
+Both URLs are in `src/core/faceTracker.ts`. Self-host them for production.
+
+## What works now (MVP)
+
+- Mirrored webcam feed with a transparent Three.js canvas on top
+- MediaPipe face tracking: 478 landmarks plus a 4×4 facial transformation matrix, `numFaces: 1`, GPU delegate with CPU fallback
+- Eyewear anchored at the nose bridge (#168), rotated by the head-pose matrix, scaled by the 3D outer-eye-corner span (#33/#263), smoothed with lerp/slerp
+- An invisible, depth-only head occluder, so temple arms disappear behind the head when you turn
+- Three procedural frames (Wayfarer, Aviator, Round), a frame switcher, a debug toggle (landmark dots + occluder wireframe) and a PNG snapshot
+- Device tiering: low-end devices get a 480p camera, pixel ratio 1 and no MSAA. Old frames are disposed when you switch.
+
+## Project layout
+
+```text
+public/catalog.json             SKU metadata (style, colours, scaleOffset, yOffset, optional modelPath)
+public/models/                  Drop Draco-compressed .glb frames here
+src/core/faceTracker.ts         MediaPipe FaceLandmarker wrapper
+src/core/sceneManager.ts        Renderer, camera (63° FOV to match MediaPipe), lights, resize
+src/core/eyewearController.ts   Anchor/rotation/scale math, smoothing, frame swapping + dispose, .glb loading
+src/core/procedural/            Procedural glasses and head occluder
+src/core/deviceProfile.ts       Low-end device detection
+src/components/                 TryOnCanvas, FrameSwitcher, DebugOverlay, SnapshotButton
+```
+
+## Adding real `.glb` frames (Phase 4)
+
+1. In Blender, put the origin at the nose bridge, with +Y up, the front facing +Z and the temples extending toward −Z.
+2. Optimize: `npx @gltf-transform/cli optimize in.glb public/models/wayfarer.glb --compress draco --texture-compress webp`
+3. Add `"modelPath": "/models/wayfarer.glb"` to the SKU in `public/catalog.json`.
+   The model is scaled automatically to the standard frame width. Fine-tune it with `scaleOffset` and `yOffset`.
+   If loading fails, the procedural frame is used instead.
+
+## Tuning
+
+- Smoothing: the `positionAlpha`, `rotationAlpha` and `scaleAlpha` defaults in `src/core/eyewearController.ts`
+- Occluder size and position: `src/core/procedural/occluder.ts`. Turn on Debug to see the wireframe.
