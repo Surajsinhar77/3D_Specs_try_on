@@ -1,6 +1,6 @@
 import type { NormalizedLandmark } from '@mediapipe/tasks-vision';
 
-export type FrameStyle = 'wayfarer' | 'aviator' | 'round';
+export type FrameStyle = 'wayfarer' | 'aviator' | 'round' | 'geometric';
 
 /** One SKU entry from public/catalog.json. */
 export interface CatalogItem {
@@ -14,6 +14,10 @@ export interface CatalogItem {
   lensOpacity: number;
   metalness: number;
   roughness: number;
+  /** Rim/front opacity (1 = solid). Values below 1 give a clear acetate look. */
+  frameOpacity?: number;
+  /** Separate temple-arm material, e.g. metal arms on an acetate front. Defaults to the frame material. */
+  temple?: { color: string; metalness: number; roughness: number };
   /** Multiplier on the default frame width (1 = standard fit). */
   scaleOffset: number;
   /** Vertical nudge in eye-span units (+ = up). */
