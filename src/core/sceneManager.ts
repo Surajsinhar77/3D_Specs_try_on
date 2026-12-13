@@ -14,9 +14,14 @@ export const MEDIAPIPE_VERTICAL_FOV_DEG = 63;
  */
 export const DEFAULT_CAMERA_FOV_DEG = 62;
 
-export function cameraFovFromUrl(): number {
+export function cameraFovSetting(): { deg: number; fromUrl: boolean } {
   const v = Number(new URLSearchParams(window.location.search).get('fov'));
-  return Number.isFinite(v) && v >= 20 && v <= 120 ? v : DEFAULT_CAMERA_FOV_DEG;
+  const ok = Number.isFinite(v) && v >= 20 && v <= 120;
+  return { deg: ok ? v : DEFAULT_CAMERA_FOV_DEG, fromUrl: ok };
+}
+
+export function cameraFovFromUrl(): number {
+  return cameraFovSetting().deg;
 }
 
 /** Vertical FOV (degrees) for a camera whose longer side spans `longSideFovDeg`. */
