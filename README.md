@@ -31,6 +31,24 @@ Both URLs are in `src/core/faceTracker.ts`. Self-host them for production.
 - Four procedural frames (Clear Lavender geometric square, Wayfarer, Aviator, Round), a frame switcher, a debug toggle (landmark dots + occluder wireframe) and a PNG snapshot
 - Device tiering: low-end devices get a 480p camera, pixel ratio 1 and no MSAA. Old frames are disposed when you switch.
 
+## Measure mode (facial measurements in mm)
+
+Open the **Measure** tab, or go to `http://localhost:5173/?mode=measure`. It estimates facial dimensions from the webcam with one ordinary camera.
+
+- **Scale:** a single camera can't separate size from distance, so the iris is the physical reference.
+  - Default: the adult average iris (11.7 mm), giving about ±4.3% scale error.
+  - **Calibrate with card** (recommended): hold a bank/ID card flat on the forehead and mark its edges on a zoomed snapshot.
+    This measures *your* iris once (saved locally), and the scale error drops to about ±1.5%.
+- **Geometry:** landmarks are back-projected to metric 3D (mm) with a pinhole model, so head turns and off-centre positions are corrected.
+  The camera FOV (default 62°, set it with `?fov=`) mainly affects the reported distance, not feature sizes.
+- **Continuous:** only near-frontal, eyes-open, steady frames are used. Each value is a rolling median over about 5 s,
+  with a model-based ±95% range: scale error, frame noise and landmark-placement error.
+- **Not measurable from a frontal webcam:** pupil diameter and ear height/width. They are listed as such, not estimated.
+  Face/forehead height use the top of the face mesh, not the hairline (low confidence).
+- **Export:** CSV or JSON, including the calibration and assumptions.
+- The ± ranges are estimates until validated against calliper measurements on real people.
+- Code: `src/measure/` (geometry, feature definitions, calibration, estimator) and `src/components/measure/`.
+
 ## Project layout
 
 ```text

@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { FramePreview } from './components/FramePreview';
 import { FrameSwitcher } from './components/FrameSwitcher';
+import { MeasureView } from './components/measure/MeasureView';
+import { ModeTabs, type AppMode } from './components/ModeTabs';
 import { SnapshotButton } from './components/SnapshotButton';
 import { TryOnCanvas, type TryOnHandle, type TryOnStats, type TryOnStatus } from './components/TryOnCanvas';
 import type { Catalog, CatalogItem } from './types/eyewear';
@@ -14,7 +16,19 @@ const STATUS_TEXT: Record<TryOnStatus, string> = {
 
 const PREVIEW_MODE = new URLSearchParams(window.location.search).has('preview');
 
+function initialMode(): AppMode {
+  return new URLSearchParams(window.location.search).get('mode') === 'measure' ? 'measure' : 'tryon';
+}
+
 export default function App() {
+  const [mode, setModeState] = useState<AppMode>(initialMode);
+  const setMode = (m: AppMode) => {
+    setModeState(m);
+    const url = new URL(window.location.href);
+    if (m === 'measure') url.searchParams.set('mode', 'measure');
+    else url.searchParams.delete('mode');
+    window.history.replaceState(null, '', url);
+  };
   const [frames, setFrames] = useState<CatalogItem[]>([]);
   const [selected, setSelected] = useState<CatalogItem | null>(null);
   const [debug, setDebug] = useState(false);
@@ -49,6 +63,10 @@ export default function App() {
         </div>
       </div>
     );
+  }
+
+  if (mode === 'measure') {
+    return <MeasureView header={<ModeTabs mode={mode} onChange={setMode} />} />;
   }
 
   return (
@@ -88,6 +106,7 @@ export default function App() {
             </div>
           )}
         </div>
+        <ModeTabs mode={mode} onChange={setMode} />
         <button
           type="button"
           onClick={() => setDebug((d) => !d)}
