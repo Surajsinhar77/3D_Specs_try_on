@@ -4,7 +4,7 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import type { CatalogItem, TrackingResult } from '../types/eyewear';
 import { FRAME_WIDTH, createProceduralGlasses, disposeObject } from './procedural/glassesFactory';
 import { createHeadOccluder } from './procedural/occluder';
-import { TRACKING_FOV_DEG } from './sceneManager';
+import { MEDIAPIPE_VERTICAL_FOV_DEG } from './sceneManager';
 
 // Landmark indices (MediaPipe Face Mesh, 478-point topology).
 export const LM = {
@@ -26,9 +26,20 @@ export interface ControllerOptions {
 
 const DEFAULTS: ControllerOptions = { positionAlpha: 0.5, rotationAlpha: 0.45, scaleAlpha: 0.3 };
 
+const MP_TAN_HALF = Math.tan(THREE.MathUtils.degToRad(MEDIAPIPE_VERTICAL_FOV_DEG / 2));
+
+/** Latest smoothed pose, for the debug readout. */
+export interface PoseStats {
+  depthCm: number;
+  yawDeg: number;
+  pitchDeg: number;
+  rollDeg: number;
+}
+
 /**
  * Places the eyewear on the tracked face.
- *  - anchor: landmark #168 unprojected onto the face's depth plane
+ *  - depth: MediaPipe's matrix translation, corrected from its 63° virtual camera to the real camera FOV
+ *  - anchor: landmark #168 unprojected onto that depth plane
  *  - rotation: quaternion from the facial transformation matrix
  *  - scale: 3D outer-eye-corner span (#33 to #263) in world units, so it holds up under head yaw
  *  - smoothing: lerp for position and scale, slerp for rotation
@@ -42,6 +53,8 @@ export class EyewearController {
   private loadToken = 0;
   private hasPose = false;
   private missed = 0;
+  private smoothedDepth = -50;
+  private readonly euler = new THREE.Euler(0, 0, 0, 'YXZ');
   private readonly opts: ControllerOptions;
 
   private readonly gltfLoader: GLTFLoader;
@@ -54,7 +67,11 @@ export class EyewearController {
   private readonly tScl = new THREE.Vector3();
   private readonly targetPos = new THREE.Vector3();
 
-  constructor(scene: THREE.Scene, opts: Partial<ControllerOptions> = {}) {
+  constructor(
+    scene: THREE.Scene,
+    private readonly camera: THREE.PerspectiveCamera,
+    opts: Partial<ControllerOptions> = {},
+  ) {
     this.opts = { ...DEFAULTS, ...opts };
     const { occluder, wireframe } = createHeadOccluder();
     this.wireframe = wireframe;
@@ -133,9 +150,19 @@ export class EyewearController {
     this.m.fromArray(matrix);
     this.m.decompose(this.tPos, this.tQuat, this.tScl);
 
-    // Depth of the face plane in cm (camera looks down -Z).
-    const depth = this.tPos.z < -5 ? this.tPos.z : -50;
-    const tanHalf = Math.tan(THREE.MathUtils.degToRad(TRACKING_FOV_DEG / 2));
+    // Depth of the face in cm (camera looks down -Z). MediaPipe solves the pose for a 63° vertical
+    // camera, which is far wider than a real webcam, so its depth comes out too close and the
+    // temple arms get exaggerated perspective. Rescale it to our camera: for the same image size,
+    // depth scales with 1 / tan(fov / 2).
+    const tanHalf = Math.tan(THREE.MathUtils.degToRad(this.camera.fov / 2));
+    const targetDepth =
+      this.tPos.z < -5
+        ? THREE.MathUtils.clamp(this.tPos.z * (MP_TAN_HALF / tanHalf), -300, -10)
+        : this.smoothedDepth; // implausible matrix: keep the last depth
+    this.smoothedDepth = this.hasPose
+      ? THREE.MathUtils.lerp(this.smoothedDepth, targetDepth, this.opts.scaleAlpha)
+      : targetDepth;
+    const depth = this.smoothedDepth;
     const worldPerUnitHeight = 2 * tanHalf * -depth; // world size of the full image height at `depth`
 
     // Anchor: unproject the nose bridge onto the face depth plane.
@@ -167,6 +194,18 @@ export class EyewearController {
       this.anchor.scale.setScalar(s);
     }
     this.anchor.visible = true;
+  }
+
+  getPoseStats(): PoseStats | null {
+    if (!this.hasPose) return null;
+    this.euler.setFromQuaternion(this.anchor.quaternion);
+    const deg = THREE.MathUtils.radToDeg;
+    return {
+      depthCm: -this.smoothedDepth,
+      yawDeg: deg(this.euler.y),
+      pitchDeg: deg(this.euler.x),
+      rollDeg: deg(this.euler.z),
+    };
   }
 
   dispose(): void {

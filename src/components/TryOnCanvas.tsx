@@ -1,6 +1,6 @@
 import { useEffect, useImperativeHandle, useRef, useState, type Ref } from 'react';
 import { detectDeviceProfile } from '../core/deviceProfile';
-import { EyewearController } from '../core/eyewearController';
+import { EyewearController, type PoseStats } from '../core/eyewearController';
 import { FaceTracker } from '../core/faceTracker';
 import { SceneManager } from '../core/sceneManager';
 import type { CatalogItem } from '../types/eyewear';
@@ -13,15 +13,21 @@ export interface TryOnHandle {
 
 export type TryOnStatus = 'loading' | 'camera' | 'running' | 'error';
 
+export interface TryOnStats {
+  fps: number;
+  pose: PoseStats | null;
+  cameraFovDeg: number;
+}
+
 interface Props {
   item: CatalogItem | null;
   debug: boolean;
   handleRef?: Ref<TryOnHandle>;
   onStatus?: (status: TryOnStatus, message?: string) => void;
-  onFps?: (fps: number) => void;
+  onStats?: (stats: TryOnStats) => void;
 }
 
-export function TryOnCanvas({ item, debug, handleRef, onStatus, onFps }: Props) {
+export function TryOnCanvas({ item, debug, handleRef, onStatus, onStats }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const overlayRef = useRef<HTMLCanvasElement>(null);
@@ -30,13 +36,13 @@ export function TryOnCanvas({ item, debug, handleRef, onStatus, onFps }: Props) 
   const debugRef = useRef(debug);
   const itemRef = useRef(item);
   const statusCb = useRef(onStatus);
-  const fpsCb = useRef(onFps);
+  const statsCb = useRef(onStats);
   const [aspect, setAspect] = useState(4 / 3);
 
   debugRef.current = debug;
   itemRef.current = item;
   statusCb.current = onStatus;
-  fpsCb.current = onFps;
+  statsCb.current = onStats;
 
   useImperativeHandle(handleRef, () => ({
     capture: () => {
@@ -67,7 +73,7 @@ export function TryOnCanvas({ item, debug, handleRef, onStatus, onFps }: Props) 
     let stream: MediaStream | null = null;
 
     const sceneManager = new SceneManager(canvas, profile);
-    const controller = new EyewearController(sceneManager.scene);
+    const controller = new EyewearController(sceneManager.scene, sceneManager.camera);
     controller.setDebug(debugRef.current);
     controllerRef.current = controller;
     if (itemRef.current) void controller.setFrame(itemRef.current);
@@ -126,7 +132,11 @@ export function TryOnCanvas({ item, debug, handleRef, onStatus, onFps }: Props) 
           sceneManager.render();
 
           if (now - fpsWindowStart >= 1000) {
-            fpsCb.current?.(Math.round((frames * 1000) / (now - fpsWindowStart)));
+            statsCb.current?.({
+              fps: Math.round((frames * 1000) / (now - fpsWindowStart)),
+              pose: controller.getPoseStats(),
+              cameraFovDeg: sceneManager.longSideFovDeg,
+            });
             frames = 0;
             fpsWindowStart = now;
           }

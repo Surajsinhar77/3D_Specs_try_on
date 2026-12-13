@@ -54,5 +54,8 @@ src/components/                 TryOnCanvas, FrameSwitcher, DebugOverlay, Snapsh
 
 ## Tuning
 
+- **Camera FOV (perspective):** MediaPipe assumes a very wide 63° vertical camera. The app rescales its depth to a
+  realistic webcam FOV (default 62° across the long side). If the temple arms swing too much when you tilt or turn,
+  try `http://localhost:5173/?fov=50`. If they look flattened, try `?fov=75`. Turn on Debug to see the depth and yaw/pitch/roll.
 - Smoothing: the `positionAlpha`, `rotationAlpha` and `scaleAlpha` defaults in `src/core/eyewearController.ts`
 - Occluder size and position: `src/core/procedural/occluder.ts`. Turn on Debug to see the wireframe.
