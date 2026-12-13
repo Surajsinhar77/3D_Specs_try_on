@@ -28,7 +28,7 @@ Both URLs are in `src/core/faceTracker.ts`. Self-host them for production.
 - MediaPipe face tracking: 478 landmarks plus a 4×4 facial transformation matrix, `numFaces: 1`, GPU delegate with CPU fallback
 - Eyewear anchored at the nose bridge (#168), rotated by the head-pose matrix, scaled by the 3D outer-eye-corner span (#33/#263), smoothed with lerp/slerp
 - An invisible, depth-only head occluder, so temple arms disappear behind the head when you turn
-- Three procedural frames (Wayfarer, Aviator, Round), a frame switcher, a debug toggle (landmark dots + occluder wireframe) and a PNG snapshot
+- Four procedural frames (Clear Lavender geometric square, Wayfarer, Aviator, Round), a frame switcher, a debug toggle (landmark dots + occluder wireframe) and a PNG snapshot
 - Device tiering: low-end devices get a 480p camera, pixel ratio 1 and no MSAA. Old frames are disposed when you switch.
 
 ## Project layout
@@ -54,6 +54,8 @@ src/components/                 TryOnCanvas, FrameSwitcher, DebugOverlay, Snapsh
 
 ## Tuning
 
+- **Frame preview (no camera):** `http://localhost:5173/?preview` opens a 360° turntable. Add `&frame=<id>` to pick a frame
+  and `&angle=<deg>` to freeze the rotation. `?frame=<id>` also works in try-on mode.
 - **Camera FOV (perspective):** MediaPipe assumes a very wide 63° vertical camera. The app rescales its depth to a
   realistic webcam FOV (default 62° across the long side). If the temple arms swing too much when you tilt or turn,
   try `http://localhost:5173/?fov=50`. If they look flattened, try `?fov=75`. Turn on Debug to see the depth and yaw/pitch/roll.

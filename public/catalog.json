@@ -2,6 +2,24 @@
   "version": 1,
   "frames": [
     {
+      "id": "geometric-lavender",
+      "name": "Clear Lavender",
+      "style": "geometric",
+      "frameColor": "#cbb8e6",
+      "frameOpacity": 0.55,
+      "lensColor": "#ffffff",
+      "lensOpacity": 0.06,
+      "metalness": 0.0,
+      "roughness": 0.12,
+      "temple": {
+        "color": "#bba6d2",
+        "metalness": 0.5,
+        "roughness": 0.35
+      },
+      "scaleOffset": 1.0,
+      "yOffset": 0.0
+    },
+    {
       "id": "wayfarer-black",
       "name": "Wayfarer",
       "style": "wayfarer",

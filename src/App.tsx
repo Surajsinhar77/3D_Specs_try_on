@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { FramePreview } from './components/FramePreview';
 import { FrameSwitcher } from './components/FrameSwitcher';
 import { SnapshotButton } from './components/SnapshotButton';
 import { TryOnCanvas, type TryOnHandle, type TryOnStats, type TryOnStatus } from './components/TryOnCanvas';
@@ -11,6 +12,8 @@ const STATUS_TEXT: Record<TryOnStatus, string> = {
   error: '',
 };
 
+const PREVIEW_MODE = new URLSearchParams(window.location.search).has('preview');
+
 export default function App() {
   const [frames, setFrames] = useState<CatalogItem[]>([]);
   const [selected, setSelected] = useState<CatalogItem | null>(null);
@@ -21,6 +24,7 @@ export default function App() {
   const tryOn = useRef<TryOnHandle>(null);
 
   useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get('frame');
     fetch(`${import.meta.env.BASE_URL}catalog.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`catalog.json: HTTP ${r.status}`);
@@ -28,13 +32,24 @@ export default function App() {
       })
       .then((catalog) => {
         setFrames(catalog.frames);
-        setSelected(catalog.frames[0] ?? null);
+        setSelected(catalog.frames.find((f) => f.id === requested) ?? catalog.frames[0] ?? null);
       })
       .catch((err: unknown) => {
         setStatus('error');
         setError(err instanceof Error ? err.message : String(err));
       });
   }, []);
+
+  if (PREVIEW_MODE) {
+    return (
+      <div className="relative h-dvh w-full select-none overflow-hidden">
+        <FramePreview item={selected} />
+        <div className="absolute inset-x-0 bottom-0 flex justify-center p-4 text-white">
+          <FrameSwitcher frames={frames} selectedId={selected?.id ?? null} onSelect={setSelected} />
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="relative h-dvh w-full select-none overflow-hidden text-white">
