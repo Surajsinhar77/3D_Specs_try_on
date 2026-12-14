@@ -1,0 +1,93 @@
+{
+ "id": "ebd-morla-black-21868",
+ "variant": "F",
+ "listed": {
+  "A": 48.0,
+  "DBL": 23.0,
+  "temple": 145.0,
+  "B": 41.0,
+  "W": 128.0
+ },
+ "measure_py": {
+  "overall_depth": 147.10126095451415,
+  "front_width": 128.24877351522446,
+  "lens_boxes": {
+   "R": {
+    "box": [
+     -54.598770475387575,
+     -28.952457159757614,
+     -11.998770475387573,
+     8.797542840242386
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "L": {
+    "box": [
+     11.064300313591957,
+     -29.011312872171402,
+     53.661976009607315,
+     8.68803821504116
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 42.598837848007676,
+  "B": 37.72467554360628,
+  "DBL": 23.06307078897953,
+  "A_L": 42.59767569601536,
+  "A_R": 42.6,
+  "rim_thickness": 6.1000000000000005,
+  "halfw": 64.24877047538757,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 138.10092179999978,
+  "temple_L15_R": 138.10092179999978,
+  "temple_L15": 138.10092179999978
+ },
+ "model": {
+  "A_boxed": 43.598837848007676,
+  "B_boxed": 38.72467554360628,
+  "DBL_boxed": 22.06307078897953,
+  "A_visible": 42.598837848007676,
+  "B_visible": 37.72467554360628,
+  "DBL_visible": 23.06307078897953,
+  "W": 128.24877351522446,
+  "temple_iso": 143.80968090737395,
+  "temple_iso_lower_bound_or_raw": 143.80968090737395,
+  "temple_L15_measure_py": 138.10092179999978
+ },
+ "error_mm": {
+  "A_boxed": -4.401162151992324,
+  "B_boxed": -2.2753244563937187,
+  "DBL_boxed": -0.9369292110204697,
+  "A_visible": -5.401162151992324,
+  "B_visible": -3.2753244563937187,
+  "DBL_visible": 0.06307078897953033,
+  "W": 0.2487735152244568,
+  "temple_iso": -1.190319092626055
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 11.099908590316772,
+ "glb_bytes": 2023808,
+ "triangles": 83476,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-morla-black-21868_F_overlay.png"
+}

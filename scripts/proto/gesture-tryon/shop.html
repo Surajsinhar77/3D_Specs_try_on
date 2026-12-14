@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop page test (r19): a product page with a Try on button</title>
+<script>
+// r19 (2026-12-11): measuring hooks, set before anything else runs on this page.
+// - every camera request (getUserMedia, enumerateDevices) with its time: none may come before "Try on"
+// - every WebGL context made (by three.js or by MediaPipe), and any "context lost"
+// - page errors, long tasks, long animation frames, slow input events, visibility changes
+(function () {
+  const S = window.shopRec = { gum: [], enumerate: [], gl: [], glLost: [], errors: [], longtasks: [], loafs: [], events: [], vis: [] };
+  S.vis.push([performance.now(), document.visibilityState]);
+  document.addEventListener('visibilitychange', () => S.vis.push([performance.now(), document.visibilityState]), true);
+  const md = navigator.mediaDevices;
+  if (md) {
+    const gum = md.getUserMedia.bind(md), en = md.enumerateDevices.bind(md);
+    md.getUserMedia = (c) => { S.gum.push({ at: performance.now(), clicked: !!(window.shop && window.shop.click) }); return gum(c); };
+    md.enumerateDevices = () => { S.enumerate.push({ at: performance.now(), clicked: !!(window.shop && window.shop.click) }); return en(); };
+  }
+  function wrap(proto, kind) {
+    if (!proto || !proto.getContext) return;
+    const orig = proto.getContext;
+    proto.getContext = function (type, opts) {
+      const ctx = orig.call(this, type, opts);
+      if (ctx && /webgl/i.test(String(type)) && !this.__r19) {
+        this.__r19 = true;
+        S.gl.push({ at: performance.now(), type: String(type), kind, clicked: !!(window.shop && window.shop.click) });
+        this.addEventListener('webglcontextlost', () => S.glLost.push({ at: performance.now(), kind }));
+      }
+      return ctx;
+    };
+  }
+  wrap(window.HTMLCanvasElement && HTMLCanvasElement.prototype, 'canvas');
+  wrap(window.OffscreenCanvas && OffscreenCanvas.prototype, 'offscreen');
+  window.addEventListener('error', (e) => S.errors.push({ at: performance.now(), msg: String(e.message || e.error || e.type), src: e.filename || (e.target && e.target.src) || null }), true);
+  window.addEventListener('unhandledrejection', (e) => S.errors.push({ at: performance.now(), msg: 'unhandled rejection: ' + String(e.reason && (e.reason.stack || e.reason)) }));
+  const obs = (type, list, map, extra) => { try { new PerformanceObserver((l) => { for (const e of l.getEntries()) list.push(map(e)); }).observe({ type, buffered: true, ...(extra || {}) }); } catch (err) { S[type + 'Unsupported'] = String(err); } };
+  obs('longtask', S.longtasks, (e) => [+e.startTime.toFixed(1), +e.duration.toFixed(1)]);
+  obs('long-animation-frame', S.loafs, (e) => [+e.startTime.toFixed(1), +e.duration.toFixed(1), +(e.blockingDuration || 0).toFixed(1)]);
+  obs('event', S.events, (e) => ({ name: e.name, start: +e.startTime.toFixed(1), dur: e.duration, delay: +(e.processingStart - e.startTime).toFixed(1) }), { durationThreshold: 16 });
+  window.__tryonEmbed = true;   // app.js: do not start by itself
+})();
+</script>
+<script type="importmap">{ "imports": { "three": "/gl/vendor/three.module.min.js" } }</script>
+<style>
+  html, body { margin: 0; background: #fafafa; color: #222; font: 15px/1.45 system-ui, sans-serif; }
+  header { background: #20324a; color: #fff; padding: 14px 24px; font-size: 20px; }
+  #ticker { height: 30px; overflow: hidden; background: #ffe9a8; position: relative; }
+  #tickerText { position: absolute; left: 0; top: 5px; white-space: nowrap; font-weight: 600; }
+  main { display: grid; grid-template-columns: 640px 1fr; gap: 24px; padding: 20px 24px; }
+  #gallery img { width: 300px; height: 225px; object-fit: cover; margin: 0 8px 8px 0; border: 1px solid #ccc; }
+  h1 { font-size: 24px; margin: 0 0 6px 0; }
+  .price { font-size: 22px; color: #0a7a3a; margin: 6px 0 14px 0; }
+  button { font-size: 18px; padding: 12px 22px; border-radius: 6px; border: 0; cursor: pointer; }
+  #tryBtn { background: #1d6fd6; color: #fff; width: 260px; }
+  #wishBtn { background: #e7e7e7; color: #222; width: 260px; margin-top: 10px; }
+  #wishCount { margin-left: 10px; }
+  #shopStatus { margin-top: 12px; font-size: 13px; color: #666; white-space: pre; }
+  /* the try-on, as in index.html, inside a layer that shows only after "Try on" */
+  #tryon { display: none; position: fixed; inset: 0; background: #111; color: #eee; z-index: 10; }
+  #tryon.open { display: block; }
+  #tryon #wrap { position: absolute; inset: 0; }
+  #tryon #stage { position: relative; transform-origin: center; }
+  #tryon #stage canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  #cam { display: none; }
+  #ref { display: none; position: fixed; right: 0; bottom: 0; width: 320px; height: 240px; }
+  #hud { position: fixed; left: 10px; top: 490px; white-space: pre; background: rgba(0,0,0,0.55); padding: 6px 10px; border-radius: 6px; font-size: 13px; pointer-events: none; z-index: 11; color: #eee; }
+  #tryon:not(.open) ~ #hud { display: none; }
+  #help { display: none; }
+  #status { position: fixed; left: 0; right: 0; bottom: 18px; text-align: center; font-size: 17px; z-index: 11; }
+  #tryon:not(.open) ~ #status { display: none; }
+</style>
+</head>
+<body>
+<header>Demo optician shop (test page, not a real shop)</header>
+<div id="ticker"><div id="tickerText">Free home delivery on all frames &middot; 14-day returns &middot; Blue-light lenses available &middot; Free eye test in store &middot; Free home delivery on all frames &middot; 14-day returns</div></div>
+<main>
+  <div id="gallery">
+    <img src="shop-img/product-1.jpg" alt="Front view"><img src="shop-img/product-2.jpg" alt="Side view">
+    <img src="shop-img/product-3.jpg" alt="On a stand"><img src="shop-img/product-4.jpg" alt="Folded">
+  </div>
+  <div>
+    <h1>Round metal frame R-01</h1>
+    <div class="price">Rs 2,499</div>
+    <p>Thin round metal frame with adjustable nose pads. Frame width 136 mm, lens width 48 mm, bridge
+    20 mm, arm length 145 mm. Suits small to medium faces. Available in black, gold and silver.</p>
+    <p>Add single-vision, progressive or blue-light lenses at checkout.</p>
+    <button id="tryBtn">Try on</button><br>
+    <button id="wishBtn">Add to wishlist</button><span id="wishCount">0</span>
+    <div id="shopStatus"></div>
+  </div>
+</main>
+<div id="tryon">
+  <div id="wrap">
+    <div id="stage">
+      <canvas id="bg"></canvas>
+      <canvas id="gl"></canvas>
+      <canvas id="hint"></canvas>
+    </div>
+  </div>
+</div>
+<div id="hud"></div>
+<div id="status"></div>
+<div id="help"></div>
+<video id="cam" playsinline muted></video>
+<video id="ref" playsinline muted></video>
+<script type="module" src="./shop.js"></script>
+</body>
+</html>

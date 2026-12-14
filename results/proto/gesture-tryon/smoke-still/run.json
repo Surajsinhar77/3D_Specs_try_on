@@ -1,0 +1,103 @@
+{
+  "run": "smoke-still",
+  "video": "head-still-front",
+  "cpu": 1,
+  "delegate": "GPU",
+  "recordS": 8,
+  "shotEveryMs": 1000,
+  "smooth": true,
+  "started": "2026-12-11T07:59:33.565Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9337",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-smoke-still\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "shots": [
+    {
+      "n": 0,
+      "file": "work\\proto\\smoke-still\\shots\\shot_0000.png",
+      "ms": 1,
+      "took_ms": 235
+    },
+    {
+      "n": 1,
+      "file": "work\\proto\\smoke-still\\shots\\shot_0001.png",
+      "ms": 1013,
+      "took_ms": 269
+    },
+    {
+      "n": 2,
+      "file": "work\\proto\\smoke-still\\shots\\shot_0002.png",
+      "ms": 2041,
+      "took_ms": 136
+    },
+    {
+      "n": 3,
+      "file": "work\\proto\\smoke-still\\shots\\shot_0003.png",
+      "ms": 3054,
+      "took_ms": 179
+    }
+  ],
+  "visibility": [
+    {
+      "ms": 1,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 1013,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 2041,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 3054,
+      "vis": "visible",
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=smoke-still&recordS=8&delegate=GPU",
+  "startup": {
+    "face_model_ms": 319,
+    "hand_model_ms": 175,
+    "camera_ms": 106,
+    "size": [
+      640,
+      480
+    ],
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "c553241ef80e60a7ab320084ec6a0ba80e220b7a8092478cfcdf663fe381602c",
+      "frameRate": 30,
+      "groupId": "9235035e176430ea1c3a0358e8d7fe69cd508b3f45d23163c63f4781eceea3f2",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "viewport": {
+    "w": 1264,
+    "h": 709,
+    "dpr": 1
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "ended": "2026-12-11T07:59:43.242Z"
+}

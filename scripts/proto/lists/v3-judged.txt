@@ -1,0 +1,18 @@
+# r18 version 3 judged runs (limits: docs/research/r18-prototype-v3.md section 2, written before
+# these runs). The page's defaults = version 3 (rules v3 and the speed changes kept in section 5).
+# L1, L4-L7 on the r17 straight pinch video:
+run=V3-P1 video=head-v3-pinch
+run=V3-N1 video=head-v3-pinch shotEveryMs=0
+# L2 on the NEW turned videos (rendered after the rules were frozen):
+run=V3-J20 video=head-v4-pinch-turn20
+run=V3-J20r video=head-v4-pinch-turn-r20
+# L3 on the NEW touch-only video:
+run=V3-T4 video=head-v4-touch
+# fresh straight video with another hand path, reported beside L1:
+run=V3-P2 video=head-v4-pinch-p2
+# design cases (the rules were designed on these videos; they judge nothing):
+run=V3-dT1 video=head-v3-touch
+run=V3-dR1 video=head-v3-pinch-turn
+run=V3-dR2 video=head-v3-pinch-turn-r
+# load: the hand model loaded only after the first glasses (bytes and time to first glasses)
+run=V3-N1-lazy video=head-v3-pinch shotEveryMs=0 extra=lazyhand=1

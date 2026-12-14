@@ -1,0 +1,562 @@
+{
+ "run": "A-check-start",
+ "product": "warbyparker",
+ "video": "head-v1-front",
+ "cpu": 1,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  false,
+  false
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": {
+  "M": [
+   [
+    -1.20245,
+    9e-05,
+    859.80107
+   ],
+   [
+    0.0001,
+    1.20202,
+    65.94234
+   ]
+  ],
+  "scale": 1.2022,
+  "mirrored": true
+ },
+ "mapping_info": {
+  "inliers": 32,
+  "matches": 60,
+  "mirrored": true,
+  "residual_px_median": 0.31031390724600794,
+  "ecc": 0.99444869148582,
+  "frame_file": "f_00612.jpg",
+  "shown_frame": 381,
+  "copies": {
+   "top": "ok",
+   "left": "not the same read from both ends",
+   "right": "guards not clear (white 64, black 63)"
+  }
+ },
+ "machine_cpu_percent": {
+  "median": 33.9,
+  "max": 62.9
+ },
+ "screencast_frames": 836,
+ "startup": {
+  "click_to_camera_shown_s": 4.788,
+  "click_to_glasses_s": 4.788,
+  "uncertainty_s": 0.017,
+  "load_event_ms": 406,
+  "page_open_to_click_s": 27.798,
+  "camera_requests": [
+   {
+    "called_s": -8.31,
+    "answered_s": -8.057,
+    "frame": "page",
+    "origin": "https://www.warbyparker.com",
+    "constraints": "{\"video\":{\"facingMode\":\"user\"}}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   },
+   {
+    "called_s": -8.021,
+    "answered_s": -7.928,
+    "frame": "page",
+    "origin": "https://www.warbyparker.com",
+    "constraints": "{\"audio\":false,\"video\":{\"facingMode\":\"user\"}}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   },
+   {
+    "called_s": 0.524,
+    "answered_s": 0.799,
+    "frame": "page",
+    "origin": "https://www.warbyparker.com",
+    "constraints": "{\"video\":{\"width\":640,\"height\":480},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   }
+  ]
+ },
+ "bytes": {
+  "until_glasses": {
+   "bytes": 20716221,
+   "requests": 332
+  },
+  "until_click": {
+   "bytes": 20713113,
+   "requests": 328
+  },
+  "whole_run": {
+   "bytes": 20718124,
+   "requests": 340
+  },
+  "failed_requests": 4,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 6224311,
+    "url": "https://www-next-vto.warbyparker.com/Studio_Interior_3_rotated.hdr?version=2",
+    "type": "Fetch",
+    "done_s_after_click": -5.72
+   },
+   {
+    "bytes": 3761264,
+    "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+    "type": "Fetch",
+    "done_s_after_click": -4.82
+   },
+   {
+    "bytes": 3435562,
+    "url": "https://www-next-vto.warbyparker.com/alden-opt-sbf-saddle_medium.glb",
+    "type": "Fetch",
+    "done_s_after_click": -0.64
+   },
+   {
+    "bytes": 3402855,
+    "url": "https://www.warbyparker.com/static/dpl_6TiKnGx5nRSDpUX1HXweDfpkCfBJ/tasks-vision/wasm/vision_wasm_internal.wasm",
+    "type": "Fetch",
+    "done_s_after_click": -6.12
+   },
+   {
+    "bytes": 270467,
+    "url": "https://sierra.chat/web-sdk/0.20261203.7213337/chunk-L3UP4IFJ.js",
+    "type": "Script",
+    "done_s_after_click": -8.26
+   },
+   {
+    "bytes": 224125,
+    "url": "https://ct.captcha-delivery.com/665a20513a7828e5.js",
+    "type": "Script",
+    "done_s_after_click": -27.41
+   },
+   {
+    "bytes": 220453,
+    "url": "https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch-sdk.js",
+    "type": "Script",
+    "done_s_after_click": -16.71
+   },
+   {
+    "bytes": 163067,
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N29SR4",
+    "type": "Script",
+    "done_s_after_click": -23.85
+   },
+   {
+    "bytes": 129955,
+    "url": "https://sierra.chat/web-sdk/0.20261203.7213337/chunk-H3V6WZG7.js",
+    "type": "Script",
+    "done_s_after_click": -8.28
+   },
+   {
+    "bytes": 113842,
+    "url": "https://perfalytics.com/static/js/freshpaint.js",
+    "type": "Script",
+    "done_s_after_click": -23.67
+   }
+  ]
+ },
+ "rates_interval": {
+  "median_ms": 33.0,
+  "rate_from_median": 30.3,
+  "p90_ms": 50.0,
+  "max_ms": 250.0
+ },
+ "rates": {
+  "seconds": 13.31,
+  "screencast_frames_per_s": 29.74,
+  "reference_changes_per_s": 26.29,
+  "product_picture_changes_per_s": 25.46,
+  "product_frame_read_share": 1.0,
+  "reference_read_share": 1.0,
+  "glasses_moved_when_picture_changed_share": 0.945
+ },
+ "picture_delay_frames": {
+  "n": 397,
+  "mean": 1.113,
+  "median": 1.0,
+  "p10": 0.0,
+  "p90": 2.0,
+  "mean_ms": 37.1
+ },
+ "reference_capture_to_expected_display_ms": {
+  "n": 306,
+  "median": 19.1
+ },
+ "fake_camera_wrapped": false,
+ "glasses_lag_frames": 0.88,
+ "glasses_lag_ms": 29.2,
+ "fit_rms_px": 0.901,
+ "lens_points_vs_eyes_in_eye_distances": {
+  "right": [
+   0.17,
+   -0.042,
+   0.105
+  ],
+  "left": [
+   -0.207,
+   -0.049,
+   0.081
+  ]
+ },
+ "lag_curve": [
+  [
+   -4.0,
+   3.008
+  ],
+  [
+   -3.5,
+   2.728
+  ],
+  [
+   -3.0,
+   2.453
+  ],
+  [
+   -2.5,
+   2.177
+  ],
+  [
+   -2.0,
+   1.907
+  ],
+  [
+   -1.5,
+   1.644
+  ],
+  [
+   -1.0,
+   1.4
+  ],
+  [
+   -0.5,
+   1.183
+  ],
+  [
+   0.0,
+   1.018
+  ],
+  [
+   0.5,
+   0.92
+  ],
+  [
+   0.625,
+   0.908
+  ],
+  [
+   0.75,
+   0.902
+  ],
+  [
+   0.875,
+   0.901
+  ],
+  [
+   1.0,
+   0.906
+  ],
+  [
+   1.125,
+   0.916
+  ],
+  [
+   1.25,
+   0.931
+  ],
+  [
+   1.375,
+   0.951
+  ],
+  [
+   1.5,
+   0.977
+  ],
+  [
+   2.0,
+   1.119
+  ],
+  [
+   2.5,
+   1.308
+  ],
+  [
+   3.0,
+   1.523
+  ],
+  [
+   3.5,
+   1.754
+  ],
+  [
+   4.0,
+   1.994
+  ],
+  [
+   4.5,
+   2.239
+  ],
+  [
+   5.0,
+   2.487
+  ],
+  [
+   5.5,
+   2.736
+  ],
+  [
+   6.0,
+   2.986
+  ],
+  [
+   6.5,
+   3.235
+  ],
+  [
+   7.0,
+   3.483
+  ],
+  [
+   7.5,
+   3.729
+  ],
+  [
+   8.0,
+   3.974
+  ],
+  [
+   8.5,
+   4.217
+  ],
+  [
+   9.0,
+   4.457
+  ],
+  [
+   9.5,
+   4.695
+  ],
+  [
+   10.0,
+   4.931
+  ],
+  [
+   10.5,
+   5.164
+  ],
+  [
+   11.0,
+   5.395
+  ],
+  [
+   11.5,
+   5.623
+  ],
+  [
+   12.0,
+   5.848
+  ],
+  [
+   12.5,
+   6.071
+  ],
+  [
+   13.0,
+   6.291
+  ],
+  [
+   13.5,
+   6.506
+  ],
+  [
+   14.0,
+   6.719
+  ],
+  [
+   14.5,
+   6.927
+  ],
+  [
+   15.0,
+   7.132
+  ],
+  [
+   15.5,
+   7.333
+  ],
+  [
+   16.0,
+   7.531
+  ]
+ ],
+ "per_segment": {
+  "nod": {
+   "frames": 189,
+   "tracking_error_px": {
+    "rms": 1.52,
+    "p95": 3.02
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 2.24,
+    "p95": 4.54
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 13.2,
+    "p95": 14.44
+   },
+   "lens_to_eye_centre_pct_of_S": 18.89,
+   "lens_mid_minus_eye_mid_px": [
+    -1.37,
+    1.81
+   ],
+   "lag_frames_this_segment": 0.5
+  },
+  "tilt": {
+   "frames": 167,
+   "tracking_error_px": {
+    "rms": 1.15,
+    "p95": 2.11
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 1.64,
+    "p95": 3.02
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 13.37,
+    "p95": 13.91
+   },
+   "lens_to_eye_centre_pct_of_S": 19.1,
+   "lens_mid_minus_eye_mid_px": [
+    -0.95,
+    3.1
+   ],
+   "lag_frames_this_segment": 1.12
+  },
+  "nearfar": {
+   "frames": 142,
+   "tracking_error_px": {
+    "rms": 0.97,
+    "p95": 1.43
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 1.31,
+    "p95": 2.0
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 14.64,
+    "p95": 19.98
+   },
+   "lens_to_eye_centre_pct_of_S": 18.81,
+   "lens_mid_minus_eye_mid_px": [
+    -1.65,
+    3.35
+   ],
+   "lag_frames_this_segment": 3.12
+  }
+ },
+ "off_share_of_frames_with_two_lenses": 0.0,
+ "near_far_by_yaw": {
+  "0-10": {
+   "near_rms_px": 1.18,
+   "far_rms_px": 1.36,
+   "near_n": 498,
+   "far_n": 498
+  },
+  "10-20": {
+   "near_rms_px": null,
+   "far_rms_px": null,
+   "near_n": 0,
+   "far_n": 0
+  },
+  "20-30": {
+   "near_rms_px": null,
+   "far_rms_px": null,
+   "near_n": 0,
+   "far_n": 0
+  },
+  "30-46": {
+   "near_rms_px": null,
+   "far_rms_px": null,
+   "near_n": 0,
+   "far_n": 0
+  }
+ },
+ "missing_per_segment": {
+  "still": null,
+  "turn": null,
+  "nod": {
+   "frames": 189,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "tilt": {
+   "frames": 167,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "nearfar": {
+   "frames": 142,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "shake": null,
+  "still2": null
+ },
+ "missing_per_angle": {
+  "yaw": {
+   "0-10": {
+    "frames": 498,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "10-25": null,
+   "25-35": null,
+   "35-46": null
+  },
+  "pitch": {
+   "0-10": {
+    "frames": 367,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "10-20": {
+    "frames": 76,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "20-26": {
+    "frames": 55,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   }
+  },
+  "roll": {
+   "0-10": {
+    "frames": 383,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "10-21": {
+    "frames": 115,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   }
+  }
+ },
+ "resummarised_from_csv": true
+}

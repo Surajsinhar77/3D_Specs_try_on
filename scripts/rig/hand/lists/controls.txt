@@ -1,0 +1,7 @@
+# r15 control runs (limits in docs/research/r15-test-hand-over-eyes.md section 5, written 12:06)
+control-base.json product=control run=C1-occlude video=head-v2-hand-front recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-front&hand=occlude
+control-base.json product=control run=C2-over video=head-v2-hand-front recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-front&hand=over
+control-base.json product=control run=C3-hide6 video=head-v2-hand-front recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-front&hand=hide&back=6
+control-base.json product=control run=C4-hide15 video=head-v2-hand-front recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-front&hand=hide&back=15
+control-base.json product=control run=C5-float3 video=head-v2-hand-front recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-front&hand=float&back=3
+control-base.json product=control run=C6-occlude-turn video=head-v2-hand-turn recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-turn&hand=occlude

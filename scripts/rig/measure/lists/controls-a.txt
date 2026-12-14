@@ -1,0 +1,3 @@
+# Controls, first two (test of the batch runner on two items)
+control-base.json run=v2-lag0 query=startDelay=2000&fetch=/results/videos/head-v1-back/head-v1-back.mp4
+control-base.json run=v3-lag4 query=lag=4

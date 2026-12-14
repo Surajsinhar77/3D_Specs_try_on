@@ -1,0 +1,179 @@
+{
+ "id": "ebd-jasmine-black-22401",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 62.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7779_0.jpg",
+  "side": "pl7779_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7779_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 105.0
+  },
+  "front_px_box": [
+   160,
+   262,
+   2222,
+   940
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2063.0,
+  "c_px": 1000.5004997500001,
+  "mm_per_px_front": 0.061968984538730607,
+  "u0": 1198.75,
+  "v_nose": 519.0,
+  "boxes_px": {
+   "L": [
+    1337,
+    301,
+    2061,
+    899
+   ],
+   "R": [
+    331,
+    301,
+    1066,
+    901
+   ]
+  },
+  "bridge_cols": [
+   1066,
+   1337
+  ],
+  "H_front_px": 676.0,
+  "H_front_mm": 41.89103354818189,
+  "v_top_front": 263.0,
+  "Y_top_mm": 15.926029026453765
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 100.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 500.0,
+  "mm_per_px_side": 0.08378206709636378,
+  "v_top_side": 256.0,
+  "u_front": 276,
+  "u_tip": 2120,
+  "tip_start_px": [
+   2010,
+   861.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1358,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 68.0,
+  "trace_px": 1547.7488209191638,
+  "straight_px": 377.0,
+  "temple_height_mm": 3.853975086432734,
+  "temple_from_front_surface_mm": 161.25943485789645,
+  "temple_iso_mm": 133.62924966855,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1388 columns; stop: run merged (front))",
+   "fit_one_minus_iou": 0.6416315959857559,
+   "tip_mismatch_mm": 3.768207644172236,
+   "side": 1,
+   "params": [
+    -0.07112008903038669,
+    0.08836895026612346,
+    0.0001102848793424288,
+    7.9489921203001295,
+    10.543398825611803,
+    309.52781772927347,
+    448.0715531117571,
+    0.28307629708233084
+   ],
+   "yaw_deg": -4.074880940035821,
+   "pitch_deg": 5.063167890250347,
+   "roll_deg": 0.006318858130430688,
+   "D_mm": 2832.7184717797163,
+   "f_px": 37926.2523570852,
+   "fit_cost_px": 0.6793136724274783,
+   "wrap_deg": 16.219077103009017,
+   "n_outline_points": 1815,
+   "xT_mm": 62.42100755170062,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 133.62924966855,
+   "temple_far_iso_mm": 134.2658335993772,
+   "near_minus_far_mm": -0.6365839308272143,
+   "boot_near": [
+    131.06004311846473,
+    133.49005732334007,
+    146.64045420616364,
+    149.00962402512366,
+    145.5662906703208,
+    133.1288963347438,
+    133.29363225225597,
+    133.68884897757354,
+    133.6198604313843,
+    133.29462758506367,
+    158.75064646613626,
+    162.80996171251115
+   ],
+   "temple_U95_mm": 21.721016462985833,
+   "ortho_temple_iso_mm_item10": 155.25943485789645,
+   "seconds": 7.747276782989502
+  }
+ },
+ "temple_iso_model_mm": 133.62924966855,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-jasmine-black-22401_C.glb",
+ "glb_bytes": 1865568,
+ "triangles": 76876,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 10.31315016746521,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 62.0
+ }
+}

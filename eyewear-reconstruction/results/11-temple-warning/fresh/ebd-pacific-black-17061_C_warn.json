@@ -1,0 +1,123 @@
+{
+ "id": "ebd-pacific-black-17061",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.19 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 134 mm, model 144.67 mm (tolerance 2.19). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.46716885825080384,
+   "DBL_boxed": 0.24605088555810103,
+   "B_boxed": 0.37003749072050035,
+   "W": 1.192225074672318,
+   "temple_iso": 1.9439441595167728
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "RELIABLE"
+  }
+ },
+ "model": {
+  "A_boxed": 52.29767442122102,
+  "B_boxed": 38.79767453670502,
+  "DBL_boxed": 18.70998104661703,
+  "A_visible": 51.29767442122102,
+  "B_visible": 37.79767453670502,
+  "DBL_visible": 19.70998104661703,
+  "W": 144.67322826385498,
+  "temple_iso": 137.7414677539686,
+  "temple_iso_lower_bound_or_raw": 137.7414677539686,
+  "temple_L15_measure_py": 126.88771929999994
+ },
+ "error_mm": {
+  "A_boxed": -0.7023255787789822,
+  "B_boxed": -0.2023254632949829,
+  "DBL_boxed": 0.7099810466170311,
+  "A_visible": -1.7023255787789822,
+  "B_visible": -1.202325463294983,
+  "DBL_visible": 1.709981046617031,
+  "W": 10.67322826385498,
+  "temple_iso": -7.258532246031393
+ },
+ "listed": {
+  "A": 53.0,
+  "DBL": 18.0,
+  "temple": 145.0,
+  "B": 39.0,
+  "W": 134.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 137.7414677539686,
+ "temple_far": 135.81351903861992,
+ "temple_ortho_item10": 135.56496338351835,
+ "camera": {
+  "yaw_deg": -3.994777136009234,
+  "pitch_deg": 5.045566191155703,
+  "roll_deg": -0.009094256122548017,
+  "D_mm": 640.5409592150867,
+  "f_px": 8736.960666273533,
+  "wrap_deg": 15.932672684299181,
+  "fit_one_minus_iou": 0.585966877350188,
+  "tip_mismatch_mm": 0.5885594777134457,
+  "status": "fitted",
+  "far_trace": "found (68 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 35.81943988800049,
+ "glb_bytes": 2250572,
+ "triangles": 92628,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

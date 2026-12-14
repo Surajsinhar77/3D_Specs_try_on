@@ -1,0 +1,310 @@
+{
+ "set": "tuning",
+ "variant": "C",
+ "started": "23:04:38",
+ "frames": [
+  {
+   "id": "zenni-4417721",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -1.9570199511945248,
+    "B_boxed": -0.7507445141673088,
+    "DBL_boxed": 1.9632967337965965,
+    "A_visible": -2.9570199511945248,
+    "B_visible": -1.7507445141673088,
+    "DBL_visible": 2.9632967337965965,
+    "W": 11.916350901126862,
+    "temple_iso": 10.291231603513893
+   },
+   "model": {
+    "A_boxed": 52.042980048805475,
+    "B_boxed": 41.24925548583269,
+    "DBL_boxed": 16.963296733796597,
+    "A_visible": 51.042980048805475,
+    "B_visible": 40.24925548583269,
+    "DBL_visible": 17.963296733796597,
+    "W": 138.91635090112686,
+    "temple_iso": 155.2912316035139,
+    "temple_iso_lower_bound_or_raw": 155.2912316035139,
+    "temple_L15_measure_py": 155.61706809999953
+   },
+   "listed": {
+    "W": 127.0,
+    "DBL": 15.0,
+    "A": 54.0,
+    "B": 42.0,
+    "temple": 145.0
+   },
+   "temple_status": "measured",
+   "seconds_build": 0.2829418182373047,
+   "glb_bytes": 2193892,
+   "triangles": 90536,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 0.7558107376098633
+  },
+  {
+   "id": "zenni-125221",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -0.6595029272139072,
+    "B_boxed": -1.5459257513284683,
+    "DBL_boxed": 0.5557524934411049,
+    "A_visible": -1.6595029272139072,
+    "B_visible": -2.5459257513284683,
+    "DBL_visible": 1.5557524934411049,
+    "W": 14.666410326957703,
+    "temple_iso": null
+   },
+   "model": {
+    "A_boxed": 49.34049707278609,
+    "B_boxed": 38.45407424867153,
+    "DBL_boxed": 20.555752493441105,
+    "A_visible": 48.34049707278609,
+    "B_visible": 37.45407424867153,
+    "DBL_visible": 21.555752493441105,
+    "W": 140.6664103269577,
+    "temple_iso": null,
+    "temple_iso_lower_bound_or_raw": 135.784031586151,
+    "temple_L15_measure_py": 131.75899494999973
+   },
+   "listed": {
+    "W": 126.0,
+    "DBL": 20.0,
+    "A": 50.0,
+    "B": 40.0,
+    "temple": 147.0
+   },
+   "temple_status": "not measured (front cut by the photo edge; value is a lower bound)",
+   "seconds_build": 0.2689483165740967,
+   "glb_bytes": 2169304,
+   "triangles": 89532,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 0.714569091796875
+  },
+  {
+   "id": "zenni-2010621",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -0.7104097083210945,
+    "B_boxed": -2.0445655278861494,
+    "DBL_boxed": 0.7858976572751999,
+    "A_visible": -1.7104097083210945,
+    "B_visible": -3.0445655278861494,
+    "DBL_visible": 1.7858976572752,
+    "W": 6.762461185455322,
+    "temple_iso": null
+   },
+   "model": {
+    "A_boxed": 55.289590291678905,
+    "B_boxed": 34.95543447211385,
+    "DBL_boxed": 16.7858976572752,
+    "A_visible": 54.289590291678905,
+    "B_visible": 33.95543447211385,
+    "DBL_visible": 17.7858976572752,
+    "W": 139.76246118545532,
+    "temple_iso": null,
+    "temple_iso_lower_bound_or_raw": 142.91877485874332,
+    "temple_L15_measure_py": 137.90092179999988
+   },
+   "listed": {
+    "W": 133.0,
+    "DBL": 16.0,
+    "A": 56.0,
+    "B": 37.0,
+    "temple": 140.0
+   },
+   "temple_status": "not measured (front cut by the photo edge; value is a lower bound)",
+   "seconds_build": 0.23706626892089844,
+   "glb_bytes": 1935172,
+   "triangles": 79784,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 0.6094343662261963
+  },
+  {
+   "id": "ebd-november-matte-black-19161",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -0.8011620819568606,
+    "B_boxed": -0.4261626437306347,
+    "DBL_boxed": 0.7162247598171163,
+    "A_visible": -1.8011620819568606,
+    "B_visible": -1.4261626437306347,
+    "DBL_visible": 1.7162247598171163,
+    "W": 1.0391053557395935,
+    "temple_iso": -5.845861728862502
+   },
+   "model": {
+    "A_boxed": 49.19883791804314,
+    "B_boxed": 37.573837356269365,
+    "DBL_boxed": 17.716224759817116,
+    "A_visible": 48.19883791804314,
+    "B_visible": 36.573837356269365,
+    "DBL_visible": 18.716224759817116,
+    "W": 131.0391053557396,
+    "temple_iso": 134.1541382711375,
+    "temple_iso_lower_bound_or_raw": 134.1541382711375,
+    "temple_L15_measure_py": 130.98082069999987
+   },
+   "listed": {
+    "A": 50.0,
+    "DBL": 17.0,
+    "temple": 140.0,
+    "B": 38.0,
+    "W": 130.0
+   },
+   "temple_status": "measured",
+   "seconds_build": 6.127895355224609,
+   "glb_bytes": 1921452,
+   "triangles": 79208,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 8.414591073989868
+  },
+  {
+   "id": "ebd-romy-black-21070",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -0.6011630132794323,
+    "B_boxed": 1.073837048560378,
+    "DBL_boxed": 0.5622113257646646,
+    "A_visible": -1.6011630132794323,
+    "B_visible": 0.0738370485603781,
+    "DBL_visible": 1.5622113257646646,
+    "W": 12.670846104621887,
+    "temple_iso": 8.502357879913205
+   },
+   "model": {
+    "A_boxed": 48.39883698672057,
+    "B_boxed": 42.07383704856038,
+    "DBL_boxed": 22.562211325764665,
+    "A_visible": 47.39883698672057,
+    "B_visible": 41.07383704856038,
+    "DBL_visible": 23.562211325764665,
+    "W": 145.6708461046219,
+    "temple_iso": 158.5023578799132,
+    "temple_iso_lower_bound_or_raw": 158.5023578799132,
+    "temple_L15_measure_py": 152.19869164999974
+   },
+   "listed": {
+    "A": 49.0,
+    "DBL": 22.0,
+    "temple": 150.0,
+    "B": 41.0,
+    "W": 133.0
+   },
+   "temple_status": "measured",
+   "seconds_build": 6.5601208209991455,
+   "glb_bytes": 2331152,
+   "triangles": 96272,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 9.632280349731445
+  },
+  {
+   "id": "ebd-spencer-black-21053",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -1.2023253068327904,
+    "B_boxed": 0.7976745888590813,
+    "DBL_boxed": 1.2020367830991745,
+    "A_visible": -2.2023253068327904,
+    "B_visible": -0.20232541114091873,
+    "DBL_visible": 2.2020367830991745,
+    "W": 9.307267248630524,
+    "temple_iso": null
+   },
+   "model": {
+    "A_boxed": 56.79767469316721,
+    "B_boxed": 44.79767458885908,
+    "DBL_boxed": 18.202036783099174,
+    "A_visible": 55.79767469316721,
+    "B_visible": 43.79767458885908,
+    "DBL_visible": 19.202036783099174,
+    "W": 146.30726724863052,
+    "temple_iso": null,
+    "temple_iso_lower_bound_or_raw": null,
+    "temple_L15_measure_py": null
+   },
+   "listed": {
+    "A": 58.0,
+    "DBL": 17.0,
+    "temple": 148.0,
+    "B": 44.0,
+    "W": 137.0
+   },
+   "temple_status": "not measured (trace too short)",
+   "seconds_build": 6.154425859451294,
+   "glb_bytes": 2240528,
+   "triangles": 93004,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 8.96389651298523
+  }
+ ],
+ "finished": "23:05:07"
+}

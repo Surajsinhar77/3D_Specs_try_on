@@ -1,0 +1,91 @@
+{
+ "id": "ebd-morla-black-21868",
+ "variant": "C",
+ "listed": {
+  "A": 48.0,
+  "DBL": 23.0,
+  "temple": 145.0,
+  "B": 41.0,
+  "W": 128.0
+ },
+ "measure_py": {
+  "overall_depth": 154.8010038677603,
+  "front_width": 138.19453120231628,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     11.956054717302322,
+     -31.237168237566948,
+     58.153729885816574,
+     8.96050501614809
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -58.91343206167221,
+     -31.171971932053566,
+     -13.315756805241108,
+     9.609145112335682
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 45.89767521247268,
+  "B": 40.48939514905214,
+  "DBL": 25.27181152254343,
+  "A_L": 46.19767516851425,
+  "A_R": 45.5976752564311,
+  "rim_thickness": null,
+  "halfw": 69.21576708555222,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 147.3092476999997,
+  "temple_L15_R": 147.3092476999997,
+  "temple_L15": 147.3092476999997
+ },
+ "model": {
+  "A_boxed": 46.89767521247268,
+  "B_boxed": 41.48939514905214,
+  "DBL_boxed": 24.27181152254343,
+  "A_visible": 45.89767521247268,
+  "B_visible": 40.48939514905214,
+  "DBL_visible": 25.27181152254343,
+  "W": 138.19453120231628,
+  "temple_iso": 152.02888389186165,
+  "temple_iso_lower_bound_or_raw": 152.02888389186165,
+  "temple_L15_measure_py": 147.3092476999997
+ },
+ "error_mm": {
+  "A_boxed": -1.1023247875273228,
+  "B_boxed": 0.4893951490521431,
+  "DBL_boxed": 1.2718115225434303,
+  "A_visible": -2.1023247875273228,
+  "B_visible": -0.5106048509478569,
+  "DBL_visible": 2.2718115225434303,
+  "W": 10.194531202316284,
+  "temple_iso": 7.028883891861653
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.9244284629821777,
+ "glb_bytes": 2252900,
+ "triangles": 93000,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-morla-black-21868_C_overlay.png"
+}

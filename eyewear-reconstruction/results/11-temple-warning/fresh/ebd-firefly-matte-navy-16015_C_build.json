@@ -1,0 +1,179 @@
+{
+ "id": "ebd-firefly-matte-navy-16015",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 70.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl6014_0.jpg",
+  "side": "pl6014_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl6014_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 100.0
+  },
+  "front_px_box": [
+   144,
+   310,
+   2255,
+   891
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2112.0,
+  "c_px": 1088.5010335318934,
+  "mm_per_px_front": 0.0643086206109229,
+  "u0": 1199.25,
+  "v_nose": 460.0,
+  "boxes_px": {
+   "L": [
+    1338,
+    341,
+    2149,
+    856
+   ],
+   "R": [
+    248,
+    339,
+    1062,
+    855
+   ]
+  },
+  "bridge_cols": [
+   1062,
+   1338
+  ],
+  "H_front_px": 580.0,
+  "H_front_mm": 37.29899995433529,
+  "v_top_front": 310.0,
+  "Y_top_mm": 9.646293091638436
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 96.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 444.0,
+  "mm_per_px_side": 0.0840067566539083,
+  "v_top_side": 382.0,
+  "u_front": 278,
+  "u_tip": 2132,
+  "tip_start_px": [
+   2007,
+   836.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1348,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 71.0,
+  "trace_px": 1509.7954271143212,
+  "straight_px": 382.0,
+  "temple_height_mm": 5.2924256691962235,
+  "temple_from_front_surface_mm": 158.9235980845693,
+  "temple_iso_mm": 169.3311681549052,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1401 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6967285587975243,
+   "tip_mismatch_mm": 2.341486409529381,
+   "side": 1,
+   "params": [
+    -0.07234656786974031,
+    0.09456723746494167,
+    -0.0002687708367682802,
+    8.300220222997952,
+    10.64033234971022,
+    318.0046448809531,
+    578.3682560639859,
+    0.2776322868891745
+   ],
+   "yaw_deg": -4.145153001192886,
+   "pitch_deg": 5.418303586952596,
+   "roll_deg": -0.015399434603022021,
+   "D_mm": 4024.7586406466385,
+   "f_px": 41786.656694214165,
+   "fit_cost_px": 0.7201434228928181,
+   "wrap_deg": 15.907158295314959,
+   "n_outline_points": 1493,
+   "xT_mm": 66.4099033651346,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 169.3311681549052,
+   "temple_far_iso_mm": 172.09299136390706,
+   "near_minus_far_mm": -2.7618232090018466,
+   "boot_near": [
+    169.05277394304386,
+    170.8750375542509,
+    185.9537902990453,
+    170.97478856818472,
+    175.81570231051225,
+    169.04825042834202,
+    169.56929065711796,
+    146.67307311578222,
+    170.98607074841152,
+    177.91715728037892,
+    200.80109533655772,
+    164.04056637846307
+   ],
+   "temple_U95_mm": 25.07443000432422,
+   "ortho_temple_iso_mm_item10": 152.9235980845693,
+   "seconds": 28.69838571548462
+  }
+ },
+ "temple_iso_model_mm": 169.3311681549052,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-firefly-matte-navy-16015_C.glb",
+ "glb_bytes": 1874504,
+ "triangles": 77264,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 36.40956521034241,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 70.0
+ }
+}

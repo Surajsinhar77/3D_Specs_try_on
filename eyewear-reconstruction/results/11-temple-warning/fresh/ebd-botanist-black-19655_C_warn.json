@@ -1,0 +1,128 @@
+{
+ "id": "ebd-botanist-black-19655",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.17 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 11.65 mm above the item 1 limit 2.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 127 mm, model 139.89 mm (tolerance 2.17). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.46739324209690825,
+   "DBL_boxed": 0.2379700344484688,
+   "B_boxed": 0.3593899114932191,
+   "W": 1.1686457670853376,
+   "temple_iso": 11.653468713702193
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 51.997672602534294,
+  "B_boxed": 37.297674756497145,
+  "DBL_boxed": 18.025132060050964,
+  "A_visible": 50.997672602534294,
+  "B_visible": 36.297674756497145,
+  "DBL_visible": 19.025132060050964,
+  "W": 139.8882493376732,
+  "temple_iso": 151.3578556566868,
+  "temple_iso_lower_bound_or_raw": 151.3578556566868,
+  "temple_L15_measure_py": 144.52102290000002
+ },
+ "error_mm": {
+  "A_boxed": -0.0023273974657058716,
+  "B_boxed": -0.7023252435028553,
+  "DBL_boxed": 0.025132060050964355,
+  "A_visible": -1.0023273974657059,
+  "B_visible": -1.7023252435028553,
+  "DBL_visible": 1.0251320600509644,
+  "W": 12.888249337673187,
+  "temple_iso": 6.357855656686809
+ },
+ "listed": {
+  "A": 52.0,
+  "DBL": 18.0,
+  "temple": 145.0,
+  "B": 38.0,
+  "W": 127.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 151.35785565668684,
+ "temple_far": 149.14919413774038,
+ "temple_ortho_item10": 152.77914192574616,
+ "camera": {
+  "yaw_deg": -7.671305609943707,
+  "pitch_deg": 4.645067116573089,
+  "roll_deg": 0.005884910182547936,
+  "D_mm": 984.9834175081771,
+  "f_px": 13242.040560766798,
+  "wrap_deg": 16.53426748406196,
+  "fit_one_minus_iou": 0.4877252029301129,
+  "tip_mismatch_mm": 6.919709714277673,
+  "status": "fitted",
+  "far_trace": "found (1514 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 40.471582889556885,
+ "glb_bytes": 2009076,
+ "triangles": 82816,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

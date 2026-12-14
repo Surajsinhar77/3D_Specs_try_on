@@ -1,0 +1,179 @@
+{
+ "id": "zenni-2010621",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 72.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "zenni",
+ "photos_used": {
+  "front": "2010621-eyeglasses-front-view.jpg",
+  "side": "2010621-eyeglasses-side-view.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "2010621-eyeglasses-angle-view.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 255.0,
+   "thr": 99.0
+  },
+  "front_px_box": [
+   26,
+   0,
+   1176,
+   312
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": true,
+  "W_px": 1151.0,
+  "c_px": 595.0,
+  "mm_per_px_front": 0.12100840336134454,
+  "u0": 601.5,
+  "v_nose": 97.0,
+  "boxes_px": {
+   "L": [
+    675,
+    15,
+    1123,
+    297
+   ],
+   "R": [
+    80,
+    15,
+    528,
+    297
+   ]
+  },
+  "bridge_cols": [
+   528,
+   675
+  ],
+  "H_front_px": 311.0,
+  "H_front_mm": 37.63361344537815,
+  "v_top_front": 1.0,
+  "Y_top_mm": 11.73781512605042
+ },
+ "side": {
+  "seg_side": {
+   "bg": 255.0,
+   "thr": 95.0
+  },
+  "front_end": "right",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": true,
+  "H_side_px": 295.0,
+  "mm_per_px_side": 0.12757157100128189,
+  "v_top_side": 1.0,
+  "u_front": 1175,
+  "u_tip": 19,
+  "tip_start_px": [
+   49,
+   303.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 975,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 23.0,
+  "trace_px": 1054.361133001511,
+  "straight_px": 152.0,
+  "temple_height_mm": 6.633721692066658,
+  "temple_from_front_surface_mm": 153.89738493188912,
+  "temple_iso_mm": 130.21992613660336,
+  "temple_status": "not measured (front cut by the photo edge; value is a lower bound)",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "far temple not found (no long component at the tip end)",
+   "fit_one_minus_iou": 0.5249020705092333,
+   "tip_mismatch_mm": null,
+   "side": -1,
+   "params": [
+    0.00019382002158213743,
+    2.2303406988730098e-05,
+    0.0001552541808114466,
+    5.904675559861733,
+    7.835730728996053,
+    1132.1052429818178,
+    118.60910034194696,
+    0.14359367750811752
+   ],
+   "yaw_deg": 0.011105069221791003,
+   "pitch_deg": 0.001277891089216819,
+   "roll_deg": 0.008895409312256861,
+   "D_mm": 366.74821864039814,
+   "f_px": 2529.3831278204893,
+   "fit_cost_px": 0.5249020705092333,
+   "wrap_deg": 8.22731168597775,
+   "n_outline_points": 1239,
+   "xT_mm": 68.14033613445378,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 130.21992613660336,
+   "temple_far_iso_mm": null,
+   "near_minus_far_mm": null,
+   "boot_near": [
+    130.44375003853713,
+    130.36837408604111,
+    129.3898994367676,
+    132.37531509085952,
+    129.32605898785147,
+    126.74631130006956,
+    129.6010660747296,
+    126.8114529621616,
+    130.6730815102946,
+    137.09365080939335,
+    127.07571490035293,
+    129.7455470171253
+   ],
+   "temple_U95_mm": 5.515059561412648,
+   "ortho_temple_iso_mm_item10": 147.89738493188912,
+   "seconds": 1.6168816089630127
+  }
+ },
+ "temple_iso_model_mm": 130.21992613660336,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\zenni-2010621_C.glb",
+ "glb_bytes": 1935200,
+ "triangles": 79784,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 1.944711685180664,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 72.0
+ }
+}

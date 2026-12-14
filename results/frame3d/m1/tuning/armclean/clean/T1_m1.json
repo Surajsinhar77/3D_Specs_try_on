@@ -1,0 +1,100 @@
+{
+ "id": "T1",
+ "condition": "clean",
+ "params": {
+  "T_OBJ": 14.0,
+  "R_OPEN": 9,
+  "T_COL": 40.0,
+  "GRID": 0.25,
+  "SMOOTH": 0.8,
+  "LENS_T": 2.0,
+  "MIN_HOLE_PX": 15000,
+  "ARM_SMOOTH": 3.0
+ },
+ "c_px": 392.5,
+ "mm_per_px_front": 0.17834394904458598,
+ "front_plane_distance_mm": 1194.2526661845773,
+ "z_front_plane_mm": -19.252666184577265,
+ "top_mm_per_px": 0.18471117590471015,
+ "wrap_coef": [
+  -0.07292489907680705,
+  -0.0015222508181467465,
+  -1.1874941430352337e-08
+ ],
+ "front_depth_mm": 4.236809834654565,
+ "halfwidth_mm": 65.00636942675159,
+ "arms": {
+  "L": {
+   "path_length_mm": 143.69231696578223,
+   "printed_temple_mm": 140,
+   "width_mm": 3.1787618595417264,
+   "height_mm": 4.25331622385913
+  },
+  "R": {
+   "path_length_mm": 143.69246549202515,
+   "printed_temple_mm": 140,
+   "width_mm": 3.1787610192160005,
+   "height_mm": 4.25331622385913
+  }
+ },
+ "rim_width_px_estimate": 26.576744079589844,
+ "front_pixels_removed_as_arm": 3753,
+ "materials": {
+  "frame_median_srgb": [
+   157.0,
+   109.0,
+   76.0
+  ],
+  "lens_transmission_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "frame_material": {
+   "name": "m1_acetate",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.33716361504833037,
+     0.15292615199615017,
+     0.07227185068231748,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.25
+   },
+   "extensions": {
+    "KHR_materials_clearcoat": {
+     "clearcoatFactor": 1.0,
+     "clearcoatRoughnessFactor": 0.05
+    }
+   }
+  },
+  "lens_material": {
+   "name": "m1_lens",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.03
+   },
+   "extensions": {
+    "KHR_materials_transmission": {
+     "transmissionFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    },
+    "KHR_materials_volume": {
+     "thicknessFactor": 0.002
+    }
+   }
+  }
+ },
+ "glb_bytes": 10873796,
+ "triangles": 452828,
+ "seconds": 0.6453452110290527
+}

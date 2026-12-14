@@ -1,0 +1,267 @@
+{
+ "true": "E:\\hare krishna\\stratup\\try-ON\\work\\downloads\\sunglasses-khronos\\SunglassesKhronos.glb",
+ "recon": "E:\\hare krishna\\stratup\\try-ON\\results\\frame3d\\m1\\judging\\clean\\J4.glb",
+ "geometry_after_rigid_fit": {
+  "chamfer_mm": 1.0852156280868732,
+  "acc_mean_mm": 1.3595249938249994,
+  "comp_mean_mm": 0.810906262348747,
+  "h95_mm": 3.2588155428523136,
+  "hausdorff_mm": 6.154951289142342,
+  "precision_0.5": 0.312645,
+  "recall_0.5": 0.4318535708186412,
+  "fscore_0.5": 0.3627054904890718,
+  "precision_1.0": 0.52437,
+  "recall_1.0": 0.7719930080467737,
+  "fscore_1.0": 0.6245318188142573
+ },
+ "geometry_as_delivered": {
+  "chamfer_mm": 1.4410012049421501,
+  "acc_mean_mm": 1.7005271149750854,
+  "comp_mean_mm": 1.1814752949092149,
+  "h95_mm": 3.9519824764643703,
+  "hausdorff_mm": 5.223791181529217,
+  "precision_0.5": 0.279785,
+  "recall_0.5": 0.3393006037591795,
+  "fscore_0.5": 0.3066820447651362,
+  "precision_1.0": 0.40257,
+  "recall_1.0": 0.5136272766543102,
+  "fscore_1.0": 0.45136770874891446
+ },
+ "rigid_fit": {
+  "R": [
+   [
+    0.9999996361426152,
+    0.000830327304759734,
+    -0.00019563026439136286
+   ],
+   [
+    -0.0008261348184375833,
+    0.9997887789661725,
+    0.020535699515467604
+   ],
+   [
+    0.00021264029519472318,
+    -0.0205355304264306,
+    0.9997891011479402
+   ]
+  ],
+  "t_mm": [
+   -0.023293764353272538,
+   1.063386277498016,
+   2.0474938591863285
+  ],
+  "rotation_deg": 1.1777016377832359
+ },
+ "dims_true": {
+  "overall_depth": 161.4622485358268,
+  "front_width": 149.8442441225052,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     5.127877938747417,
+     1.1843161880970001,
+     71.52787793874742,
+     56.634316188097
+    ],
+    "from": "opening",
+    "k": 3
+   },
+   "R": {
+    "box": [
+     -71.47212206125259,
+     1.1843161880970001,
+     -5.0721220612525855,
+     56.634316188097
+    ],
+    "from": "opening",
+    "k": 2
+   }
+  },
+  "A": 66.4,
+  "B": 55.45,
+  "DBL": 10.200000000000003,
+  "A_L": 66.4,
+  "A_R": 66.4,
+  "rim_thickness": 0.42500000000000004,
+  "halfw": 74.9221220612526,
+  "zmax": 4.3666057754307985,
+  "temple_L15_L": 158.6589949499996,
+  "temple_L15_R": 158.68325899999957,
+  "temple_L15": 158.6711269749996,
+  "front_depth": 1.4816040296930466
+ },
+ "dims_recon": {
+  "overall_depth": 159.58109009079635,
+  "front_width": 150.21912753582,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     5.005068325996405,
+     1.2506880677072334,
+     70.65506832599641,
+     55.95068806770723
+    ],
+    "from": "opening",
+    "k": 3
+   },
+   "R": {
+    "box": [
+     -70.7449316740036,
+     1.2506880677072334,
+     -5.2949316740035925,
+     55.95068806770723
+    ],
+    "from": "opening",
+    "k": 2
+   }
+  },
+  "A": 65.55000000000001,
+  "B": 54.7,
+  "DBL": 10.299999999999997,
+  "A_L": 65.65,
+  "A_R": 65.45,
+  "rim_thickness": 0.7000000000000001,
+  "halfw": 75.11033862829208,
+  "zmax": 2.310360549017787,
+  "temple_L15_L": 158.3518881999996,
+  "temple_L15_R": 158.3518881999996,
+  "temple_L15": 158.3518881999996,
+  "front_depth": 3.3096153556394983
+ },
+ "dim_errors_mm": {
+  "A": -0.8499999999999943,
+  "B": -0.75,
+  "DBL": 0.09999999999999432,
+  "front_width": 0.37488341331481934,
+  "temple_L15": -0.3192387750000023,
+  "rim_thickness": 0.275,
+  "front_depth": 1.8280113259464517,
+  "overall_depth": -1.8811584450304508
+ },
+ "components": {
+  "arm_R": {
+   "coverage_1mm": 0.8535960694125027,
+   "points": 19132,
+   "state": "distorted"
+  },
+  "hinge_R": {
+   "coverage_1mm": 0.8555125331159568,
+   "points": 4907,
+   "state": "distorted"
+  },
+  "arm_L": {
+   "coverage_1mm": 0.8001447851491804,
+   "points": 19339,
+   "state": "distorted"
+  },
+  "hinge_L": {
+   "coverage_1mm": 0.845718901453958,
+   "points": 4952,
+   "state": "distorted"
+  },
+  "nose_pads": {
+   "coverage_1mm": 0.3333333333333333,
+   "points": 3666,
+   "state": "missing"
+  },
+  "rim_L": {
+   "coverage_1mm": 0.5892378399080812,
+   "points": 10444,
+   "state": "distorted"
+  },
+  "rim_R": {
+   "coverage_1mm": 0.5879239364830425,
+   "points": 10202,
+   "state": "distorted"
+  },
+  "bridge": {
+   "coverage_1mm": 0.6466801544969653,
+   "points": 5437,
+   "state": "distorted"
+  },
+  "lens_L": {
+   "coverage_1mm": 0.7990429037439354,
+   "points": 60391,
+   "state": "distorted"
+  },
+  "lens_R": {
+   "coverage_1mm": 0.797759667414544,
+   "points": 60616,
+   "state": "distorted"
+  },
+  "lens_opening_L": {
+   "iou": 0.9651325244159022,
+   "state": "present",
+   "true_from": "opening",
+   "recon_from": "opening"
+  },
+  "lens_opening_R": {
+   "iou": 0.967052877190402,
+   "state": "present",
+   "true_from": "opening",
+   "recon_from": "opening"
+  }
+ },
+ "recon_faults": {
+  "frame_front": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "lens_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "lens_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "arm_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "hinge_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "arm_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "hinge_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  }
+ },
+ "recon_triangles": 560684,
+ "recon_glb_bytes": 13462144,
+ "true_area_mm2": 20802.636594199532,
+ "recon_area_mm2": 22310.841253189068,
+ "true_hidden_share": 0.00457,
+ "true_closed_parts": {
+  "EarhookRight": true,
+  "TempleRight": false,
+  "EarhookLeft": true,
+  "TempleLeft": false,
+  "Nosepads": true,
+  "Frames": false,
+  "LensesInterior": false,
+  "LensesExterior": false
+ },
+ "measure_seconds": 48.03955578804016,
+ "measure_version": "v2 (fix of 19:17: hidden true points left out of recall and coverage only)",
+ "recon_labels": "recon"
+}

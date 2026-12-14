@@ -1,0 +1,91 @@
+{
+ "id": "ebd-pacific-black-17061",
+ "variant": "C",
+ "listed": {
+  "A": 53.0,
+  "DBL": 18.0,
+  "temple": 145.0,
+  "B": 39.0,
+  "W": 134.0
+ },
+ "measure_py": {
+  "overall_depth": 142.36589544452727,
+  "front_width": 144.67322826385498,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.46322362869978,
+     -27.882708236575127,
+     60.4608990252018,
+     9.91496630012989
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -61.84443086385727,
+     -27.882708236575127,
+     -10.246757417917252,
+     9.91496630012989
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 51.29767442122102,
+  "B": 37.79767453670502,
+  "DBL": 19.70998104661703,
+  "A_L": 50.99767539650202,
+  "A_R": 51.59767344594002,
+  "rim_thickness": null,
+  "halfw": 72.64771312475204,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 126.88771929999994,
+  "temple_L15_R": 126.88771929999994,
+  "temple_L15": 126.88771929999994
+ },
+ "model": {
+  "A_boxed": 52.29767442122102,
+  "B_boxed": 38.79767453670502,
+  "DBL_boxed": 18.70998104661703,
+  "A_visible": 51.29767442122102,
+  "B_visible": 37.79767453670502,
+  "DBL_visible": 19.70998104661703,
+  "W": 144.67322826385498,
+  "temple_iso": 137.7414677539686,
+  "temple_iso_lower_bound_or_raw": 137.7414677539686,
+  "temple_L15_measure_py": 126.88771929999994
+ },
+ "error_mm": {
+  "A_boxed": -0.7023255787789822,
+  "B_boxed": -0.2023254632949829,
+  "DBL_boxed": 0.7099810466170311,
+  "A_visible": -1.7023255787789822,
+  "B_visible": -1.202325463294983,
+  "DBL_visible": 1.709981046617031,
+  "W": 10.67322826385498,
+  "temple_iso": -7.258532246031393
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 35.81943988800049,
+ "glb_bytes": 2249848,
+ "triangles": 92628,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-pacific-black-17061_C_overlay.png"
+}

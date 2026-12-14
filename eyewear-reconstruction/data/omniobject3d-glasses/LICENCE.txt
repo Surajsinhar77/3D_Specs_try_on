@@ -1,0 +1,22 @@
+OmniObject3D sample (one object, glasses_002), for development only.
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Words of the official repository README (https://github.com/omniobject3d/omniobject3d, read
+2026-12-13 20:02): "The OmniObject3D dataset is released under the [CC BY 4.0]
+(https://creativecommons.org/licenses/by/4.0/)."
+
+Words of the mirror's card (https://huggingface.co/datasets/hugging-3d/omniobject3d-3d-objects,
+read 2026-12-13 20:03): "OmniObject3D: Large-Vocabulary 3D Object Dataset for Realistic Perception,
+Reconstruction and Generation (Tong Wu et al., CVPR 2023), licensed under CC BY 4.0. Built from the
+prepared copy chenzhaiyu/omniobject3d: geometry simplified to 100k triangles, textures not included."
+
+Attribution to give when used: Tong Wu, Jiarui Zhang, Xiao Fu, Yuxin Wang, Jiawei Ren, Liang Pan,
+Wayne Wu, Lei Yang, Jiaqi Wang, Chen Qian, Dahua Lin, Ziwei Liu, "OmniObject3D: Large-Vocabulary 3D
+Object Dataset for Realistic Perception, Reconstruction and Generation", CVPR 2023; mirror by
+hugging-3d on Hugging Face.
+
+Note on units: model.glb here is in the renders' normalised units (largest coordinate 0.4). The raw
+scan's scale is in metadata.json, "raw_to_render_alignment": "scale": 0.004411293038105047
+(raw units -> render units). Raw scan units are assumed to be millimetres (not stated in the files).

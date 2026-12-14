@@ -1,0 +1,25 @@
+Two Objaverse 1.0 eyewear models (computer-made 3D models from Sketchfab), for development only.
+NOT real measured frames; their size units are arbitrary (no mm truth).
+
+Each file's own licence, as written inside the GLB (asset.extras), read 2026-12-13 20:15:
+
+06659320c6024a2ea7a23d5c6f697b2c.glb
+  'title': 'Eyeglass Frames'
+  'author': 'agenius1st (https://sketchfab.com/agenius1st)'
+  'license': 'CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)'
+  'source': 'https://sketchfab.com/3d-models/eyeglass-frames-06659320c6024a2ea7a23d5c6f697b2c'
+
+97a01b34ff944f928e39fb947b1ed09d.glb
+  'title': 'Black Round Glasses'
+  'author': 'Liwei Deng (https://sketchfab.com/liweideng)'
+  'license': 'CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)'
+  'source': 'https://sketchfab.com/3d-models/black-round-glasses-97a01b34ff944f928e39fb947b1ed09d'
+
+Objaverse per-object metadata (huggingface.co/datasets/allenai/objaverse, metadata shards) also gives
+"license": "by" for both. The Objaverse collection as a whole is tagged "license:odc-by" on Hugging
+Face; each object keeps its own Sketchfab licence (CC BY 4.0 here: credit the author, any use
+including commercial allowed).
+
+CC BY 4.0 text: https://creativecommons.org/licenses/by/4.0/legalcode
+Sketchfab pages could not be opened from this PC (SSL error), so the licence was read from the
+files and from Objaverse's metadata, not from Sketchfab itself.

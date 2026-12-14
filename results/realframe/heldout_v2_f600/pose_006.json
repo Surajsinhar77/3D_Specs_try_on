@@ -1,0 +1,91 @@
+{
+ "photo": "006_side-left.jpg",
+ "f_px": 600.0,
+ "opening_close_px": 31,
+ "rim_points": 330,
+ "rim_within_2px": 107,
+ "rim_median_px": 5.965130289077214,
+ "symmetric_choice": "both",
+ "symmetric_photo_to_copy_px": {
+  "both": 18.836710150748484,
+  "turned (Y 180)": 19.154625309677396,
+  "as found": 19.60420787366877,
+  "upside down (Z 180)": 20.0
+ },
+ "symmetric_full_cost_with_penalty": {
+  "both": 42.28870534422993,
+  "turned (Y 180)": 42.673049854965484,
+  "as found": 1007.624,
+  "upside down (Z 180)": 1007.98
+ },
+ "pose_rotvec": [
+  0.848682445391009,
+  -2.2944177006229434,
+  -0.847605829103289
+ ],
+ "pose_t_mm": [
+  -70.60308410682335,
+  15.525391072323403,
+  111.48812179290731
+ ],
+ "measures": {
+  "iou": 0.007839489768801488,
+  "iou_tol2px": 0.011230660488494464,
+  "dist_model_to_photo_px": 55.19611358642578,
+  "dist_photo_to_model_px": 125.87580108642578,
+  "mean_edge_dist_px": 90.53595733642578,
+  "mm_per_px": 0.20893725487696005,
+  "mean_edge_dist_mm": 18.916334393530374,
+  "depth_mm": 125.36235292617603,
+  "model_px_in_region": 3203,
+  "photo_frame_px_in_region": 4382,
+  "components": {
+   "rim_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "rim_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "bridge": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "hinge_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_L": {
+    "px_in_region": 2055,
+    "median_dist_px": 36.959693908691406
+   },
+   "tip_L": {
+    "px_in_region": 1153,
+    "median_dist_px": 82.8914794921875
+   },
+   "hinge_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "tip_R": {
+    "px_in_region": 16,
+    "median_dist_px": null
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 23.57340145111084
+}

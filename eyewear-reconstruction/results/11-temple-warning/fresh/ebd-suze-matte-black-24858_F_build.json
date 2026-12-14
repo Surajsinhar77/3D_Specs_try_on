@@ -1,0 +1,179 @@
+{
+ "id": "ebd-suze-matte-black-24858",
+ "variant": "F",
+ "scale_input": {
+  "W": 143.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl8934_0.jpg",
+  "side": "pl8934_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl8934_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 246.0,
+   "thr": 101.0
+  },
+  "front_px_box": [
+   145,
+   277,
+   2257,
+   927
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2113.0,
+  "c_px": 1095.0001141552452,
+  "mm_per_px_front": 0.0676762896355892,
+  "u0": 1200.0,
+  "v_nose": 465.0,
+  "boxes_px": {
+   "L": [
+    1359,
+    322,
+    2136,
+    884
+   ],
+   "R": [
+    265,
+    322,
+    1040,
+    883
+   ]
+  },
+  "bridge_cols": [
+   1040,
+   1359
+  ],
+  "H_front_px": 643.0,
+  "H_front_mm": 43.51585423568386,
+  "v_top_front": 278.0,
+  "Y_top_mm": 12.723142451490771
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 98.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 581.0,
+  "mm_per_px_side": 0.07489820006141801,
+  "v_top_side": 335.0,
+  "u_front": 144,
+  "u_tip": 2257,
+  "tip_start_px": [
+   2188,
+   969.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1622,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 68.0,
+  "trace_px": 1790.8202404889294,
+  "straight_px": 423.0,
+  "temple_height_mm": 9.512071407800088,
+  "temple_from_front_surface_mm": 165.81115127215637,
+  "temple_iso_mm": 130.447353742332,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1382 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6815046519088868,
+   "tip_mismatch_mm": 4.605267744398461,
+   "side": 1,
+   "params": [
+    -0.20087907030550162,
+    0.09219454809542768,
+    3.281699015269365e-05,
+    6.460661291483829,
+    9.071034079860027,
+    406.9273609427576,
+    537.1555750359774,
+    7.341853512922138e-05
+   ],
+   "yaw_deg": -11.509522921016982,
+   "pitch_deg": 5.282358499983888,
+   "roll_deg": 0.001880275032071729,
+   "D_mm": 639.483801967469,
+   "f_px": 8699.615252898704,
+   "fit_cost_px": 0.7275573293528713,
+   "wrap_deg": 0.0042065722009373575,
+   "n_outline_points": 2174,
+   "xT_mm": 70.0,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 130.447353742332,
+   "temple_far_iso_mm": 128.55400826441354,
+   "near_minus_far_mm": 1.8933454779184729,
+   "boot_near": [
+    133.09778613398296,
+    128.74371622317753,
+    128.60544284155648,
+    130.83804899661027,
+    145.80255516965428,
+    131.07353786925705,
+    129.12025399302112,
+    129.01405534425714,
+    148.09004054505147,
+    130.61038161626675,
+    142.09195678923248,
+    130.77518995706086
+   ],
+   "temple_U95_mm": 13.858966576414742,
+   "ortho_temple_iso_mm_item10": 159.81115127215637,
+   "seconds": 31.888977527618408
+  }
+ },
+ "temple_iso_model_mm": 130.447353742332,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-suze-matte-black-24858_F.glb",
+ "glb_bytes": 2222940,
+ "triangles": 91808,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 39.74337458610535,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 143.0
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "run": "A-front-1",
+ "product": "perfectcorp",
+ "video": "head-v1-front",
+ "cpu": 1,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  false,
+  false
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": null,
+ "mapping_info": {
+  "why": "no mapping found in 34 frames after the click, nor from other runs"
+ },
+ "machine_cpu_percent": {
+  "median": 9.9,
+  "max": 75.5
+ },
+ "screencast_frames": 62,
+ "startup": {
+  "click_to_camera_shown_s": null,
+  "click_to_glasses_s": null,
+  "uncertainty_s": null,
+  "load_event_ms": 2666,
+  "page_open_to_click_s": 8.354,
+  "camera_requests": []
+ },
+ "bytes": {
+  "until_glasses": null,
+  "until_click": {
+   "bytes": 1119159,
+   "requests": 47
+  },
+  "whole_run": {
+   "bytes": 2116520,
+   "requests": 96
+  },
+  "failed_requests": 3,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 212549,
+    "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap",
+    "type": "Stylesheet",
+    "done_s_after_click": -6.12
+   },
+   {
+    "bytes": 203810,
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-7D2SKJ2BLY&cx=c&gtm=4e6c91",
+    "type": "Script",
+    "done_s_after_click": 4.33
+   },
+   {
+    "bytes": 202645,
+    "url": "https://plugins-media.makeupar.com/smb/v3.7.3/sdk.js?apiKey=(removed)",
+    "type": "Script",
+    "done_s_after_click": -4.79
+   },
+   {
+    "bytes": 187676,
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-K6L9D76&gtm_auth=&gtm_preview=&gtm_cookies_win=x",
+    "type": "Script",
+    "done_s_after_click": 1.24
+   },
+   {
+    "bytes": 184185,
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-V389LLNN83&l=ymkDataLayer",
+    "type": "Script",
+    "done_s_after_click": 0.2
+   },
+   {
+    "bytes": 173195,
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-1046608193&cx=c&gtm=4e6c91",
+    "type": "Script",
+    "done_s_after_click": 2.83
+   },
+   {
+    "bytes": 153344,
+    "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/otBannerSdk.js",
+    "type": "Script",
+    "done_s_after_click": -2.56
+   },
+   {
+    "bytes": 129211,
+    "url": "https://www.makeupar.com/business/showcase/online-service/static/js/main.f117fd31.js",
+    "type": "Script",
+    "done_s_after_click": -5.7
+   },
+   {
+    "bytes": 121423,
+    "url": "https://www.makeupar.com/business/showcase/online-service/static/media/eyewear-topbanner-ip.4507b6fcf6c5faacde6d.jpg",
+    "type": "Image",
+    "done_s_after_click": -5.06
+   },
+   {
+    "bytes": 84559,
+    "url": "https://script.crazyegg.com/pages/versioned/commontransformations-scripts/e4fd4b98459704f030466051ea6da970.js",
+    "type": "Script",
+    "done_s_after_click": 3.01
+   }
+  ]
+ },
+ "note": "no frame with glasses found after the click",
+ "resummarised_from_csv": true
+}

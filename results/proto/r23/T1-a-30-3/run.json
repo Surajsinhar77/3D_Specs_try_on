@@ -1,0 +1,1353 @@
+{
+  "run": "T1-a-30-3",
+  "page": "r23",
+  "mode": "B",
+  "clickAtMs": 30000,
+  "clickFrom": "load",
+  "net": "none",
+  "netConditions": null,
+  "video": "head-still-front",
+  "probe": true,
+  "afterS": 8,
+  "started": "2026-12-12T20:56:42.985Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9339",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\r23-T1-a-30-3\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "windowStates": [
+    {
+      "ms": 2,
+      "win": "normal"
+    },
+    {
+      "ms": 1008,
+      "win": "normal"
+    },
+    {
+      "ms": 2012,
+      "win": "normal"
+    },
+    {
+      "ms": 3026,
+      "win": "normal"
+    },
+    {
+      "ms": 4028,
+      "win": "normal"
+    },
+    {
+      "ms": 5033,
+      "win": "normal"
+    },
+    {
+      "ms": 6040,
+      "win": "normal"
+    },
+    {
+      "ms": 7054,
+      "win": "normal"
+    },
+    {
+      "ms": 8060,
+      "win": "normal"
+    },
+    {
+      "ms": 9072,
+      "win": "normal"
+    },
+    {
+      "ms": 10076,
+      "win": "normal"
+    },
+    {
+      "ms": 11085,
+      "win": "normal"
+    },
+    {
+      "ms": 12101,
+      "win": "normal"
+    },
+    {
+      "ms": 13112,
+      "win": "normal"
+    },
+    {
+      "ms": 14114,
+      "win": "normal"
+    },
+    {
+      "ms": 15115,
+      "win": "normal"
+    },
+    {
+      "ms": 16119,
+      "win": "normal"
+    },
+    {
+      "ms": 17130,
+      "win": "normal"
+    },
+    {
+      "ms": 18130,
+      "win": "normal"
+    },
+    {
+      "ms": 19130,
+      "win": "normal"
+    },
+    {
+      "ms": 20134,
+      "win": "normal"
+    },
+    {
+      "ms": 21139,
+      "win": "normal"
+    },
+    {
+      "ms": 22142,
+      "win": "normal"
+    },
+    {
+      "ms": 23150,
+      "win": "normal"
+    },
+    {
+      "ms": 24166,
+      "win": "normal"
+    },
+    {
+      "ms": 25178,
+      "win": "normal"
+    },
+    {
+      "ms": 26193,
+      "win": "normal"
+    },
+    {
+      "ms": 27206,
+      "win": "normal"
+    },
+    {
+      "ms": 28217,
+      "win": "normal"
+    },
+    {
+      "ms": 29229,
+      "win": "normal"
+    },
+    {
+      "ms": 30247,
+      "win": "normal"
+    },
+    {
+      "ms": 31255,
+      "win": "normal"
+    },
+    {
+      "ms": 32267,
+      "win": "normal"
+    },
+    {
+      "ms": 33282,
+      "win": "normal"
+    },
+    {
+      "ms": 34296,
+      "win": "normal"
+    },
+    {
+      "ms": 35310,
+      "win": "normal"
+    },
+    {
+      "ms": 36313,
+      "win": "normal"
+    },
+    {
+      "ms": 37320,
+      "win": "normal"
+    },
+    {
+      "ms": 38340,
+      "win": "normal"
+    },
+    {
+      "ms": 39342,
+      "win": "normal"
+    },
+    {
+      "ms": 40354,
+      "win": "normal"
+    },
+    {
+      "ms": 41356,
+      "win": "normal"
+    },
+    {
+      "ms": 42370,
+      "win": "normal"
+    },
+    {
+      "ms": 43386,
+      "win": "normal"
+    },
+    {
+      "ms": 44400,
+      "win": "normal"
+    },
+    {
+      "ms": 45411,
+      "win": "normal"
+    },
+    {
+      "ms": 46413,
+      "win": "normal"
+    },
+    {
+      "ms": 47425,
+      "win": "normal"
+    },
+    {
+      "ms": 48444,
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 5.2,
+  "machineBusy": [
+    {
+      "ms": 2,
+      "pct": 100
+    },
+    {
+      "ms": 1008,
+      "pct": 27.1
+    },
+    {
+      "ms": 2012,
+      "pct": 18.6
+    },
+    {
+      "ms": 3026,
+      "pct": 54.8
+    },
+    {
+      "ms": 4028,
+      "pct": 21
+    },
+    {
+      "ms": 5033,
+      "pct": 3.9
+    },
+    {
+      "ms": 6040,
+      "pct": 9.4
+    },
+    {
+      "ms": 7054,
+      "pct": 10.3
+    },
+    {
+      "ms": 8060,
+      "pct": 1.6
+    },
+    {
+      "ms": 9072,
+      "pct": 8.7
+    },
+    {
+      "ms": 10076,
+      "pct": 12.3
+    },
+    {
+      "ms": 11085,
+      "pct": 23.2
+    },
+    {
+      "ms": 12101,
+      "pct": 10
+    },
+    {
+      "ms": 13112,
+      "pct": 15
+    },
+    {
+      "ms": 14114,
+      "pct": 14.8
+    },
+    {
+      "ms": 15115,
+      "pct": 12.4
+    },
+    {
+      "ms": 16119,
+      "pct": 7.6
+    },
+    {
+      "ms": 17130,
+      "pct": 19.3
+    },
+    {
+      "ms": 18130,
+      "pct": 14.4
+    },
+    {
+      "ms": 19130,
+      "pct": 18.9
+    },
+    {
+      "ms": 20134,
+      "pct": 12.2
+    },
+    {
+      "ms": 21139,
+      "pct": 9.6
+    },
+    {
+      "ms": 22142,
+      "pct": 8
+    },
+    {
+      "ms": 23150,
+      "pct": 8.8
+    },
+    {
+      "ms": 24166,
+      "pct": 8.3
+    },
+    {
+      "ms": 25178,
+      "pct": 7.8
+    },
+    {
+      "ms": 26193,
+      "pct": 13.1
+    },
+    {
+      "ms": 27206,
+      "pct": 18.2
+    },
+    {
+      "ms": 28217,
+      "pct": 11.2
+    },
+    {
+      "ms": 29229,
+      "pct": 10.7
+    },
+    {
+      "ms": 30247,
+      "pct": 11.5
+    },
+    {
+      "ms": 31255,
+      "pct": 15.4
+    },
+    {
+      "ms": 32267,
+      "pct": 14.2
+    },
+    {
+      "ms": 33282,
+      "pct": 16.7
+    },
+    {
+      "ms": 34296,
+      "pct": 14.1
+    },
+    {
+      "ms": 35310,
+      "pct": 13.7
+    },
+    {
+      "ms": 36313,
+      "pct": 16.5
+    },
+    {
+      "ms": 37320,
+      "pct": 13.3
+    },
+    {
+      "ms": 38340,
+      "pct": 11
+    },
+    {
+      "ms": 39342,
+      "pct": 8.3
+    },
+    {
+      "ms": 40354,
+      "pct": 13.9
+    },
+    {
+      "ms": 41356,
+      "pct": 21.8
+    },
+    {
+      "ms": 42370,
+      "pct": 19.2
+    },
+    {
+      "ms": 43386,
+      "pct": 15.3
+    },
+    {
+      "ms": 44400,
+      "pct": 19.6
+    },
+    {
+      "ms": 45411,
+      "pct": 10.8
+    },
+    {
+      "ms": 46413,
+      "pct": 12.3
+    },
+    {
+      "ms": 47425,
+      "pct": 4.9
+    },
+    {
+      "ms": 48444,
+      "pct": 15.5
+    }
+  ],
+  "probesSent": [
+    {
+      "ms": 327,
+      "pageMs": 370.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 563,
+      "pageMs": 606.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 815,
+      "pageMs": 858.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 1067,
+      "pageMs": 1110.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 1319,
+      "pageMs": 1362.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 1567,
+      "pageMs": 1610.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 1816,
+      "pageMs": 1859.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 2067,
+      "pageMs": 2110.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 2315,
+      "pageMs": 2358.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 2576,
+      "pageMs": 2619.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 2819,
+      "pageMs": 2862.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 3062,
+      "pageMs": 3105.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 3325,
+      "pageMs": 3368.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 3572,
+      "pageMs": 3615.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 3818,
+      "pageMs": 3861.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 4063,
+      "pageMs": 4106.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 4311,
+      "pageMs": 4354.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 4571,
+      "pageMs": 4614.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 4820,
+      "pageMs": 4863.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 5065,
+      "pageMs": 5108.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 5314,
+      "pageMs": 5357.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 5562,
+      "pageMs": 5605.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 5824,
+      "pageMs": 5867.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 6069,
+      "pageMs": 6112.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 6317,
+      "pageMs": 6360.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 6564,
+      "pageMs": 6607.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 6812,
+      "pageMs": 6855.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 7065,
+      "pageMs": 7108.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 7314,
+      "pageMs": 7357.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 7563,
+      "pageMs": 7606.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 7814,
+      "pageMs": 7857.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 8064,
+      "pageMs": 8107.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 8316,
+      "pageMs": 8359.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 8566,
+      "pageMs": 8609.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 8814,
+      "pageMs": 8857.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 9065,
+      "pageMs": 9108.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 9316,
+      "pageMs": 9359.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 9567,
+      "pageMs": 9610.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 9818,
+      "pageMs": 9861.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 10067,
+      "pageMs": 10110.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 10316,
+      "pageMs": 10359.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 10569,
+      "pageMs": 10612.8,
+      "ackMs": 6
+    },
+    {
+      "ms": 10818,
+      "pageMs": 10861.8,
+      "ackMs": 9
+    },
+    {
+      "ms": 11069,
+      "pageMs": 11112.8,
+      "ackMs": 7
+    },
+    {
+      "ms": 11319,
+      "pageMs": 11362.8,
+      "ackMs": 6
+    },
+    {
+      "ms": 11570,
+      "pageMs": 11613.8,
+      "ackMs": 9
+    },
+    {
+      "ms": 11820,
+      "pageMs": 11863.8,
+      "ackMs": 6
+    },
+    {
+      "ms": 12070,
+      "pageMs": 12113.8,
+      "ackMs": 7
+    },
+    {
+      "ms": 12321,
+      "pageMs": 12364.8,
+      "ackMs": 7
+    },
+    {
+      "ms": 12569,
+      "pageMs": 12612.8,
+      "ackMs": 7
+    },
+    {
+      "ms": 12819,
+      "pageMs": 12862.8,
+      "ackMs": 6
+    },
+    {
+      "ms": 13067,
+      "pageMs": 13110.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 13315,
+      "pageMs": 13358.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 13566,
+      "pageMs": 13609.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 13816,
+      "pageMs": 13859.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 14067,
+      "pageMs": 14110.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 14319,
+      "pageMs": 14362.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 14567,
+      "pageMs": 14610.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 14816,
+      "pageMs": 14859.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 15066,
+      "pageMs": 15109.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 15315,
+      "pageMs": 15358.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 15565,
+      "pageMs": 15608.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 15816,
+      "pageMs": 15859.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 16064,
+      "pageMs": 16107.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 16315,
+      "pageMs": 16358.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 16562,
+      "pageMs": 16605.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 16813,
+      "pageMs": 16856.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 17063,
+      "pageMs": 17106.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 17314,
+      "pageMs": 17357.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 17568,
+      "pageMs": 17611.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 17819,
+      "pageMs": 17862.8,
+      "ackMs": 7
+    },
+    {
+      "ms": 18070,
+      "pageMs": 18113.8,
+      "ackMs": 7
+    },
+    {
+      "ms": 18324,
+      "pageMs": 18367.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 18572,
+      "pageMs": 18615.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 18825,
+      "pageMs": 18868.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 19072,
+      "pageMs": 19115.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 19322,
+      "pageMs": 19365.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 19571,
+      "pageMs": 19614.8,
+      "ackMs": 8
+    },
+    {
+      "ms": 19820,
+      "pageMs": 19863.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 20069,
+      "pageMs": 20112.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 20320,
+      "pageMs": 20363.8,
+      "ackMs": 8
+    },
+    {
+      "ms": 20572,
+      "pageMs": 20615.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 20824,
+      "pageMs": 20867.8,
+      "ackMs": 6
+    },
+    {
+      "ms": 21076,
+      "pageMs": 21119.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 21313,
+      "pageMs": 21356.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 21560,
+      "pageMs": 21603.8,
+      "ackMs": 5
+    },
+    {
+      "ms": 21827,
+      "pageMs": 21870.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 22061,
+      "pageMs": 22104.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 22311,
+      "pageMs": 22354.8,
+      "ackMs": 3
+    },
+    {
+      "ms": 22562,
+      "pageMs": 22605.8,
+      "ackMs": 4
+    },
+    {
+      "ms": 22826,
+      "pageMs": 22869.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 23075,
+      "pageMs": 23118.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 23327,
+      "pageMs": 23370.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 23575,
+      "pageMs": 23618.8,
+      "ackMs": 2
+    },
+    {
+      "ms": 23826,
+      "pageMs": 23869.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 24075,
+      "pageMs": 24118.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 24324,
+      "pageMs": 24367.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 24574,
+      "pageMs": 24617.8,
+      "ackMs": 1
+    },
+    {
+      "ms": 24825,
+      "pageMs": 24868.8,
+      "ackMs": 1
+    }
+  ],
+  "mem": {
+    "count": 9,
+    "workingSetMB": 672.3,
+    "privateMB": 375.1,
+    "processes": [
+      {
+        "pid": 4208,
+        "type": "browser",
+        "wsMB": 170.9,
+        "privateMB": 61.6
+      },
+      {
+        "pid": 43164,
+        "type": "crashpad-handler",
+        "wsMB": 10.3,
+        "privateMB": 2.6
+      },
+      {
+        "pid": 32404,
+        "type": "gpu-process",
+        "wsMB": 134.7,
+        "privateMB": 113.3
+      },
+      {
+        "pid": 31624,
+        "type": "utility:network.mojom.NetworkService",
+        "wsMB": 40.3,
+        "privateMB": 13.7
+      },
+      {
+        "pid": 10212,
+        "type": "utility:storage.mojom.StorageService",
+        "wsMB": 17.7,
+        "privateMB": 7.7
+      },
+      {
+        "pid": 35484,
+        "type": "renderer",
+        "wsMB": 82,
+        "privateMB": 38.9
+      },
+      {
+        "pid": 38588,
+        "type": "renderer",
+        "wsMB": 147.1,
+        "privateMB": 103.8
+      },
+      {
+        "pid": 14044,
+        "type": "renderer",
+        "wsMB": 39.4,
+        "privateMB": 19.2
+      },
+      {
+        "pid": 37448,
+        "type": "renderer",
+        "wsMB": 29.9,
+        "privateMB": 14.3
+      }
+    ],
+    "ms": 1582
+  },
+  "settleS": 10,
+  "url": "http://127.0.0.1:8793/r23/shop.html?mode=B&test=1&run=T1-a-30-3&afterS=8&delegate=GPU&rdir=warmup&fdel=CPU&nohand=1&warmlate=1",
+  "extra": "fdel=CPU;nohand=1;warmlate=1",
+  "loadEventMsAfterNavigate": 49,
+  "boxes": {
+    "tryBtn": [
+      818,
+      334
+    ],
+    "wishBtn": [
+      818,
+      389
+    ],
+    "photo1": [
+      175,
+      221
+    ],
+    "timeOrigin": 1797109013100.2,
+    "pageNow": 55.40000009536743
+  },
+  "pageTimeOrigin": 1797109013100.2,
+  "shopReadyPageMs": 55.8,
+  "approach": {
+    "startMs": 29101,
+    "startPageMs": 29144.8,
+    "from": [
+      175,
+      221
+    ],
+    "to": [
+      818,
+      334
+    ],
+    "steps": 38,
+    "moves": [
+      [
+        29176.8,
+        192,
+        224
+      ],
+      [
+        29183.8,
+        209,
+        227
+      ],
+      [
+        29192.8,
+        226,
+        230
+      ],
+      [
+        29208.8,
+        243,
+        233
+      ],
+      [
+        29240.8,
+        260,
+        236
+      ],
+      [
+        29241.8,
+        277,
+        239
+      ],
+      [
+        29271.8,
+        293,
+        242
+      ],
+      [
+        29283.8,
+        310,
+        245
+      ],
+      [
+        29300.8,
+        327,
+        248
+      ],
+      [
+        29317.8,
+        344,
+        251
+      ],
+      [
+        29319.8,
+        361,
+        254
+      ],
+      [
+        29351.8,
+        378,
+        257
+      ],
+      [
+        29367.8,
+        395,
+        260
+      ],
+      [
+        29367.8,
+        412,
+        263
+      ],
+      [
+        29383.8,
+        429,
+        266
+      ],
+      [
+        29401.8,
+        446,
+        269
+      ],
+      [
+        29416.8,
+        463,
+        272
+      ],
+      [
+        29433.8,
+        480,
+        275
+      ],
+      [
+        29449.8,
+        497,
+        278
+      ],
+      [
+        29467.8,
+        513,
+        280
+      ],
+      [
+        29483.8,
+        530,
+        283
+      ],
+      [
+        29499.8,
+        547,
+        286
+      ],
+      [
+        29517.8,
+        564,
+        289
+      ],
+      [
+        29534.8,
+        581,
+        292
+      ],
+      [
+        29550.8,
+        598,
+        295
+      ],
+      [
+        29567.8,
+        615,
+        298
+      ],
+      [
+        29584.8,
+        632,
+        301
+      ],
+      [
+        29600.8,
+        649,
+        304
+      ],
+      [
+        29617.8,
+        666,
+        307
+      ],
+      [
+        29633.8,
+        683,
+        310
+      ],
+      [
+        29650.8,
+        700,
+        313
+      ],
+      [
+        29664.8,
+        716,
+        316
+      ],
+      [
+        29679.8,
+        733,
+        319
+      ],
+      [
+        29695.8,
+        750,
+        322
+      ],
+      [
+        29711.8,
+        767,
+        325
+      ],
+      [
+        29726.8,
+        784,
+        328
+      ],
+      [
+        29741.8,
+        801,
+        331
+      ],
+      [
+        29756.8,
+        818,
+        334
+      ]
+    ],
+    "endPageMs": 29757.8
+  },
+  "tryClick": {
+    "ms": 30009,
+    "pageMs": 30052.8,
+    "ackMs": 91
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "mediaTracksAtEnd": [
+    "live"
+  ],
+  "ended": "2026-12-12T20:57:32.801Z",
+  "serverSent": {
+    "compress": false,
+    "sent": [
+      {
+        "path": "/r23/shop.html",
+        "enc": null,
+        "raw": 6768,
+        "sent": 6768,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013103
+      },
+      {
+        "path": "/r23/shop-img/product-1.jpg",
+        "enc": null,
+        "raw": 200262,
+        "sent": 200262,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013119
+      },
+      {
+        "path": "/r23/shop-img/product-2.jpg",
+        "enc": null,
+        "raw": 200122,
+        "sent": 200122,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013121
+      },
+      {
+        "path": "/r23/shop.js",
+        "enc": null,
+        "raw": 12047,
+        "sent": 12047,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013123
+      },
+      {
+        "path": "/r23/shop-img/product-3.jpg",
+        "enc": null,
+        "raw": 199218,
+        "sent": 199218,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013125
+      },
+      {
+        "path": "/r23/shop-img/product-4.jpg",
+        "enc": null,
+        "raw": 199271,
+        "sent": 199271,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013126
+      },
+      {
+        "path": "/gl/vendor/three.module.min.js",
+        "enc": null,
+        "raw": 670681,
+        "sent": 670681,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013159
+      },
+      {
+        "path": "/mp/vision_bundle.mjs",
+        "enc": null,
+        "raw": 155808,
+        "sent": 155808,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013189
+      },
+      {
+        "path": "/mp/wasm/vision_wasm_internal.js",
+        "enc": null,
+        "raw": 336957,
+        "sent": 336957,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013206
+      },
+      {
+        "path": "/mp/wasm/vision_wasm_internal.wasm",
+        "enc": null,
+        "raw": 14936533,
+        "sent": 14936533,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013233
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "enc": null,
+        "raw": 3758596,
+        "sent": 3758596,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013323
+      },
+      {
+        "path": "/r23/app.js",
+        "enc": null,
+        "raw": 48224,
+        "sent": 48224,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013388
+      },
+      {
+        "path": "/r23/gesture.js",
+        "enc": null,
+        "raw": 18032,
+        "sent": 18032,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013391
+      },
+      {
+        "path": "/r23/pinch.js",
+        "enc": null,
+        "raw": 3873,
+        "sent": 3873,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013394
+      },
+      {
+        "path": "/r23/glasses.js",
+        "enc": null,
+        "raw": 8856,
+        "sent": 8856,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109013396
+      }
+    ]
+  },
+  "machineBusyMedianPct": 13.3,
+  "machineBusyMaxPct": 54.8
+}

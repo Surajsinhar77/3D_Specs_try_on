@@ -1,0 +1,11 @@
+# r17 judged rig runs (limits: docs/research/r17-prototype-hand-gesture-glasses.md section 4, written 12:43)
+# GPU (the page's default), screenshots every 333 ms, unless said otherwise
+run=P1-pinch video=head-v3-pinch
+run=T1-touch video=head-v3-touch
+run=R1-turn video=head-v3-pinch-turn
+run=S4-pinch-cpu4 video=head-v3-pinch cpu=4
+# the same as P1 with no screenshots: what the screenshots cost
+run=N1-pinch-noshots video=head-v3-pinch shotEveryMs=0
+# MediaPipe on the processor instead of the graphics chip, for comparison (Chrome's CPU slowdown does reach it)
+run=C1-pinch-cpudelegate video=head-v3-pinch delegate=CPU
+run=C4-pinch-cpudelegate-cpu4 video=head-v3-pinch delegate=CPU cpu=4

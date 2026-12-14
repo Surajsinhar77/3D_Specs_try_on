@@ -1,0 +1,92 @@
+{
+ "id": "ebd-jasmine-black-22401",
+ "variant": "C",
+ "listed": {
+  "A": 47.0,
+  "DBL": 15.0,
+  "temple": 135.0,
+  "B": 37.0,
+  "W": 123.0
+ },
+ "measure_py": {
+  "overall_depth": 146.02304273284972,
+  "front_width": 127.8420090675354,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.228995466232305,
+     -24.03894302546978,
+     52.57899546623231,
+     13.111056974530218
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -54.17242273688316,
+     -24.009020999073982,
+     -8.877490647137165,
+     13.18865455687046
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 44.822466044872996,
+  "B": 37.173837777972224,
+  "DBL": 17.10648611336947,
+  "A_L": 44.35,
+  "A_R": 45.294932089746,
+  "rim_thickness": 4.25,
+  "halfw": 63.9210045337677,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 146.76732084999966,
+  "temple_L15_R": 146.76732084999966,
+  "temple_L15": 146.76732084999966
+ },
+ "model": {
+  "A_boxed": 45.822466044872996,
+  "B_boxed": 38.173837777972224,
+  "DBL_boxed": 16.10648611336947,
+  "A_visible": 44.822466044872996,
+  "B_visible": 37.173837777972224,
+  "DBL_visible": 17.10648611336947,
+  "W": 127.8420090675354,
+  "temple_iso": 149.12881661216502,
+  "temple_iso_lower_bound_or_raw": 149.12881661216502,
+  "temple_L15_measure_py": 146.76732084999966
+ },
+ "error_mm": {
+  "A_boxed": -1.1775339551270037,
+  "B_boxed": 1.1738377779722242,
+  "DBL_boxed": 1.1064861133694706,
+  "A_visible": -2.1775339551270037,
+  "B_visible": 0.17383777797222422,
+  "DBL_visible": 2.1064861133694706,
+  "W": 4.8420090675354,
+  "temple_iso": 14.128816612165025
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.971057176589966,
+ "glb_bytes": 1865664,
+ "triangles": 76876,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-jasmine-black-22401_C_overlay.png"
+}

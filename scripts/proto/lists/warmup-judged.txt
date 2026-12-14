@@ -1,0 +1,47 @@
+# r20 judged list (written 22:56, after the limits of 22:47 and the smoke runs; section 3.5 of the
+# write-up). Shop page test, video head-still-front, the same test shopper movement (approach=1) in
+# every run. Three rounds; inside each round the cases take turns. 30-s runs: wishlist clicks and
+# memory reading. Cases: A, B (r19's references), W (worker, graphics chip), Wc (worker, processor),
+# Bc (B on the processor, no worker), I (B started on a sign of interest), Jc (I + worker on the processor).
+run=WJ-A30-1 mode=A clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-B30-1 mode=B clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-W30-1 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-Wc30-1 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-Bc30-1 mode=B clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-I30-1 mode=I clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-Jc30-1 mode=J clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-A2-1 mode=A clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-B2-1 mode=B clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-W2-1 mode=W clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-Wc2-1 mode=W clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-Bc2-1 mode=B clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-I2-1 mode=I clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-Jc2-1 mode=J clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-A30-2 mode=A clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-B30-2 mode=B clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-W30-2 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-Wc30-2 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-Bc30-2 mode=B clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-I30-2 mode=I clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-Jc30-2 mode=J clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-A2-2 mode=A clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-B2-2 mode=B clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-W2-2 mode=W clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-Wc2-2 mode=W clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-Bc2-2 mode=B clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-I2-2 mode=I clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-Jc2-2 mode=J clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-A30-3 mode=A clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-B30-3 mode=B clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-W30-3 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-Wc30-3 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-Bc30-3 mode=B clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-I30-3 mode=I clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup
+run=WJ-Jc30-3 mode=J clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-A2-3 mode=A clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-B2-3 mode=B clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-W2-3 mode=W clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-Wc2-3 mode=W clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-Bc2-3 mode=B clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WJ-I2-3 mode=I clickAtMs=2000 approach=1 rdir=warmup
+run=WJ-Jc2-3 mode=J clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU

@@ -1,0 +1,128 @@
+{
+ "id": "ebd-kenneth-black-21986",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.17 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 2.17 mm above the item 1 limit 2.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 134 mm, model 147.69 mm (tolerance 2.17). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.4570818253352746,
+   "DBL_boxed": 0.2560195320236861,
+   "B_boxed": 0.42547479167726976,
+   "W": 1.1688894746633884,
+   "temple_iso": 2.1704566690671174
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 52.89883807599544,
+  "B_boxed": 48.3738365650177,
+  "DBL_boxed": 21.044635075330746,
+  "A_visible": 51.89883807599544,
+  "B_visible": 47.3738365650177,
+  "DBL_visible": 22.044635075330746,
+  "W": 147.6878672838211,
+  "temple_iso": 151.10293717640678,
+  "temple_iso_lower_bound_or_raw": 151.10293717640678,
+  "temple_L15_measure_py": 144.62762414999975
+ },
+ "error_mm": {
+  "A_boxed": -1.1011619240045576,
+  "B_boxed": 1.3738365650176974,
+  "DBL_boxed": 1.0446350753307456,
+  "A_visible": -2.1011619240045576,
+  "B_visible": 0.37383656501769735,
+  "DBL_visible": 2.0446350753307456,
+  "W": 13.687867283821106,
+  "temple_iso": 3.1029371764067832
+ },
+ "listed": {
+  "A": 54.0,
+  "DBL": 20.0,
+  "temple": 148.0,
+  "B": 47.0,
+  "W": 134.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 151.10293717640678,
+ "temple_far": 152.53916143966742,
+ "temple_ortho_item10": 157.08722761042645,
+ "camera": {
+  "yaw_deg": -15.074535074070415,
+  "pitch_deg": 5.1560479149614755,
+  "roll_deg": 0.02088272520258179,
+  "D_mm": 705.9586970350443,
+  "f_px": 7656.758386879261,
+  "wrap_deg": 8.33116494895109,
+  "fit_one_minus_iou": 0.4805899143672693,
+  "tip_mismatch_mm": 0.3566207704192692,
+  "status": "fitted",
+  "far_trace": "found (1263 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 34.05857753753662,
+ "glb_bytes": 2588924,
+ "triangles": 106964,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

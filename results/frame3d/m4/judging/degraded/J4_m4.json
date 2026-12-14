@@ -1,0 +1,28 @@
+{
+ "id": "J4",
+ "condition": "degraded",
+ "view": "r10_030",
+ "params": {
+  "T_SIL": 14.0,
+  "FG_RATIO": 0.85,
+  "MC_RES": 256,
+  "THRESH": 25.0,
+  "CHUNK": 65536,
+  "PRINTED_SCALE": false
+ },
+ "crop_px": 1239,
+ "mm_per_unit": 167.22223126405638,
+ "scale_from": "camera",
+ "seconds": {
+  "prepare": 0.22661995887756348,
+  "load_model": 6.08098840713501,
+  "forward": 16.36685037612915,
+  "density_grid": 38.69683861732483,
+  "total": 61.86169075965881
+ },
+ "triangles": 44308,
+ "glb_bytes": 1064512,
+ "density_max": 2677.04638671875,
+ "torch": "2.11.0+cpu",
+ "threads": 10
+}

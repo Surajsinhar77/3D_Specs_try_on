@@ -1,0 +1,204 @@
+{
+ "set": "test",
+ "variant": "C",
+ "all": {
+  "W": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 10.105842888355255,
+   "worst_abs": 13.63100379705429,
+   "within_0.5": 0,
+   "within_1.0": 0,
+   "within_2.0": 0
+  },
+  "B_boxed": {
+   "n_set": 13,
+   "n_measured": 13,
+   "median_abs": 0.736941758543253,
+   "worst_abs": 2.775691904127598,
+   "within_0.5": 5,
+   "within_1.0": 10,
+   "within_2.0": 12
+  },
+  "temple_iso": {
+   "n_set": 13,
+   "n_measured": 8,
+   "median_abs": 9.20324506294827,
+   "worst_abs": 17.191219472601716,
+   "within_0.5": 0,
+   "within_1.0": 1,
+   "within_2.0": 1
+  },
+  "B_visible": {
+   "n_set": 13,
+   "n_measured": 13,
+   "median_abs": 1.002325639128685,
+   "worst_abs": 3.775691904127598,
+   "within_0.5": 4,
+   "within_1.0": 6,
+   "within_2.0": 12
+  },
+  "A_boxed": {
+   "n_set": 13,
+   "n_measured": 13,
+   "median_abs": 0.7353636957705021,
+   "worst_abs": 1.7601275891065598,
+   "within_0.5": 5,
+   "within_1.0": 9,
+   "within_2.0": 13
+  },
+  "DBL_boxed": {
+   "n_set": 13,
+   "n_measured": 13,
+   "median_abs": 0.7102821961045294,
+   "worst_abs": 1.7186399817466764,
+   "within_0.5": 5,
+   "within_1.0": 9,
+   "within_2.0": 13
+  }
+ },
+ "by_shop": {
+  "eyebuydirect": {
+   "W": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 10.105842888355255,
+    "worst_abs": 13.214284718036652,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "B_boxed": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 0.7553891707211733,
+    "worst_abs": 1.973837206512691,
+    "within_0.5": 3,
+    "within_1.0": 6,
+    "within_2.0": 8
+   },
+   "temple_iso": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 9.20324506294827,
+    "worst_abs": 17.191219472601716,
+    "within_0.5": 0,
+    "within_1.0": 1,
+    "within_2.0": 1
+   },
+   "B_visible": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 0.386831546202302,
+    "worst_abs": 1.1023252792656422,
+    "within_0.5": 4,
+    "within_1.0": 6,
+    "within_2.0": 8
+   },
+   "A_boxed": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 0.7517439182847738,
+    "worst_abs": 1.1775339551270037,
+    "within_0.5": 3,
+    "within_1.0": 6,
+    "within_2.0": 8
+   },
+   "DBL_boxed": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 0.6532822124660029,
+    "worst_abs": 1.2718115225434303,
+    "within_0.5": 3,
+    "within_1.0": 6,
+    "within_2.0": 8
+   }
+  },
+  "zenni": {
+   "W": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 9.140853822231293,
+    "worst_abs": 13.63100379705429,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "B_boxed": {
+    "n_set": 5,
+    "n_measured": 5,
+    "median_abs": 0.6003723710775404,
+    "worst_abs": 2.775691904127598,
+    "within_0.5": 2,
+    "within_1.0": 4,
+    "within_2.0": 4
+   },
+   "temple_iso": {
+    "n_set": 5,
+    "n_measured": 0,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "B_visible": {
+    "n_set": 5,
+    "n_measured": 5,
+    "median_abs": 1.6003723710775404,
+    "worst_abs": 3.775691904127598,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 4
+   },
+   "A_boxed": {
+    "n_set": 5,
+    "n_measured": 5,
+    "median_abs": 0.7353636957705021,
+    "worst_abs": 1.7601275891065598,
+    "within_0.5": 2,
+    "within_1.0": 3,
+    "within_2.0": 5
+   },
+   "DBL_boxed": {
+    "n_set": 5,
+    "n_measured": 5,
+    "median_abs": 0.7571257188916292,
+    "worst_abs": 1.7186399817466764,
+    "within_0.5": 2,
+    "within_1.0": 3,
+    "within_2.0": 5
+   }
+  }
+ },
+ "built": 13,
+ "failed": [],
+ "seconds_build": {
+  "median": 2.356027364730835,
+  "max": 6.129467487335205
+ },
+ "seconds_total_with_judging": {
+  "max": 6.62785530090332
+ },
+ "glb_bytes": {
+  "min": 1865664,
+  "max": 2510844
+ },
+ "triangles": {
+  "min": 76876,
+  "max": 103736
+ },
+ "temple_status": {
+  "ebd-morla-black-21868": "measured",
+  "zenni-2018921": "not measured (front photo cut at top or bottom: height H for the side scale unknown)",
+  "ebd-jasmine-black-22401": "measured",
+  "ebd-bristol-matte-black-13603": "measured",
+  "zenni-220421": "not measured (front cut by the photo edge; value is a lower bound)",
+  "zenni-2030321": "not measured (front cut by the photo edge; value is a lower bound)",
+  "ebd-hubris-matte-black-19037": "measured",
+  "ebd-aura-jet-black-18089": "measured",
+  "zenni-2025621": "not measured (front cut by the photo edge; value is a lower bound)",
+  "zenni-4444921": "not measured (front cut by the photo edge; value is a lower bound)",
+  "ebd-tower-black-20717": "measured",
+  "ebd-surrey-burgundy-23893": "measured",
+  "ebd-effect-black-22005": "measured"
+ }
+}

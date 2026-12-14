@@ -1,0 +1,91 @@
+{
+ "id": "zenni-4417721",
+ "variant": "C",
+ "listed": {
+  "W": 127.0,
+  "DBL": 15.0,
+  "A": 54.0,
+  "B": 42.0,
+  "temple": 145.0
+ },
+ "measure_py": {
+  "overall_depth": 153.20640080608428,
+  "front_width": 138.91635090112686,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.499560877680779,
+     -28.0968826264143,
+     59.54328179359436,
+     12.152372859418392
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -60.50597503781319,
+     -28.0968826264143,
+     -9.463735856115818,
+     12.152372859418392
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 51.042980048805475,
+  "B": 40.24925548583269,
+  "DBL": 17.963296733796597,
+  "A_L": 51.04372091591358,
+  "A_R": 51.04223918169737,
+  "rim_thickness": null,
+  "halfw": 69.68402862548828,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 155.61706809999953,
+  "temple_L15_R": 155.61706809999953,
+  "temple_L15": 155.61706809999953
+ },
+ "model": {
+  "A_boxed": 52.042980048805475,
+  "B_boxed": 41.24925548583269,
+  "DBL_boxed": 16.963296733796597,
+  "A_visible": 51.042980048805475,
+  "B_visible": 40.24925548583269,
+  "DBL_visible": 17.963296733796597,
+  "W": 138.91635090112686,
+  "temple_iso": 155.2912316035139,
+  "temple_iso_lower_bound_or_raw": 155.2912316035139,
+  "temple_L15_measure_py": 155.61706809999953
+ },
+ "error_mm": {
+  "A_boxed": -1.9570199511945248,
+  "B_boxed": -0.7507445141673088,
+  "DBL_boxed": 1.9632967337965965,
+  "A_visible": -2.9570199511945248,
+  "B_visible": -1.7507445141673088,
+  "DBL_visible": 2.9632967337965965,
+  "W": 11.916350901126862,
+  "temple_iso": 10.291231603513893
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 0.30985021591186523,
+ "glb_bytes": 2193892,
+ "triangles": 90536,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune3\\zenni-4417721_C_overlay.png"
+}

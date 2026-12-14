@@ -1,0 +1,99 @@
+**ebd-botanist-black-19655.** Listed: A 52, DBL 18, B 38, temple 145, W 127 (W - (2A + DBL) = +5).
+- F: A boxed 47.53 (-4.47), DBL boxed 16.60 (-1.40), B boxed 34.30 (-3.70); temple (judged) 148.96 (+3.96); near 148.96, far 144.94 (-0.06); item 10 orthographic 138.92 (-6.08). U95 temple 3.20 mm. camera yaw -7.46 deg, pitch 3.98, D 1077.92 mm, 1-IoU 0.45, tip mismatch 2.66 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 52 mm, model 47.53 mm (tolerance 1.27); listed DBL = 18 mm, model 16.60 mm (tolerance 1.19); listed B = 38 mm, model 34.30 mm (tolerance 1.23). The scale number is in doubt: see both scalings (F and C). | temple_iso [iii] near and far temples disagree by +4.0 mm | temple_iso [v] U95 3.20 mm above the item 1 limit 2.0 mm
+  Time 50.5 s (build + judge + overlay); GLB 1,752,348 bytes; 72,144 triangles.
+- C: W 139.89 (+12.89), B boxed 37.30 (-0.70) (A boxed -0.00, DBL boxed +0.03: not independent); temple (judged) 151.36 (+6.36); near 151.36, far 149.15 (+4.15); item 10 orthographic 152.78 (+7.78). U95 temple 11.65 mm. camera yaw -7.67 deg, pitch 4.65, D 984.98 mm, 1-IoU 0.49, tip mismatch 6.92 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 127 mm, model 139.89 mm (tolerance 2.17). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.17 mm above the item 1 limit 0.5 mm | temple_iso [v] U95 11.65 mm above the item 1 limit 2.0 mm
+  Time 56.7 s (build + judge + overlay); GLB 2,009,076 bytes; 82,816 triangles.
+
+**ebd-emory-black-12579.** Listed: A 52, DBL 17, B 33, temple 140, W 127 (W - (2A + DBL) = +6).
+- F: A boxed 46.60 (-5.40), DBL boxed 16.14 (-0.86), B boxed 31.02 (-1.98); temple (judged) 139.78 (-0.22); near 139.78, far 138.65 (-1.35); item 10 orthographic 128.80 (-11.20). U95 temple 2.54 mm. camera yaw -4.08 deg, pitch 4.54, D 1938.57 mm, 1-IoU 0.51, tip mismatch 1.77 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 52 mm, model 46.60 mm (tolerance 1.27); listed B = 33 mm, model 31.02 mm (tolerance 1.22). The scale number is in doubt: see both scalings (F and C). | temple_iso [v] U95 2.54 mm above the item 1 limit 2.0 mm
+  Time 56.5 s (build + judge + overlay); GLB 1,734,996 bytes; 71,424 triangles.
+- C: W 140.12 (+13.12), B boxed 33.97 (+0.97) (A boxed -0.45, DBL boxed +0.53: not independent); temple (judged) 147.31 (+7.31); near 147.31, far 147.40 (+7.40); item 10 orthographic 142.31 (+2.31). U95 temple 0.65 mm. camera yaw -3.91 deg, pitch 4.86, D 1892.39 mm, 1-IoU 0.52, tip mismatch 1.92 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'RELIABLE'}).
+  Reasons: [i] size conflict: listed W = 127 mm, model 140.12 mm (tolerance 2.19). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.19 mm above the item 1 limit 0.5 mm
+  Time 53.9 s (build + judge + overlay); GLB 2,006,820 bytes; 82,724 triangles.
+
+**ebd-finn-black-21730.** Listed: A 55, DBL 18, B 45, temple 148, W 135 (W - (2A + DBL) = +7).
+- F: A boxed 50.80 (-4.20), DBL boxed 17.63 (-0.37), B boxed 43.00 (-2.00); temple (judged) 138.92 (-9.08); near 138.92, far 138.47 (-9.53); item 10 orthographic 149.06 (+1.06). U95 temple 2.79 mm. camera yaw -12.42 deg, pitch 4.99, D 694.60 mm, 1-IoU 0.59, tip mismatch 1.09 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 55 mm, model 50.80 mm (tolerance 1.28); listed B = 45 mm, model 43.00 mm (tolerance 1.26). The scale number is in doubt: see both scalings (F and C). | temple_iso [v] U95 2.79 mm above the item 1 limit 2.0 mm
+  Time 50.8 s (build + judge + overlay); GLB 2,118,652 bytes; 87,404 triangles.
+- C: W 144.18 (+9.18), B boxed 45.73 (+0.73) (A boxed -0.90, DBL boxed +1.13: not independent); temple (judged) 147.41 (-0.59); near 147.41, far 152.50 (+4.50); item 10 orthographic 159.27 (+11.27). U95 temple 4.19 mm. camera yaw -12.42 deg, pitch 4.94, D 712.52 mm, 1-IoU 0.59, tip mismatch 0.18 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 135 mm, model 144.18 mm (tolerance 2.16). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.16 mm above the item 1 limit 0.5 mm | temple_iso [iii] near and far temples disagree by -5.1 mm | temple_iso [v] U95 4.19 mm above the item 1 limit 2.0 mm
+  Time 47.8 s (build + judge + overlay); GLB 2,337,508 bytes; 96,492 triangles.
+
+**ebd-firefly-matte-navy-16015.** Listed: A 54, DBL 16, B 35, temple 146, W 126 (W - (2A + DBL) = +2).
+- F: A boxed 49.25 (-4.75), DBL boxed 15.52 (-0.48), B boxed 31.60 (-3.40); temple (judged) 104.88 (-41.12); near 104.88, far 106.73 (-39.27); item 10 orthographic 141.43 (-4.57). U95 temple 53.80 mm. camera yaw -3.92 deg, pitch 5.01, D 2198.03 mm, 1-IoU 0.70, tip mismatch 2.09 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 54 mm, model 49.25 mm (tolerance 1.28); listed B = 35 mm, model 31.60 mm (tolerance 1.22). The scale number is in doubt: see both scalings (F and C). | temple_iso [v] U95 53.80 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.70 > 0.6)
+  Time 54.7 s (build + judge + overlay); GLB 1,679,720 bytes; 69,120 triangles.
+- C: W 136.17 (+10.17), B boxed 34.00 (-1.00) (A boxed -0.84, DBL boxed +0.90: not independent); temple (judged) 169.33 (+23.33); near 169.33, far 172.09 (+26.09); item 10 orthographic 152.92 (+6.92). U95 temple 25.07 mm. camera yaw -4.15 deg, pitch 5.42, D 4024.76 mm, 1-IoU 0.70, tip mismatch 2.34 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 126 mm, model 136.17 mm (tolerance 2.14). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.14 mm above the item 1 limit 0.5 mm | temple_iso [v] U95 25.07 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.70 > 0.6)
+  Time 51.6 s (build + judge + overlay); GLB 1,875,312 bytes; 77,264 triangles.
+
+**ebd-francisco-black-23466.** Listed: A 55, DBL 18, B 43, temple 145, W 131 (W - (2A + DBL) = +3).
+- F: A boxed 49.55 (-5.45), DBL boxed 17.39 (-0.61), B boxed 39.67 (-3.33); temple (judged) 132.21 (-12.79); near 132.21, far 133.87 (-11.13); item 10 orthographic 139.21 (-5.79). U95 temple 0.77 mm. camera yaw -4.16 deg, pitch 10.20, D 3763.31 mm, 1-IoU 0.69, tip mismatch 0.10 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 55 mm, model 49.55 mm (tolerance 1.28); listed B = 43 mm, model 39.67 mm (tolerance 1.25). The scale number is in doubt: see both scalings (F and C). | temple_iso [vi] side-camera fit poor (1 - IoU = 0.69 > 0.6)
+  Time 57.3 s (build + judge + overlay); GLB 2,001,756 bytes; 82,536 triangles.
+- C: W 143.63 (+12.63), B boxed 42.97 (-0.03) (A boxed -0.90, DBL boxed +0.66: not independent); temple (judged) 141.42 (-3.58); near 141.42, far 144.72 (-0.28); item 10 orthographic 152.77 (+7.77). U95 temple 5.80 mm. camera yaw -4.21 deg, pitch 9.79, D 2959.05 mm, 1-IoU 0.73, tip mismatch 1.59 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 131 mm, model 143.63 mm (tolerance 2.15). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.15 mm above the item 1 limit 0.5 mm | temple_iso [iii] near and far temples disagree by -3.3 mm | temple_iso [v] U95 5.80 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.73 > 0.6)
+  Time 55.7 s (build + judge + overlay); GLB 2,280,876 bytes; 94,132 triangles.
+
+**ebd-gaston-black-21992.** Listed: A 58, DBL 20, B 52, temple 150, W 145 (W - (2A + DBL) = +9).
+- F: A boxed 52.85 (-5.15), DBL boxed 19.27 (-0.73), B boxed 49.57 (-2.43); temple (judged) 153.55 (+3.55); near 153.55, far 157.50 (+7.50); item 10 orthographic 146.70 (-3.30). U95 temple 39.21 mm. camera yaw -4.17 deg, pitch 5.09, D 3100.47 mm, 1-IoU 0.68, tip mismatch 3.92 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 58 mm, model 52.85 mm (tolerance 1.29); listed B = 52 mm, model 49.57 mm (tolerance 1.28). The scale number is in doubt: see both scalings (F and C). | temple_iso [iii] near and far temples disagree by -4.0 mm | temple_iso [v] U95 39.21 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.68 > 0.6)
+  Time 55.5 s (build + judge + overlay); GLB 2,503,952 bytes; 103,468 triangles.
+- C: W 157.44 (+12.44), B boxed 53.80 (+1.80) (A boxed -0.60, DBL boxed +0.45: not independent); temple (judged) 169.83 (+19.83); near 169.83, far 171.71 (+21.71); item 10 orthographic 159.61 (+9.61). U95 temple 9.61 mm. camera yaw -4.26 deg, pitch 5.27, D 4740.91 mm, 1-IoU 0.67, tip mismatch 1.85 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 145 mm, model 157.44 mm (tolerance 2.18); listed B = 52 mm, model 53.80 mm (tolerance 1.45). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.18 mm above the item 1 limit 0.5 mm | temple_iso [v] U95 9.61 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.67 > 0.6)
+  Time 48.1 s (build + judge + overlay); GLB 2,838,224 bytes; 117,368 triangles.
+
+**ebd-kenneth-black-21986.** Listed: A 54, DBL 20, B 47, temple 148, W 134 (W - (2A + DBL) = +6).
+- F: A boxed 48.62 (-5.38), DBL boxed 18.85 (-1.15), B boxed 44.55 (-2.45); temple (judged) 113.85 (-34.15); near 113.85, far 116.43 (-31.57); item 10 orthographic 142.78 (-5.22). U95 temple 2.99 mm. camera yaw -11.85 deg, pitch 5.16, D 651.32 mm, 1-IoU 0.60, tip mismatch 2.71 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 54 mm, model 48.62 mm (tolerance 1.28); listed B = 47 mm, model 44.55 mm (tolerance 1.26). The scale number is in doubt: see both scalings (F and C). | temple_iso [v] U95 2.99 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.60 > 0.6)
+  Time 53.8 s (build + judge + overlay); GLB 2,254,604 bytes; 93,052 triangles.
+- C: W 147.69 (+13.69), B boxed 48.37 (+1.37) (A boxed -1.10, DBL boxed +1.04: not independent); temple (judged) 151.10 (+3.10); near 151.10, far 152.54 (+4.54); item 10 orthographic 157.09 (+9.09). U95 temple 2.17 mm. camera yaw -15.07 deg, pitch 5.16, D 705.96 mm, 1-IoU 0.48, tip mismatch 0.36 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 134 mm, model 147.69 mm (tolerance 2.17). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.17 mm above the item 1 limit 0.5 mm | temple_iso [v] U95 2.17 mm above the item 1 limit 2.0 mm
+  Time 49.4 s (build + judge + overlay); GLB 2,588,924 bytes; 106,964 triangles.
+
+**ebd-mandi-black-12743.** Listed: A 52, DBL 17, B 32, temple 140, W 128 (W - (2A + DBL) = +7).
+- F: A boxed 48.93 (-3.07), DBL boxed 16.68 (-0.32), B boxed 30.79 (-1.21); temple (judged) 135.47 (-4.53); near 135.47, far -; item 10 orthographic 140.51 (+0.51). U95 temple 37.90 mm. camera yaw 8.09 deg, pitch 0.01, D 401.92 mm, 1-IoU 0.62, tip mismatch - mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 52 mm, model 48.93 mm (tolerance 1.40). The scale number is in doubt: see both scalings (F and C). | temple_iso [iii] far temple not found or not measurable: not cross-checked | temple_iso [v] U95 37.90 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.62 > 0.6)
+  Time 12.4 s (build + judge + overlay); GLB 1,709,404 bytes; 70,340 triangles.
+- C: W 134.68 (+6.68), B boxed 32.27 (+0.27) (A boxed -0.25, DBL boxed +0.27: not independent); temple (judged) 141.13 (+1.13); near 141.13, far -; item 10 orthographic 148.06 (+8.06). U95 temple 38.84 mm. camera yaw 8.30 deg, pitch -0.01, D 682.48 mm, 1-IoU 0.61, tip mismatch - mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed W = 128 mm, model 134.68 mm (tolerance 2.18). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.18 mm above the item 1 limit 0.5 mm | temple_iso [iii] far temple not found or not measurable: not cross-checked | temple_iso [v] U95 38.84 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.61 > 0.6)
+  Time 12.8 s (build + judge + overlay); GLB 1,840,432 bytes; 75,780 triangles.
+
+**ebd-pacific-black-17061.** Listed: A 53, DBL 18, B 39, temple 145, W 134 (W - (2A + DBL) = +10).
+- F: A boxed 48.70 (-4.30), DBL boxed 17.33 (-0.67), B boxed 36.40 (-2.60); temple (judged) 119.16 (-25.84); near 119.16, far 117.03 (-27.97); item 10 orthographic 125.69 (-19.31). U95 temple 8.17 mm. camera yaw -0.01 deg, pitch 5.75, D 872.84 mm, 1-IoU 0.64, tip mismatch 0.44 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed A = 53 mm, model 48.70 mm (tolerance 1.28); listed B = 39 mm, model 36.40 mm (tolerance 1.24). The scale number is in doubt: see both scalings (F and C). | temple_iso [v] U95 8.17 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.64 > 0.6)
+  Time 54.0 s (build + judge + overlay); GLB 2,040,420 bytes; 83,900 triangles.
+- C: W 144.67 (+10.67), B boxed 38.80 (-0.20) (A boxed -0.70, DBL boxed +0.71: not independent); temple (judged) 137.74 (-7.26); near 137.74, far 135.81 (-9.19); item 10 orthographic 135.56 (-9.44). U95 temple 1.94 mm. camera yaw -3.99 deg, pitch 5.05, D 640.54 mm, 1-IoU 0.59, tip mismatch 0.59 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'RELIABLE'}).
+  Reasons: [i] size conflict: listed W = 134 mm, model 144.67 mm (tolerance 2.19). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.19 mm above the item 1 limit 0.5 mm
+  Time 51.4 s (build + judge + overlay); GLB 2,250,572 bytes; 92,628 triangles.
+
+**ebd-suze-matte-black-24858.** Listed: A 53, DBL 19, B 40, temple 145, W 143 (W - (2A + DBL) = +18).
+- F: A boxed 53.43 (+0.43), DBL boxed 20.65 (+1.65), B boxed 38.75 (-1.25); temple (judged) 130.45 (-14.55); near 130.45, far 128.55 (-16.45); item 10 orthographic 159.81 (+14.81). U95 temple 13.86 mm. camera yaw -11.51 deg, pitch 5.28, D 639.48 mm, 1-IoU 0.68, tip mismatch 4.61 mm.
+  Class LOW CONFIDENCE (per dimension {'A_boxed': 'LOW CONFIDENCE', 'DBL_boxed': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'A_boxed': 'RELIABLE', 'DBL_boxed': 'RELIABLE', 'B_boxed': 'RELIABLE', 'temple_iso': 'LOW CONFIDENCE'}).
+  Reasons: [i] size conflict: listed DBL = 19 mm, model 20.65 mm (tolerance 1.21); listed B = 40 mm, model 38.75 mm (tolerance 1.25). The scale number is in doubt: see both scalings (F and C). | temple_iso [v] U95 13.86 mm above the item 1 limit 2.0 mm | temple_iso [vi] side-camera fit poor (1 - IoU = 0.68 > 0.6)
+  Time 55.3 s (build + judge + overlay); GLB 2,223,876 bytes; 91,808 triangles.
+- C: W 139.24 (-3.76), B boxed 37.85 (-2.15) (A boxed -1.05, DBL boxed +1.05: not independent); temple (judged) 129.93 (-15.07); near 129.93, far 132.40 (-12.60); item 10 orthographic 155.10 (+10.10). U95 temple 1.10 mm. camera yaw -11.48 deg, pitch 5.82, D 562.08 mm, 1-IoU 0.59, tip mismatch 2.58 mm.
+  Class LOW CONFIDENCE (per dimension {'W': 'LOW CONFIDENCE', 'B_boxed': 'LOW CONFIDENCE', 'temple_iso': 'LOW CONFIDENCE'}; photo-only rules {'W': 'LOW CONFIDENCE', 'B_boxed': 'RELIABLE', 'temple_iso': 'RELIABLE'}).
+  Reasons: [i] size conflict: listed W = 143 mm, model 139.24 mm (tolerance 2.13); listed B = 40 mm, model 37.85 mm (tolerance 1.36). The scale number is in doubt: see both scalings (F and C). | W [v] U95 1.13 mm above the item 1 limit 0.5 mm
+  Time 56.5 s (build + judge + overlay); GLB 2,125,008 bytes; 87,644 triangles.

@@ -1,0 +1,133 @@
+{
+ "id": "ebd-romy-black-21070",
+ "variant": "F",
+ "warning": {
+  "status": {
+   "A_boxed": "LOW CONFIDENCE",
+   "DBL_boxed": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "A_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "DBL_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 3.51 mm above the item 1 limit 2.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed A = 49 mm, model 44.15 mm (tolerance 1.26); listed B = 41 mm, model 38.57 mm (tolerance 1.24). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.26146654666845986,
+   "DBL_boxed": 0.19986716888842102,
+   "B_boxed": 0.24428209979393317,
+   "W": 0.607286647293968,
+   "temple_iso": 3.5118592716146044
+  },
+  "status_photo_only": {
+   "A_boxed": "RELIABLE",
+   "DBL_boxed": "RELIABLE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 44.14883682876825,
+  "B_boxed": 38.57348734587431,
+  "DBL_boxed": 21.001635536551476,
+  "A_visible": 43.14883682876825,
+  "B_visible": 37.57348734587431,
+  "DBL_visible": 22.001635536551476,
+  "W": 133.76158475875854,
+  "temple_iso": 118.53513484149587,
+  "temple_iso_lower_bound_or_raw": 118.53513484149587,
+  "temple_L15_measure_py": 114.66782634999973
+ },
+ "error_mm": {
+  "A_boxed": -4.851163171231747,
+  "B_boxed": -2.4265126541256876,
+  "DBL_boxed": -0.9983644634485245,
+  "A_visible": -5.851163171231747,
+  "B_visible": -3.4265126541256876,
+  "DBL_visible": 0.001635536551475525,
+  "W": 0.7615847587585449,
+  "temple_iso": -31.464865158504125
+ },
+ "listed": {
+  "A": 49.0,
+  "DBL": 22.0,
+  "temple": 150.0,
+  "B": 41.0,
+  "W": 133.0
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 118.53513484149587,
+ "temple_far": 120.3698776424799,
+ "temple_ortho_item10": 152.63827315096037,
+ "camera": {
+  "yaw_deg": -11.637599344150408,
+  "pitch_deg": 5.2997452895006765,
+  "roll_deg": -0.002902557768179069,
+  "D_mm": 626.1147072272473,
+  "f_px": 8364.834785738796,
+  "wrap_deg": 0.018619056971128655,
+  "fit_one_minus_iou": 0.5042704939684777,
+  "tip_mismatch_mm": 1.7310325829779885,
+  "status": "fitted",
+  "far_trace": "found (1284 columns; stop: run merged (front))"
+ },
+ "seconds_build": 10.513948440551758,
+ "glb_bytes": 2044956,
+ "triangles": 84344,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

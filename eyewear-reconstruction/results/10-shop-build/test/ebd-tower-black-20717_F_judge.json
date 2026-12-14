@@ -1,0 +1,93 @@
+{
+ "id": "ebd-tower-black-20717",
+ "variant": "F",
+ "listed": {
+  "A": 53.0,
+  "DBL": 20.0,
+  "temple": 148.0,
+  "B": 44.0,
+  "W": 131.0
+ },
+ "measure_py": {
+  "overall_depth": 138.0918847862631,
+  "front_width": 131.3999965786934,
+  "lens_boxes": {
+   "R": {
+    "box": [
+     -57.44999794960022,
+     -29.636853957176207,
+     -10.049997949600211,
+     11.713146042823794
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "L": {
+    "box": [
+     9.269174188375473,
+     -29.185263440012932,
+     56.0668483376503,
+     11.61241065710783
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 47.098837074637416,
+  "B": 41.07383704856038,
+  "DBL": 19.319172137975684,
+  "A_L": 46.797674149274826,
+  "A_R": 47.400000000000006,
+  "rim_thickness": 3.6,
+  "halfw": 65.89999794960022,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 136.11046684999974,
+  "temple_L15_R": 136.11046684999974,
+  "temple_L15": 136.11046684999974
+ },
+ "model": {
+  "A_boxed": 48.098837074637416,
+  "B_boxed": 42.07383704856038,
+  "DBL_boxed": 18.319172137975684,
+  "A_visible": 47.098837074637416,
+  "B_visible": 41.07383704856038,
+  "DBL_visible": 19.319172137975684,
+  "W": 131.3999965786934,
+  "temple_iso": 139.8499668397441,
+  "temple_iso_lower_bound_or_raw": 139.8499668397441,
+  "temple_L15_measure_py": 136.11046684999974
+ },
+ "error_mm": {
+  "A_boxed": -4.901162925362584,
+  "B_boxed": -1.926162951439622,
+  "DBL_boxed": -1.6808278620243158,
+  "A_visible": -5.901162925362584,
+  "B_visible": -2.926162951439622,
+  "DBL_visible": -0.6808278620243158,
+  "W": 0.3999965786933899,
+  "temple_iso": -8.150033160255902
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.2880539894104004,
+ "glb_bytes": 2083008,
+ "triangles": 85968,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-tower-black-20717_F_overlay.png"
+}

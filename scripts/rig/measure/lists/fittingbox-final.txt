@@ -1,0 +1,17 @@
+# Fittingbox final runs, made alone (after r5 and r7 finished)
+fittingbox-base.json run=A-front-1
+fittingbox-base.json run=A-front-2
+fittingbox-base.json run=A-front-3
+fittingbox-base.json run=A-dim video=head-v1-dim
+fittingbox-base.json run=A-side video=head-v1-side
+fittingbox-base.json run=A-back video=head-v1-back
+fittingbox-base.json run=A-cpu4 cpu=4 recordS=60
+fittingbox-base.json run=A-cpu6 cpu=6 recordS=60
+fittingbox-base.json run=A-aff2 affinity=0xC00 recordS=60
+fittingbox-base.json run=A-start-still-1 video=head-still-front recordS=25 reference=false
+fittingbox-base.json run=A-start-still-2 video=head-still-front recordS=25 reference=false
+fittingbox-base.json run=A-start-still-3 video=head-still-front recordS=25 reference=false
+fittingbox-base.json run=A-start-still-cpu4 video=head-still-front recordS=40 reference=false cpu=4
+fittingbox-base.json run=A-start-still-cpu6 video=head-still-front recordS=60 reference=false cpu=6
+fittingbox-base.json run=A-start-still-fast4g video=head-still-front recordS=60 reference=false network=fast4g startTimeoutS=300
+fittingbox-base.json run=A-start-still-slow4g video=head-still-front recordS=120 reference=false network=slow4g startTimeoutS=300 screencastMaxWidth=640

@@ -1,0 +1,4 @@
+# 3D-glasses controls (V13, V13b) and the two-CPU stand-in on the control (V14, information only)
+control-base.json run=v13-3d-lag0 query=page=sim3d
+control-base.json run=v13b-3d-lag3 query=page=sim3d&lag=3
+control-base.json run=v14-aff2 affinity=0xC00

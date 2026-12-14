@@ -1,0 +1,123 @@
+{
+ "id": "ebd-emory-black-12579",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.19 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 127 mm, model 140.12 mm (tolerance 2.19). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.4702388456245731,
+   "DBL_boxed": 0.23790981933767577,
+   "B_boxed": 0.34042666183573433,
+   "W": 1.18731916862141,
+   "temple_iso": 0.6481045203389841
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "RELIABLE"
+  }
+ },
+ "model": {
+  "A_boxed": 51.548836345225574,
+  "B_boxed": 33.97383692152798,
+  "DBL_boxed": 17.53264166563749,
+  "A_visible": 50.548836345225574,
+  "B_visible": 32.97383692152798,
+  "DBL_visible": 18.53264166563749,
+  "W": 140.121690928936,
+  "temple_iso": 147.31364906724218,
+  "temple_iso_lower_bound_or_raw": 147.31364906724218,
+  "temple_L15_measure_py": 143.73818019999987
+ },
+ "error_mm": {
+  "A_boxed": -0.451163654774426,
+  "B_boxed": 0.9738369215279832,
+  "DBL_boxed": 0.5326416656374917,
+  "A_visible": -1.451163654774426,
+  "B_visible": -0.02616307847201682,
+  "DBL_visible": 1.5326416656374917,
+  "W": 13.121690928936005,
+  "temple_iso": 7.3136490672421814
+ },
+ "listed": {
+  "A": 52.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 33.0,
+  "W": 127.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 147.31364906724218,
+ "temple_far": 147.39559549641754,
+ "temple_ortho_item10": 142.30769095057832,
+ "camera": {
+  "yaw_deg": -3.906621590303973,
+  "pitch_deg": 4.855239416095507,
+  "roll_deg": -0.025845679498192962,
+  "D_mm": 1892.386039442298,
+  "f_px": 25297.036224886364,
+  "wrap_deg": 17.284012598155613,
+  "fit_one_minus_iou": 0.5202955570482679,
+  "tip_mismatch_mm": 1.924587325117301,
+  "status": "fitted",
+  "far_trace": "found (1392 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 38.16987180709839,
+ "glb_bytes": 2006820,
+ "triangles": 82724,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

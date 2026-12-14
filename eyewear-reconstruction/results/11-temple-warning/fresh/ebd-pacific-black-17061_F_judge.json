@@ -1,0 +1,92 @@
+{
+ "id": "ebd-pacific-black-17061",
+ "variant": "F",
+ "listed": {
+  "A": 53.0,
+  "DBL": 18.0,
+  "temple": 145.0,
+  "B": 39.0,
+  "W": 134.0
+ },
+ "measure_py": {
+  "overall_depth": 123.9593552891165,
+  "front_width": 134.60669666528702,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.775106631219387,
+     -25.965044274926186,
+     56.17278069257736,
+     9.432629682123661
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -57.5571209192276,
+     -25.965044274926186,
+     -9.559445083141327,
+     9.432629682123661
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 47.697674948722124,
+  "B": 35.39767395704985,
+  "DBL": 18.334551714360714,
+  "A_L": 47.397674061357975,
+  "A_R": 47.99767583608627,
+  "rim_thickness": null,
+  "halfw": 67.60669499635696,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 108.17350579999996,
+  "temple_L15_R": 108.17350579999996,
+  "temple_L15": 108.17350579999996
+ },
+ "model": {
+  "A_boxed": 48.697674948722124,
+  "B_boxed": 36.39767395704985,
+  "DBL_boxed": 17.334551714360714,
+  "A_visible": 47.697674948722124,
+  "B_visible": 35.39767395704985,
+  "DBL_visible": 18.334551714360714,
+  "W": 134.60669666528702,
+  "temple_iso": 119.16257547560947,
+  "temple_iso_lower_bound_or_raw": 119.16257547560947,
+  "temple_L15_measure_py": 108.17350579999996
+ },
+ "error_mm": {
+  "A_boxed": -4.302325051277876,
+  "B_boxed": -2.6023260429501534,
+  "DBL_boxed": -0.665448285639286,
+  "A_visible": -5.302325051277876,
+  "B_visible": -3.6023260429501534,
+  "DBL_visible": 0.33455171436071396,
+  "W": 0.6066966652870178,
+  "temple_iso": -25.837424524390528
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 37.975406646728516,
+ "glb_bytes": 2039488,
+ "triangles": 83900,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-pacific-black-17061_F_overlay.png"
+}

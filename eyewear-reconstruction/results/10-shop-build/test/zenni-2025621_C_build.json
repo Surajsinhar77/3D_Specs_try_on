@@ -1,0 +1,128 @@
+{
+ "id": "zenni-2025621",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 71.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "zenni",
+ "photos_used": {
+  "front": "2025621-eyeglasses-front-view.jpg",
+  "side": "2025621-eyeglasses-side-view.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "2025621-eyeglasses-angle-view.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 255.0,
+   "thr": 112.0
+  },
+  "front_px_box": [
+   0,
+   0,
+   1199,
+   318
+  ],
+  "front_touches_side_edge": true,
+  "front_touches_top_bottom": true,
+  "W_px": 1200.0,
+  "c_px": 587.0002129471504,
+  "mm_per_px_front": 0.12095395952844802,
+  "u0": 600.0,
+  "v_nose": 127.0,
+  "boxes_px": {
+   "L": [
+    683,
+    33,
+    1104,
+    300
+   ],
+   "R": [
+    96,
+    33,
+    517,
+    299
+   ]
+  },
+  "bridge_cols": [
+   517,
+   683
+  ],
+  "H_front_px": 318.0,
+  "H_front_mm": 38.46335913004647,
+  "v_top_front": 1.0,
+  "Y_top_mm": 15.361152860112899
+ },
+ "side": {
+  "seg_side": {
+   "bg": 255.0,
+   "thr": 107.0
+  },
+  "front_end": "right",
+  "front_cut_side_edge": true,
+  "front_cut_top_bottom": true,
+  "H_side_px": 309.0,
+  "mm_per_px_side": 0.1244768903884999,
+  "v_top_side": 2.0,
+  "u_front": 1197,
+  "u_tip": 0,
+  "tip_start_px": [
+   24,
+   309.0
+  ],
+  "trace_back_columns": 24,
+  "trace_columns": 1063,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 0.0,
+  "trace_px": 1171.327734310019,
+  "straight_px": 123.0,
+  "temple_height_mm": 7.842044094475494,
+  "temple_from_front_surface_mm": 161.11389151050366,
+  "temple_iso_mm": 155.11389151050366,
+  "temple_status": "not measured (front cut by the photo edge; value is a lower bound)"
+ },
+ "temple_iso_model_mm": 153.42300581586522,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\zenni-2025621_C.glb",
+ "glb_bytes": 1893556,
+ "triangles": 78012,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 0.3166689872741699
+}

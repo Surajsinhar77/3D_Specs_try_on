@@ -1,0 +1,44 @@
+{
+ "id": "J1",
+ "condition": "clean",
+ "params": {
+  "T_SIL": 14.0,
+  "LEVELS": [
+   1.2,
+   0.6,
+   0.3
+  ],
+  "BOX_MM": [
+   [
+    -85,
+    85
+   ],
+   [
+    -40,
+    70
+   ],
+   [
+    -170,
+    15
+   ]
+  ],
+  "SMOOTH": 1.2,
+  "CLOSE": 3,
+  "MISS_K": 3
+ },
+ "voxels_per_level": [
+  17514,
+  100922,
+  597095
+ ],
+ "seconds_silhouettes": 6.916477680206299,
+ "seconds_carving": 23.699913024902344,
+ "seconds_total": 35.729692697525024,
+ "triangles": 373610,
+ "glb_bytes": 8967620,
+ "colour_srgb_bgr": [
+  45.0,
+  45.0,
+  49.0
+ ]
+}

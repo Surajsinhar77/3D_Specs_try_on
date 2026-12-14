@@ -1,0 +1,127 @@
+{
+ "id": "zenni-220421",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "NOT RELIABLE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "NOT RELIABLE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "ii",
+     "level": "NOT RELIABLE",
+     "reason": "front cut by the front photo's side edge: W not measurable"
+    },
+    {
+     "rule": "iv",
+     "level": "NOT RELIABLE",
+     "reason": "not measurable (part not found, trace too short or photo cut)"
+    }
+   ],
+   "B_boxed": [],
+   "temple_iso": [
+    {
+     "rule": "ii",
+     "level": "NOT RELIABLE",
+     "reason": "front photo cut at top or bottom"
+    },
+    {
+     "rule": "ii",
+     "level": "NOT RELIABLE",
+     "reason": "side photo's front end cut by the photo edge"
+    },
+    {
+     "rule": "iii",
+     "level": "LOW CONFIDENCE",
+     "reason": "far temple not found or not measurable: not cross-checked"
+    },
+    {
+     "rule": "iv",
+     "level": "NOT RELIABLE",
+     "reason": "not measurable (part not found, trace too short or photo cut)"
+    }
+   ]
+  },
+  "frame_reasons": [],
+  "frame_class": "NOT RELIABLE",
+  "u95": {
+   "A_boxed": 0.5337101582164911,
+   "DBL_boxed": 0.3642274111743683,
+   "B_boxed": 0.4482106085100184,
+   "W": null,
+   "temple_iso": 19.394933918949658
+  },
+  "status_photo_only": {
+   "W": "NOT RELIABLE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "NOT RELIABLE"
+  }
+ },
+ "model": {
+  "A_boxed": 50.23987241089344,
+  "B_boxed": 36.39962762892246,
+  "DBL_boxed": 18.718639981746676,
+  "A_visible": 49.23987241089344,
+  "B_visible": 35.39962762892246,
+  "DBL_visible": 19.718639981746676,
+  "W": null,
+  "temple_iso": null,
+  "temple_iso_lower_bound_or_raw": 151.02222860216074,
+  "temple_L15_measure_py": 150.70630389999968
+ },
+ "error_mm": {
+  "A_boxed": -1.7601275891065598,
+  "B_boxed": -0.6003723710775404,
+  "DBL_boxed": 1.7186399817466764,
+  "A_visible": -2.7601275891065598,
+  "B_visible": -1.6003723710775404,
+  "DBL_visible": 2.7186399817466764,
+  "W": null,
+  "temple_iso": null
+ },
+ "listed": {
+  "W": 125.0,
+  "DBL": 17.0,
+  "A": 52.0,
+  "B": 37.0,
+  "temple": 146.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 151.0222286021607,
+ "temple_far": null,
+ "temple_ortho_item10": 161.6786092513583,
+ "camera": {
+  "yaw_deg": -0.006741614040717119,
+  "pitch_deg": 5.195027722662922,
+  "roll_deg": 0.0048959791545346125,
+  "D_mm": 426.53267532093935,
+  "f_px": 2651.340879729186,
+  "wrap_deg": 8.119917335439036,
+  "fit_one_minus_iou": 0.5685589519650656,
+  "tip_mismatch_mm": null,
+  "status": "fitted",
+  "far_trace": "far temple not found (no long component at the tip end)"
+ },
+ "seconds_build": 2.030472993850708,
+ "glb_bytes": 2052068,
+ "triangles": 84604,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "ebd-november-matte-black-19161",
+ "variant": "C",
+ "listed": {
+  "A": 50.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 38.0,
+  "W": 130.0
+ },
+ "measure_py": {
+  "overall_depth": 134.58234840072691,
+  "front_width": 131.0391053557396,
+  "lens_boxes": {
+   "R": {
+    "box": [
+     -58.268880093097685,
+     -27.295248234272,
+     -9.86888009309768,
+     9.254751765728003
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "L": {
+    "box": [
+     8.847344666719437,
+     -27.285557240247726,
+     56.84502050280571,
+     9.312117472290993
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 48.19883791804314,
+  "B": 36.573837356269365,
+  "DBL": 18.716224759817116,
+  "A_L": 47.99767583608627,
+  "A_R": 48.400000000000006,
+  "rim_thickness": 2.5500000000000003,
+  "halfw": 65.61888009309769,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 130.01513529999988,
+  "temple_L15_R": 130.01513529999988,
+  "temple_L15": 130.01513529999988
+ },
+ "model": {
+  "A_boxed": 49.19883791804314,
+  "B_boxed": 37.573837356269365,
+  "DBL_boxed": 17.716224759817116,
+  "A_visible": 48.19883791804314,
+  "B_visible": 36.573837356269365,
+  "DBL_visible": 18.716224759817116,
+  "W": 131.0391053557396,
+  "temple_iso": 133.52091174280403,
+  "temple_iso_lower_bound_or_raw": 133.52091174280403,
+  "temple_L15_measure_py": 130.01513529999988
+ },
+ "error_mm": {
+  "A_boxed": -0.8011620819568606,
+  "B_boxed": -0.4261626437306347,
+  "DBL_boxed": 0.7162247598171163,
+  "A_visible": -1.8011620819568606,
+  "B_visible": -1.4261626437306347,
+  "DBL_visible": 1.7162247598171163,
+  "W": 1.0391053557395935,
+  "temple_iso": -6.4790882571959685
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.8026421070098877,
+ "glb_bytes": 1921452,
+ "triangles": 79208,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune_final\\ebd-november-matte-black-19161_C_overlay.png"
+}

@@ -1,0 +1,1038 @@
+{
+  "run": "V3-J20r",
+  "video": "head-v4-pinch-turn-r20",
+  "cpu": 1,
+  "delegate": "GPU",
+  "recordS": 36,
+  "shotEveryMs": 333,
+  "smooth": true,
+  "started": "2026-12-11T09:42:25.034Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9337",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-V3-J20r\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-v4-pinch-turn-r20\\head-v4-pinch-turn-r20.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "shots": [
+    {
+      "n": 0,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0000.png",
+      "ms": 2,
+      "took_ms": 264
+    },
+    {
+      "n": 1,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0001.png",
+      "ms": 360,
+      "took_ms": 230
+    },
+    {
+      "n": 2,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0002.png",
+      "ms": 718,
+      "took_ms": 275
+    },
+    {
+      "n": 3,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0003.png",
+      "ms": 1057,
+      "took_ms": 223
+    },
+    {
+      "n": 4,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0004.png",
+      "ms": 1368,
+      "took_ms": 191
+    },
+    {
+      "n": 5,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0005.png",
+      "ms": 1665,
+      "took_ms": 193
+    },
+    {
+      "n": 6,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0006.png",
+      "ms": 2086,
+      "took_ms": 186
+    },
+    {
+      "n": 7,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0007.png",
+      "ms": 2351,
+      "took_ms": 191
+    },
+    {
+      "n": 8,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0008.png",
+      "ms": 2706,
+      "took_ms": 178
+    },
+    {
+      "n": 9,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0009.png",
+      "ms": 3032,
+      "took_ms": 210
+    },
+    {
+      "n": 10,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0010.png",
+      "ms": 3346,
+      "took_ms": 195
+    },
+    {
+      "n": 11,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0011.png",
+      "ms": 3672,
+      "took_ms": 230
+    },
+    {
+      "n": 12,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0012.png",
+      "ms": 4045,
+      "took_ms": 247
+    },
+    {
+      "n": 13,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0013.png",
+      "ms": 4358,
+      "took_ms": 183
+    },
+    {
+      "n": 14,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0014.png",
+      "ms": 4687,
+      "took_ms": 199
+    },
+    {
+      "n": 15,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0015.png",
+      "ms": 5033,
+      "took_ms": 188
+    },
+    {
+      "n": 16,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0016.png",
+      "ms": 5374,
+      "took_ms": 225
+    },
+    {
+      "n": 17,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0017.png",
+      "ms": 5734,
+      "took_ms": 247
+    },
+    {
+      "n": 18,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0018.png",
+      "ms": 6030,
+      "took_ms": 234
+    },
+    {
+      "n": 19,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0019.png",
+      "ms": 6358,
+      "took_ms": 200
+    },
+    {
+      "n": 20,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0020.png",
+      "ms": 6702,
+      "took_ms": 191
+    },
+    {
+      "n": 21,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0021.png",
+      "ms": 7046,
+      "took_ms": 216
+    },
+    {
+      "n": 22,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0022.png",
+      "ms": 7392,
+      "took_ms": 215
+    },
+    {
+      "n": 23,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0023.png",
+      "ms": 7732,
+      "took_ms": 186
+    },
+    {
+      "n": 24,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0024.png",
+      "ms": 7997,
+      "took_ms": 210
+    },
+    {
+      "n": 25,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0025.png",
+      "ms": 8338,
+      "took_ms": 215
+    },
+    {
+      "n": 26,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0026.png",
+      "ms": 8679,
+      "took_ms": 208
+    },
+    {
+      "n": 27,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0027.png",
+      "ms": 9023,
+      "took_ms": 225
+    },
+    {
+      "n": 28,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0028.png",
+      "ms": 9380,
+      "took_ms": 208
+    },
+    {
+      "n": 29,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0029.png",
+      "ms": 9657,
+      "took_ms": 209
+    },
+    {
+      "n": 30,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0030.png",
+      "ms": 10061,
+      "took_ms": 206
+    },
+    {
+      "n": 31,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0031.png",
+      "ms": 10358,
+      "took_ms": 208
+    },
+    {
+      "n": 32,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0032.png",
+      "ms": 10699,
+      "took_ms": 161
+    },
+    {
+      "n": 33,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0033.png",
+      "ms": 10994,
+      "took_ms": 193
+    },
+    {
+      "n": 34,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0034.png",
+      "ms": 11323,
+      "took_ms": 212
+    },
+    {
+      "n": 35,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0035.png",
+      "ms": 11666,
+      "took_ms": 194
+    },
+    {
+      "n": 36,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0036.png",
+      "ms": 11990,
+      "took_ms": 198
+    },
+    {
+      "n": 37,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0037.png",
+      "ms": 12412,
+      "took_ms": 213
+    },
+    {
+      "n": 38,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0038.png",
+      "ms": 12675,
+      "took_ms": 199
+    },
+    {
+      "n": 39,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0039.png",
+      "ms": 13002,
+      "took_ms": 171
+    },
+    {
+      "n": 40,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0040.png",
+      "ms": 13392,
+      "took_ms": 198
+    },
+    {
+      "n": 41,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0041.png",
+      "ms": 13704,
+      "took_ms": 181
+    },
+    {
+      "n": 42,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0042.png",
+      "ms": 14017,
+      "took_ms": 185
+    },
+    {
+      "n": 43,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0043.png",
+      "ms": 14406,
+      "took_ms": 255
+    },
+    {
+      "n": 44,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0044.png",
+      "ms": 14718,
+      "took_ms": 160
+    },
+    {
+      "n": 45,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0045.png",
+      "ms": 14999,
+      "took_ms": 206
+    },
+    {
+      "n": 46,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0046.png",
+      "ms": 15358,
+      "took_ms": 206
+    },
+    {
+      "n": 47,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0047.png",
+      "ms": 15700,
+      "took_ms": 221
+    },
+    {
+      "n": 48,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0048.png",
+      "ms": 16027,
+      "took_ms": 231
+    },
+    {
+      "n": 49,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0049.png",
+      "ms": 16339,
+      "took_ms": 212
+    },
+    {
+      "n": 50,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0050.png",
+      "ms": 16695,
+      "took_ms": 213
+    },
+    {
+      "n": 51,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0051.png",
+      "ms": 17023,
+      "took_ms": 182
+    },
+    {
+      "n": 52,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0052.png",
+      "ms": 17317,
+      "took_ms": 267
+    },
+    {
+      "n": 53,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0053.png",
+      "ms": 17676,
+      "took_ms": 238
+    },
+    {
+      "n": 54,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0054.png",
+      "ms": 17986,
+      "took_ms": 248
+    },
+    {
+      "n": 55,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0055.png",
+      "ms": 18379,
+      "took_ms": 210
+    },
+    {
+      "n": 56,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0056.png",
+      "ms": 18662,
+      "took_ms": 203
+    },
+    {
+      "n": 57,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0057.png",
+      "ms": 19001,
+      "took_ms": 228
+    },
+    {
+      "n": 58,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0058.png",
+      "ms": 19358,
+      "took_ms": 195
+    },
+    {
+      "n": 59,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0059.png",
+      "ms": 19672,
+      "took_ms": 209
+    },
+    {
+      "n": 60,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0060.png",
+      "ms": 19997,
+      "took_ms": 217
+    },
+    {
+      "n": 61,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0061.png",
+      "ms": 20370,
+      "took_ms": 236
+    },
+    {
+      "n": 62,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0062.png",
+      "ms": 20682,
+      "took_ms": 278
+    },
+    {
+      "n": 63,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0063.png",
+      "ms": 21024,
+      "took_ms": 217
+    },
+    {
+      "n": 64,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0064.png",
+      "ms": 21322,
+      "took_ms": 196
+    },
+    {
+      "n": 65,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0065.png",
+      "ms": 21664,
+      "took_ms": 224
+    },
+    {
+      "n": 66,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0066.png",
+      "ms": 22008,
+      "took_ms": 238
+    },
+    {
+      "n": 67,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0067.png",
+      "ms": 22318,
+      "took_ms": 210
+    },
+    {
+      "n": 68,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0068.png",
+      "ms": 22675,
+      "took_ms": 182
+    },
+    {
+      "n": 69,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0069.png",
+      "ms": 23036,
+      "took_ms": 165
+    },
+    {
+      "n": 70,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0070.png",
+      "ms": 23365,
+      "took_ms": 189
+    },
+    {
+      "n": 71,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0071.png",
+      "ms": 23691,
+      "took_ms": 204
+    },
+    {
+      "n": 72,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0072.png",
+      "ms": 24014,
+      "took_ms": 199
+    },
+    {
+      "n": 73,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0073.png",
+      "ms": 24371,
+      "took_ms": 218
+    },
+    {
+      "n": 74,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0074.png",
+      "ms": 24652,
+      "took_ms": 193
+    },
+    {
+      "n": 75,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0075.png",
+      "ms": 24980,
+      "took_ms": 228
+    },
+    {
+      "n": 76,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0076.png",
+      "ms": 25369,
+      "took_ms": 182
+    },
+    {
+      "n": 77,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0077.png",
+      "ms": 25679,
+      "took_ms": 174
+    },
+    {
+      "n": 78,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0078.png",
+      "ms": 25992,
+      "took_ms": 205
+    },
+    {
+      "n": 79,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0079.png",
+      "ms": 26318,
+      "took_ms": 236
+    },
+    {
+      "n": 80,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0080.png",
+      "ms": 26644,
+      "took_ms": 170
+    },
+    {
+      "n": 81,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0081.png",
+      "ms": 26988,
+      "took_ms": 187
+    },
+    {
+      "n": 82,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0082.png",
+      "ms": 27345,
+      "took_ms": 167
+    },
+    {
+      "n": 83,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0083.png",
+      "ms": 27656,
+      "took_ms": 229
+    },
+    {
+      "n": 84,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0084.png",
+      "ms": 28017,
+      "took_ms": 189
+    },
+    {
+      "n": 85,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0085.png",
+      "ms": 28376,
+      "took_ms": 244
+    },
+    {
+      "n": 86,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0086.png",
+      "ms": 28703,
+      "took_ms": 240
+    },
+    {
+      "n": 87,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0087.png",
+      "ms": 29031,
+      "took_ms": 210
+    },
+    {
+      "n": 88,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0088.png",
+      "ms": 29326,
+      "took_ms": 259
+    },
+    {
+      "n": 89,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0089.png",
+      "ms": 29657,
+      "took_ms": 213
+    },
+    {
+      "n": 90,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0090.png",
+      "ms": 29997,
+      "took_ms": 239
+    },
+    {
+      "n": 91,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0091.png",
+      "ms": 30371,
+      "took_ms": 154
+    },
+    {
+      "n": 92,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0092.png",
+      "ms": 30638,
+      "took_ms": 214
+    },
+    {
+      "n": 93,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0093.png",
+      "ms": 30997,
+      "took_ms": 179
+    },
+    {
+      "n": 94,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0094.png",
+      "ms": 31355,
+      "took_ms": 191
+    },
+    {
+      "n": 95,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0095.png",
+      "ms": 31666,
+      "took_ms": 201
+    },
+    {
+      "n": 96,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0096.png",
+      "ms": 31979,
+      "took_ms": 161
+    },
+    {
+      "n": 97,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0097.png",
+      "ms": 32352,
+      "took_ms": 200
+    },
+    {
+      "n": 98,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0098.png",
+      "ms": 32707,
+      "took_ms": 208
+    },
+    {
+      "n": 99,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0099.png",
+      "ms": 32984,
+      "took_ms": 204
+    },
+    {
+      "n": 100,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0100.png",
+      "ms": 33314,
+      "took_ms": 240
+    },
+    {
+      "n": 101,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0101.png",
+      "ms": 33686,
+      "took_ms": 204
+    },
+    {
+      "n": 102,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0102.png",
+      "ms": 34015,
+      "took_ms": 190
+    },
+    {
+      "n": 103,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0103.png",
+      "ms": 34390,
+      "took_ms": 211
+    },
+    {
+      "n": 104,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0104.png",
+      "ms": 34654,
+      "took_ms": 186
+    },
+    {
+      "n": 105,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0105.png",
+      "ms": 34982,
+      "took_ms": 199
+    },
+    {
+      "n": 106,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0106.png",
+      "ms": 35354,
+      "took_ms": 234
+    },
+    {
+      "n": 107,
+      "file": "work\\proto\\V3-J20r\\shots\\shot_0107.png",
+      "ms": 35652,
+      "took_ms": 246
+    }
+  ],
+  "visibility": [
+    {
+      "ms": 2,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 1057,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 2086,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 3032,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 4045,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 5033,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 6030,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 7046,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 8276,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 9023,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 10061,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 11261,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 12289,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 13002,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 14017,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 15279,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 16027,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 17023,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 18286,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 19001,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 20261,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 21024,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 22008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 23036,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 24014,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 25259,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 26256,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 27253,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 28017,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 29031,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 30293,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 31231,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 32196,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 33251,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 34015,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 35244,
+      "vis": "visible",
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 22.4,
+  "machineBusy": [
+    {
+      "ms": 2,
+      "pct": 39.5
+    },
+    {
+      "ms": 1057,
+      "pct": 44.2
+    },
+    {
+      "ms": 2086,
+      "pct": 22.7
+    },
+    {
+      "ms": 3032,
+      "pct": 23.1
+    },
+    {
+      "ms": 4045,
+      "pct": 23.4
+    },
+    {
+      "ms": 5033,
+      "pct": 17.4
+    },
+    {
+      "ms": 6030,
+      "pct": 23.7
+    },
+    {
+      "ms": 7046,
+      "pct": 11.8
+    },
+    {
+      "ms": 8276,
+      "pct": 11.6
+    },
+    {
+      "ms": 9023,
+      "pct": 18.4
+    },
+    {
+      "ms": 10061,
+      "pct": 26.1
+    },
+    {
+      "ms": 11261,
+      "pct": 23.8
+    },
+    {
+      "ms": 12289,
+      "pct": 21.4
+    },
+    {
+      "ms": 13002,
+      "pct": 11.1
+    },
+    {
+      "ms": 14017,
+      "pct": 23
+    },
+    {
+      "ms": 15279,
+      "pct": 13
+    },
+    {
+      "ms": 16027,
+      "pct": 12.4
+    },
+    {
+      "ms": 17023,
+      "pct": 12.1
+    },
+    {
+      "ms": 18286,
+      "pct": 33.7
+    },
+    {
+      "ms": 19001,
+      "pct": 25.3
+    },
+    {
+      "ms": 20261,
+      "pct": 24.3
+    },
+    {
+      "ms": 21024,
+      "pct": 41.6
+    },
+    {
+      "ms": 22008,
+      "pct": 18.3
+    },
+    {
+      "ms": 23036,
+      "pct": 12.7
+    },
+    {
+      "ms": 24014,
+      "pct": 20.4
+    },
+    {
+      "ms": 25259,
+      "pct": 14.4
+    },
+    {
+      "ms": 26256,
+      "pct": 14.8
+    },
+    {
+      "ms": 27253,
+      "pct": 20.4
+    },
+    {
+      "ms": 28017,
+      "pct": 25.8
+    },
+    {
+      "ms": 29031,
+      "pct": 28.8
+    },
+    {
+      "ms": 30293,
+      "pct": 21.8
+    },
+    {
+      "ms": 31231,
+      "pct": 11.7
+    },
+    {
+      "ms": 32196,
+      "pct": 12.2
+    },
+    {
+      "ms": 33251,
+      "pct": 12.2
+    },
+    {
+      "ms": 34015,
+      "pct": 39.5
+    },
+    {
+      "ms": 35244,
+      "pct": 19.2
+    }
+  ],
+  "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=V3-J20r&recordS=36&delegate=GPU",
+  "startup": {
+    "face_model_ms": 342,
+    "face_warm_and_hand_ms": 5093,
+    "lazy_hand": false,
+    "camera_ms": 119,
+    "size": [
+      640,
+      480
+    ],
+    "camera_open_at_ms": 5681,
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "006ac61ec54d316a567cd94f9115baecfa7bf3b105b52adab3f85c00a12cade7",
+      "frameRate": 30,
+      "groupId": "d39e49dcd814728e541b5ec8fb73ddea164688fc3773b3dcd460a16f3e0ca4c9",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "viewport": {
+    "w": 1264,
+    "h": 709,
+    "dpr": 1
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "ended": "2026-12-11T09:43:07.911Z",
+  "machineBusyMedianPct": 20.4,
+  "machineBusyMaxPct": 44.2
+}

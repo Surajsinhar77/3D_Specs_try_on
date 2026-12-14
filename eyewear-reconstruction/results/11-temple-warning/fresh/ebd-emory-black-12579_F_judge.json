@@ -1,0 +1,93 @@
+{
+ "id": "ebd-emory-black-12579",
+ "variant": "F",
+ "listed": {
+  "A": 52.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 33.0,
+  "W": 127.0
+ },
+ "measure_py": {
+  "overall_depth": 141.58015721477568,
+  "front_width": 127.4000033736229,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.049998652935031,
+     -22.968482890725134,
+     53.64999865293503,
+     7.081517109274866
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -54.68983203172684,
+     -22.96992763876915,
+     -9.092157706618309,
+     7.027747109532356
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 45.59883716255426,
+  "B": 30.02383737415075,
+  "DBL": 17.14215635955334,
+  "A_L": 45.6,
+  "A_R": 45.59767432510853,
+  "rim_thickness": 4.5,
+  "halfw": 63.90000134706497,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 135.71685994999987,
+  "temple_L15_R": 135.71685994999987,
+  "temple_L15": 135.71685994999987
+ },
+ "model": {
+  "A_boxed": 46.59883716255426,
+  "B_boxed": 31.02383737415075,
+  "DBL_boxed": 16.14215635955334,
+  "A_visible": 45.59883716255426,
+  "B_visible": 30.02383737415075,
+  "DBL_visible": 17.14215635955334,
+  "W": 127.4000033736229,
+  "temple_iso": 139.7769689604972,
+  "temple_iso_lower_bound_or_raw": 139.7769689604972,
+  "temple_L15_measure_py": 135.71685994999987
+ },
+ "error_mm": {
+  "A_boxed": -5.401162837445739,
+  "B_boxed": -1.9761626258492484,
+  "DBL_boxed": -0.8578436404466601,
+  "A_visible": -6.401162837445739,
+  "B_visible": -2.9761626258492484,
+  "DBL_visible": 0.14215635955333994,
+  "W": 0.4000033736228943,
+  "temple_iso": -0.2230310395028141
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 39.426411628723145,
+ "glb_bytes": 1734112,
+ "triangles": 71424,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-emory-black-12579_F_overlay.png"
+}

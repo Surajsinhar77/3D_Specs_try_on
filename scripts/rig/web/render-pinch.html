@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rig: render a pinch-the-glasses test video (r17)</title>
+<style>
+  body { margin: 0; background: #222; color: #ddd; font: 14px sans-serif; }
+  #status { padding: 6px 10px; }
+  #out { display: block; margin: 0 10px; }
+</style>
+<script type="importmap">{ "imports": { "three": "/gl/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="status">loading...</div>
+<canvas id="out" width="640" height="480"></canvas>
+<script type="module">
+// render-pinch.html?video=NAME&motion=pinch|pinch-turn|touch[&preview=N,N,...]
+// New page (r17, 2026-12-11), made from render.html: same head, room, light ("front"), noise,
+// frame-number code and ffmpeg stream; a right hand that pinches the glasses' right hinge (see
+// pinch-scene.js). Writes results/rig/videos/NAME/: NAME.y4m, NAME.mp4, NAME-truth.csv,
+// NAME-meta.json, NAME-events.json, background.png, samples/frame_NNNNN.png (event 1, every 6th
+// frame). &preview=N,N renders only those frames to preview/ (no video).
+import {
+  THREE, W, H, FPS, VFOV, FOCAL, EYE_TARGET_PX, EYE_DIST_PX_AT_REST, PIVOT, CELL,
+  VARIANTS, mulberry32, makeBackground, CODE_LAYOUT, drawCode, Head, loadHead, createRenderer, postFile, canvasToPng,
+} from './rig-render.js';
+import { loadHand } from './hand-scene.js';
+import { PinchHand, handOrientation, hingeInHead, pinchPoseAt, MOTIONS, EVENTS_S, AWAY_M, AWAY_DIR, AWAY_ROLL_DEG, MOTION_SET } from './pinch-scene.js';
+
+const params = new URLSearchParams(location.search);
+const name = params.get('video');
+const motion = params.get('motion') || 'pinch';
+const variantName = 'front';
+const preview = params.get('preview') ? params.get('preview').split(',').map(Number) : null;
+const total = 35 * FPS;
+const statusEl = document.getElementById('status');
+window.rigStatus = { state: 'loading', frame: 0, total };
+const DEG = Math.PI / 180;
+const dir = `videos/${name}`;
+// where the hand starts and ends (head units, from the hinge): below and outside the picture
+const APPROACH_FROM = [-1.4, -5.6, 0.9];
+const HAND_SCALE = 1.0;
+// hand pose and away direction (head frame); can be set in the address for trial renders:
+// &palm=x,y,z&fingers=x,y,z&away=x,y,z (try 1, 13:15: palm 0.55,-0.05,-1.0, fingers 0.15,0.85,0.5,
+// away -0.62,-0.52,0.47: the thumb was hidden behind the hand; see the r17 write-up). Default
+// since 13:25 = trial pose a3: palm toward the face, fingers forward and up, back of the hand
+// outward; the thumb-index pinch is visible to the camera.
+const vec = (key, dflt) => (params.get(key) ? params.get(key).split(',').map(Number) : dflt);
+const PALM_TOWARD = vec('palm', [1, 0, 0.35]), FINGERS_TOWARD = vec('fingers', [-0.1, 0.6, 0.8]);
+const SET = MOTION_SET[motion] || {};   // r18: per-motion head turn, pull, approach and rest (pinch-scene.js)
+const AWAY = vec('away', SET.away || AWAY_DIR);
+const AWAY_LEN = SET.awayM || AWAY_M;
+
+async function post(url, body) {
+  const answer = await fetch(url, { method: 'POST', body });
+  const text = await answer.text();
+  if (!answer.ok) throw new Error(`${url}: HTTP ${answer.status} ${text}`);
+  return text;
+}
+
+async function main() {
+  const variant = VARIANTS[variantName];
+  if (!name || !MOTIONS.includes(motion)) throw new Error(`need ?video=NAME&motion=${MOTIONS.join('|')}`);
+  const lm = await (await fetch('/results/landmarks/landmarks.json')).json();
+  const mesh = await loadHead();
+  const head = new Head(mesh);
+  const scene = new THREE.Scene();
+  scene.add(mesh);
+  scene.add(new THREE.AmbientLight(0xffffff, variant.ambient));
+  for (const l of variant.lights) { const light = new THREE.DirectionalLight(0xffffff, l.intensity); light.position.set(...l.dir); scene.add(light); }
+  const camera = new THREE.PerspectiveCamera(VFOV, W / H, 0.05, 100);
+  camera.updateMatrixWorld(true);
+  const renderer = createRenderer(W, H);
+  renderer.domElement.style.display = 'none';
+  document.body.appendChild(renderer.domElement);
+  const out = document.getElementById('out');
+  const ctx = out.getContext('2d', { willReadFrequently: true });
+  const background = makeBackground(variantName);
+  if (!preview) await postFile(`${dir}/background.png`, await canvasToPng(background));
+
+  const hand = new PinchHand(await loadHand(), { handScale: HAND_SCALE });
+  const found = hand.findPinch();
+  scene.add(hand.inHead);
+  const q0 = handOrientation(PALM_TOWARD, FINGERS_TOWARD);
+  const hinge = hingeInHead(lm, -1);
+  const awayVec = new THREE.Vector3(...AWAY).normalize().multiplyScalar(AWAY_LEN * (1.1613 / 0.063));   // metres -> head units
+  const fromVec = new THREE.Vector3(...(SET.from || APPROACH_FROM));
+  const restVec = SET.rest ? new THREE.Vector3(...SET.rest) : null;
+
+  const names = ['eye_r', 'eye_l', 'bridge'];
+  const points = Object.fromEntries(names.map((k) => [k, new THREE.Vector3(...lm[k])]));
+  const eyeMid = points.eye_r.clone().add(points.eye_l).multiplyScalar(0.5);
+  const pivot = new THREE.Vector3(...PIVOT);
+  const D0 = FOCAL * points.eye_r.distanceTo(points.eye_l) / EYE_DIST_PX_AT_REST;
+  const dx = (EYE_TARGET_PX[0] - W / 2) / FOCAL, dy = (H / 2 - EYE_TARGET_PX[1]) / FOCAL;
+  const project = (world) => { const ndc = world.clone().project(camera); return [(ndc.x + 1) / 2 * W, (1 - ndc.y) / 2 * H]; };
+
+  const header = ['frame', 'time_s', 'segment', 'event', 'phase', 'yaw_deg', 'pitch_deg', 'roll_deg'];
+  for (const k of names) header.push(`${k}_px`, `${k}_py`);
+  header.push('eye_dist_px', 'hinge_r_px', 'hinge_r_py', 'hand_shown', 'pinch_px', 'pinch_py', 'pinch_c', 'tip_dist_mm', 'tip_ratio', 'closed', 'hand_roll_deg', 'approach', 'away');
+  const rows = [header.join(',')];
+  if (!preview) await post(`/stream/start?path=${encodeURIComponent(`${dir}/${name}.y4m`)}&w=${W}&h=${H}&fps=${FPS}`);
+  window.rigStatus.state = 'rendering';
+  const started = performance.now();
+  const frameList = preview || Array.from({ length: total }, (_, i) => i);
+  const perFrame = [];
+  for (const n of frameList) {
+    const p = pinchPoseAt(n, motion);
+    const eyeTarget = new THREE.Vector3(dx * D0, dy * D0, -D0);
+    const pivotWorld = eyeTarget.clone().sub(eyeMid.clone().sub(pivot));
+    const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(-p.pitch * DEG, p.yaw * DEG, p.roll * DEG, 'YXZ'));
+    head.pose(q, pivotWorld);
+    let pin = { tipDist: 0, ratio: 0, pinchModel: new THREE.Vector3() };
+    let pinchPx = [NaN, NaN];
+    hand.inHead.visible = p.visible;
+    if (p.visible) {
+      pin = hand.setPinch(p.c);
+      const target = hinge.clone().addScaledVector(awayVec, p.away).addScaledVector(fromVec, p.approach);
+      if (p.rub) target.y += p.rub * 18.43;
+      if (restVec && p.phase !== "none") target.add(restVec);
+      const qh = handOrientation(PALM_TOWARD, FINGERS_TOWARD, p.rollDeg);
+      hand.place(pin.pinchModel, target, qh, q, pivotWorld, pivot);
+      pinchPx = project(hand.pinchWorld(pin.pinchModel));
+    }
+    renderer.render(scene, camera);
+    ctx.drawImage(background, 0, 0);
+    ctx.drawImage(renderer.domElement, 0, 0);
+    const image = ctx.getImageData(0, 0, W, H);
+    const d = image.data;
+    const rnd = mulberry32(1000003 * (n + 1) + variantName.length);
+    const sigma = variant.noise;
+    for (let i = 0; i < d.length; i += 4) {
+      const common = (rnd() + rnd() + rnd() - 1.5) * 2 * sigma;
+      d[i] = d[i] + common + (rnd() - 0.5) * sigma;
+      d[i + 1] = d[i + 1] + common + (rnd() - 0.5) * sigma;
+      d[i + 2] = d[i + 2] + common + (rnd() - 0.5) * sigma;
+    }
+    drawCode(d, n);
+    ctx.putImageData(image, 0, 0);
+    if (!preview) await post('/stream/frame', d);
+
+    const toWorld = (v) => v.clone().sub(pivot).applyQuaternion(q).add(pivotWorld);
+    const pix = Object.fromEntries(names.map((k) => [k, project(toWorld(points[k]))]));
+    const hingePx = project(toWorld(hinge));
+    const shown = p.visible && pinchPx[0] >= 0 && pinchPx[0] < W && pinchPx[1] >= 0 && pinchPx[1] < H ? 1 : 0;
+    const row = [n, (n / FPS).toFixed(4), p.segment, p.event, p.phase, p.yaw.toFixed(4), p.pitch.toFixed(4), p.roll.toFixed(4)];
+    for (const k of names) row.push(pix[k][0].toFixed(3), pix[k][1].toFixed(3));
+    row.push(Math.hypot(pix.eye_r[0] - pix.eye_l[0], pix.eye_r[1] - pix.eye_l[1]).toFixed(3), hingePx[0].toFixed(3), hingePx[1].toFixed(3), shown,
+      Number.isFinite(pinchPx[0]) ? pinchPx[0].toFixed(3) : '', Number.isFinite(pinchPx[1]) ? pinchPx[1].toFixed(3) : '',
+      p.c.toFixed(4), (pin.tipDist * 1000).toFixed(2), pin.ratio.toFixed(4), p.visible && p.c >= 0.5 ? 1 : 0, p.rollDeg.toFixed(3), p.approach.toFixed(4), p.away.toFixed(4));
+    rows.push(row.join(','));
+    perFrame.push({ n, event: p.event, phase: p.phase, closed: p.visible && p.c >= 0.5, approach: p.approach, shown });
+    if (preview) await postFile(`${dir}/preview/frame_${String(n).padStart(5, '0')}.png`, await canvasToPng(out));
+    else if (n >= 90 && n < 240 && n % 6 === 0) await postFile(`${dir}/samples/frame_${String(n).padStart(5, '0')}.png`, await canvasToPng(out));
+    window.rigStatus.frame = n + 1;
+    if (n % 30 === 0) statusEl.textContent = `${name}: frame ${n + 1} of ${total} (${p.segment})`;
+  }
+  // events from the per-frame script values
+  const events = [];
+  for (let e = 1; e <= EVENTS_S.length; e++) {
+    const ev = perFrame.filter((f) => f.event === e);
+    if (!ev.length) continue;
+    const first = (f) => { const h = ev.find(f); return h ? h.n : null; };
+    const firstClosed = first((f) => f.closed);
+    const release = motion.startsWith('touch') ? null : first((f) => f.n > (firstClosed ?? 1e9) && !f.closed);
+    events.push({ event: e, start_frame: ev[0].n, end_frame: ev[ev.length - 1].n, arrive_frame: first((f) => f.approach === 0),
+      first_shown_frame: first((f) => f.shown), grab_frame: motion.startsWith('touch') ? null : firstClosed, release_frame: release,
+      closed_on_arrival: motion.startsWith('touch') && e > 3 });
+  }
+  const meta = {
+    video: name, variant: variantName, motion, frames: frameList.length, fps: FPS, width: W, height: H,
+    made_by: 'scripts/rig/web/render-pinch.html (r17)', picture: "as a camera delivers it: NOT mirrored (the subject's right eye is on the image left)",
+    camera: { vertical_fov_deg: VFOV, focal_px: FOCAL, principal_point_px: [W / 2, H / 2] },
+    rest: { eye_mid_px: EYE_TARGET_PX, eye_dist_px: EYE_DIST_PX_AT_REST, distance_units: D0 },
+    hand: { model: 'WebXR Input Profiles generic-hand right.glb, MIT, Copyright (c) 2019 Amazon', scale: HAND_SCALE,
+      pinch_search: found, palm_toward_head_frame: PALM_TOWARD, fingers_toward_head_frame: FINGERS_TOWARD,
+      hinge_head_units: hinge.toArray(), away_m: AWAY_LEN, away_dir_head_frame: AWAY, away_roll_deg: SET.roll ?? AWAY_ROLL_DEG, approach_from_units: SET.from || APPROACH_FROM, motion_set: SET,
+      events_s: EVENTS_S, units_note: 'eye-centre distance 1.1613 head units taken as 63 mm (assumed adult average)' },
+    truth_columns: 'pinch_px/py: the point between thumb tip and index tip joints, projected; pinch_c: 0 open .. 1 pinched (script); closed = pinch_c >= 0.5; tip_dist_mm: thumb tip to index tip joint distance; tip_ratio = tip distance / (wrist to middle knuckle); hinge_r: where the prototype would put the right hinge on the true head; hand_shown: pinch point inside the picture',
+    code: { layout: CODE_LAYOUT }, noise_sigma_grey_levels: variant.noise,
+    head_scan: 'Infinite, 3D Head Scan by Lee Perry-Smith, CC BY 3.0, Infinite Realities / www.triplegangers.com, via three.js examples',
+    events,
+  };
+  if (preview) {
+    await postFile(`${dir}/preview/truth-preview.csv`, rows.join('\n') + '\n');
+    await postFile(`${dir}/preview/meta-preview.json`, JSON.stringify(meta, null, 2));
+    window.rigStatus = { state: 'done', frame: frameList.length, total: frameList.length, seconds: 0, ffmpeg: null };
+    statusEl.textContent = `${name}: preview of ${frameList.length} frames done`;
+    return;
+  }
+  const result = JSON.parse(await post('/stream/end'));
+  const seconds = (performance.now() - started) / 1000;
+  meta.render_seconds = +seconds.toFixed(1); meta.ffmpeg = result;
+  await postFile(`${dir}/${name}-truth.csv`, rows.join('\n') + '\n');
+  await postFile(`${dir}/${name}-meta.json`, JSON.stringify(meta, null, 2));
+  await postFile(`${dir}/${name}-events.json`, JSON.stringify(events, null, 2));
+  window.rigStatus = { state: 'done', frame: total, total, seconds: +seconds.toFixed(1), ffmpeg: result };
+  statusEl.textContent = `${name}: done, ${total} frames in ${seconds.toFixed(1)} s; ffmpeg exit ${result.exitCode}`;
+}
+
+main().catch((error) => {
+  window.rigStatus = { state: 'failed', error: String(error && error.stack || error) };
+  statusEl.textContent = `FAILED: ${error}`;
+  if (!preview) fetch('/stream/end', { method: 'POST' }).catch(() => {});
+});
+</script>
+</body>
+</html>

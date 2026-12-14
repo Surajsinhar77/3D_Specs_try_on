@@ -1,0 +1,128 @@
+{
+ "id": "ebd-november-matte-black-19161",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 67.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl6605_0.jpg",
+  "side": "pl6605_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl6605_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 99.0
+  },
+  "front_px_box": [
+   142,
+   269,
+   2253,
+   932
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2112.0,
+  "c_px": 1081.500462320752,
+  "mm_per_px_front": 0.061950967506964515,
+  "u0": 1194.75,
+  "v_nose": 468.0,
+  "boxes_px": {
+   "L": [
+    1344,
+    307,
+    2127,
+    903
+   ],
+   "R": [
+    266,
+    308,
+    1042,
+    904
+   ]
+  },
+  "bridge_cols": [
+   1042,
+   1344
+  ],
+  "H_front_px": 661.0,
+  "H_front_mm": 40.949589522103544,
+  "v_top_front": 270.0,
+  "Y_top_mm": 12.328242533885938
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 98.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 537.0,
+  "mm_per_px_side": 0.07625621884935484,
+  "v_top_side": 294.0,
+  "u_front": 275,
+  "u_tip": 2130,
+  "tip_start_px": [
+   2022,
+   783.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1391,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 96.0,
+  "trace_px": 1572.9129699932942,
+  "straight_px": 357.0,
+  "temple_height_mm": 6.329266164496452,
+  "temple_from_front_surface_mm": 147.167865800017,
+  "temple_iso_mm": 141.167865800017,
+  "temple_status": "measured"
+ },
+ "temple_iso_model_mm": 133.52091174280403,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune7\\ebd-november-matte-black-19161_C.glb",
+ "glb_bytes": 1921452,
+ "triangles": 79208,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 2.84623122215271
+}

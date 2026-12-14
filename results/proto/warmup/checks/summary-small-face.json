@@ -1,0 +1,312 @@
+{
+ "det-cpu": {
+  "runs": [
+   "SF-det-cpu-1",
+   "SF-det-cpu-2",
+   "SF-det-cpu-3"
+  ],
+  "not_valid": [],
+  "model_bytes": [
+   {
+    "name": "/models/face_detector.tflite",
+    "size": 229746
+   }
+  ],
+  "setup_ms": [
+   145.4,
+   153.2,
+   189.7
+  ],
+  "warm1_ms": [
+   43.5,
+   50.7,
+   49.4
+  ],
+  "warm2_ms": [
+   6.6,
+   7.1,
+   6.3
+  ],
+  "detect_median_ms": [
+   5.5,
+   5.3,
+   5.3
+  ],
+  "longest_task_ms": [
+   82,
+   90,
+   93
+  ],
+  "frames": 28,
+  "found": 28,
+  "eye_err_median_px": 3.84,
+  "eye_err_p90_px": 8.7,
+  "eye_err_max_px": 28.63,
+  "mid_err_median_px": 3.1,
+  "eye_dist_ratio_median": 0.98,
+  "roll_err_median_abs_deg": 2.08,
+  "per_video": {
+   "head-v1-front": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 2.92,
+    "eye_err_p90_px": 6.11
+   },
+   "head-v1-side": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 5.27,
+    "eye_err_p90_px": 12.1
+   }
+  },
+  "runs_agree_px_max": 0.0
+ },
+ "det-gpu": {
+  "runs": [
+   "SF-det-gpu-1",
+   "SF-det-gpu-2",
+   "SF-det-gpu-3"
+  ],
+  "not_valid": [],
+  "model_bytes": [
+   {
+    "name": "/models/face_detector.tflite",
+    "size": 229746
+   }
+  ],
+  "setup_ms": [
+   152.1,
+   163,
+   154.2
+  ],
+  "warm1_ms": [
+   825.8,
+   814,
+   827.7
+  ],
+  "warm2_ms": [
+   5.9,
+   6.9,
+   7
+  ],
+  "detect_median_ms": [
+   7.4,
+   8,
+   7.7
+  ],
+  "longest_task_ms": [
+   864,
+   856,
+   867
+  ],
+  "frames": 28,
+  "found": 28,
+  "eye_err_median_px": 4.25,
+  "eye_err_p90_px": 11.99,
+  "eye_err_max_px": 37.66,
+  "mid_err_median_px": 3.92,
+  "eye_dist_ratio_median": 1.01,
+  "roll_err_median_abs_deg": 1.62,
+  "per_video": {
+   "head-v1-front": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 2.77,
+    "eye_err_p90_px": 6.29
+   },
+   "head-v1-side": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 5.06,
+    "eye_err_p90_px": 12.53
+   }
+  },
+  "runs_agree_px_max": 0.0
+ },
+ "land-cpu": {
+  "runs": [
+   "SF-land-cpu-1",
+   "SF-land-cpu-2",
+   "SF-land-cpu-3"
+  ],
+  "not_valid": [],
+  "model_bytes": [
+   {
+    "name": "/models/face_landmarker.task",
+    "size": 3758596
+   }
+  ],
+  "setup_ms": [
+   164.4,
+   198.7,
+   198.4
+  ],
+  "warm1_ms": [
+   70,
+   79.3,
+   75.6
+  ],
+  "warm2_ms": [
+   7.4,
+   6.4,
+   6.5
+  ],
+  "detect_median_ms": [
+   15.5,
+   15.5,
+   15.5
+  ],
+  "longest_task_ms": [
+   116,
+   125,
+   123
+  ],
+  "frames": 28,
+  "found": 28,
+  "eye_err_median_px": 2.92,
+  "eye_err_p90_px": 9.96,
+  "eye_err_max_px": 12.4,
+  "mid_err_median_px": 4.32,
+  "eye_dist_ratio_median": 0.98,
+  "roll_err_median_abs_deg": 1.38,
+  "per_video": {
+   "head-v1-front": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 2.36,
+    "eye_err_p90_px": 6.11
+   },
+   "head-v1-side": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 5.37,
+    "eye_err_p90_px": 10.55
+   }
+  },
+  "runs_agree_px_max": 0.0
+ },
+ "land-gpu": {
+  "runs": [
+   "SF-land-gpu-1",
+   "SF-land-gpu-2",
+   "SF-land-gpu-3"
+  ],
+  "not_valid": [],
+  "model_bytes": [
+   {
+    "name": "/models/face_landmarker.task",
+    "size": 3758596
+   }
+  ],
+  "setup_ms": [
+   218.7,
+   199.3,
+   208.6
+  ],
+  "warm1_ms": [
+   1752.7,
+   1739,
+   1670.9
+  ],
+  "warm2_ms": [
+   9.4,
+   7.2,
+   6.5
+  ],
+  "detect_median_ms": [
+   23.9,
+   25.1,
+   25.7
+  ],
+  "longest_task_ms": [
+   1807,
+   1784,
+   1716
+  ],
+  "frames": 28,
+  "found": 28,
+  "eye_err_median_px": 2.94,
+  "eye_err_p90_px": 8.37,
+  "eye_err_max_px": 12.47,
+  "mid_err_median_px": 4.44,
+  "eye_dist_ratio_median": 0.98,
+  "roll_err_median_abs_deg": 1.15,
+  "per_video": {
+   "head-v1-front": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 2.63,
+    "eye_err_p90_px": 6.91
+   },
+   "head-v1-side": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 5.31,
+    "eye_err_p90_px": 10.49
+   }
+  },
+  "runs_agree_px_max": 0.0
+ },
+ "noblend-gpu": {
+  "runs": [
+   "SF-noblend-gpu-1",
+   "SF-noblend-gpu-2",
+   "SF-noblend-gpu-3"
+  ],
+  "not_valid": [],
+  "model_bytes": [
+   {
+    "name": "/models/face_landmarker_noblend.task",
+    "size": 2803152
+   }
+  ],
+  "setup_ms": [
+   162.4,
+   182.7,
+   165.7
+  ],
+  "warm1_ms": [
+   1678,
+   1682.6,
+   1670
+  ],
+  "warm2_ms": [
+   7.7,
+   7.4,
+   7.3
+  ],
+  "detect_median_ms": [
+   22.4,
+   23.3,
+   22.1
+  ],
+  "longest_task_ms": [
+   1723,
+   1728,
+   1716
+  ],
+  "frames": 28,
+  "found": 28,
+  "eye_err_median_px": 2.94,
+  "eye_err_p90_px": 8.37,
+  "eye_err_max_px": 12.47,
+  "mid_err_median_px": 4.44,
+  "eye_dist_ratio_median": 0.98,
+  "roll_err_median_abs_deg": 1.15,
+  "per_video": {
+   "head-v1-front": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 2.63,
+    "eye_err_p90_px": 6.91
+   },
+   "head-v1-side": {
+    "frames": 14,
+    "found": 14,
+    "eye_err_median_px": 5.31,
+    "eye_err_p90_px": 10.49
+   }
+  },
+  "runs_agree_px_max": 0.0
+ }
+}

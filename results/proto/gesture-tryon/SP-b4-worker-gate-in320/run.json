@@ -1,0 +1,398 @@
+{
+  "run": "SP-b4-worker-gate-in320",
+  "video": "head-v3-pinch",
+  "cpu": 1,
+  "delegate": "GPU",
+  "recordS": 36,
+  "shotEveryMs": 0,
+  "smooth": true,
+  "started": "2026-12-11T09:29:02.844Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9337",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-SP-b4-worker-gate-in320\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-v3-pinch\\head-v3-pinch.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "shots": [],
+  "visibility": [
+    {
+      "ms": 2,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 1025,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 2023,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 3023,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 4078,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 5041,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 6009,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 7050,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 8034,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 9063,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 10004,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 11016,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 12041,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 13056,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 14024,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 15050,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 16008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 17039,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 18052,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 19020,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 20001,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 21044,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 22000,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 23042,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 24008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 25038,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 26008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 27021,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 28033,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 29032,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 30059,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 31023,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 32037,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 33021,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 34048,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 35028,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 36053,
+      "vis": "visible",
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 6.3,
+  "machineBusy": [
+    {
+      "ms": 2,
+      "pct": 28.5
+    },
+    {
+      "ms": 1025,
+      "pct": 41.7
+    },
+    {
+      "ms": 2023,
+      "pct": 23
+    },
+    {
+      "ms": 3023,
+      "pct": 18.5
+    },
+    {
+      "ms": 4078,
+      "pct": 16.2
+    },
+    {
+      "ms": 5041,
+      "pct": 22.2
+    },
+    {
+      "ms": 6009,
+      "pct": 15.7
+    },
+    {
+      "ms": 7050,
+      "pct": 49.7
+    },
+    {
+      "ms": 8034,
+      "pct": 34.1
+    },
+    {
+      "ms": 9063,
+      "pct": 17.3
+    },
+    {
+      "ms": 10004,
+      "pct": 19.1
+    },
+    {
+      "ms": 11016,
+      "pct": 8.7
+    },
+    {
+      "ms": 12041,
+      "pct": 10
+    },
+    {
+      "ms": 13056,
+      "pct": 8.3
+    },
+    {
+      "ms": 14024,
+      "pct": 11.1
+    },
+    {
+      "ms": 15050,
+      "pct": 15.4
+    },
+    {
+      "ms": 16008,
+      "pct": 26.8
+    },
+    {
+      "ms": 17039,
+      "pct": 30.1
+    },
+    {
+      "ms": 18052,
+      "pct": 18.1
+    },
+    {
+      "ms": 19020,
+      "pct": 13.6
+    },
+    {
+      "ms": 20001,
+      "pct": 13.6
+    },
+    {
+      "ms": 21044,
+      "pct": 8.4
+    },
+    {
+      "ms": 22000,
+      "pct": 17.5
+    },
+    {
+      "ms": 23042,
+      "pct": 24.2
+    },
+    {
+      "ms": 24008,
+      "pct": 33.3
+    },
+    {
+      "ms": 25038,
+      "pct": 33.1
+    },
+    {
+      "ms": 26008,
+      "pct": 34.6
+    },
+    {
+      "ms": 27021,
+      "pct": 26.2
+    },
+    {
+      "ms": 28033,
+      "pct": 22.8
+    },
+    {
+      "ms": 29032,
+      "pct": 18.9
+    },
+    {
+      "ms": 30059,
+      "pct": 16.8
+    },
+    {
+      "ms": 31023,
+      "pct": 19.9
+    },
+    {
+      "ms": 32037,
+      "pct": 9.1
+    },
+    {
+      "ms": 33021,
+      "pct": 11.9
+    },
+    {
+      "ms": 34048,
+      "pct": 17.3
+    },
+    {
+      "ms": 35028,
+      "pct": 18
+    },
+    {
+      "ms": 36053,
+      "pct": 21.7
+    }
+  ],
+  "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=SP-b4-worker-gate-in320&recordS=36&delegate=GPU&handworker=1&gate=1&handin=320",
+  "startup": {
+    "face_model_ms": 303,
+    "face_warm_and_hand_ms": 3637,
+    "lazy_hand": false,
+    "camera_ms": 112,
+    "size": [
+      640,
+      480
+    ],
+    "camera_open_at_ms": 4150,
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "5fa7e092b0eaea77dc61155d4b6e3baaae4dc43ef743607e606d9b06f2375d93",
+      "frameRate": 30,
+      "groupId": "982f5dd8d59bc774221ce4e6ef1b20a31f34689728e33e2673108f573c5bf5ae",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "viewport": {
+    "w": 1264,
+    "h": 709,
+    "dpr": 1
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "ended": "2026-12-11T09:29:43.779Z",
+  "machineBusyMedianPct": 18.5,
+  "machineBusyMaxPct": 49.7
+}

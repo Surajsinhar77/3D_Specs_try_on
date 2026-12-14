@@ -1,0 +1,109 @@
+{
+ "run": "PJ-C2-3",
+ "mode": "C",
+ "clickAtMs": 2000,
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 5,
+ "machine_busy_median_pct": 30.1,
+ "machine_busy_max_pct": 59.8,
+ "page_status": "saved",
+ "probes_sent": 0,
+ "probes_answered": 0,
+ "click_event_minus_sent_ms": 1.1,
+ "click_after_load_ms": 2017.4,
+ "click_handler_delay_ms": 92.8,
+ "preload_state_at_click": "done",
+ "click_to_first_glasses_ms": 538.7,
+ "split": {
+  "handler_ms": 92.8,
+  "import_done_ms": null,
+  "models_ready_ms": 93.2,
+  "camera_asked_ms": 93.3,
+  "camera_stream_ms": 168.7,
+  "camera_playing_ms": 216.4,
+  "drawing_ready_ms": 318.3,
+  "first_picture_ms": 348.2,
+  "first_face_ms": 405.7,
+  "first_glasses_ms": 538.7,
+  "hand_ready_ms": 2934.6
+ },
+ "prepare_times_page_ms": {
+  "startAt": 303.5,
+  "faceModelAt": 424.7,
+  "faceWarmAt": 2184.6,
+  "endAt": 2184.6,
+  "handModelAt": 2921.3
+ },
+ "preload": {
+  "startAt": 79.8,
+  "filesAt": 259.4,
+  "importAt": 303.4,
+  "doneAt": 2184.6,
+  "clickedBeforeDone": false,
+  "error": null
+ },
+ "preload_start_after_load_ms": 2.5,
+ "preload_duration_ms": 2104.8,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 1,
+ "webgl_contexts_total": 3,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "hand_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "bytes_before_click": 20747519,
+ "tryon_bytes_before_click": 19860075,
+ "first_tryon_request_after_load_ms": 3.0,
+ "bytes_total": 28566924,
+ "mem_js": [
+  {
+   "label": "load",
+   "at": 77.1,
+   "used": 840981,
+   "total": 1585149
+  },
+  {
+   "label": "preload-start",
+   "at": 79.8,
+   "used": 840981,
+   "total": 1585149
+  },
+  {
+   "label": "preload-done",
+   "at": 2184.6,
+   "used": 30696364,
+   "total": 33132492
+  },
+  {
+   "label": "click",
+   "at": 2187.8,
+   "used": 30696364,
+   "total": 33132492
+  },
+  {
+   "label": "end",
+   "at": 10651.2,
+   "used": 22829791,
+   "total": 31943783
+  }
+ ],
+ "chrome_mem_before_click": null,
+ "downloaded_twice": {},
+ "tryon_8s": {
+  "pictures": 150,
+  "pictures_per_s": 18.75,
+  "total_ms_median": 29.2,
+  "face_ms_median": 21.0,
+  "hand_ms_median": 21.2,
+  "longest_gap_ms": 2177.0,
+  "face_found_share": 1.0
+ }
+}

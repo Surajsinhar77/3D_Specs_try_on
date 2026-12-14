@@ -1,0 +1,128 @@
+{
+ "id": "ebd-tower-black-20717",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.16 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 3.92 mm above the item 1 limit 2.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 131 mm, model 144.01 mm (tolerance 2.16); listed B = 44 mm, model 45.97 mm (tolerance 1.41). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.46047440892188807,
+   "DBL_boxed": 0.25041703101576385,
+   "B_boxed": 0.41155067903881254,
+   "W": 1.1551968974497202,
+   "temple_iso": 3.9155983237693754
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 52.87383672297001,
+  "B_boxed": 45.97383720651269,
+  "DBL_boxed": 20.207325506210324,
+  "A_visible": 51.87383672297001,
+  "B_visible": 44.97383720651269,
+  "DBL_visible": 21.207325506210324,
+  "W": 144.0143808722496,
+  "temple_iso": 160.17279559711588,
+  "temple_iso_lower_bound_or_raw": 160.17279559711588,
+  "temple_L15_measure_py": 153.60336009999983
+ },
+ "error_mm": {
+  "A_boxed": -0.1261632770299883,
+  "B_boxed": 1.973837206512691,
+  "DBL_boxed": 0.2073255062103243,
+  "A_visible": -1.1261632770299883,
+  "B_visible": 0.973837206512691,
+  "DBL_visible": 1.2073255062103243,
+  "W": 13.014380872249603,
+  "temple_iso": 12.17279559711588
+ },
+ "listed": {
+  "A": 53.0,
+  "DBL": 20.0,
+  "temple": 148.0,
+  "B": 44.0,
+  "W": 131.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 160.17279559711588,
+ "temple_far": 161.83187940687938,
+ "temple_ortho_item10": 160.73427848208843,
+ "camera": {
+  "yaw_deg": -7.956789079875001,
+  "pitch_deg": 4.667425804815162,
+  "roll_deg": 0.010791494667798534,
+  "D_mm": 1711.9991600629555,
+  "f_px": 18779.68277109359,
+  "wrap_deg": 16.785328218236767,
+  "fit_one_minus_iou": 0.5101214574898785,
+  "tip_mismatch_mm": 2.7392748339430284,
+  "status": "fitted",
+  "far_trace": "found (1054 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 36.838083267211914,
+ "glb_bytes": 2395976,
+ "triangles": 98944,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

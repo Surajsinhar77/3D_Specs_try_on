@@ -1,0 +1,91 @@
+{
+ "id": "ebd-effect-black-22005",
+ "variant": "C",
+ "listed": {
+  "A": 54.0,
+  "DBL": 17.0,
+  "temple": 145.0,
+  "B": 44.0,
+  "W": 132.0
+ },
+ "measure_py": {
+  "overall_depth": 135.06307476200163,
+  "front_width": 140.95720648765564,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.201566688716412,
+     -31.63745626807213,
+     60.799241065979004,
+     10.960218496620655
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -62.295738607645035,
+     -31.63745626807213,
+     -9.581634774804115,
+     11.560218408703804
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 52.155889105051756,
+  "B": 42.89767472073436,
+  "DBL": 18.783201463520527,
+  "A_L": 51.59767437726259,
+  "A_R": 52.71410383284092,
+  "rim_thickness": null,
+  "halfw": 70.78637927770615,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 125.37421944999979,
+  "temple_L15_R": 125.37421944999979,
+  "temple_L15": 125.37421944999979
+ },
+ "model": {
+  "A_boxed": 53.155889105051756,
+  "B_boxed": 43.89767472073436,
+  "DBL_boxed": 17.783201463520527,
+  "A_visible": 52.155889105051756,
+  "B_visible": 42.89767472073436,
+  "DBL_visible": 18.783201463520527,
+  "W": 140.95720648765564,
+  "temple_iso": 134.53003771693878,
+  "temple_iso_lower_bound_or_raw": 134.53003771693878,
+  "temple_L15_measure_py": 125.37421944999979
+ },
+ "error_mm": {
+  "A_boxed": -0.8441108949482441,
+  "B_boxed": -0.10232527926564217,
+  "DBL_boxed": 0.7832014635205269,
+  "A_visible": -1.844110894948244,
+  "B_visible": -1.1023252792656422,
+  "DBL_visible": 1.7832014635205269,
+  "W": 8.95720648765564,
+  "temple_iso": -10.469962283061221
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 35.977110385894775,
+ "glb_bytes": 2321316,
+ "triangles": 95864,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-effect-black-22005_C_overlay.png"
+}

@@ -1,0 +1,201 @@
+{
+ "results": {
+  "J1_clean": {
+   "lens_T_true_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_est_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_abs_error_max": 0.0,
+   "frame_true_name": "acetate_black",
+   "frame_true_base": [
+    0.03,
+    0.025,
+    0.025,
+    1
+   ],
+   "frame_true_metallic": 0.0,
+   "frame_est_base": [
+    0.0202885630566524,
+    0.016807375752887384,
+    0.016807375752887384,
+    1
+   ],
+   "frame_est_metallic": 0.0
+  },
+  "J2_clean": {
+   "lens_T_true_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_est_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_abs_error_max": 0.0,
+   "frame_true_name": "metal_silver",
+   "frame_true_base": [
+    0.88,
+    0.88,
+    0.9,
+    1
+   ],
+   "frame_true_metallic": 1.0,
+   "frame_est_base": [
+    0.8901696113055617,
+    0.8901696113055617,
+    0.9,
+    1
+   ],
+   "frame_est_metallic": 1.0
+  },
+  "J3_clean": {
+   "lens_T_true_rgb": [
+    0.682,
+    0.5,
+    0.319
+   ],
+   "lens_T_est_rgb": [
+    0.996,
+    0.817,
+    0.583
+   ],
+   "lens_T_abs_error_max": 0.317557498403028,
+   "frame_true_name": "metal_gun",
+   "frame_true_base": [
+    0.42,
+    0.42,
+    0.44,
+    1
+   ],
+   "frame_true_metallic": 1.0,
+   "frame_est_base": [
+    0.8537642034280349,
+    0.8537642034280349,
+    0.9,
+    1
+   ],
+   "frame_est_metallic": 1.0
+  },
+  "J4_clean": {
+   "lens_T_true_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_est_rgb": [
+    0.02,
+    0.02,
+    0.033
+   ],
+   "lens_T_abs_error_max": 0.98,
+   "frame_true_name": "temples",
+   "frame_true_base": [
+    0.9159365892410278,
+    0.9159365892410278,
+    0.9159365892410278,
+    1
+   ],
+   "frame_true_metallic": 1.0,
+   "frame_est_base": [
+    0.9,
+    0.9,
+    0.9,
+    1
+   ],
+   "frame_est_metallic": 1.0
+  },
+  "J1_degraded": {
+   "lens_T_true_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_est_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_abs_error_max": 0.0,
+   "frame_true_name": "acetate_black",
+   "frame_true_base": [
+    0.03,
+    0.025,
+    0.025,
+    1
+   ],
+   "frame_true_metallic": 0.0,
+   "frame_est_base": [
+    0.017641954488384078,
+    0.014443843596092545,
+    0.012286488356915872,
+    1
+   ],
+   "frame_est_metallic": 0.0
+  },
+  "J3_degraded": {
+   "lens_T_true_rgb": [
+    0.682,
+    0.5,
+    0.319
+   ],
+   "lens_T_est_rgb": [
+    0.997,
+    0.813,
+    0.598
+   ],
+   "lens_T_abs_error_max": 0.3150302795905605,
+   "frame_true_name": "metal_gun",
+   "frame_true_base": [
+    0.42,
+    0.42,
+    0.44,
+    1
+   ],
+   "frame_true_metallic": 1.0,
+   "frame_est_base": [
+    0.9,
+    0.8111921238405748,
+    0.7439907164279815,
+    1
+   ],
+   "frame_est_metallic": 1.0
+  },
+  "J4_degraded": {
+   "lens_T_true_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "lens_T_est_rgb": [
+    0.02,
+    0.021,
+    0.038
+   ],
+   "lens_T_abs_error_max": 0.98,
+   "frame_true_name": "temples",
+   "frame_true_base": [
+    0.9159365892410278,
+    0.9159365892410278,
+    0.9159365892410278,
+    1
+   ],
+   "frame_true_metallic": 1.0,
+   "frame_est_base": [
+    0.9,
+    0.8714730310355209,
+    0.7758190592503041,
+    1
+   ],
+   "frame_est_metallic": 1.0
+  }
+ },
+ "note": "J4's lenses also use iridescence and an exterior ior of 1.0 with a dark base colour; transmission through its lenses is not described by the volume attenuation alone, so its 'true' T here (1,1,1 or from volume) is not the visible darkness; judge J4's lens look by the held-out SSIM instead."
+}

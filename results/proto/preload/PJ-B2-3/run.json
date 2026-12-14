@@ -1,0 +1,246 @@
+{
+  "run": "PJ-B2-3",
+  "mode": "B",
+  "clickAtMs": 2000,
+  "video": "head-still-front",
+  "probe": false,
+  "afterS": 8,
+  "started": "2026-12-11T12:33:34.070Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9339",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-pre-PJ-B2-3\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "windowStates": [
+    {
+      "ms": 2,
+      "win": "normal"
+    },
+    {
+      "ms": 1013,
+      "win": "normal"
+    },
+    {
+      "ms": 2016,
+      "win": "normal"
+    },
+    {
+      "ms": 3025,
+      "win": "normal"
+    },
+    {
+      "ms": 4043,
+      "win": "normal"
+    },
+    {
+      "ms": 5047,
+      "win": "normal"
+    },
+    {
+      "ms": 6051,
+      "win": "normal"
+    },
+    {
+      "ms": 7066,
+      "win": "normal"
+    },
+    {
+      "ms": 8074,
+      "win": "normal"
+    },
+    {
+      "ms": 9091,
+      "win": "normal"
+    },
+    {
+      "ms": 10109,
+      "win": "normal"
+    },
+    {
+      "ms": 11119,
+      "win": "normal"
+    },
+    {
+      "ms": 12132,
+      "win": "normal"
+    },
+    {
+      "ms": 13142,
+      "win": "normal"
+    },
+    {
+      "ms": 14149,
+      "win": "normal"
+    },
+    {
+      "ms": 15156,
+      "win": "normal"
+    },
+    {
+      "ms": 16160,
+      "win": "normal"
+    },
+    {
+      "ms": 17169,
+      "win": "normal"
+    },
+    {
+      "ms": 18176,
+      "win": "normal"
+    },
+    {
+      "ms": 19189,
+      "win": "normal"
+    },
+    {
+      "ms": 20195,
+      "win": "normal"
+    },
+    {
+      "ms": 21203,
+      "win": "normal"
+    },
+    {
+      "ms": 22213,
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 5,
+  "machineBusy": [
+    {
+      "ms": 2,
+      "pct": 94.8
+    },
+    {
+      "ms": 1013,
+      "pct": 23.7
+    },
+    {
+      "ms": 2016,
+      "pct": 16.6
+    },
+    {
+      "ms": 3025,
+      "pct": 62.9
+    },
+    {
+      "ms": 4043,
+      "pct": 18.6
+    },
+    {
+      "ms": 5047,
+      "pct": 6.2
+    },
+    {
+      "ms": 6051,
+      "pct": 4.7
+    },
+    {
+      "ms": 7066,
+      "pct": 4
+    },
+    {
+      "ms": 8074,
+      "pct": 7.9
+    },
+    {
+      "ms": 9091,
+      "pct": 11.7
+    },
+    {
+      "ms": 10109,
+      "pct": 13.5
+    },
+    {
+      "ms": 11119,
+      "pct": 31.4
+    },
+    {
+      "ms": 12132,
+      "pct": 24
+    },
+    {
+      "ms": 13142,
+      "pct": 24.9
+    },
+    {
+      "ms": 14149,
+      "pct": 25.9
+    },
+    {
+      "ms": 15156,
+      "pct": 45.9
+    },
+    {
+      "ms": 16160,
+      "pct": 27
+    },
+    {
+      "ms": 17169,
+      "pct": 19.2
+    },
+    {
+      "ms": 18176,
+      "pct": 38.2
+    },
+    {
+      "ms": 19189,
+      "pct": 43.9
+    },
+    {
+      "ms": 20195,
+      "pct": 46.1
+    },
+    {
+      "ms": 21203,
+      "pct": 40.9
+    },
+    {
+      "ms": 22213,
+      "pct": 16.7
+    }
+  ],
+  "probesSent": [],
+  "mem": null,
+  "settleS": 10,
+  "url": "http://127.0.0.1:8792/app/shop.html?mode=B&test=1&run=PJ-B2-3&afterS=8&delegate=GPU",
+  "loadEventMsAfterNavigate": 52,
+  "boxes": {
+    "tryBtn": [
+      818,
+      334
+    ],
+    "wishBtn": [
+      818,
+      389
+    ],
+    "timeOrigin": 1796992424139.1
+  },
+  "pageTimeOrigin": 1796992424139.1,
+  "tryClick": {
+    "ms": 2002,
+    "pageMs": 2046.9,
+    "ackMs": 111
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "mediaTracksAtEnd": [
+    "live"
+  ],
+  "ended": "2026-12-11T12:33:57.875Z",
+  "machineBusyMedianPct": 24,
+  "machineBusyMaxPct": 62.9
+}

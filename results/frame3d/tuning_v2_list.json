@@ -1,0 +1,342 @@
+[
+ {
+  "file": "m1\\tune\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.541,
+   "h95_mm": 1.544,
+   "fscore_0.5": 0.595,
+   "fscore_1.0": 0.803
+  },
+  "components_not_present": [
+   "rim_L",
+   "nose_pads",
+   "rim_R",
+   "bridge"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\base\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 1.688,
+   "h95_mm": 10.102,
+   "fscore_0.5": 0.612,
+   "fscore_1.0": 0.734
+  },
+  "v1": {
+   "chamfer_mm": 1.7,
+   "h95_mm": 10.085,
+   "fscore_0.5": 0.601,
+   "fscore_1.0": 0.732
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\k3\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 1.693,
+   "h95_mm": 10.059,
+   "fscore_0.5": 0.589,
+   "fscore_1.0": 0.737
+  },
+  "v1": {
+   "chamfer_mm": 1.701,
+   "h95_mm": 10.052,
+   "fscore_0.5": 0.582,
+   "fscore_1.0": 0.737
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\k3\\clean\\T2_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 6.136,
+   "h95_mm": 27.115,
+   "fscore_0.5": 0.379,
+   "fscore_1.0": 0.399
+  },
+  "v1": {
+   "chamfer_mm": 6.16,
+   "h95_mm": 27.151,
+   "fscore_0.5": 0.376,
+   "fscore_1.0": 0.397
+  },
+  "components_not_present": [
+   "rim_L",
+   "lens_L",
+   "nose_pads",
+   "rim_R",
+   "lens_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\k3\\clean\\T3_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.754,
+   "h95_mm": 1.642,
+   "fscore_0.5": 0.432,
+   "fscore_1.0": 0.709
+  },
+  "v1": {
+   "chamfer_mm": 0.754,
+   "h95_mm": 1.642,
+   "fscore_0.5": 0.432,
+   "fscore_1.0": 0.709
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\smooth12\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 1.684,
+   "h95_mm": 10.166,
+   "fscore_0.5": 0.611,
+   "fscore_1.0": 0.734
+  },
+  "v1": {
+   "chamfer_mm": 1.696,
+   "h95_mm": 10.155,
+   "fscore_0.5": 0.601,
+   "fscore_1.0": 0.733
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\smooth12\\clean\\T2_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 6.386,
+   "h95_mm": 27.948,
+   "fscore_0.5": 0.357,
+   "fscore_1.0": 0.374
+  },
+  "v1": {
+   "chamfer_mm": 6.413,
+   "h95_mm": 28.0,
+   "fscore_0.5": 0.356,
+   "fscore_1.0": 0.373
+  },
+  "components_not_present": [
+   "rim_L",
+   "lens_L",
+   "nose_pads",
+   "rim_R",
+   "lens_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m2\\tuning\\smooth12\\clean\\T3_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.903,
+   "h95_mm": 3.709,
+   "fscore_0.5": 0.502,
+   "fscore_1.0": 0.747
+  },
+  "v1": {
+   "chamfer_mm": 0.903,
+   "h95_mm": 3.709,
+   "fscore_0.5": 0.501,
+   "fscore_1.0": 0.746
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R",
+   "arm_L",
+   "arm_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m2b\\tuning\\base\\backlit\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.998,
+   "h95_mm": 2.64,
+   "fscore_0.5": 0.488,
+   "fscore_1.0": 0.622
+  },
+  "v1": {
+   "chamfer_mm": 1.008,
+   "h95_mm": 2.649,
+   "fscore_0.5": 0.471,
+   "fscore_1.0": 0.622
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R",
+   "bridge"
+  ]
+ },
+ {
+  "file": "m2b\\tuning\\base\\backlit\\T2_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.573,
+   "h95_mm": 1.218,
+   "fscore_0.5": 0.425,
+   "fscore_1.0": 0.873
+  },
+  "v1": {
+   "chamfer_mm": 0.575,
+   "h95_mm": 1.219,
+   "fscore_0.5": 0.422,
+   "fscore_1.0": 0.873
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m2b\\tuning\\base\\backlit\\T3_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.596,
+   "h95_mm": 1.234,
+   "fscore_0.5": 0.415,
+   "fscore_1.0": 0.844
+  },
+  "v1": {
+   "chamfer_mm": 0.596,
+   "h95_mm": 1.234,
+   "fscore_0.5": 0.415,
+   "fscore_1.0": 0.844
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R"
+  ]
+ },
+ {
+  "file": "m4\\tuning\\base\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 3.28,
+   "h95_mm": 10.342,
+   "fscore_0.5": 0.157,
+   "fscore_1.0": 0.296
+  },
+  "components_not_present": [
+   "rim_L",
+   "lens_L",
+   "nose_pads",
+   "rim_R",
+   "lens_R",
+   "bridge",
+   "hinge_L",
+   "hinge_R",
+   "arm_L",
+   "arm_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m4\\tuning\\camera\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 3.28,
+   "h95_mm": 10.342,
+   "fscore_0.5": 0.157,
+   "fscore_1.0": 0.296
+  },
+  "components_not_present": [
+   "rim_L",
+   "lens_L",
+   "nose_pads",
+   "rim_R",
+   "lens_R",
+   "bridge",
+   "hinge_L",
+   "hinge_R",
+   "arm_L",
+   "arm_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m4\\tuning\\printed\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 7.305,
+   "h95_mm": 26.786,
+   "fscore_0.5": 0.134,
+   "fscore_1.0": 0.251
+  },
+  "v1": {
+   "chamfer_mm": 7.311,
+   "h95_mm": 26.768,
+   "fscore_0.5": 0.129,
+   "fscore_1.0": 0.248
+  },
+  "components_not_present": [
+   "rim_L",
+   "lens_L",
+   "nose_pads",
+   "rim_R",
+   "lens_R",
+   "bridge",
+   "hinge_L",
+   "hinge_R",
+   "arm_L",
+   "arm_R",
+   "lens_opening_L",
+   "lens_opening_R"
+  ]
+ },
+ {
+  "file": "m5\\tuning\\check\\clean\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 0.346,
+   "h95_mm": 0.887,
+   "fscore_0.5": 0.812,
+   "fscore_1.0": 0.97
+  },
+  "v1": {
+   "chamfer_mm": 0.355,
+   "h95_mm": 0.903,
+   "fscore_0.5": 0.796,
+   "fscore_1.0": 0.971
+  },
+  "components_not_present": [
+   "nose_pads",
+   "bridge"
+  ]
+ },
+ {
+  "file": "m5\\tuning\\check\\clean\\_hull\\T1_compare_v2.json",
+  "v2": {
+   "chamfer_mm": 1.693,
+   "h95_mm": 10.059,
+   "fscore_0.5": 0.589,
+   "fscore_1.0": 0.737
+  },
+  "components_not_present": [
+   "lens_L",
+   "nose_pads",
+   "lens_R"
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "id": "T1",
+ "condition": "clean",
+ "view": "r10_030",
+ "params": {
+  "T_SIL": 14.0,
+  "FG_RATIO": 0.85,
+  "MC_RES": 256,
+  "THRESH": 25.0,
+  "CHUNK": 65536
+ },
+ "crop_px": 1189,
+ "mm_per_unit": 160.47395720174575,
+ "seconds": {
+  "prepare": 0.28290557861328125,
+  "load_model": 16.753121376037598,
+  "forward": 18.607348680496216,
+  "density_grid": 40.08901929855347,
+  "total": 77.20962619781494
+ },
+ "triangles": 18288,
+ "glb_bytes": 439928,
+ "density_max": 880.0185546875,
+ "torch": "2.11.0+cpu",
+ "threads": 10
+}

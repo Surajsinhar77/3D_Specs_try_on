@@ -1,0 +1,179 @@
+{
+ "id": "ebd-mandi-black-12743",
+ "variant": "F",
+ "scale_input": {
+  "W": 128.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl4732_0.jpg",
+  "side": "pl4732_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl4732_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 102.0
+  },
+  "front_px_box": [
+   69,
+   158,
+   1136,
+   452
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 1068.0,
+  "c_px": 547.514611677168,
+  "mm_per_px_front": 0.1198501872659176,
+  "u0": 599.75,
+  "v_nose": 257.0,
+  "boxes_px": {
+   "L": [
+    671,
+    180,
+    1076,
+    430
+   ],
+   "R": [
+    126,
+    184,
+    526,
+    434
+   ]
+  },
+  "bridge_cols": [
+   526,
+   671
+  ],
+  "H_front_px": 290.0,
+  "H_front_mm": 34.756554307116104,
+  "v_top_front": 162.0,
+  "Y_top_mm": 11.865168539325843
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 106.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 267.0,
+  "mm_per_px_side": 0.13017436070080937,
+  "v_top_side": 185.0,
+  "u_front": 73,
+  "u_tip": 1134,
+  "tip_start_px": [
+   1117,
+   455.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 381,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 18.0,
+  "trace_px": 483.4911217189494,
+  "straight_px": 642.0,
+  "temple_height_mm": 5.8578462315364215,
+  "temple_from_front_surface_mm": 146.51008724420106,
+  "temple_iso_mm": 135.47139500336039,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "far temple not found (trace too short)",
+   "fit_one_minus_iou": 0.6160787530762921,
+   "tip_mismatch_mm": null,
+   "side": 1,
+   "params": [
+    0.14119237683222674,
+    8.962726076805145e-05,
+    0.00012046080249944516,
+    5.9962619878686905,
+    7.893133971880537,
+    99.31638051980693,
+    281.091819458101,
+    0.2676619046738664
+   ],
+   "yaw_deg": 8.089727291907296,
+   "pitch_deg": 0.005135263771327809,
+   "roll_deg": 0.006901895579977166,
+   "D_mm": 401.9235867617042,
+   "f_px": 2678.82614479941,
+   "fit_cost_px": 0.6160787530762921,
+   "wrap_deg": 15.33589747424551,
+   "n_outline_points": 1341,
+   "xT_mm": 62.5,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 135.47139500336039,
+   "temple_far_iso_mm": null,
+   "near_minus_far_mm": null,
+   "boot_near": [
+    186.82838120452806,
+    135.3929358588485,
+    134.88121645293813,
+    134.8408194122153,
+    135.2937402914731,
+    135.2937402914731,
+    135.6245139221851,
+    135.47139500336039,
+    134.4030227810679,
+    135.48959653728994,
+    182.8752648913237,
+    135.56511830949256
+   ],
+   "temple_U95_mm": 37.90367639610522,
+   "ortho_temple_iso_mm_item10": 140.51008724420106,
+   "seconds": 7.6171863079071045
+  }
+ },
+ "temple_iso_model_mm": 135.47139500336039,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-mandi-black-12743_F.glb",
+ "glb_bytes": 1708464,
+ "triangles": 70340,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 8.781795263290405,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 128.0
+ }
+}

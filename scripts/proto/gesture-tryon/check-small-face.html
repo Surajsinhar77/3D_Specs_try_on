@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Check (r20): smaller face models - set-up, warm-up, and where the eyes are found</title>
+<style> body { margin: 0; background: #222; color: #ddd; font: 13px sans-serif; } </style>
+</head>
+<body>
+<div id="status">loading...</div>
+<script type="module">
+// check-small-face.html?which=landmarker|noblend|detector&set=VIDEO:F,F,...;VIDEO:F,...&run=NAME[&delegate=GPU|CPU]
+// r20, way 3. Sets up ONE face model on this page's main thread (as mode B does), times its set-up
+// and its warm-up (two pictures on a grey 640x480 canvas, as app.js prepare() does), then runs it
+// in IMAGE mode on still rig frames (/rigvideos/VIDEO/samples/frame_NNNNN.png) and compares the eye
+// centres it finds with the rig's ground truth (VIDEO-truth.csv: eye_r_px/py, eye_l_px/py).
+//   landmarker, noblend: eye centre = middle of the eye's two corners (points 33/133 and 263/362),
+//                        exactly as app.js facePose() places the glasses
+//   detector:            the detector's two eye points
+// The two eyes are paired with the truth by their left-right order in the picture.
+// Saves results/proto/warmup/checks/NAME.json; result also in window.checkResult.
+import { FaceLandmarker, FaceDetector } from '/mp/vision_bundle.mjs';
+const Q = new URLSearchParams(location.search);
+const which = Q.get('which') || 'landmarker';
+const delegate = (Q.get('delegate') || 'GPU').toUpperCase();
+const RUN = Q.get('run') || `chk-${which}`;
+const sets = (Q.get('set') || '').split(';').filter(Boolean).map((s) => { const [v, f] = s.split(':'); return { video: v, frames: f.split(',').map(Number) }; });
+const statusEl = document.getElementById('status');
+window.checkResult = null;
+const FILESET = { wasmLoaderPath: '/mp/wasm/vision_wasm_internal.js', wasmBinaryPath: '/mp/wasm/vision_wasm_internal.wasm' };
+const MODEL = { landmarker: '/models/face_landmarker.task', noblend: '/models/face_landmarker_noblend.task', detector: '/models/face_detector.tflite' }[which];
+
+function parseCsv(text) {
+  const lines = text.trim().split('\n');
+  const head = lines[0].split(',');
+  return lines.slice(1).map((l) => { const v = l.split(','); return Object.fromEntries(head.map((h, i) => [h, v[i]])); });
+}
+const longtasks = [];
+try { new PerformanceObserver((l) => { for (const e of l.getEntries()) longtasks.push([+e.startTime.toFixed(1), +e.duration.toFixed(1)]); }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* not supported */ }
+
+async function main() {
+  const out = { which, model: MODEL, delegate, sets, times: {}, frames: [], errors: [] };
+  const t0 = performance.now();
+  let m;
+  if (which === 'detector') {
+    m = await FaceDetector.createFromOptions(FILESET, { baseOptions: { modelAssetPath: MODEL, delegate }, runningMode: 'IMAGE', minDetectionConfidence: 0.5 });
+  } else {
+    m = await FaceLandmarker.createFromOptions(FILESET, { baseOptions: { modelAssetPath: MODEL, delegate }, runningMode: 'IMAGE', numFaces: 1,
+      outputFaceBlendshapes: false, outputFacialTransformationMatrixes: false });
+  }
+  const t1 = performance.now();
+  const grey = document.createElement('canvas'); grey.width = 640; grey.height = 480;
+  const g = grey.getContext('2d'); g.fillStyle = '#808080'; g.fillRect(0, 0, 640, 480);
+  m.detect(grey);
+  const t2 = performance.now();
+  m.detect(grey);
+  const t3 = performance.now();
+  out.times = { setup_ms: +(t1 - t0).toFixed(1), warm1_ms: +(t2 - t1).toFixed(1), warm2_ms: +(t3 - t2).toFixed(1), page_start_to_ready_ms: +t3.toFixed(1) };
+  out.bytes = performance.getEntriesByType('resource').filter((r) => /\/(mp|models)\//.test(r.name)).map((r) => ({ name: r.name.replace(location.origin, ''), size: r.decodedBodySize }));
+  statusEl.textContent = `${which}: set-up ${out.times.setup_ms} ms, warm-up ${out.times.warm1_ms} ms`;
+  const detTimes = [];
+  for (const s of sets) {
+    const truth = parseCsv(await (await fetch(`/rigvideos/${s.video}/${s.video}-truth.csv`)).text());
+    for (const fno of s.frames) {
+      const row = truth.find((r) => Number(r.frame) === fno);
+      const name = `frame_${String(fno).padStart(5, '0')}.png`;
+      const img = await createImageBitmap(await (await fetch(`/rigvideos/${s.video}/samples/${name}`)).blob());
+      const W = img.width, H = img.height;
+      const td = performance.now();
+      const r = m.detect(img);
+      detTimes.push(performance.now() - td);
+      let eyes = null;
+      if (which === 'detector') {
+        const d = r.detections && r.detections[0];
+        if (d && d.keypoints && d.keypoints.length >= 2) eyes = [d.keypoints[0], d.keypoints[1]].map((k) => [k.x * W, k.y * H]);
+      } else {
+        const lm = r.faceLandmarks && r.faceLandmarks[0];
+        if (lm) {
+          const mid = (a, b) => [(lm[a].x + lm[b].x) / 2 * W, (lm[a].y + lm[b].y) / 2 * H];
+          eyes = [mid(33, 133), mid(263, 362)];
+        }
+      }
+      const tr = [[Number(row.eye_r_px), Number(row.eye_r_py)], [Number(row.eye_l_px), Number(row.eye_l_py)]].sort((a, b) => a[0] - b[0]);
+      const rec = { video: s.video, frame: fno, yaw: Number(row.yaw_deg), pitch: Number(row.pitch_deg), roll: Number(row.roll_deg), eyeDistTrue: Number(row.eye_dist_px),
+        visible: [Number(row.eye_r_visible), Number(row.eye_l_visible)], found: !!eyes, size: [W, H] };
+      if (eyes) {
+        const e = eyes.slice().sort((a, b) => a[0] - b[0]);
+        rec.eyes = e.map((p) => p.map((v) => +v.toFixed(2)));
+        rec.err = e.map((p, i) => +Math.hypot(p[0] - tr[i][0], p[1] - tr[i][1]).toFixed(2));
+        const mid = [(e[0][0] + e[1][0]) / 2, (e[0][1] + e[1][1]) / 2], tmid = [(tr[0][0] + tr[1][0]) / 2, (tr[0][1] + tr[1][1]) / 2];
+        rec.midErr = +Math.hypot(mid[0] - tmid[0], mid[1] - tmid[1]).toFixed(2);
+        rec.eyeDist = +Math.hypot(e[1][0] - e[0][0], e[1][1] - e[0][1]).toFixed(2);
+        const ang = (a) => Math.atan2(a[1][1] - a[0][1], a[1][0] - a[0][0]) * 180 / Math.PI;
+        rec.rollErrDeg = +(ang(e) - ang(tr)).toFixed(2);
+      }
+      out.frames.push(rec);
+      img.close();
+    }
+  }
+  out.times.detect_median_ms = detTimes.length ? +detTimes.slice().sort((a, b) => a - b)[Math.floor(detTimes.length / 2)].toFixed(2) : null;
+  out.longtasks = longtasks;
+  window.checkResult = out;
+  const a = await fetch(`/save?dir=warmup&path=${encodeURIComponent(`checks/${RUN}.json`)}`, { method: 'POST', body: JSON.stringify(out, null, 1) });
+  statusEl.textContent += a.ok ? ' - saved' : ` - save failed ${a.status}`;
+  window.checkSaved = a.ok;
+}
+main().catch((e) => { window.checkResult = { error: String(e && e.stack || e) }; window.checkSaved = false; statusEl.textContent = `failed: ${e}`; });
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+ "id": "zenni-4444921",
+ "variant": "C",
+ "listed": {
+  "W": 132.0,
+  "DBL": 21.0,
+  "A": 49.0,
+  "B": 45.0,
+  "temple": 145.0
+ },
+ "measure_py": {
+  "overall_depth": 154.09336262382567,
+  "front_width": 136.6507038474083,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     11.065754108130932,
+     -34.70795601606369,
+     57.929620146751404,
+     8.543888106942177
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -58.93424525856972,
+     -34.70795601606369,
+     -12.070381082594395,
+     8.543888106942177
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 46.8638651072979,
+  "B": 43.25184412300587,
+  "DBL": 23.136135190725327,
+  "A_L": 46.86386603862047,
+  "A_R": 46.86386417597532,
+  "rim_thickness": null,
+  "halfw": 68.45603138208389,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 157.92539399999953,
+  "temple_L15_R": 157.92539399999953,
+  "temple_L15": 157.92539399999953
+ },
+ "model": {
+  "A_boxed": 47.8638651072979,
+  "B_boxed": 44.25184412300587,
+  "DBL_boxed": 22.136135190725327,
+  "A_visible": 46.8638651072979,
+  "B_visible": 43.25184412300587,
+  "DBL_visible": 23.136135190725327,
+  "W": 136.6507038474083,
+  "temple_iso": null,
+  "temple_iso_lower_bound_or_raw": 159.2445259998381,
+  "temple_L15_measure_py": 157.92539399999953
+ },
+ "error_mm": {
+  "A_boxed": -1.1361348927021027,
+  "B_boxed": -0.748155876994133,
+  "DBL_boxed": 1.1361351907253265,
+  "A_visible": -2.1361348927021027,
+  "B_visible": -1.748155876994133,
+  "DBL_visible": 2.1361351907253265,
+  "W": 4.650703847408295,
+  "temple_iso": null
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "not measured (front cut by the photo edge; value is a lower bound)",
+ "seconds_build": 0.38849592208862305,
+ "glb_bytes": 2119120,
+ "triangles": 87436,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\zenni-4444921_C_overlay.png"
+}

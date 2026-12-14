@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rig control try-on, 3D glasses at the true head pose</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #303030; font: 16px sans-serif; color: #eee; }
+  #cam { position: absolute; left: 0; top: 0; width: 640px; height: 480px; }
+  #view { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: #303030; }
+  #consent { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #fff;
+    color: #000; padding: 30px 40px; border-radius: 8px; text-align: center; }
+  #agree { font-size: 18px; padding: 10px 34px; margin-top: 18px; }
+</style>
+<script type="importmap">{ "imports": { "three": "/gl/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<video id="cam" muted playsinline></video>
+<canvas id="view"></canvas>
+<div id="consent"><div>Control try-on (3D glasses) of the test rig. Rendered head only.</div><button id="agree">I agree</button></div>
+<script type="module">
+// A "perfect" 3D try-on: reads the frame number from each camera frame, takes the TRUE head
+// pose of that frame from the rig's ground truth, and renders 3D glasses fixed to the head
+// with the same camera as the rig (vertical view 50 degrees, at the origin), the head scan
+// itself hiding what the head hides (depth only). The lens centres are head-fixed points:
+// eye centre + OFFSET (head-scan units) below. So any "tracking error" the measuring method
+// reports on this page is the method's own error with real 3D glasses.
+// Query: video=NAME, lag=N (frames), mirror=0
+import * as THREE from 'three';
+import { GLTFLoader } from '/gl/vendor/GLTFLoader.js';
+
+// r15 (2026-12-11), hand videos only: hand=occlude|over|hide|float, back=D (frames)
+//   occlude: the glasses are drawn behind the hand (cut out by the video's hand mask)
+//   over:    the glasses are drawn over the hand (no cut-out)
+//   hide:    occlude, and no glasses at all from the frame the hand enters the glasses zone
+//            to D frames after the frame it leaves it (D = 0: back on the leave frame)
+//   float:   occlude, and in that same window the glasses stay at the pose of the frame before
+//            the hand came, moved down by 0.9 eye distances (a wrong place)
+const P = new URLSearchParams(location.search);
+const cfg = { video: P.get('video') || 'head-v1-front', lag: +(P.get('lag') || 0), mirror: P.get('mirror') !== '0',
+  hand: P.get('hand') || null, back: +(P.get('back') || 0) };
+const OFFSET = [0.0, -0.06, 0.30];      // lens centre = eye centre + this (scan units; eye gap is 1.161)
+const RX = 0.42, RY = 0.33, TUBE = 0.035;
+const PIVOT = new THREE.Vector3(-0.088, 0.9, 0.2);
+const epoch = () => performance.timeOrigin + performance.now();
+const log = window.simLog = { cfg, offset: OFFSET, framesIn: 0, framesUndecoded: 0, draws: 0, bench: [], workerBench: [] };
+const W = 640, H = 480, N = 1050;
+const CODE = { x: 208, y: 4, cell: 8, cells: 28 };
+
+let truth = null, lm = null;
+async function loadTruth() {
+  const text = await (await fetch(`/results/videos/${cfg.video}/${cfg.video}-truth.csv`)).text();
+  const lines = text.trim().split('\n');
+  const head = lines[0].split(',');
+  const col = (name) => head.indexOf(name);
+  const keys = ['yaw_deg', 'pitch_deg', 'roll_deg', 'pivot_x', 'pivot_y', 'pivot_z'];
+  truth = lines.slice(1).map((line) => { const v = line.split(','); const r = {}; for (const k of keys) r[k] = Number(v[col(k)]); return r; });
+  lm = await (await fetch('/results/landmarks/landmarks.json')).json();
+  if (cfg.hand) {
+    // hand masks of every frame that shows the hand, and the events (zone enter, leave)
+    const hp = col('hand_px');
+    const withHand = lines.slice(1).map((line, i) => [i, Number(line.split(',')[hp])]).filter(([, v]) => v > 0).map(([i]) => i);
+    await Promise.all(withHand.map((i) => new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => { masks.set(i, img); resolve(); };
+      img.onerror = () => reject(new Error(`mask ${i}`));
+      img.src = `/results/videos/${cfg.video}/masks/mask_${String(i).padStart(5, '0')}.png`;
+    })));
+    const ev = await (await fetch(`/results/videos/${cfg.video}/${cfg.video}-hand-events.json`)).json();
+    handWindows = ev.events.map((e) => [e.zone_enter_frame, e.leave_frame + cfg.back]);
+    log.handWindows = handWindows; log.masksLoaded = masks.size;
+  }
+}
+const masks = new Map();
+let handWindows = [];
+const handWindowOf = (n) => handWindows.find(([a, b]) => n >= a && n < b) || null;
+
+// ---- three.js scene: occluding head + glasses, both in one group posed like the head ----
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W * 2, H * 2, false);
+renderer.setClearColor(0x000000, 0);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(50, W / H, 0.05, 100);
+const headGroup = new THREE.Group();
+scene.add(headGroup);
+async function buildScene() {
+  const gltf = await new GLTFLoader().loadAsync('/model/LeePerrySmith.glb');
+  let mesh = null;
+  gltf.scene.traverse((o) => { if (o.isMesh && !mesh) mesh = o; });
+  mesh.removeFromParent();
+  mesh.material = new THREE.MeshBasicMaterial({ colorWrite: false });     // depth only
+  mesh.renderOrder = 0;
+  mesh.position.copy(PIVOT).multiplyScalar(-1);
+  headGroup.add(mesh);
+  const black = new THREE.MeshBasicMaterial({ color: 0x141414 });
+  const local = (p) => new THREE.Vector3(p[0], p[1], p[2]).sub(PIVOT);
+  const centres = ['eye_r', 'eye_l'].map((k) => local(lm[k]).add(new THREE.Vector3(...OFFSET)));
+  for (const c of centres) {
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1, TUBE / RX, 12, 96), black);
+    ring.scale.set(RX, RY, RX);
+    ring.position.copy(c);
+    ring.renderOrder = 1;
+    headGroup.add(ring);
+  }
+  const bar = (a, b, r) => {
+    const d = new THREE.Vector3().subVectors(b, a);
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, d.length(), 10), black);
+    m.position.copy(a).addScaledVector(d, 0.5);
+    m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+    m.renderOrder = 1;
+    headGroup.add(m);
+  };
+  const [cr, cl] = centres;
+  bar(new THREE.Vector3(cr.x + RX, cr.y + 0.05, cr.z), new THREE.Vector3(cl.x - RX, cl.y + 0.05, cl.z), TUBE * 0.9);   // bridge
+  bar(new THREE.Vector3(cr.x - RX, cr.y + 0.08, cr.z), local(lm.ear_r).add(new THREE.Vector3(0, 0.1, 0)), TUBE * 0.8); // temples
+  bar(new THREE.Vector3(cl.x + RX, cl.y + 0.08, cl.z), local(lm.ear_l).add(new THREE.Vector3(0, 0.1, 0)), TUBE * 0.8);
+}
+const DEG = Math.PI / 180;
+function poseGlasses(n) {
+  const r = truth[((n - cfg.lag) % N + N) % N];
+  headGroup.position.set(r.pivot_x, r.pivot_y, r.pivot_z);
+  headGroup.quaternion.setFromEuler(new THREE.Euler(-r.pitch_deg * DEG, r.yaw_deg * DEG, r.roll_deg * DEG, 'YXZ'));
+  headGroup.updateMatrixWorld(true);
+  renderer.render(scene, camera);
+}
+
+// ---- frame number from the camera picture ----
+const grab = document.createElement('canvas'); grab.width = W; grab.height = H;
+const grabCtx = grab.getContext('2d', { willReadFrequently: true });
+function decodeFrame() {
+  const img = grabCtx.getImageData(CODE.x, CODE.y, CODE.cell * CODE.cells, CODE.cell).data;
+  const v = [];
+  for (let k = 0; k < CODE.cells; k++) { const i = (4 * CODE.cell * CODE.cells + k * CODE.cell + 4) * 4; v.push((img[i] + img[i + 1] + img[i + 2]) / 3); }
+  const white = (v[0] + v[27]) / 2, black = (v[1] + v[26]) / 2;
+  if (white - black < 40) return null;
+  const bits = v.map((x) => (x > (white + black) / 2 ? 1 : 0));
+  for (let k = 0; k < 28; k++) if (bits[k] !== bits[27 - k]) return null;
+  const data = bits.slice(2, 14);
+  if (data.slice(0, 11).reduce((a, b) => a + b, 0) % 2 !== data[11]) return null;
+  return data.slice(0, 11).reduce((a, b) => a * 2 + b, 0);
+}
+
+const cut = document.createElement('canvas'); cut.width = W * 2; cut.height = H * 2;
+const cutCtx = cut.getContext('2d');
+const cam = document.getElementById('cam');
+const view = document.getElementById('view');
+const vctx = view.getContext('2d');
+let pending = null, lastN = -1;
+function onCameraFrame() {
+  grabCtx.drawImage(cam, 0, 0, W, H);
+  let n = decodeFrame();
+  if (n === null) { log.framesUndecoded += 1; n = lastN >= 0 ? (lastN + 1) % N : 0; }
+  lastN = n; pending = n; log.framesIn += 1;
+  if (log.firstFrameAt === undefined) log.firstFrameAt = epoch();
+  cam.requestVideoFrameCallback(onCameraFrame);
+}
+function frame() {
+  requestAnimationFrame(frame);
+  if (pending === null) return;
+  const n = pending; pending = null;
+  const w = view.clientWidth, h = view.clientHeight;
+  if (view.width !== w || view.height !== h) { view.width = w; view.height = h; }
+  const s = Math.max(w / W, h / H), ox = (w - W * s) / 2, oy = (h - H * s) / 2;
+  if (cfg.mirror) vctx.setTransform(-s, 0, 0, s, ox + W * s, oy); else vctx.setTransform(s, 0, 0, s, ox, oy);
+  vctx.drawImage(grab, 0, 0);
+  if (!cfg.hand) {
+    poseGlasses(n);
+    vctx.drawImage(renderer.domElement, 0, 0, W, H);
+  } else {
+    const win = handWindowOf(n);
+    let dy = 0;
+    if (win && cfg.hand === 'float') { poseGlasses(win[0] - 1); dy = 0.9 * 70; } else poseGlasses(n);
+    if (!(win && cfg.hand === 'hide')) {
+      const g = cutCtx.canvas;
+      cutCtx.globalCompositeOperation = 'source-over';
+      cutCtx.clearRect(0, 0, g.width, g.height);
+      cutCtx.drawImage(renderer.domElement, 0, 2 * dy, g.width, g.height);
+      const m = masks.get(n);
+      if (m && cfg.hand !== 'over') {
+        cutCtx.globalCompositeOperation = 'destination-out';
+        cutCtx.drawImage(m, 0, 0, g.width, g.height);
+      }
+      vctx.drawImage(g, 0, 0, W, H);
+      log.handDraws = (log.handDraws || 0) + 1;
+    } else log.hidden = (log.hidden || 0) + 1;
+  }
+  if (log.firstGlassesAt === undefined) log.firstGlassesAt = epoch();
+  log.draws += 1;
+}
+
+document.getElementById('agree').addEventListener('click', async () => {
+  log.clickAt = epoch();
+  document.getElementById('consent').style.display = 'none';
+  try {
+    await loadTruth();
+    await buildScene();
+    log.gumCalledAt = epoch();
+    const stream = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false });
+    log.gumResolvedAt = epoch();
+    cam.srcObject = stream;
+    await cam.play();
+    cam.requestVideoFrameCallback(onCameraFrame);
+    requestAnimationFrame(frame);
+  } catch (error) {
+    log.error = String(error && error.stack || error);
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+{
+ "id": "ebd-emory-black-12579",
+ "variant": "F",
+ "scale_input": {
+  "W": 127.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl4683_0.jpg",
+  "side": "pl4683_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl4683_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 107.0
+  },
+  "front_px_box": [
+   144,
+   308,
+   2253,
+   894
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2110.0,
+  "c_px": 1042.0,
+  "mm_per_px_front": 0.06018957345971564,
+  "u0": 1199.0,
+  "v_nose": 480.0,
+  "boxes_px": {
+   "L": [
+    1339,
+    353,
+    2101,
+    856
+   ],
+   "R": [
+    297,
+    353,
+    1059,
+    856
+   ]
+  },
+  "bridge_cols": [
+   1059,
+   1339
+  ],
+  "H_front_px": 585.0,
+  "H_front_mm": 35.21090047393365,
+  "v_top_front": 309.0,
+  "Y_top_mm": 10.352606635071089
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 103.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 573.0,
+  "mm_per_px_side": 0.061450088087144236,
+  "v_top_side": 335.0,
+  "u_front": 140,
+  "u_tip": 2253,
+  "tip_start_px": [
+   2155,
+   842.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1653,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 99.0,
+  "trace_px": 1830.7193064560379,
+  "straight_px": 363.0,
+  "temple_height_mm": 5.530507927842981,
+  "temple_from_front_surface_mm": 134.8042446201925,
+  "temple_iso_mm": 139.7769689604972,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1392 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.5086960892731477,
+   "tip_mismatch_mm": 1.7655693284776248,
+   "side": 1,
+   "params": [
+    -0.0712028932852675,
+    0.07921531809239454,
+    -0.0002148282369941071,
+    7.56970438599566,
+    10.215266186621342,
+    206.8931746382263,
+    528.7270337855452,
+    0.3000571003533379
+   ],
+   "yaw_deg": -4.079625274366216,
+   "pitch_deg": 4.538703399480519,
+   "roll_deg": -0.012308751299998555,
+   "D_mm": 1938.5671292552438,
+   "f_px": 27317.046128327955,
+   "fit_cost_px": 0.5263517825579239,
+   "wrap_deg": 17.19200546317966,
+   "n_outline_points": 1859,
+   "xT_mm": 62.0,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 139.7769689604972,
+   "temple_far_iso_mm": 138.65481478903143,
+   "near_minus_far_mm": 1.122154171465752,
+   "boot_near": [
+    142.1194629725294,
+    140.39295038321322,
+    141.96626909177684,
+    139.86762377105381,
+    139.83089301943264,
+    138.61761972284972,
+    141.14869125020482,
+    139.53281694206945,
+    139.95983532012224,
+    138.338428967293,
+    139.78235340972014,
+    138.0987763420489
+   ],
+   "temple_U95_mm": 2.5364723218971483,
+   "ortho_temple_iso_mm_item10": 128.8042446201925,
+   "seconds": 30.42301058769226
+  }
+ },
+ "temple_iso_model_mm": 139.7769689604972,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-emory-black-12579_F.glb",
+ "glb_bytes": 1734112,
+ "triangles": 71424,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 39.426411628723145,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 127.0
+ }
+}

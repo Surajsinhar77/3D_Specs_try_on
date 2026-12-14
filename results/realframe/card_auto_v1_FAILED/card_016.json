@@ -1,0 +1,17 @@
+{
+ "photo": "016",
+ "status": "FAILED: RuntimeError('seed not inside the colour region')",
+ "cfg": {
+  "seed": [
+   740,
+   60
+  ],
+  "roi": [
+   640,
+   0,
+   860,
+   170
+  ],
+  "tol": 14
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "top_full",
+  "size": 1024,
+  "half": 4.6,
+  "target": [
+    0,
+    0,
+    0
+  ],
+  "dir": [
+    0,
+    1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "up": [
+    0,
+    0,
+    -1
+  ],
+  "note": "pixel (px,py) -> target + ((px+0.5)/size*2-1)*half*right + (1-(py+0.5)/size*2)*half*up"
+}

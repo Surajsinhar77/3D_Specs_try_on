@@ -1,0 +1,135 @@
+{
+ "run": "A-front-2",
+ "product": "perfectcorp",
+ "video": "head-v1-front",
+ "cpu": 1,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  false,
+  false
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": null,
+ "mapping_info": {
+  "why": "no mapping found in 1916 frames after the click, nor from other runs"
+ },
+ "machine_cpu_percent": {
+  "median": 38.7,
+  "max": 70.3
+ },
+ "screencast_frames": 1949,
+ "startup": {
+  "click_to_camera_shown_s": null,
+  "click_to_glasses_s": null,
+  "uncertainty_s": null,
+  "load_event_ms": 702,
+  "page_open_to_click_s": 7.343,
+  "camera_requests": [
+   {
+    "called_s": 1.417,
+    "answered_s": 1.428,
+    "frame": "page",
+    "origin": "https://www.makeupar.com",
+    "constraints": "{\"video\":{\"width\":{\"min\":640,\"ideal\":1280,\"max\":1280}},\"audio\":false,\"deviceId\":\"150f35c331f50b346b44cabc88ecc5b86b9a0a16b43d0180425b6856a51edb57\"}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   },
+   {
+    "called_s": 5.485,
+    "answered_s": 5.781,
+    "frame": "page",
+    "origin": "https://www.makeupar.com",
+    "constraints": "{\"video\":{\"width\":640,\"height\":480},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   }
+  ]
+ },
+ "bytes": {
+  "until_glasses": null,
+  "until_click": {
+   "bytes": 2126673,
+   "requests": 108
+  },
+  "whole_run": {
+   "bytes": 13252030,
+   "requests": 180
+  },
+  "failed_requests": 0,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 2605724,
+    "url": "https://plugins-media.makeupar.com/webconsultation/core/Venus-20240619-ai.data",
+    "type": "XHR",
+    "done_s_after_click": 1.32
+   },
+   {
+    "bytes": 1877376,
+    "url": "https://plugins-media.makeupar.com/smb/v3.7.3/2410081546/FaceTrackingManager-5f099f94dc6faeb49325.bundle.js",
+    "type": "Script",
+    "done_s_after_click": 1.66
+   },
+   {
+    "bytes": 1509766,
+    "url": "https://plugins-media.makeupar.com/smb/v3.7.3/2410081546/result-ca690411542317fdaa76.bundle.js",
+    "type": "Script",
+    "done_s_after_click": 0.79
+   },
+   {
+    "bytes": 1288306,
+    "url": "https://plugins-media.makeupar.com/webconsultation/core/Venus-20240619-ai.wasm",
+    "type": "Fetch",
+    "done_s_after_click": 1.24
+   },
+   {
+    "bytes": 811593,
+    "url": "https://plugins-media.makeupar.com/webconsultation/tfjs/facetracking/20210506/facemodel_bilinear.pfm",
+    "type": "Fetch",
+    "done_s_after_click": 1.84
+   },
+   {
+    "bytes": 779609,
+    "url": "https://plugins-media.makeupar.com/webconsultation/tfjs/facetracking/20210727/tfjs_graph_alignF16_0709.pfm",
+    "type": "Fetch",
+    "done_s_after_click": 1.93
+   },
+   {
+    "bytes": 395062,
+    "url": "https://plugins-media.makeupar.com/smb/v3.7.3/2410081546/ymkmodulecontrollerv3-57aee8584b4611deea0d.bundle.js",
+    "type": "Script",
+    "done_s_after_click": 0.56
+   },
+   {
+    "bytes": 232713,
+    "url": "https://plugins-media.makeupar.com/smb/v3.7.3/2410081546/ModuleView-c7932c1bdde0e6ede4c8.bundle.js",
+    "type": "Script",
+    "done_s_after_click": 0.61
+   },
+   {
+    "bytes": 212679,
+    "url": "https://plugins-media.makeupar.com/smb/v3.7.3/2410081546/venus-v1.9-ai-wasm-ar-c0284e34c35e97ddb5ab.bundle.js",
+    "type": "Script",
+    "done_s_after_click": 0.86
+   },
+   {
+    "bytes": 212549,
+    "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap",
+    "type": "Stylesheet",
+    "done_s_after_click": -6.77
+   }
+  ]
+ },
+ "note": "no frame with glasses found after the click",
+ "resummarised_from_csv": true
+}

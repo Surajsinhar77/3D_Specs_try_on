@@ -1,0 +1,179 @@
+{
+ "id": "ebd-hubris-matte-black-19037",
+ "variant": "F",
+ "scale_input": {
+  "W": 124.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl6449_0.jpg",
+  "side": "pl6449_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl6449_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 100.0
+  },
+  "front_px_box": [
+   140,
+   277,
+   2255,
+   954
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2116.0,
+  "c_px": 1090.5092846922487,
+  "mm_per_px_front": 0.05860113421550094,
+  "u0": 1193.75,
+  "v_nose": 480.0,
+  "boxes_px": {
+   "L": [
+    1366,
+    308,
+    2112,
+    926
+   ],
+   "R": [
+    279,
+    305,
+    1018,
+    920
+   ]
+  },
+  "bridge_cols": [
+   1018,
+   1366
+  ],
+  "H_front_px": 678.0,
+  "H_front_mm": 39.73156899810964,
+  "v_top_front": 277.0,
+  "Y_top_mm": 11.896030245746692
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 101.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 609.0,
+  "mm_per_px_side": 0.06524067158967099,
+  "v_top_side": 340.0,
+  "u_front": 147,
+  "u_tip": 2251,
+  "tip_start_px": [
+   2185,
+   986.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1562,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 70.0,
+  "trace_px": 1746.7698224590015,
+  "straight_px": 477.0,
+  "temple_height_mm": 3.4577555942525624,
+  "temple_from_front_surface_mm": 145.08023667806867,
+  "temple_iso_mm": 139.82269732247434,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1448 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6300008870753127,
+   "tip_mismatch_mm": 3.0118244029893333,
+   "side": 1,
+   "params": [
+    -0.05889772498316151,
+    0.11462322808639985,
+    -0.000921177184954916,
+    7.103033037192507,
+    9.758064211301836,
+    199.21015755064673,
+    545.3029779253939,
+    0.27121807729749836
+   ],
+   "yaw_deg": -3.374591064457382,
+   "pitch_deg": 6.567427203516111,
+   "roll_deg": -0.05277956488165872,
+   "D_mm": 1215.6485959791141,
+   "f_px": 17293.123420164895,
+   "fit_cost_px": 0.660119131105206,
+   "wrap_deg": 15.539651156799584,
+   "n_outline_points": 1141,
+   "xT_mm": 60.5,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 139.82269732247434,
+   "temple_far_iso_mm": 146.2284415826867,
+   "near_minus_far_mm": -6.405744260212373,
+   "boot_near": [
+    139.8351123048811,
+    137.62549076554515,
+    139.0906282621212,
+    136.37913438870882,
+    142.36249629738703,
+    143.3411860771088,
+    139.40865861144832,
+    135.14971662703155,
+    134.63033897121997,
+    138.9903211991651,
+    139.47715973135982,
+    143.79594689118457
+   ],
+   "temple_U95_mm": 5.807325984380371,
+   "ortho_temple_iso_mm_item10": 139.08023667806867,
+   "seconds": 6.985787630081177
+  }
+ },
+ "temple_iso_model_mm": 139.82269732247434,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-hubris-matte-black-19037_F.glb",
+ "glb_bytes": 1685976,
+ "triangles": 69424,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 9.752374410629272,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 124.0
+ }
+}

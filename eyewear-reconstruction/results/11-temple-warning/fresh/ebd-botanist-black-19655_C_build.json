@@ -1,0 +1,179 @@
+{
+ "id": "ebd-botanist-black-19655",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 70.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl6717_0.jpg",
+  "side": "pl6717_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl6717_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 99.0
+  },
+  "front_px_box": [
+   141,
+   285,
+   2258,
+   915
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2118.0,
+  "c_px": 1065.519826188138,
+  "mm_per_px_front": 0.06569563351103723,
+  "u0": 1205.25,
+  "v_nose": 481.0,
+  "boxes_px": {
+   "L": [
+    1353,
+    327,
+    2123,
+    881
+   ],
+   "R": [
+    278,
+    317,
+    1067,
+    878
+   ]
+  },
+  "bridge_cols": [
+   1067,
+   1353
+  ],
+  "H_front_px": 631.0,
+  "H_front_mm": 41.45394474546449,
+  "v_top_front": 285.0,
+  "Y_top_mm": 12.876344168163296
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 102.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 571.0,
+  "mm_per_px_side": 0.07259885244389577,
+  "v_top_side": 347.0,
+  "u_front": 145,
+  "u_tip": 2251,
+  "tip_start_px": [
+   2168,
+   812.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1651,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 74.0,
+  "trace_px": 1814.0750925223,
+  "straight_px": 373.0,
+  "temple_height_mm": 4.7189254088532255,
+  "temple_from_front_surface_mm": 158.77914192574616,
+  "temple_iso_mm": 151.35785565668684,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1514 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.4877252029301129,
+   "tip_mismatch_mm": 6.919709714277673,
+   "side": 1,
+   "params": [
+    -0.13388954082022955,
+    0.08107171516031966,
+    0.00010271105886960202,
+    6.892624806013299,
+    9.49115193851943,
+    201.10954745879218,
+    556.982934244199,
+    0.28857740700232026
+   ],
+   "yaw_deg": -7.671305609943707,
+   "pitch_deg": 4.645067116573089,
+   "roll_deg": 0.005884910182547936,
+   "D_mm": 984.9834175081771,
+   "f_px": 13242.040560766798,
+   "fit_cost_px": 0.5569223000728897,
+   "wrap_deg": 16.53426748406196,
+   "n_outline_points": 1760,
+   "xT_mm": 68.07167588818842,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 151.35785565668684,
+   "temple_far_iso_mm": 149.14919413774038,
+   "near_minus_far_mm": 2.2086615189464567,
+   "boot_near": [
+    151.70140756626859,
+    152.2080448558574,
+    151.68481154328646,
+    151.93979318004338,
+    152.10357658633507,
+    152.26720743525038,
+    151.78745094094015,
+    168.83651680598427,
+    149.69416117929663,
+    150.48461453819436,
+    151.77206973738333,
+    164.16439247137006
+   ],
+   "temple_U95_mm": 11.653468713702193,
+   "ortho_temple_iso_mm_item10": 152.77914192574616,
+   "seconds": 32.01145052909851
+  }
+ },
+ "temple_iso_model_mm": 151.3578556566868,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-botanist-black-19655_C.glb",
+ "glb_bytes": 2008312,
+ "triangles": 82816,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 40.471582889556885,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 70.0
+ }
+}

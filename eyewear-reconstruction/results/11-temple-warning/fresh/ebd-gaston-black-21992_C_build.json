@@ -1,0 +1,179 @@
+{
+ "id": "ebd-gaston-black-21992",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 78.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7682_0.jpg",
+  "side": "pl7682_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7682_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 111.0
+  },
+  "front_px_box": [
+   141,
+   209,
+   2259,
+   995
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2119.0,
+  "c_px": 1051.0019029478492,
+  "mm_per_px_front": 0.07421489892760962,
+  "u0": 1197.5,
+  "v_nose": 467.0,
+  "boxes_px": {
+   "L": [
+    1341,
+    244,
+    2105,
+    958
+   ],
+   "R": [
+    292,
+    247,
+    1052,
+    959
+   ]
+  },
+  "bridge_cols": [
+   1052,
+   1341
+  ],
+  "H_front_px": 785.0,
+  "H_front_mm": 58.25869565817355,
+  "v_top_front": 209.0,
+  "Y_top_mm": 19.14744392332328
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 104.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 663.0,
+  "mm_per_px_side": 0.08787133583434925,
+  "v_top_side": 249.0,
+  "u_front": 274,
+  "u_tip": 2121,
+  "tip_start_px": [
+   2010,
+   963.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1323,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 49.0,
+  "trace_px": 1470.7338550990119,
+  "straight_px": 414.0,
+  "temple_height_mm": 5.623765493398352,
+  "temple_from_front_surface_mm": 165.614081539773,
+  "temple_iso_mm": 169.83312541443868,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1289 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6723792160437557,
+   "tip_mismatch_mm": 1.8507692161590512,
+   "side": 1,
+   "params": [
+    -0.07434684358455194,
+    0.09192535711952302,
+    -0.00028559951873272495,
+    8.46398529043731,
+    10.825736508686589,
+    299.5993580456296,
+    520.4144461610495,
+    0.269072611188442
+   ],
+   "yaw_deg": -4.259760357514107,
+   "pitch_deg": 5.266934993181543,
+   "roll_deg": -0.016363647054352632,
+   "D_mm": 4740.914319218581,
+   "f_px": 50298.8004900202,
+   "fit_cost_px": 0.6908869082053463,
+   "wrap_deg": 15.4167250036623,
+   "n_outline_points": 2304,
+   "xT_mm": 77.13068541380238,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 169.83312541443868,
+   "temple_far_iso_mm": 171.71395130298032,
+   "near_minus_far_mm": -1.8808258885416365,
+   "boot_near": [
+    163.44488819588057,
+    167.08539986941616,
+    167.02832031579655,
+    163.66434667115215,
+    166.71600714524325,
+    168.2997808233361,
+    163.86486013614368,
+    159.77606077598767,
+    164.23266506555157,
+    171.96592700280016,
+    178.55286429635905,
+    170.3652552420161
+   ],
+   "temple_U95_mm": 9.612676804723426,
+   "ortho_temple_iso_mm_item10": 159.614081539773,
+   "seconds": 27.975950479507446
+  }
+ },
+ "temple_iso_model_mm": 169.83312541443868,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-gaston-black-21992_C.glb",
+ "glb_bytes": 2837364,
+ "triangles": 117368,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 34.47636079788208,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 78.0
+ }
+}

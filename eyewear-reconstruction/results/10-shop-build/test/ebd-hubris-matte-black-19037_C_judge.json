@@ -1,0 +1,91 @@
+{
+ "id": "ebd-hubris-matte-black-19037",
+ "variant": "C",
+ "listed": {
+  "A": 48.0,
+  "DBL": 21.0,
+  "temple": 137.0,
+  "B": 39.0,
+  "W": 124.0
+ },
+ "measure_py": {
+  "overall_depth": 144.6195321623236,
+  "front_width": 134.01715457439423,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     10.499969124794006,
+     -28.555406257510185,
+     57.29764327406883,
+     10.44226810336113
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -58.27798694372177,
+     -28.17576751112938,
+     -11.504949070513248,
+     10.300441645085812
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 46.785356011241674,
+  "B": 38.73694175854325,
+  "DBL": 22.004918195307255,
+  "A_L": 46.797674149274826,
+  "A_R": 46.77303787320852,
+  "rim_thickness": null,
+  "halfw": 67.07412004470825,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 139.77787689999988,
+  "temple_L15_R": 139.77787689999988,
+  "temple_L15": 139.77787689999988
+ },
+ "model": {
+  "A_boxed": 47.785356011241674,
+  "B_boxed": 39.73694175854325,
+  "DBL_boxed": 21.004918195307255,
+  "A_visible": 46.785356011241674,
+  "B_visible": 38.73694175854325,
+  "DBL_visible": 22.004918195307255,
+  "W": 134.01715457439423,
+  "temple_iso": 145.61465769082406,
+  "temple_iso_lower_bound_or_raw": 145.61465769082406,
+  "temple_L15_measure_py": 139.77787689999988
+ },
+ "error_mm": {
+  "A_boxed": -0.21464398875832558,
+  "B_boxed": 0.736941758543253,
+  "DBL_boxed": 0.004918195307254791,
+  "A_visible": -1.2146439887583256,
+  "B_visible": -0.26305824145674706,
+  "DBL_visible": 1.0049181953072548,
+  "W": 10.017154574394226,
+  "temple_iso": 8.61465769082406
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.356027364730835,
+ "glb_bytes": 1879948,
+ "triangles": 77480,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-hubris-matte-black-19037_C_overlay.png"
+}

@@ -1,0 +1,18 @@
+# r20 combination list (written about 23:25, AFTER seeing rounds 1 and 2 of warmup-judged.txt; the
+# limits of 22:47 are unchanged). Ic = I (start on a sign of interest) + the processor path on the
+# page without a worker (Bc), the two parts that did best in rounds 1 and 2. Judged against the A
+# runs of warmup-judged.txt (same evening, not interleaved with these runs).
+run=WK-Ic30-1 mode=I clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WK-Ic2-1 mode=I clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WK-Ic30-2 mode=I clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WK-Ic2-2 mode=I clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WK-Ic30-3 mode=I clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+run=WK-Ic2-3 mode=I clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU
+# Added after the full judged batch: Wc and Jc with catchup=1 (one change: a camera picture that
+# arrives while the worker is busy is worked on right after, not dropped; section 3.6c of the write-up)
+run=WK-Wck30-1 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU;catchup=1
+run=WK-Jck2-1 mode=J clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU;catchup=1
+run=WK-Wck30-2 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU;catchup=1
+run=WK-Jck2-2 mode=J clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU;catchup=1
+run=WK-Wck30-3 mode=W clickAtMs=30000 probe=1 mem=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU;catchup=1
+run=WK-Jck2-3 mode=J clickAtMs=2000 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU;catchup=1

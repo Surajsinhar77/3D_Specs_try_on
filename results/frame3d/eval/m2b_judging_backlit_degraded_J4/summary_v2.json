@@ -1,0 +1,153 @@
+{
+ "geometry": {
+  "chamfer_mm": 1.414,
+  "h95_mm": 3.541,
+  "hausdorff_mm": 5.831,
+  "fscore_0.5": 0.327,
+  "fscore_1.0": 0.449,
+  "precision_1.0": 0.393,
+  "recall_1.0": 0.525
+ },
+ "geometry_as_delivered_chamfer_mm": 1.07,
+ "rigid_fit_rotation_deg": 0.11,
+ "rigid_fit_shift_mm": [
+  -0.03,
+  0.13,
+  1.86
+ ],
+ "dim_errors_mm": {
+  "A": -33.1,
+  "B": -36.68,
+  "DBL": -25.24,
+  "front_width": 0.87,
+  "temple_L15": 0.95,
+  "rim_thickness": 50.13,
+  "front_depth": 0.79,
+  "overall_depth": 1.0
+ },
+ "dims_true": {
+  "overall_depth": 161.46,
+  "front_width": 149.84,
+  "A": 66.4,
+  "B": 55.45,
+  "DBL": 10.2,
+  "rim_thickness": 0.43,
+  "temple_L15": 158.67,
+  "front_depth": 1.48
+ },
+ "components": {
+  "rim_L": "distorted",
+  "rim_R": "distorted",
+  "lens_opening_L": "missing",
+  "lens_opening_R": "missing",
+  "bridge": "distorted",
+  "nose_pads": "distorted",
+  "hinge_L": "present",
+  "hinge_R": "present",
+  "arm_L": "present",
+  "arm_R": "present"
+ },
+ "coverage": {
+  "arm_R": 0.982,
+  "hinge_R": 0.916,
+  "arm_L": 0.981,
+  "hinge_L": 0.908,
+  "nose_pads": 0.614,
+  "rim_L": 0.527,
+  "rim_R": 0.532,
+  "bridge": 0.524,
+  "lens_L": 0.346,
+  "lens_R": 0.344,
+  "lens_opening_L": 0.07,
+  "lens_opening_R": 0.0
+ },
+ "faults": {
+  "frame_hull": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 12,
+   "watertight": true
+  },
+  "lens_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 3,
+   "watertight": true
+  },
+  "lens_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 3,
+   "watertight": true
+  }
+ },
+ "triangles": 641818,
+ "glb_bytes": 15406540,
+ "visual": {
+  "min_iou": 0.965237835683081,
+  "min_ssim": 0.7113621118297493,
+  "mean_iou": 0.9812803291937495,
+  "mean_ssim": 0.8240417006103137,
+  "per_view": {
+   "V1": {
+    "silhouette_iou": 0.9915701000894459,
+    "ssim": 0.7113621118297493,
+    "crop": [
+     69,
+     229,
+     1144,
+     756
+    ]
+   },
+   "V2": {
+    "silhouette_iou": 0.9851311336717428,
+    "ssim": 0.8397316182473132,
+    "crop": [
+     89,
+     103,
+     1209,
+     726
+    ]
+   },
+   "V3": {
+    "silhouette_iou": 0.965237835683081,
+    "ssim": 0.9067336260408851,
+    "crop": [
+     119,
+     0,
+     1125,
+     959
+    ]
+   },
+   "V4": {
+    "silhouette_iou": 0.9831822473307287,
+    "ssim": 0.8383394463233073,
+    "crop": [
+     100,
+     64,
+     1203,
+     697
+    ]
+   }
+  }
+ },
+ "checks": {
+  "A": "FAIL",
+  "DBL": "FAIL",
+  "temple_L15": "pass",
+  "B": "FAIL",
+  "front_width": "FAIL",
+  "rim_thickness": "FAIL",
+  "front_depth": "FAIL",
+  "overall_depth": "pass",
+  "chamfer": "FAIL",
+  "h95": "FAIL",
+  "f05": "FAIL",
+  "f10": "FAIL",
+  "components": "FAIL",
+  "visual_iou": "pass",
+  "visual_ssim": "FAIL",
+  "loads_in_threejs": "pass"
+ },
+ "passed_all": false
+}

@@ -1,0 +1,102 @@
+{
+ "id": "T1",
+ "condition": "clean",
+ "params": {
+  "T_OBJ": 14.0,
+  "R_OPEN": 9,
+  "T_COL": 40.0,
+  "GRID": 0.25,
+  "SMOOTH": 0.8,
+  "LENS_T": 2.0,
+  "MIN_HOLE_PX": 15000,
+  "ARM_SMOOTH": 3.0,
+  "T_FRONT_acetate": 40,
+  "T_FRONT_metal": 30
+ },
+ "c_px": 400.0,
+ "mm_per_px_front": 0.175,
+ "front_plane_distance_mm": 1171.8604286936165,
+ "z_front_plane_mm": 3.139571306383459,
+ "top_mm_per_px": 0.18474787954580327,
+ "wrap_coef": [
+  -0.04369424748593652,
+  -0.001502428653027501,
+  -1.3417002618946669e-08
+ ],
+ "front_depth_mm": 4.313437798925548,
+ "halfwidth_mm": 63.787499999999994,
+ "arms": {
+  "L": {
+   "path_length_mm": 143.2252380543861,
+   "printed_temple_mm": 140,
+   "width_mm": 3.1787609608566005,
+   "height_mm": 4.253271168845393
+  },
+  "R": {
+   "path_length_mm": 143.22566731291553,
+   "printed_temple_mm": 140,
+   "width_mm": 3.1787609608566005,
+   "height_mm": 4.253271168845393
+  }
+ },
+ "rim_width_px_estimate": 23.0,
+ "front_pixels_removed_as_arm": 22,
+ "materials": {
+  "frame_median_srgb": [
+   145.0,
+   97.0,
+   66.0
+  ],
+  "lens_transmission_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "frame_material": {
+   "name": "m1_acetate",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.2831487404299921,
+     0.11953842798834562,
+     0.05448027644244237,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.25
+   },
+   "extensions": {
+    "KHR_materials_clearcoat": {
+     "clearcoatFactor": 1.0,
+     "clearcoatRoughnessFactor": 0.05
+    }
+   }
+  },
+  "lens_material": {
+   "name": "m1_lens",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.03
+   },
+   "extensions": {
+    "KHR_materials_transmission": {
+     "transmissionFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    },
+    "KHR_materials_volume": {
+     "thicknessFactor": 0.002
+    }
+   }
+  }
+ },
+ "glb_bytes": 11057388,
+ "triangles": 460488,
+ "seconds": 0.6383881568908691
+}

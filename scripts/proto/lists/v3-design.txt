@@ -1,0 +1,6 @@
+# r18 version 3: design data (NOT judged). The version 2 page with lmlog=1 (the 21 hand points of
+# every picture), on the four old videos, to study how the closed pinch is read next to the face.
+run=D-pinch video=head-v3-pinch shotEveryMs=0 extra=lmlog=1
+run=D-turn video=head-v3-pinch-turn shotEveryMs=0 extra=lmlog=1
+run=D-turnr video=head-v3-pinch-turn-r shotEveryMs=0 extra=lmlog=1
+run=D-touch video=head-v3-touch shotEveryMs=0 extra=lmlog=1

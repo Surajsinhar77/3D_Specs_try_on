@@ -1,0 +1,2 @@
+# r15: C1 again (its first recording at 12:13 failed: the start button was not found in 30 s)
+control-base.json product=control run=C1-occlude video=head-v2-hand-front recordS=36 url=http://127.0.0.1:8791/rig/measure/control.html?page=sim3d&video=head-v2-hand-front&hand=occlude

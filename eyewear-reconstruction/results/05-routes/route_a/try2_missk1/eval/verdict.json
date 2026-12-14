@@ -1,0 +1,87 @@
+{
+ "label": "computer-made renders of a real scan, exact cameras; not real photos",
+ "gate1": {
+  "A": [
+   -1.7250000000000085,
+   false
+  ],
+  "B": [
+   -0.5750000000000028,
+   false
+  ],
+  "DBL": [
+   2.8500000000000085,
+   false
+  ],
+  "front_width": [
+   1.0224506258964539,
+   false
+  ],
+  "temple_L15": [
+   3.1029437999999914,
+   false
+  ]
+ },
+ "gate1_pass": false,
+ "gate3": {
+  "chamfer": [
+   1.4042252304074443,
+   false
+  ],
+  "h95": [
+   3.4942462867994104,
+   false
+  ],
+  "f05": [
+   0.5112255463683685,
+   false
+  ],
+  "f1": [
+   0.7530600185244393,
+   false
+  ],
+  "parts_all_present": false
+ },
+ "gate3_pass": false,
+ "parts": {
+  "rim_R": "present",
+  "bridge": "distorted",
+  "rim_L": "present",
+  "temple_R": "distorted",
+  "temple_L": "distorted",
+  "hinge_R": "distorted",
+  "hinge_L": "distorted",
+  "lens_opening_L": "present",
+  "lens_opening_R": "present"
+ },
+ "gate4": {
+  "heldout_iou": {
+   "3": 0.8281651848041737,
+   "7": 0.8661673000996273,
+   "11": 0.7314357546915686,
+   "15": 0.8042911371513451
+  },
+  "min": 0.7314357546915686,
+  "pass": false,
+  "build_iou_mean": 0.8845940431100057
+ },
+ "file": {
+  "bytes": 11103084,
+  "triangles": 462584,
+  "pass": false
+ },
+ "dims_recon": {
+  "A": 40.75,
+  "B": 42.0,
+  "DBL": 23.15,
+  "front_width": 128.54906171560287,
+  "temple_L15": 41.59594112500005
+ },
+ "dims_true": {
+  "A": 42.47500000000001,
+  "B": 42.575,
+  "DBL": 20.29999999999999,
+  "front_width": 127.52661108970642,
+  "temple_L15": 38.49299732500006
+ }
+}

@@ -1,0 +1,10 @@
+# Fittingbox start-up with the head held still and facing the camera (head-still-front),
+# fresh profile each time; no reference strip (start-up only)
+fittingbox-base.json run=start-still-1 video=head-still-front recordS=25 reference=false
+fittingbox-base.json run=start-still-2 video=head-still-front recordS=25 reference=false
+fittingbox-base.json run=start-still-3 video=head-still-front recordS=25 reference=false
+fittingbox-base.json run=start-still-cpu4 video=head-still-front recordS=40 reference=false cpu=4
+fittingbox-base.json run=start-still-cpu6 video=head-still-front recordS=50 reference=false cpu=6
+fittingbox-base.json run=start-still-fast4g video=head-still-front recordS=60 reference=false network=fast4g startTimeoutS=300
+fittingbox-base.json run=start-still-slow4g video=head-still-front recordS=120 reference=false network=slow4g startTimeoutS=300 screencastMaxWidth=640
+fittingbox-base.json run=start-still-3g video=head-still-front recordS=300 reference=false network=3g startTimeoutS=600 screencastMaxWidth=640

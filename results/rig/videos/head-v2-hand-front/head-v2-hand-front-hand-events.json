@@ -1,0 +1,51 @@
+{
+ "video": "head-v2-hand-front",
+ "events": [
+  {
+   "event": 1,
+   "rise_start_frame": 240,
+   "hand_first_seen_frame": 241,
+   "zone_enter_frame": 250,
+   "half_zone_first_frame": 252,
+   "half_zone_last_frame": 282,
+   "eyes_covered_first_frame": 252,
+   "eyes_covered_last_frame": 282,
+   "both_eyes_covered_frames": 29,
+   "leave_frame": 285,
+   "hand_gone_frame": 294,
+   "yaw_at_leave_deg": 0.0,
+   "eyes_covered_s": 1.033
+  },
+  {
+   "event": 2,
+   "rise_start_frame": 480,
+   "hand_first_seen_frame": 481,
+   "zone_enter_frame": 490,
+   "half_zone_first_frame": 492,
+   "half_zone_last_frame": 522,
+   "eyes_covered_first_frame": 492,
+   "eyes_covered_last_frame": 522,
+   "both_eyes_covered_frames": 29,
+   "leave_frame": 525,
+   "hand_gone_frame": 534,
+   "yaw_at_leave_deg": 0.0,
+   "eyes_covered_s": 1.033
+  },
+  {
+   "event": 3,
+   "rise_start_frame": 720,
+   "hand_first_seen_frame": 721,
+   "zone_enter_frame": 730,
+   "half_zone_first_frame": 732,
+   "half_zone_last_frame": 762,
+   "eyes_covered_first_frame": 732,
+   "eyes_covered_last_frame": 762,
+   "both_eyes_covered_frames": 29,
+   "leave_frame": 765,
+   "hand_gone_frame": 774,
+   "yaw_at_leave_deg": 0.0,
+   "eyes_covered_s": 1.033
+  }
+ ],
+ "leave_definition": "first frame after the cover with no hand pixel inside the glasses zone (centre = eye mid-point, half-width 1.0 S, half-height 0.45 S)"
+}

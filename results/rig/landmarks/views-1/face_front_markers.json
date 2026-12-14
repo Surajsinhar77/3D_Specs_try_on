@@ -1,0 +1,26 @@
+{
+  "name": "face_front_markers",
+  "size": 1024,
+  "half": 1.2,
+  "target": [
+    -0.105,
+    1.5,
+    0
+  ],
+  "dir": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "up": [
+    0,
+    1,
+    0
+  ],
+  "note": "pixel (px,py) -> target + ((px+0.5)/size*2-1)*half*right + (1-(py+0.5)/size*2)*half*up"
+}

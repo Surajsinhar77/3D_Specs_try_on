@@ -1,0 +1,92 @@
+{
+ "id": "ebd-romy-black-21070",
+ "variant": "C",
+ "listed": {
+  "A": 49.0,
+  "DBL": 22.0,
+  "temple": 150.0,
+  "B": 41.0,
+  "W": 133.0
+ },
+ "measure_py": {
+  "overall_depth": 155.3968267980963,
+  "front_width": 145.6708461046219,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     11.617639815807351,
+     -29.6188807785511,
+     58.417639815807355,
+     11.7311192214489
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -59.94224548339844,
+     -29.305731877684593,
+     -11.944571509957314,
+     11.491942219436169
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 47.39883698672057,
+  "B": 41.07383704856038,
+  "DBL": 23.562211325764665,
+  "A_L": 46.800000000000004,
+  "A_R": 47.997673973441124,
+  "rim_thickness": 4.9,
+  "halfw": 73.23236018419266,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 152.19869164999974,
+  "temple_L15_R": 152.19869164999974,
+  "temple_L15": 152.19869164999974
+ },
+ "model": {
+  "A_boxed": 48.39883698672057,
+  "B_boxed": 42.07383704856038,
+  "DBL_boxed": 22.562211325764665,
+  "A_visible": 47.39883698672057,
+  "B_visible": 41.07383704856038,
+  "DBL_visible": 23.562211325764665,
+  "W": 145.6708461046219,
+  "temple_iso": 158.5023578799132,
+  "temple_iso_lower_bound_or_raw": 158.5023578799132,
+  "temple_L15_measure_py": 152.19869164999974
+ },
+ "error_mm": {
+  "A_boxed": -0.6011630132794323,
+  "B_boxed": 1.073837048560378,
+  "DBL_boxed": 0.5622113257646646,
+  "A_visible": -1.6011630132794323,
+  "B_visible": 0.0738370485603781,
+  "DBL_visible": 1.5622113257646646,
+  "W": 12.670846104621887,
+  "temple_iso": 8.502357879913205
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 6.5601208209991455,
+ "glb_bytes": 2331152,
+ "triangles": 96272,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune4\\ebd-romy-black-21070_C_overlay.png"
+}

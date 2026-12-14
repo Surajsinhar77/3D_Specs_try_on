@@ -1,0 +1,88 @@
+{
+ "id": "ebd-spencer-black-21053",
+ "variant": "F",
+ "listed": {
+  "A": 58.0,
+  "DBL": 17.0,
+  "temple": 148.0,
+  "B": 44.0,
+  "W": 137.0
+ },
+ "measure_py": {
+  "overall_depth": 8.277777815237641,
+  "front_width": 136.53118908405304,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.393989875912666,
+     -32.53144770860672,
+     60.59166416525841,
+     8.266227319836617
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -61.56070530414581,
+     -32.337486743927,
+     -9.363031946122646,
+     8.46018735319376
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 52.197673823684454,
+  "B": 40.79767456278205,
+  "DBL": 17.757021822035313,
+  "A_L": 52.19767428934574,
+  "A_R": 52.19767335802317,
+  "rim_thickness": null,
+  "halfw": 68.73836368322372,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": null,
+  "temple_L15_R": null,
+  "temple_L15": null
+ },
+ "model": {
+  "A_boxed": 53.197673823684454,
+  "B_boxed": 41.79767456278205,
+  "DBL_boxed": 16.757021822035313,
+  "A_visible": 52.197673823684454,
+  "B_visible": 40.79767456278205,
+  "DBL_visible": 17.757021822035313,
+  "W": 136.53118908405304,
+  "temple_iso": null,
+  "temple_iso_lower_bound_or_raw": null,
+  "temple_L15_measure_py": null
+ },
+ "error_mm": {
+  "A_boxed": -4.802326176315546,
+  "B_boxed": -2.202325437217951,
+  "DBL_boxed": -0.24297817796468735,
+  "A_visible": -5.802326176315546,
+  "B_visible": -3.202325437217951,
+  "DBL_visible": 0.7570218220353127,
+  "W": -0.46881091594696045,
+  "temple_iso": null
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "not measured (trace too short)",
+ "seconds_build": 6.209086179733276,
+ "glb_bytes": 2000064,
+ "triangles": 82984,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune4\\ebd-spencer-black-21053_F_overlay.png"
+}

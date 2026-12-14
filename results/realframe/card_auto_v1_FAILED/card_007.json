@@ -1,0 +1,17 @@
+{
+ "photo": "007",
+ "status": "FAILED: TypeError('Object of type ndarray is not JSON serializable')",
+ "cfg": {
+  "seed": [
+   650,
+   140
+  ],
+  "roi": [
+   480,
+   0,
+   860,
+   200
+  ],
+  "tol": 14
+ }
+}

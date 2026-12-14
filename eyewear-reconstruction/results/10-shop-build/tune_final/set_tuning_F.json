@@ -1,0 +1,270 @@
+{
+ "set": "tuning",
+ "variant": "F",
+ "started": "23:09:11",
+ "frames": [
+  {
+   "id": "zenni-4417721",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -6.191078564524645,
+    "B_boxed": -4.113902247697112,
+    "DBL_boxed": 0.4094354331493335,
+    "A_visible": -7.191078564524645,
+    "B_visible": -5.113902247697112,
+    "DBL_visible": 1.4094354331493335,
+    "W": 0.424582839012146,
+    "temple_iso": null
+   },
+   "model": {
+    "A_boxed": 47.808921435475355,
+    "B_boxed": 37.88609775230289,
+    "DBL_boxed": 15.409435433149334,
+    "A_visible": 46.808921435475355,
+    "B_visible": 36.88609775230289,
+    "DBL_visible": 16.409435433149334,
+    "W": 127.42458283901215,
+    "temple_iso": null,
+    "temple_iso_lower_bound_or_raw": 144.12958610442342,
+    "temple_L15_measure_py": 144.1401129999996
+   },
+   "listed": {
+    "W": 127.0,
+    "DBL": 15.0,
+    "A": 54.0,
+    "B": 42.0,
+    "temple": 145.0
+   },
+   "temple_status": "not measured (front cut by the photo edge; value is a lower bound)",
+   "seconds_build": 0.31268978118896484,
+   "glb_bytes": 1937252,
+   "triangles": 79868,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 0.7576525211334229
+  },
+  {
+   "id": "zenni-125221",
+   "status": "FAIL",
+   "reason": "RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)",
+   "trace": "Traceback (most recent call last):\n  File \"E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\scripts\\10-shop-build\\run_set.py\", line 29, in main\n    build.run(fid, variant, out_dir)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\scripts\\10-shop-build\\build.py\", line 390, in run\n    fi, ring, opens, bridge_cols, mf = front_analysis(ph[\"front\"], sc, variant)\n                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\scripts\\10-shop-build\\build.py\", line 157, in front_analysis\n    raise RuntimeError(\"front cut by the photo's side edge: total width not measurable (variant F)\")\nRuntimeError: front cut by the photo's side edge: total width not measurable (variant F)\n",
+   "seconds_total": 0.025642871856689453
+  },
+  {
+   "id": "zenni-2010621",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -3.3508183620870113,
+    "B_boxed": -3.55074430257082,
+    "DBL_boxed": 0.10414793342351913,
+    "A_visible": -4.350818362087011,
+    "B_visible": -4.55074430257082,
+    "DBL_visible": 1.1041479334235191,
+    "W": 0.45170021057128906,
+    "temple_iso": null
+   },
+   "model": {
+    "A_boxed": 52.64918163791299,
+    "B_boxed": 33.44925569742918,
+    "DBL_boxed": 16.10414793342352,
+    "A_visible": 51.64918163791299,
+    "B_visible": 32.44925569742918,
+    "DBL_visible": 17.10414793342352,
+    "W": 133.4517002105713,
+    "temple_iso": null,
+    "temple_iso_lower_bound_or_raw": 137.20960573963572,
+    "temple_L15_measure_py": 131.02518584999981
+   },
+   "listed": {
+    "W": 133.0,
+    "DBL": 16.0,
+    "A": 56.0,
+    "B": 37.0,
+    "temple": 140.0
+   },
+   "temple_status": "not measured (front cut by the photo edge; value is a lower bound)",
+   "seconds_build": 0.2722928524017334,
+   "glb_bytes": 1805068,
+   "triangles": 74384,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 0.6395437717437744
+  },
+  {
+   "id": "ebd-november-matte-black-19161",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -1.3261625036597238,
+    "B_boxed": -0.4261626437306347,
+    "DBL_boxed": 1.0185830622911425,
+    "A_visible": -2.3261625036597238,
+    "B_visible": -1.4261626437306347,
+    "DBL_visible": 2.0185830622911425,
+    "W": 0.19995391368865967,
+    "temple_iso": -7.375289942876549
+   },
+   "model": {
+    "A_boxed": 48.673837496340276,
+    "B_boxed": 37.573837356269365,
+    "DBL_boxed": 18.018583062291142,
+    "A_visible": 47.673837496340276,
+    "B_visible": 36.573837356269365,
+    "DBL_visible": 19.018583062291142,
+    "W": 130.19995391368866,
+    "temple_iso": 132.62471005712345,
+    "temple_iso_lower_bound_or_raw": 132.62471005712345,
+    "temple_L15_measure_py": 127.8381802
+   },
+   "listed": {
+    "A": 50.0,
+    "DBL": 17.0,
+    "temple": 140.0,
+    "B": 38.0,
+    "W": 130.0
+   },
+   "temple_status": "measured",
+   "seconds_build": 2.2938029766082764,
+   "glb_bytes": 1902936,
+   "triangles": 78448,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 2.736389398574829
+  },
+  {
+   "id": "ebd-romy-black-21070",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -4.851163171231747,
+    "B_boxed": -2.4265126541256876,
+    "DBL_boxed": -0.9983644634485245,
+    "A_visible": -5.851163171231747,
+    "B_visible": -3.4265126541256876,
+    "DBL_visible": 0.001635536551475525,
+    "W": 0.7615847587585449,
+    "temple_iso": -3.2949442092074435
+   },
+   "model": {
+    "A_boxed": 44.14883682876825,
+    "B_boxed": 38.57348734587431,
+    "DBL_boxed": 21.001635536551476,
+    "A_visible": 43.14883682876825,
+    "B_visible": 37.57348734587431,
+    "DBL_visible": 22.001635536551476,
+    "W": 133.76158475875854,
+    "temple_iso": 146.70505579079256,
+    "temple_iso_lower_bound_or_raw": 146.70505579079256,
+    "temple_L15_measure_py": 140.2359500499998
+   },
+   "listed": {
+    "A": 49.0,
+    "DBL": 22.0,
+    "temple": 150.0,
+    "B": 41.0,
+    "W": 133.0
+   },
+   "temple_status": "measured",
+   "seconds_build": 2.133749008178711,
+   "glb_bytes": 2044128,
+   "triangles": 84344,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 2.689384937286377
+  },
+  {
+   "id": "ebd-spencer-black-21053",
+   "status": "built",
+   "error_mm": {
+    "A_boxed": -4.802326176315546,
+    "B_boxed": -2.202325437217951,
+    "DBL_boxed": -0.24297817796468735,
+    "A_visible": -5.802326176315546,
+    "B_visible": -3.202325437217951,
+    "DBL_visible": 0.7570218220353127,
+    "W": 0.2383609414100647,
+    "temple_iso": -13.043034974220802
+   },
+   "model": {
+    "A_boxed": 53.197673823684454,
+    "B_boxed": 41.79767456278205,
+    "DBL_boxed": 16.757021822035313,
+    "A_visible": 52.197673823684454,
+    "B_visible": 40.79767456278205,
+    "DBL_visible": 17.757021822035313,
+    "W": 137.23836094141006,
+    "temple_iso": 134.9569650257792,
+    "temple_iso_lower_bound_or_raw": 134.9569650257792,
+    "temple_L15_measure_py": 130.72863514999983
+   },
+   "listed": {
+    "A": 58.0,
+    "DBL": 17.0,
+    "temple": 148.0,
+    "B": 44.0,
+    "W": 137.0
+   },
+   "temple_status": "measured",
+   "seconds_build": 2.0982227325439453,
+   "glb_bytes": 2156000,
+   "triangles": 89008,
+   "parts": [
+    "rim_R",
+    "bridge",
+    "rim_L",
+    "lens_L",
+    "lens_R",
+    "temple_L",
+    "hinge_L",
+    "temple_R",
+    "hinge_R",
+    "pad_L",
+    "pad_R"
+   ],
+   "seconds_total": 2.562886953353882
+  }
+ ],
+ "finished": "23:09:20"
+}

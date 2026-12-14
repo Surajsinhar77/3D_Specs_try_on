@@ -1,0 +1,179 @@
+{
+ "id": "ebd-morla-black-21868",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 71.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7729_0.jpg",
+  "side": "pl7729_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7729_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 104.0
+  },
+  "front_px_box": [
+   142,
+   224,
+   2257,
+   979
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2116.0,
+  "c_px": 1089.0018365457424,
+  "mm_per_px_front": 0.06519731888167271,
+  "u0": 1197.5,
+  "v_nose": 445.0,
+  "boxes_px": {
+   "L": [
+    1387,
+    295,
+    2097,
+    919
+   ],
+   "R": [
+    300,
+    292,
+    1006,
+    918
+   ]
+  },
+  "bridge_cols": [
+   1006,
+   1387
+  ],
+  "H_front_px": 753.0,
+  "H_front_mm": 49.093581117899554,
+  "v_top_front": 225.0,
+  "Y_top_mm": 14.408607472849669
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 109.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 545.0,
+  "mm_per_px_side": 0.09007996535394414,
+  "v_top_side": 233.0,
+  "u_front": 271,
+  "u_tip": 2125,
+  "tip_start_px": [
+   1965,
+   836.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1262,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 55.0,
+  "trace_px": 1377.400655680241,
+  "straight_px": 433.0,
+  "temple_height_mm": 10.26911605034963,
+  "temple_from_front_surface_mm": 163.08082834043387,
+  "temple_iso_mm": 145.9504580170556,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1257 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.4274298271900909,
+   "tip_mismatch_mm": 0.8440241241704243,
+   "side": 1,
+   "params": [
+    -0.29407666224216444,
+    0.05778944024612806,
+    0.0016686251511227957,
+    6.441790428057845,
+    8.794352335745621,
+    457.4895618078241,
+    406.50684026852457,
+    0.11429468213080407
+   ],
+   "yaw_deg": -16.849351599770234,
+   "pitch_deg": 3.3110910265265994,
+   "roll_deg": 0.09560517874871537,
+   "D_mm": 627.5293407360091,
+   "f_px": 6596.881627942592,
+   "fit_cost_px": 0.43587006843179515,
+   "wrap_deg": 6.54860290688438,
+   "n_outline_points": 3308,
+   "xT_mm": 67.47876337680972,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 145.9504580170556,
+   "temple_far_iso_mm": 148.16214318838448,
+   "near_minus_far_mm": -2.2116851713288668,
+   "boot_near": [
+    148.5787852170816,
+    147.1773664075098,
+    148.21018887910532,
+    148.56397247167436,
+    147.8178180715425,
+    146.578157659268,
+    145.76835024039988,
+    144.87929101491596,
+    149.03769805856982,
+    147.75455907942666,
+    143.45274761120402,
+    145.3597602948709
+   ],
+   "temple_U95_mm": 3.406859126109895,
+   "ortho_temple_iso_mm_item10": 157.08082834043387,
+   "seconds": 7.7243876457214355
+  }
+ },
+ "temple_iso_model_mm": 145.9504580170556,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-morla-black-21868_C.glb",
+ "glb_bytes": 2252892,
+ "triangles": 93000,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 10.440482139587402,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 71.0
+ }
+}

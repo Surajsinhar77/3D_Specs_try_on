@@ -1,0 +1,94 @@
+{
+ "assumptions": "principal point (640,360), square pixels, no skew, no distortion; card 85.60 x 53.98 mm (ID-1) assumed",
+ "photos": [
+  "55\\003_card-scale.jpg",
+  "55\\009_card-scale.jpg",
+  "55\\010_card-scale.jpg"
+ ],
+ "corner_sigma_px": 0.24047791468622848,
+ "per_photo_closed_form": {
+  "55\\003_card-scale.jpg": {
+   "f_from_orthogonality": null,
+   "f_from_equal_length": null
+  },
+  "55\\009_card-scale.jpg": {
+   "f_from_orthogonality": 2189.623662973672,
+   "f_from_equal_length": 501.98218045669734
+  },
+  "55\\010_card-scale.jpg": {
+   "f_from_orthogonality": null,
+   "f_from_equal_length": null
+  }
+ },
+ "joint": {
+  "f_best_px": 765.0,
+  "f_95_low_px": 635.0,
+  "f_95_high_px": 910.0,
+  "interval_reaches_search_edge": false,
+  "rms_reproj_px_at_best": 3.479219595951166,
+  "sse_profile_every_100px": {
+   "300": 148.08358607264313,
+   "400": 147.12909252853285,
+   "500": 146.25395865191976,
+   "600": 145.62531315699417,
+   "700": 145.31032473352298,
+   "800": 145.2740944356462,
+   "900": 145.44436252932772,
+   "1000": 145.7664031506302,
+   "1100": 146.2111717192538,
+   "1200": 146.76222290838163,
+   "1300": 147.40559648601774,
+   "1400": 148.12651796295646,
+   "1500": 148.90959297964025,
+   "1600": 149.7398603601383,
+   "1700": 150.60365310001498,
+   "1800": 151.48905608467064,
+   "1900": 152.38603541000293,
+   "2000": 153.28636309333987,
+   "2100": 154.18343696370397,
+   "2200": 155.07206079823115,
+   "2300": 155.94822212088405,
+   "2400": 156.80888672778184,
+   "2500": 157.65181796181486,
+   "2600": 158.4754226025352,
+   "2700": 159.27862208447903,
+   "2800": 160.06074634879405,
+   "2900": 160.82144718608035,
+   "3000": 161.5606279780593
+  }
+ },
+ "leave_one_out": {
+  "55\\003_card-scale.jpg": {
+   "f_best_px": 300.0,
+   "f_95_low_px": 300.0,
+   "f_95_high_px": 415.0,
+   "reaches_edge": true
+  },
+  "55\\009_card-scale.jpg": {
+   "f_best_px": 635.0,
+   "f_95_low_px": 500.0,
+   "f_95_high_px": 785.0,
+   "reaches_edge": false
+  },
+  "55\\010_card-scale.jpg": {
+   "f_best_px": 1065.0,
+   "f_95_low_px": 945.0,
+   "f_95_high_px": 1200.0,
+   "reaches_edge": false
+  }
+ },
+ "poses_at_best_f": {
+  "55\\003_card-scale.jpg": {
+   "card_tilt_deg_from_facing_camera": 7.3454001297755065,
+   "card_distance_mm": 272.25766758704776
+  },
+  "55\\009_card-scale.jpg": {
+   "card_tilt_deg_from_facing_camera": 10.416808858221996,
+   "card_distance_mm": 257.0295482791411
+  },
+  "55\\010_card-scale.jpg": {
+   "card_tilt_deg_from_facing_camera": 8.9664131933313,
+   "card_distance_mm": 231.91599159803653
+  }
+ }
+}

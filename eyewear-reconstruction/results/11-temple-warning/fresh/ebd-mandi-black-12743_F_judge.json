@@ -1,0 +1,92 @@
+{
+ "id": "ebd-mandi-black-12743",
+ "variant": "F",
+ "listed": {
+  "A": 52.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 32.0,
+  "W": 128.0
+ },
+ "measure_py": {
+  "overall_depth": 134.71309118904173,
+  "front_width": 128.07683646678925,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.074496872723103,
+     -21.079258993268013,
+     56.29082769155502,
+     8.71290359646082
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -57.24405497312546,
+     -21.55866101384163,
+     -9.607547894120216,
+     8.232280611991882
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 47.92641894891858,
+  "B": 29.791552107781172,
+  "DBL": 17.68204476684332,
+  "A_L": 48.21633081883192,
+  "A_R": 47.63650707900524,
+  "rim_thickness": null,
+  "halfw": 64.07683342695236,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 127.2180791000001,
+  "temple_L15_R": 127.2180791000001,
+  "temple_L15": 127.2180791000001
+ },
+ "model": {
+  "A_boxed": 48.92641894891858,
+  "B_boxed": 30.791552107781172,
+  "DBL_boxed": 16.68204476684332,
+  "A_visible": 47.92641894891858,
+  "B_visible": 29.791552107781172,
+  "DBL_visible": 17.68204476684332,
+  "W": 128.07683646678925,
+  "temple_iso": 135.47139500336039,
+  "temple_iso_lower_bound_or_raw": 135.47139500336039,
+  "temple_L15_measure_py": 127.2180791000001
+ },
+ "error_mm": {
+  "A_boxed": -3.073581051081419,
+  "B_boxed": -1.2084478922188282,
+  "DBL_boxed": -0.31795523315668106,
+  "A_visible": -4.073581051081419,
+  "B_visible": -2.208447892218828,
+  "DBL_visible": 0.6820447668433189,
+  "W": 0.0768364667892456,
+  "temple_iso": -4.528604996639615
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 8.781795263290405,
+ "glb_bytes": 1708464,
+ "triangles": 70340,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-mandi-black-12743_F_overlay.png"
+}

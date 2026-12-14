@@ -1,0 +1,122 @@
+{
+ "id": "zenni-4417721",
+ "variant": "F",
+ "scale_input": {
+  "W": 127.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.4,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "zenni",
+ "photos_used": {
+  "front": "4417721-eyeglasses-front-view.jpg",
+  "side": "4417721-eyeglasses-side-view.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "4417721-eyeglasses-angle-view.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 255.0,
+   "thr": 110.0
+  },
+  "front_px_box": [
+   4,
+   0,
+   1195,
+   406
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": true,
+  "W_px": 1192.0,
+  "c_px": 594.0,
+  "mm_per_px_front": 0.10654362416107382,
+  "u0": 600.0,
+  "v_nose": 142.0,
+  "boxes_px": {
+   "L": [
+    677,
+    0,
+    1117,
+    412
+   ],
+   "R": [
+    83,
+    0,
+    523,
+    412
+   ]
+  },
+  "bridge_cols": [
+   523,
+   677
+  ],
+  "H_front_px": 407.0,
+  "H_front_mm": 43.363255033557046,
+  "v_top_front": 0.0,
+  "Y_top_mm": 15.129194630872483
+ },
+ "side": {
+  "seg_side": {
+   "bg": 255.0,
+   "thr": 112.0
+  },
+  "front_end": "right",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 360.0,
+  "mm_per_px_side": 0.12045348620432512,
+  "v_top_side": 2.0,
+  "u_front": 1187,
+  "u_tip": 12,
+  "trace_columns": 1065,
+  "trace_stop": "run merged (front or other temple)",
+  "trace_px": 1142.9115447114464,
+  "straight_px": 111.0,
+  "temple_height_mm": 8.672651006711408,
+  "temple_from_front_surface_mm": 151.0380169523442,
+  "temple_iso_mm": 145.0380169523442,
+  "temple_status": "measured"
+ },
+ "temple_iso_model_mm": 144.89667569083608,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune1\\zenni-4417721_F.glb",
+ "glb_bytes": 4052228,
+ "triangles": 167984,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 0.3361048698425293
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>r21 frame3d renderer</title>
+<style>body { margin: 0; background: #222; color: #ddd; font: 13px sans-serif; } canvas { display: block; }</style>
+<script type="importmap">{ "imports": { "three": "/web/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="status">loading...</div>
+<script type="module">
+// window.renderJob(job) renders one .glb from a list of cameras and saves PNGs under
+// results/frame3d/<job.outDir>/ through the local server.
+//   job.glb      URL of the model (e.g. /res/gt/J1/J1.glb)
+//   job.views    [{name, pos:[x,y,z], target:[x,y,z], up:[x,y,z], fovy, w, h}]   (metres, degrees)
+//   job.kinds    any of 'photo' (studio light, plain background), 'mask' (white object on black),
+//                'plate' (the same photo setup with the object hidden)
+//   job.bg       background colour [r,g,b] in 0..1 (sRGB) for photos; default [0.82,0.82,0.82]
+//   job.light    'studio' (default) or 'studio2' (a second light set, not used by the inputs)
+// Lighting: an environment map made from a small room with three soft panels (PMREM), plus
+// one directional key light. Tone mapping ACES, exposure 1.0, sRGB output.
+import * as THREE from 'three';
+import { GLTFLoader } from '/web/vendor/GLTFLoader.js';
+
+const status = document.getElementById('status');
+let renderer = null;
+
+function makeRenderer(w, h) {
+  if (renderer && renderer.domElement.width === w && renderer.domElement.height === h) return renderer;
+  if (renderer) { renderer.domElement.remove(); renderer.dispose(); }
+  renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(1);
+  renderer.setSize(w, h, false);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  document.body.appendChild(renderer.domElement);
+  return renderer;
+}
+
+function studioEnv(r, which) {
+  const room = new THREE.Scene();
+  const wall = new THREE.MeshBasicMaterial({ color: which === 'studio2' ? 0x6a6050 : 0x5a5a5a, side: THREE.BackSide });
+  room.add(new THREE.Mesh(new THREE.BoxGeometry(10, 6, 10), wall));
+  const panel = (w, h, pos, look, intensity, color = 0xffffff) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
+      new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(intensity), side: THREE.DoubleSide }));
+    m.position.set(...pos); m.lookAt(...look); room.add(m);
+  };
+  if (which === 'backlit') {
+    // backlit turntable: the room is nearly dark; only the white backdrop (the background colour) glows
+    wall.color.setHex(0x050505);
+    panel(4, 3, [0, 2.9, 0], [0, 0, 0], 0.15);
+  } else if (which === 'studio2') {
+    panel(3, 2, [-3.5, 2, 2], [0, 0, 0], 5, 0xffe0c0);
+    panel(1, 4, [4.5, 0, -2], [0, 0, 0], 3, 0xc0d0ff);
+  } else {
+    panel(4, 3, [0, 2.9, 0], [0, 0, 0], 4);          // top softbox
+    panel(2.5, 3, [-3.5, 1.0, 3.0], [0, 0, 0], 6);   // front-left
+    panel(2.5, 3, [3.5, 0.5, 3.0], [0, 0, 0], 3);    // front-right (fill)
+    panel(6, 1, [0, -1, -4.9], [0, 0, 0], 1.5);      // back strip
+  }
+  const pm = new THREE.PMREMGenerator(r);
+  const env = pm.fromScene(room, 0.02).texture;
+  pm.dispose();
+  return env;
+}
+
+const loader = new GLTFLoader();
+const cache = new Map();
+async function loadModel(url) {
+  if (!cache.has(url)) cache.set(url, await loader.loadAsync(url));
+  return cache.get(url).scene;
+}
+
+async function post(rel, body) {
+  const a = await fetch(`/save?path=${encodeURIComponent(rel)}`, { method: 'POST', body });
+  if (!a.ok) throw new Error(`save ${rel}: ${a.status}`);
+}
+const toPng = (c) => new Promise((res) => c.toBlob(res, 'image/png'));
+
+window.renderJob = async (job) => {
+  const t0 = performance.now();
+  const model = await loadModel(job.glb);
+  const kinds = job.kinds || ['photo', 'mask'];
+  const bg = new THREE.Color().setRGB(...(job.bg || [0.82, 0.82, 0.82]), THREE.SRGBColorSpace);
+  const done = [];
+  for (const v of job.views) {
+    const r = makeRenderer(v.w, v.h);
+    const scene = new THREE.Scene();
+    scene.add(model);
+    const key = new THREE.DirectionalLight(0xffffff, job.light === 'backlit' ? 0.0 : (job.light === 'studio2' ? 0.8 : 1.5));
+    key.position.set(job.light === 'studio2' ? 1 : -1, 2, 1.5);
+    scene.add(key);
+    const env = studioEnv(r, job.light || 'studio');
+    const cam = new THREE.PerspectiveCamera(v.fovy, v.w / v.h, 0.02, 20);
+    cam.position.set(...v.pos); cam.up.set(...v.up); cam.lookAt(new THREE.Vector3(...v.target));
+    cam.updateMatrixWorld(true);
+    for (const kind of kinds) {
+      if (kind === 'mask') {
+        scene.background = new THREE.Color(0x000000);
+        scene.environment = null;
+        scene.overrideMaterial = new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide });
+        r.toneMapping = THREE.NoToneMapping;
+        model.visible = true;
+      } else {
+        scene.background = bg;
+        scene.environment = env;
+        scene.overrideMaterial = null;
+        r.toneMapping = THREE.ACESFilmicToneMapping;
+        r.toneMappingExposure = 1.0;
+        model.visible = kind !== 'plate';
+      }
+      r.render(scene, cam);
+      await post(`${job.outDir}/${v.name}_${kind}.png`, await toPng(r.domElement));
+      done.push(`${v.name}_${kind}`);
+    }
+    scene.remove(model);
+    env.dispose();
+    status.textContent = `${job.outDir}: ${done.length} images`;
+  }
+  return { images: done.length, ms: Math.round(performance.now() - t0) };
+};
+window.frameReady = true;
+status.textContent = 'ready';
+</script>
+</body>
+</html>

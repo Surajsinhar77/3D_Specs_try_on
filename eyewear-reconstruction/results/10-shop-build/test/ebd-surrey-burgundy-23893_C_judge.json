@@ -1,0 +1,91 @@
+{
+ "id": "ebd-surrey-burgundy-23893",
+ "variant": "C",
+ "listed": {
+  "A": 54.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 40.0,
+  "W": 126.0
+ },
+ "measure_py": {
+  "overall_depth": 149.1787361446768,
+  "front_width": 139.21428471803665,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.059055708348751,
+     -22.861333563923836,
+     60.65673008561134,
+     16.13634079694748
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -62.334902584552765,
+     -22.72997424006462,
+     -9.537226520478725,
+     16.267700120806694
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 52.197675220668316,
+  "B": 38.997674360871315,
+  "DBL": 18.596282228827477,
+  "A_L": 51.59767437726259,
+  "A_R": 52.79767606407404,
+  "rim_thickness": null,
+  "halfw": 69.6922019124031,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 143.57077014999993,
+  "temple_L15_R": 143.57077014999993,
+  "temple_L15": 143.57077014999993
+ },
+ "model": {
+  "A_boxed": 53.197675220668316,
+  "B_boxed": 39.997674360871315,
+  "DBL_boxed": 17.596282228827477,
+  "A_visible": 52.197675220668316,
+  "B_visible": 38.997674360871315,
+  "DBL_visible": 18.596282228827477,
+  "W": 139.21428471803665,
+  "temple_iso": 149.79183243507248,
+  "temple_iso_lower_bound_or_raw": 149.79183243507248,
+  "temple_L15_measure_py": 143.57077014999993
+ },
+ "error_mm": {
+  "A_boxed": -0.8023247793316841,
+  "B_boxed": -0.0023256391286849976,
+  "DBL_boxed": 0.5962822288274765,
+  "A_visible": -1.8023247793316841,
+  "B_visible": -1.002325639128685,
+  "DBL_visible": 1.5962822288274765,
+  "W": 13.214284718036652,
+  "temple_iso": 9.791832435072479
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.8986246585845947,
+ "glb_bytes": 2122976,
+ "triangles": 87584,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-surrey-burgundy-23893_C_overlay.png"
+}

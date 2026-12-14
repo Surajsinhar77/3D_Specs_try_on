@@ -1,0 +1,227 @@
+{
+  "video": "head-v2-hand-front",
+  "variant": "front",
+  "variant_note": "even front light",
+  "lighting": {
+    "note": "even front light",
+    "ambient": 2.4,
+    "lights": [
+      {
+        "dir": [
+          0.15,
+          0.45,
+          1
+        ],
+        "intensity": 2.2
+      }
+    ],
+    "bg": {
+      "gain": 1
+    },
+    "noise": 2
+  },
+  "motion": "hand-front",
+  "motion_segments_s": null,
+  "frames": 1050,
+  "fps": 30,
+  "width": 640,
+  "height": 480,
+  "hand": {
+    "model": "WebXR Input Profiles generic-hand right.glb, MIT licence, Copyright (c) 2019 Amazon (work/downloads/webxr-generic-hand/)",
+    "units_per_metre": 18.433333333333334,
+    "units_note": "eye-centre distance 1.1613 units taken as 63 mm (assumed adult average)",
+    "skin_rgb_hex": "cf9f88",
+    "arm": {
+      "anchorModel": [
+        0.03,
+        -0.075,
+        0.02
+      ],
+      "anchorHead": [
+        0.05,
+        1.66,
+        2.5
+      ],
+      "handScale": 1.08,
+      "tiltDeg": 15,
+      "yawDeg": 0,
+      "forearmDir": [
+        -0.25,
+        -1,
+        0.35
+      ],
+      "forearmBack": 0.02,
+      "downOffset": [
+        -0.8,
+        -5.8,
+        0.9
+      ],
+      "downRollDeg": -20,
+      "pivot": [
+        -0.088,
+        0.9,
+        0.2
+      ]
+    },
+    "fingers": {
+      "flex": [
+        8,
+        12,
+        10
+      ],
+      "spread": {
+        "index-finger": -6,
+        "middle-finger": 0,
+        "ring-finger": 6,
+        "pinky-finger": 10
+      },
+      "thumbIn": 0
+    },
+    "events_s": [
+      8,
+      16,
+      24
+    ],
+    "rise_s": 0.5,
+    "hold_s": 0.8,
+    "lower_s": 0.5,
+    "turn_deg": 0,
+    "zone": "glasses zone: centre = eye mid-point; half-width 1.0 S, half-height 0.45 S; S = eye_dist_px / max(cos(yaw), 0.5)",
+    "masks": "masks/mask_NNNNN.png for every frame with hand_visible = 1: white and opaque = hand or forearm (not hidden by the head), transparent = not",
+    "events": [
+      {
+        "event": 1,
+        "rise_start_frame": 240,
+        "hand_first_seen_frame": 241,
+        "zone_enter_frame": 250,
+        "eyes_covered_first_frame": 252,
+        "eyes_covered_last_frame": 282,
+        "half_zone_covered_first_frame": 250,
+        "leave_frame": 285,
+        "leave_note": "first frame after the cover with no hand pixel inside the glasses zone",
+        "hand_gone_frame": 294
+      },
+      {
+        "event": 2,
+        "rise_start_frame": 480,
+        "hand_first_seen_frame": 481,
+        "zone_enter_frame": 490,
+        "eyes_covered_first_frame": 492,
+        "eyes_covered_last_frame": 522,
+        "half_zone_covered_first_frame": 490,
+        "leave_frame": 525,
+        "leave_note": "first frame after the cover with no hand pixel inside the glasses zone",
+        "hand_gone_frame": 534
+      },
+      {
+        "event": 3,
+        "rise_start_frame": 720,
+        "hand_first_seen_frame": 721,
+        "zone_enter_frame": 730,
+        "eyes_covered_first_frame": 732,
+        "eyes_covered_last_frame": 762,
+        "half_zone_covered_first_frame": 730,
+        "leave_frame": 765,
+        "leave_note": "first frame after the cover with no hand pixel inside the glasses zone",
+        "hand_gone_frame": 774
+      }
+    ]
+  },
+  "picture": "as a camera delivers it: NOT mirrored (the subject's right eye is on the image left)",
+  "camera": {
+    "vertical_fov_deg": 50,
+    "focal_px": 514.6816609222941,
+    "principal_point_px": [
+      320,
+      240
+    ],
+    "at": "origin, looking along -z, +y up, +x image right"
+  },
+  "rest": {
+    "eye_mid_px": [
+      320,
+      200
+    ],
+    "eye_dist_px": 70,
+    "distance_units": 8.538603937932672
+  },
+  "pose_conventions": {
+    "yaw_deg": "positive = the subject turns to his own left (nose moves to the image right)",
+    "pitch_deg": "positive = chin up (looking up)",
+    "roll_deg": "positive = head tilts toward the subject's right shoulder (counter-clockwise in the picture)",
+    "order": "three.js Euler YXZ of (-pitch, yaw, roll); the head turns about the pivot, the shoulders stay still",
+    "pivot_units": [
+      -0.088,
+      0.9,
+      0.2
+    ],
+    "neck_blend_y_units": [
+      -1.7,
+      -0.5
+    ]
+  },
+  "positions": "pivot_* and eyes_mid_* are camera-space positions in head-scan units (real size not known)",
+  "pixels": "px, py: picture coordinates, (0,0) = top-left corner of the top-left pixel",
+  "visible": "1 = the point is not hidden by the head itself (a ray from the camera reaches it)",
+  "landmarks_units": {
+    "eye_r": [
+      -0.66848,
+      1.65359,
+      1.93437
+    ],
+    "eye_l": [
+      0.49266,
+      1.66629,
+      1.94925
+    ],
+    "bridge": [
+      -0.11781,
+      1.85747,
+      2.13034
+    ],
+    "ear_r": [
+      -1.57926,
+      1.68018,
+      0.34404
+    ],
+    "ear_l": [
+      1.35823,
+      1.6665,
+      0.42334
+    ]
+  },
+  "landmarks_how": "eye corners and ear points picked by eye (jobs/eye-picks.json, jobs/ear-picks.json); eye centre = mid-point of its corners; bridge = deepest point of the nose ridge",
+  "code": {
+    "layout": {
+      "cells": 28,
+      "cell": 8,
+      "top": {
+        "x": 208,
+        "y": 4,
+        "horizontal": true
+      },
+      "left": {
+        "x": 4,
+        "y": 128,
+        "horizontal": false
+      },
+      "right": {
+        "x": 628,
+        "y": 128,
+        "horizontal": false
+      },
+      "border": 2,
+      "borderGrey": 128
+    },
+    "bits": "11 bits frame number, most significant first, then 1 even-parity bit; cells 1 = white, 0 = black; cells = [1,0, bits, reversed bits, 0,1]"
+  },
+  "noise_sigma_grey_levels": 2,
+  "render_seconds": 88.2,
+  "ffmpeg": {
+    "frames": 1050,
+    "exitCode": 0,
+    "bytes": 483846358
+  },
+  "head_scan": "Infinite, 3D Head Scan by Lee Perry-Smith, CC BY 3.0, Infinite Realities / www.triplegangers.com, via three.js examples",
+  "segments_note": "segment column: still, rise, cover, lower (the hand), turn (hand-turn: the head turning with no hand)"
+}

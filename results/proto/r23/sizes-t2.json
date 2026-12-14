@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-12T21:58:16.873Z",
+ "note": "brotli 11 and gzip 9 of each file; the server sends a compressed copy only if it saves 5% or more",
+ "files": [
+  {
+   "name": "/mp/wasm/vision_wasm_internal.wasm",
+   "raw": 14936533,
+   "br": 2973827,
+   "gzip": 4269094
+  },
+  {
+   "name": "/models/face_landmarker.task",
+   "raw": 3758596,
+   "br": 3147397,
+   "gzip": 3334083
+  },
+  {
+   "name": "/gl/vendor/three.module.min.js",
+   "raw": 670681,
+   "br": 135314,
+   "gzip": 167030
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.js",
+   "raw": 336957,
+   "br": 67353,
+   "gzip": 81412
+  },
+  {
+   "name": "/mp/vision_bundle.mjs",
+   "raw": 155808,
+   "br": 38156,
+   "gzip": 45058
+  },
+  {
+   "name": "/frames/frame.glb",
+   "raw": 240900,
+   "br": 50055,
+   "gzip": 99420
+  },
+  {
+   "name": "/gl/vendor/GLTFLoader.js",
+   "raw": 108522,
+   "br": 19520,
+   "gzip": 23411
+  },
+  {
+   "name": "/gl/utils/BufferGeometryUtils.js",
+   "raw": 31906,
+   "br": 6001,
+   "gzip": 6878
+  },
+  {
+   "name": "/r23/app.js",
+   "raw": 48224,
+   "br": 14086,
+   "gzip": 15925
+  },
+  {
+   "name": "/r23/gesture.js",
+   "raw": 18032,
+   "br": 4190,
+   "gzip": 4730
+  },
+  {
+   "name": "/r23/glasses.js",
+   "raw": 8856,
+   "br": 2924,
+   "gzip": 3312
+  },
+  {
+   "name": "/r23/pinch.js",
+   "raw": 3873,
+   "br": 1436,
+   "gzip": 1648
+  },
+  {
+   "name": "/r23/tracker-worker.js",
+   "raw": 5736,
+   "br": 1778,
+   "gzip": 2070
+  }
+ ],
+ "total": {
+  "raw": 20324624,
+  "br": 6462037,
+  "gzip": 8054071
+ }
+}

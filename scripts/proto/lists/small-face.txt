@@ -1,0 +1,19 @@
+# r20 way 3 list (written by 22:57:56 by the clock, before its runs; limits of section 2 written 22:47). Each run: a
+# fresh visible Chrome, ONE face model set up on the page's main thread, its set-up and warm-up
+# timed, then its eye centres compared with the rig's ground truth on every sample frame of
+# head-v1-front and head-v1-side. Three rounds; the models take turns inside each round.
+run=SF-land-gpu-1 which=landmarker delegate=GPU
+run=SF-noblend-gpu-1 which=noblend delegate=GPU
+run=SF-det-gpu-1 which=detector delegate=GPU
+run=SF-land-cpu-1 which=landmarker delegate=CPU
+run=SF-det-cpu-1 which=detector delegate=CPU
+run=SF-land-gpu-2 which=landmarker delegate=GPU
+run=SF-noblend-gpu-2 which=noblend delegate=GPU
+run=SF-det-gpu-2 which=detector delegate=GPU
+run=SF-land-cpu-2 which=landmarker delegate=CPU
+run=SF-det-cpu-2 which=detector delegate=CPU
+run=SF-land-gpu-3 which=landmarker delegate=GPU
+run=SF-noblend-gpu-3 which=noblend delegate=GPU
+run=SF-det-gpu-3 which=detector delegate=GPU
+run=SF-land-cpu-3 which=landmarker delegate=CPU
+run=SF-det-cpu-3 which=detector delegate=CPU

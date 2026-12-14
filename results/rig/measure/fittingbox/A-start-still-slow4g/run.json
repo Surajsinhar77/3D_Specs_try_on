@@ -1,0 +1,3212 @@
+{
+ "config": {
+  "product": "fittingbox",
+  "run": "A-start-still-slow4g",
+  "url": "https://vto-demo-native-frame-carousel.fittingbox.com/",
+  "video": "head-still-front",
+  "port": 9334,
+  "profile": "measure-a",
+  "window": [
+   1280,
+   860
+  ],
+  "start": {
+   "texts": [
+    "I agree"
+   ],
+   "timeoutS": 300
+  },
+  "waitAfterLoadMs": 4000,
+  "cpu": 1,
+  "network": {
+   "name": "Slow 4G",
+   "latencyMs": 562.5,
+   "downBps": 180000,
+   "upBps": 84375
+  },
+  "recordS": 120,
+  "reference": false,
+  "referenceAfterGumMs": 3000,
+  "screencast": {
+   "quality": 80,
+   "maxWidth": 640,
+   "maxHeight": 1280
+  }
+ },
+ "startedAt": 1796945114925,
+ "events": [
+  {
+   "what": "free memory ok",
+   "at": 1796945114925,
+   "freeMb": 4483
+  },
+  {
+   "what": "chrome started",
+   "at": 1796945115753,
+   "pid": 40580,
+   "port": 9334
+  },
+  {
+   "what": "attached",
+   "at": 1796945115874,
+   "type": "page",
+   "url": "about:blank",
+   "steps": []
+  },
+  {
+   "what": "navigate",
+   "at": 1796945115879,
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/"
+  },
+  {
+   "what": "load event",
+   "at": 1796945118540,
+   "ms": 2661
+  },
+  {
+   "what": "screencast started",
+   "at": 1796945118543
+  },
+  {
+   "what": "start clicked",
+   "at": 1796945195876,
+   "x": 650,
+   "y": 663,
+   "target": "page",
+   "fallback": false
+  },
+  {
+   "what": "screencast stopped",
+   "at": 1796945315892,
+   "frames": 7949
+  }
+ ],
+ "errors": [],
+ "freeMemMbAtStart": 4483,
+ "othersAtStart": {
+  "r5Chrome9335": false,
+  "r7Chrome9337": false,
+  "r7Heavy": false
+ },
+ "otherAgentChromeAtStart": false,
+ "browserVersion": "Chrome/159.0.8154.58",
+ "navAt": 1796945115879,
+ "loadAt": 1796945118540,
+ "clickAt": 1796945195863,
+ "clickWhere": {
+  "x": 650,
+  "y": 663,
+  "frame": "8D944FC309459C7390A38D08C7DBB1E4",
+  "target": "page"
+ },
+ "gum": [
+  {
+   "calledAt": 1796945196156.7998,
+   "constraints": "{\"video\":{\"facingMode\":{\"ideal\":\"user\"},\"width\":{\"ideal\":640},\"height\":{\"ideal\":480}},\"audio\":false}",
+   "url": "https://vto-advanced.fittingbox.com",
+   "resolvedAt": 1796945196246.2998,
+   "settings": {
+    "aspectRatio": 1.3333333333333333,
+    "deviceId": "f515080a07234c650fe4e197c344e2fad3e48d336ae368b4b2cfbf36bb908fd3",
+    "frameRate": 30,
+    "groupId": "cb397877006b0f9b4602660e2b07a32cf63cb626b83fd312410a7c3883006d9f",
+    "height": 480,
+    "resizeMode": "none",
+    "width": 640
+   },
+   "target": "page"
+  }
+ ],
+ "pageLogs": [],
+ "cpuSamples": [
+  [
+   1796945116885,
+   40.1
+  ],
+  [
+   1796945117897,
+   24.4
+  ],
+  [
+   1796945118900,
+   15.9
+  ],
+  [
+   1796945119903,
+   12
+  ],
+  [
+   1796945120905,
+   40.6
+  ],
+  [
+   1796945121914,
+   10.7
+  ],
+  [
+   1796945122914,
+   1.7
+  ],
+  [
+   1796945123930,
+   5.9
+  ],
+  [
+   1796945124944,
+   13.7
+  ],
+  [
+   1796945125945,
+   10.8
+  ],
+  [
+   1796945126953,
+   11.7
+  ],
+  [
+   1796945127957,
+   10.4
+  ],
+  [
+   1796945128957,
+   21.9
+  ],
+  [
+   1796945129964,
+   13.8
+  ],
+  [
+   1796945130972,
+   12.4
+  ],
+  [
+   1796945131972,
+   4.6
+  ],
+  [
+   1796945132987,
+   11.4
+  ],
+  [
+   1796945133991,
+   19.3
+  ],
+  [
+   1796945134998,
+   39.3
+  ],
+  [
+   1796945136000,
+   21
+  ],
+  [
+   1796945137001,
+   15.2
+  ],
+  [
+   1796945138009,
+   11.4
+  ],
+  [
+   1796945139009,
+   7.7
+  ],
+  [
+   1796945140012,
+   8.1
+  ],
+  [
+   1796945141012,
+   8.7
+  ],
+  [
+   1796945142012,
+   21.3
+  ],
+  [
+   1796945143015,
+   18.8
+  ],
+  [
+   1796945144023,
+   19.8
+  ],
+  [
+   1796945145024,
+   20
+  ],
+  [
+   1796945146025,
+   12.8
+  ],
+  [
+   1796945147024,
+   12
+  ],
+  [
+   1796945148024,
+   10.2
+  ],
+  [
+   1796945149024,
+   11
+  ],
+  [
+   1796945150025,
+   8.2
+  ],
+  [
+   1796945151024,
+   18.4
+  ],
+  [
+   1796945152027,
+   25.8
+  ],
+  [
+   1796945153030,
+   23.9
+  ],
+  [
+   1796945154030,
+   9.1
+  ],
+  [
+   1796945155031,
+   7.4
+  ],
+  [
+   1796945156031,
+   10.8
+  ],
+  [
+   1796945157032,
+   5.9
+  ],
+  [
+   1796945158034,
+   7.7
+  ],
+  [
+   1796945159038,
+   20.5
+  ],
+  [
+   1796945160039,
+   22.7
+  ],
+  [
+   1796945161039,
+   27.2
+  ],
+  [
+   1796945162039,
+   7.8
+  ],
+  [
+   1796945163039,
+   13.9
+  ],
+  [
+   1796945164040,
+   11.2
+  ],
+  [
+   1796945165042,
+   13.6
+  ],
+  [
+   1796945166041,
+   15.7
+  ],
+  [
+   1796945167042,
+   11.9
+  ],
+  [
+   1796945168041,
+   23.4
+  ],
+  [
+   1796945169053,
+   18.1
+  ],
+  [
+   1796945170054,
+   10.6
+  ],
+  [
+   1796945171054,
+   7.7
+  ],
+  [
+   1796945172053,
+   9.5
+  ],
+  [
+   1796945173054,
+   4.6
+  ],
+  [
+   1796945174054,
+   6.3
+  ],
+  [
+   1796945175053,
+   8
+  ],
+  [
+   1796945176059,
+   26.8
+  ],
+  [
+   1796945177058,
+   24.8
+  ],
+  [
+   1796945178060,
+   18.1
+  ],
+  [
+   1796945179070,
+   13.3
+  ],
+  [
+   1796945180069,
+   8.8
+  ],
+  [
+   1796945181069,
+   8.4
+  ],
+  [
+   1796945182069,
+   12.6
+  ],
+  [
+   1796945183069,
+   6.6
+  ],
+  [
+   1796945184070,
+   18.7
+  ],
+  [
+   1796945185069,
+   14.8
+  ],
+  [
+   1796945186070,
+   23.8
+  ],
+  [
+   1796945187069,
+   9
+  ],
+  [
+   1796945188069,
+   8.4
+  ],
+  [
+   1796945189069,
+   12.2
+  ],
+  [
+   1796945190076,
+   10.7
+  ],
+  [
+   1796945191079,
+   3.9
+  ],
+  [
+   1796945192084,
+   17
+  ],
+  [
+   1796945193083,
+   13.2
+  ],
+  [
+   1796945194084,
+   21.2
+  ],
+  [
+   1796945195086,
+   16.6
+  ],
+  [
+   1796945196087,
+   29.9
+  ],
+  [
+   1796945197091,
+   35.4
+  ],
+  [
+   1796945198091,
+   34.2
+  ],
+  [
+   1796945199095,
+   31.6
+  ],
+  [
+   1796945200096,
+   29.3
+  ],
+  [
+   1796945201096,
+   41.7
+  ],
+  [
+   1796945202108,
+   40.6
+  ],
+  [
+   1796945203113,
+   33.4
+  ],
+  [
+   1796945204113,
+   39.7
+  ],
+  [
+   1796945205115,
+   43.8
+  ],
+  [
+   1796945206116,
+   31.9
+  ],
+  [
+   1796945207118,
+   36.4
+  ],
+  [
+   1796945208116,
+   28.9
+  ],
+  [
+   1796945209118,
+   14
+  ],
+  [
+   1796945210119,
+   26
+  ],
+  [
+   1796945211125,
+   21.5
+  ],
+  [
+   1796945212138,
+   31.2
+  ],
+  [
+   1796945213141,
+   35.1
+  ],
+  [
+   1796945214143,
+   28.3
+  ],
+  [
+   1796945215145,
+   34.1
+  ],
+  [
+   1796945216146,
+   25.7
+  ],
+  [
+   1796945217144,
+   30.9
+  ],
+  [
+   1796945218146,
+   23.5
+  ],
+  [
+   1796945219152,
+   26.2
+  ],
+  [
+   1796945220153,
+   12.9
+  ],
+  [
+   1796945221153,
+   19.7
+  ],
+  [
+   1796945222168,
+   43.8
+  ],
+  [
+   1796945223168,
+   48
+  ],
+  [
+   1796945224171,
+   43.5
+  ],
+  [
+   1796945225171,
+   40
+  ],
+  [
+   1796945226175,
+   36.3
+  ],
+  [
+   1796945227174,
+   37.9
+  ],
+  [
+   1796945228173,
+   54
+  ],
+  [
+   1796945229176,
+   26.3
+  ],
+  [
+   1796945230178,
+   26.5
+  ],
+  [
+   1796945231182,
+   21.2
+  ],
+  [
+   1796945232184,
+   24.3
+  ],
+  [
+   1796945233185,
+   30.2
+  ],
+  [
+   1796945234186,
+   45.6
+  ],
+  [
+   1796945235190,
+   46.5
+  ],
+  [
+   1796945236196,
+   44
+  ],
+  [
+   1796945237200,
+   38
+  ],
+  [
+   1796945238199,
+   43
+  ],
+  [
+   1796945239208,
+   29.5
+  ],
+  [
+   1796945240210,
+   19.3
+  ],
+  [
+   1796945241210,
+   12.5
+  ],
+  [
+   1796945242214,
+   22.1
+  ],
+  [
+   1796945243217,
+   20.5
+  ],
+  [
+   1796945244219,
+   14.5
+  ],
+  [
+   1796945245220,
+   33.3
+  ],
+  [
+   1796945246230,
+   38.7
+  ],
+  [
+   1796945247236,
+   23.2
+  ],
+  [
+   1796945248237,
+   31.4
+  ],
+  [
+   1796945249237,
+   41.8
+  ],
+  [
+   1796945250240,
+   18.8
+  ],
+  [
+   1796945251244,
+   27.5
+  ],
+  [
+   1796945252246,
+   27.5
+  ],
+  [
+   1796945253250,
+   19.6
+  ],
+  [
+   1796945254251,
+   16.1
+  ],
+  [
+   1796945255253,
+   16.5
+  ],
+  [
+   1796945256253,
+   27.3
+  ],
+  [
+   1796945257255,
+   27.6
+  ],
+  [
+   1796945258260,
+   27
+  ],
+  [
+   1796945259265,
+   39.6
+  ],
+  [
+   1796945260269,
+   26.3
+  ],
+  [
+   1796945261269,
+   21.3
+  ],
+  [
+   1796945262271,
+   19.9
+  ],
+  [
+   1796945263282,
+   23.1
+  ],
+  [
+   1796945264284,
+   22.7
+  ],
+  [
+   1796945265284,
+   9.1
+  ],
+  [
+   1796945266289,
+   31.1
+  ],
+  [
+   1796945267294,
+   35.7
+  ],
+  [
+   1796945268298,
+   36.9
+  ],
+  [
+   1796945269300,
+   27.8
+  ],
+  [
+   1796945270306,
+   47.5
+  ],
+  [
+   1796945271306,
+   29.8
+  ],
+  [
+   1796945272308,
+   22.5
+  ],
+  [
+   1796945273311,
+   21.2
+  ],
+  [
+   1796945274323,
+   24.7
+  ],
+  [
+   1796945275323,
+   30.1
+  ],
+  [
+   1796945276328,
+   18.3
+  ],
+  [
+   1796945277344,
+   36.6
+  ],
+  [
+   1796945278345,
+   34.2
+  ],
+  [
+   1796945279351,
+   23.8
+  ],
+  [
+   1796945280352,
+   37.2
+  ],
+  [
+   1796945281365,
+   37.9
+  ],
+  [
+   1796945282369,
+   22.8
+  ],
+  [
+   1796945283372,
+   18.3
+  ],
+  [
+   1796945284372,
+   19.3
+  ],
+  [
+   1796945285377,
+   15.7
+  ],
+  [
+   1796945286379,
+   20
+  ],
+  [
+   1796945287385,
+   21.8
+  ],
+  [
+   1796945288384,
+   34.5
+  ],
+  [
+   1796945289391,
+   24.1
+  ],
+  [
+   1796945290397,
+   27.9
+  ],
+  [
+   1796945291404,
+   41.2
+  ],
+  [
+   1796945292410,
+   22.9
+  ],
+  [
+   1796945293411,
+   17.6
+  ],
+  [
+   1796945294425,
+   19
+  ],
+  [
+   1796945295440,
+   18.5
+  ],
+  [
+   1796945296443,
+   16.8
+  ],
+  [
+   1796945297443,
+   31.1
+  ],
+  [
+   1796945298446,
+   46.4
+  ],
+  [
+   1796945299449,
+   43
+  ],
+  [
+   1796945300451,
+   28.5
+  ],
+  [
+   1796945301458,
+   43.8
+  ],
+  [
+   1796945302473,
+   50
+  ],
+  [
+   1796945303479,
+   36.6
+  ],
+  [
+   1796945304489,
+   31.9
+  ],
+  [
+   1796945305489,
+   24.6
+  ],
+  [
+   1796945306497,
+   22.6
+  ],
+  [
+   1796945307499,
+   28.9
+  ],
+  [
+   1796945308505,
+   30.9
+  ],
+  [
+   1796945309509,
+   46.2
+  ],
+  [
+   1796945310509,
+   55.8
+  ],
+  [
+   1796945311512,
+   51.7
+  ],
+  [
+   1796945312518,
+   48.2
+  ],
+  [
+   1796945313519,
+   42.7
+  ],
+  [
+   1796945314520,
+   21.3
+  ],
+  [
+   1796945315521,
+   28.8
+  ]
+ ],
+ "othersAtEnd": {
+  "r5Chrome9335": false,
+  "r7Chrome9337": false,
+  "r7Heavy": false
+ },
+ "otherAgentChromeAtEnd": false,
+ "wallOffset": 1794747993.152288,
+ "requests": [
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/",
+   "type": "Document",
+   "start": 2197122.743381,
+   "bytes": 4081,
+   "chunks": 0,
+   "end": 2197123.501618,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "lastData": 2197123.501553,
+   "startEpochMs": 1796945115896,
+   "endEpochMs": 1796945116654
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/styles-LY5P5NBI.css",
+   "type": "Stylesheet",
+   "start": 2197123.502439,
+   "bytes": 8261,
+   "chunks": 0,
+   "end": 2197124.229653,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197124.229682,
+   "startEpochMs": 1796945116655,
+   "endEpochMs": 1796945117382
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/chunk-SFQB7X5Q.js",
+   "type": "Script",
+   "start": 2197123.503049,
+   "bytes": 212496,
+   "chunks": 0,
+   "end": 2197125.357628,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197125.362476,
+   "startEpochMs": 1796945116655,
+   "endEpochMs": 1796945118510
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/main-5KUPZE2J.js",
+   "type": "Script",
+   "start": 2197123.503198,
+   "bytes": 853,
+   "chunks": 0,
+   "end": 2197124.120284,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197124.121835,
+   "startEpochMs": 1796945116655,
+   "endEpochMs": 1796945117273
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/chunk-TVPECOWA.js",
+   "type": "Script",
+   "start": 2197125.377164,
+   "bytes": 358166,
+   "chunks": 0,
+   "end": 2197128.018634,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197128.025065,
+   "startEpochMs": 1796945118529,
+   "endEpochMs": 1796945121171
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/favicon.ico",
+   "type": "Other",
+   "start": 2197125.381804,
+   "bytes": 4078,
+   "chunks": 0,
+   "end": 2197126.110055,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "lastData": 2197126.109976,
+   "startEpochMs": 1796945118534,
+   "endEpochMs": 1796945119262
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/?htmlContainerId=my-fitmix-container&apiKey=(removed)",
+   "type": "Document",
+   "start": 2197128.042857,
+   "bytes": 12705,
+   "chunks": 0,
+   "end": 2197128.731902,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "lastData": 2197128.731905,
+   "startEpochMs": 1796945121195,
+   "endEpochMs": 1796945121884
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/styles-V7YSA4PC.css",
+   "type": "Stylesheet",
+   "start": 2197128.732419,
+   "bytes": 42584,
+   "chunks": 0,
+   "end": 2197130.247012,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197130.247044,
+   "startEpochMs": 1796945121885,
+   "endEpochMs": 1796945123399
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/chunk-K3TEVAXF.js",
+   "type": "Script",
+   "start": 2197128.732705,
+   "bytes": 739253,
+   "chunks": 0,
+   "end": 2197134.399086,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197134.405812,
+   "startEpochMs": 1796945121885,
+   "endEpochMs": 1796945127551
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/main-DY4G43PR.js",
+   "type": "Script",
+   "start": 2197128.732878,
+   "bytes": 83346,
+   "chunks": 0,
+   "end": 2197130.685201,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197130.689141,
+   "startEpochMs": 1796945121885,
+   "endEpochMs": 1796945123837
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+   "type": "Font",
+   "start": 2197128.735416,
+   "bytes": 37988,
+   "chunks": 37959,
+   "end": 2197130.151933,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197130.163557,
+   "startEpochMs": 1796945121888,
+   "endEpochMs": 1796945123304
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/chunk-3Q6DSVT3.js",
+   "type": "Script",
+   "start": 2197134.42476,
+   "bytes": 765629,
+   "chunks": 0,
+   "end": 2197139.242828,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197139.248881,
+   "startEpochMs": 1796945127577,
+   "endEpochMs": 1796945132395
+  },
+  {
+   "url": "https://vto-advanced-feature.fittingbox.com/config.json",
+   "type": "Fetch",
+   "start": 2197139.294475,
+   "bytes": 654,
+   "chunks": 0,
+   "end": 2197139.914375,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197139.915357,
+   "startEpochMs": 1796945132447,
+   "endEpochMs": 1796945133067
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:init",
+   "type": "Other",
+   "start": 2197139.325515,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197139.796446,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945132478,
+   "endEpochMs": 1796945132949
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:liveCompatibility",
+   "type": "Other",
+   "start": 2197139.33224,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197139.796044,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945132485,
+   "endEpochMs": 1796945132948
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:init",
+   "type": "Fetch",
+   "start": 2197139.323896,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197140.401548,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945132476,
+   "endEpochMs": 1796945133554
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:liveCompatibility",
+   "type": "Fetch",
+   "start": 2197139.331121,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197140.397849,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945132483,
+   "endEpochMs": 1796945133550
+  },
+  {
+   "url": "https://product-api.fittingbox.com/license/8Bz0wQIrcAG63HLIckSScPVm52AvTmLGf9wad678Ef1zdZ4JQOWmGw?productName=vto-advanced",
+   "type": "Fetch",
+   "start": 2197139.332479,
+   "bytes": 966,
+   "chunks": 0,
+   "end": 2197139.94538,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197139.945453,
+   "startEpochMs": 1796945132485,
+   "endEpochMs": 1796945133098
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/assets/i18n/en.json",
+   "type": "Fetch",
+   "start": 2197139.337859,
+   "bytes": 30222,
+   "chunks": 0,
+   "end": 2197140.289785,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197140.289859,
+   "startEpochMs": 1796945132490,
+   "endEpochMs": 1796945133442
+  },
+  {
+   "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/FBxLive.js",
+   "type": "Script",
+   "start": 2197139.340829,
+   "bytes": 56825,
+   "chunks": 0,
+   "end": 2197140.460173,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "lastData": 2197140.462992,
+   "startEpochMs": 1796945132493,
+   "endEpochMs": 1796945133612
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/assets/images/vto/icons/spinner.svg",
+   "type": "Image",
+   "start": 2197139.341823,
+   "bytes": 3669,
+   "chunks": 0,
+   "end": 2197139.976419,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197139.976465,
+   "startEpochMs": 1796945132494,
+   "endEpochMs": 1796945133129
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:license:check",
+   "type": "Other",
+   "start": 2197139.947052,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.381032,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133099,
+   "endEpochMs": 1796945133533
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:license:check",
+   "type": "Fetch",
+   "start": 2197139.946291,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197140.967417,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133099,
+   "endEpochMs": 1796945134120
+  },
+  {
+   "url": "https://product-api.fittingbox.com/glasses-metadata/availability/?apiKey=(removed)&uidList=Blink_Round_Black_49,Blink_Round_Black_51,Blink_Round_Blue_49,Blink_Round_Blue_51,Blink_Round_Crystal_49,Blink_Round_Crystal_51,Blink_Round_Orange_49,Blink_Round_Orange_51,Blink_Round_TortoiseYellow_49,Blink_R",
+   "type": "Fetch",
+   "start": 2197139.947143,
+   "bytes": 797,
+   "chunks": 0,
+   "end": 2197140.540515,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197140.540786,
+   "startEpochMs": 1796945133099,
+   "endEpochMs": 1796945133693
+  },
+  {
+   "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/fbx-streamgrabber.js",
+   "type": "Script",
+   "start": 2197140.464372,
+   "bytes": 5074,
+   "chunks": 0,
+   "end": 2197141.060072,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "lastData": 2197141.060917,
+   "startEpochMs": 1796945133617,
+   "endEpochMs": 1796945134212
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Other",
+   "start": 2197140.544621,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.969899,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133697,
+   "endEpochMs": 1796945134122
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.546798,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.701869,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133699,
+   "endEpochMs": 1796945133854
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.548701,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.710248,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133701,
+   "endEpochMs": 1796945133863
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.55026,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.979465,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133703,
+   "endEpochMs": 1796945134132
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.551683,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.852451,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133704,
+   "endEpochMs": 1796945134005
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.554449,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.981315,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133707,
+   "endEpochMs": 1796945134134
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.556658,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.98905,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133709,
+   "endEpochMs": 1796945134141
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Other",
+   "start": 2197140.558554,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.98864,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133711,
+   "endEpochMs": 1796945134141
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.558782,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.98915,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133711,
+   "endEpochMs": 1796945134141
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.559752,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.988849,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133712,
+   "endEpochMs": 1796945134141
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.56127,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.988954,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133714,
+   "endEpochMs": 1796945134141
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.563097,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.991124,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133715,
+   "endEpochMs": 1796945134143
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.564776,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.857697,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133717,
+   "endEpochMs": 1796945134010
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Other",
+   "start": 2197140.566026,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.98987,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133718,
+   "endEpochMs": 1796945134142
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.567652,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.996869,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133720,
+   "endEpochMs": 1796945134149
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Other",
+   "start": 2197140.570684,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.981128,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133723,
+   "endEpochMs": 1796945134133
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.572135,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.997947,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133724,
+   "endEpochMs": 1796945134150
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Other",
+   "start": 2197140.57403,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197141.001936,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133726,
+   "endEpochMs": 1796945134154
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.575467,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197141.007098,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133728,
+   "endEpochMs": 1796945134159
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Other",
+   "start": 2197140.576643,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197141.004551,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133729,
+   "endEpochMs": 1796945134157
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Other",
+   "start": 2197140.577981,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197140.736446,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133730,
+   "endEpochMs": 1796945133889
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame",
+   "type": "Other",
+   "start": 2197140.579515,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197141.022777,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133732,
+   "endEpochMs": 1796945134175
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Fetch",
+   "start": 2197140.543433,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.610526,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133696,
+   "endEpochMs": 1796945134763
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.544805,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197141.351413,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133697,
+   "endEpochMs": 1796945134504
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.546416,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.37578,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133699,
+   "endEpochMs": 1796945134528
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.547709,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197141.641106,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133700,
+   "endEpochMs": 1796945134793
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.549564,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197141.502496,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133702,
+   "endEpochMs": 1796945134655
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.551784,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.688008,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133704,
+   "endEpochMs": 1796945134840
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.554115,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197141.767769,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133706,
+   "endEpochMs": 1796945134920
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Fetch",
+   "start": 2197140.555802,
+   "bytes": 258,
+   "chunks": 0,
+   "end": 2197141.720019,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133708,
+   "endEpochMs": 1796945134872
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.55699,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.814795,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133709,
+   "endEpochMs": 1796945134967
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.558293,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.735757,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133711,
+   "endEpochMs": 1796945134888
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.559468,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197141.752071,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133712,
+   "endEpochMs": 1796945134904
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.561059,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.846475,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133713,
+   "endEpochMs": 1796945134999
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.562835,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.526209,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133715,
+   "endEpochMs": 1796945134678
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Fetch",
+   "start": 2197140.564371,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.830916,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133717,
+   "endEpochMs": 1796945134983
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.565918,
+   "bytes": 258,
+   "chunks": 0,
+   "end": 2197141.86222,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133718,
+   "endEpochMs": 1796945135015
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Fetch",
+   "start": 2197140.567482,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197141.672281,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133720,
+   "endEpochMs": 1796945134825
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.569607,
+   "bytes": 255,
+   "chunks": 0,
+   "end": 2197141.877709,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133722,
+   "endEpochMs": 1796945135030
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Fetch",
+   "start": 2197140.571946,
+   "bytes": 259,
+   "chunks": 0,
+   "end": 2197141.909485,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133724,
+   "endEpochMs": 1796945135062
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.573726,
+   "bytes": 254,
+   "chunks": 0,
+   "end": 2197141.955531,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133726,
+   "endEpochMs": 1796945135108
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant",
+   "type": "Fetch",
+   "start": 2197140.575308,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.925087,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133728,
+   "endEpochMs": 1796945135077
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame:variant:size",
+   "type": "Fetch",
+   "start": 2197140.576535,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197141.410221,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133729,
+   "endEpochMs": 1796945134563
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:frame",
+   "type": "Fetch",
+   "start": 2197140.578195,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197142.019395,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945133730,
+   "endEpochMs": 1796945135172
+  },
+  {
+   "url": "https://eu-assets.i.posthog.com/array/phc_w5sTzjWP434Y6zVfkOUGWVfVQINCLhQqs411zDzkZZY/config.js",
+   "type": "Script",
+   "start": 2197140.596,
+   "bytes": 973,
+   "chunks": 0,
+   "end": 2197141.335415,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197141.336603,
+   "startEpochMs": 1796945133748,
+   "endEpochMs": 1796945134488
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/black-flat.svg",
+   "type": "Image",
+   "start": 2197140.619047,
+   "bytes": 501,
+   "chunks": 0,
+   "end": 2197141.22304,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197141.223496,
+   "startEpochMs": 1796945133771,
+   "endEpochMs": 1796945134375
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/blue-flat.svg",
+   "type": "Image",
+   "start": 2197140.619155,
+   "bytes": 501,
+   "chunks": 0,
+   "end": 2197141.228297,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197141.229219,
+   "startEpochMs": 1796945133771,
+   "endEpochMs": 1796945134381
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/cristal.svg",
+   "type": "Image",
+   "start": 2197140.619185,
+   "bytes": 502,
+   "chunks": 0,
+   "end": 2197141.235581,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197141.236744,
+   "startEpochMs": 1796945133771,
+   "endEpochMs": 1796945134388
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/orange.svg",
+   "type": "Image",
+   "start": 2197140.61921,
+   "bytes": 501,
+   "chunks": 0,
+   "end": 2197141.243918,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197141.244338,
+   "startEpochMs": 1796945133771,
+   "endEpochMs": 1796945134396
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/tortoise-yellow.svg",
+   "type": "Image",
+   "start": 2197140.619234,
+   "bytes": 2061628,
+   "chunks": 0,
+   "end": 2197191.026522,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197191.026471,
+   "startEpochMs": 1796945133772,
+   "endEpochMs": 1796945184179
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/tortoise-blue.svg",
+   "type": "Image",
+   "start": 2197140.619257,
+   "bytes": 1883514,
+   "chunks": 0,
+   "end": 2197189.061157,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197189.061342,
+   "startEpochMs": 1796945133772,
+   "endEpochMs": 1796945182213
+  },
+  {
+   "url": "https://images.fittingbox.com/images/glasses/49_black-quarter.png?width=500",
+   "type": "Image",
+   "start": 2197140.620641,
+   "bytes": 49083,
+   "chunks": 0,
+   "end": 2197144.380023,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197144.38002,
+   "startEpochMs": 1796945133773,
+   "endEpochMs": 1796945137532
+  },
+  {
+   "url": "https://images.fittingbox.com/images/glasses/50_black-quarter.png",
+   "type": "Image",
+   "start": 2197140.621045,
+   "bytes": 802732,
+   "chunks": 0,
+   "end": 2197165.90245,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197165.902358,
+   "startEpochMs": 1796945133773,
+   "endEpochMs": 1796945159055
+  },
+  {
+   "url": "https://images.fittingbox.com/images/glasses/43dcd677-877b-4b72-b477-e67586a9b797.png?width=500",
+   "type": "Image",
+   "start": 2197140.621209,
+   "bytes": 73841,
+   "chunks": 0,
+   "end": 2197145.584778,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197145.584783,
+   "startEpochMs": 1796945133773,
+   "endEpochMs": 1796945138737
+  },
+  {
+   "url": "https://images.fittingbox.com/images/glasses/92540fe9-4994-4054-9211-b3149b169ab0.png?width=500",
+   "type": "Image",
+   "start": 2197140.621341,
+   "bytes": 84702,
+   "chunks": 0,
+   "end": 2197145.987315,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197145.987325,
+   "startEpochMs": 1796945133774,
+   "endEpochMs": 1796945139140
+  },
+  {
+   "url": "https://images.fittingbox.com/images/glasses/16069799326133.png?width=500",
+   "type": "Image",
+   "start": 2197140.621533,
+   "bytes": 55633,
+   "chunks": 0,
+   "end": 2197144.802073,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197144.802053,
+   "startEpochMs": 1796945133774,
+   "endEpochMs": 1796945137954
+  },
+  {
+   "url": "https://images.fittingbox.com/images/glasses/15275819434680.png?width=500",
+   "type": "Image",
+   "start": 2197140.621645,
+   "bytes": 81707,
+   "chunks": 0,
+   "end": 2197145.894487,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197145.894443,
+   "startEpochMs": 1796945133774,
+   "endEpochMs": 1796945139047
+  },
+  {
+   "url": "https://eu.i.posthog.com/e/",
+   "type": "Fetch",
+   "start": 2197140.652317,
+   "bytes": 297,
+   "chunks": 0,
+   "end": 2197141.987314,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197141.988668,
+   "startEpochMs": 1796945133805,
+   "endEpochMs": 1796945135140
+  },
+  {
+   "url": "https://eu.i.posthog.com/e/",
+   "type": "Fetch",
+   "start": 2197140.659667,
+   "bytes": 298,
+   "chunks": 0,
+   "end": 2197141.972584,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197141.974429,
+   "startEpochMs": 1796945133812,
+   "endEpochMs": 1796945135125
+  },
+  {
+   "url": "https://eu.i.posthog.com/flags/?v=2",
+   "type": "Fetch",
+   "start": 2197140.66033,
+   "bytes": 489,
+   "chunks": 0,
+   "end": 2197142.003552,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197142.004611,
+   "startEpochMs": 1796945133813,
+   "endEpochMs": 1796945135156
+  },
+  {
+   "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/FBxLive.data",
+   "type": "XHR",
+   "start": 2197141.06309,
+   "bytes": 1723336,
+   "chunks": 0,
+   "end": 2197186.545013,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/octet-stream",
+   "lastData": 2197186.54497,
+   "startEpochMs": 1796945134215,
+   "endEpochMs": 1796945179697
+  },
+  {
+   "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/FBxLive.wasm",
+   "type": "Fetch",
+   "start": 2197141.075964,
+   "bytes": 3202602,
+   "chunks": 0,
+   "end": 2197197.583177,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/wasm",
+   "lastData": 2197197.583176,
+   "startEpochMs": 1796945134228,
+   "endEpochMs": 1796945190735
+  },
+  {
+   "url": "https://eu-assets.i.posthog.com/static/1.438.2/surveys.js",
+   "type": "Script",
+   "start": 2197141.341099,
+   "bytes": 33567,
+   "chunks": 0,
+   "end": 2197144.178481,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197144.179608,
+   "startEpochMs": 1796945134493,
+   "endEpochMs": 1796945137331
+  },
+  {
+   "url": "https://eu-assets.i.posthog.com/static/1.438.2/dead-clicks-autocapture.js",
+   "type": "Script",
+   "start": 2197141.346693,
+   "bytes": 9035,
+   "chunks": 0,
+   "end": 2197142.724266,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197142.725062,
+   "startEpochMs": 1796945134499,
+   "endEpochMs": 1796945135877
+  },
+  {
+   "url": "https://eu-assets.i.posthog.com/static/1.438.2/web-vitals-with-attribution.js",
+   "type": "Script",
+   "start": 2197141.348631,
+   "bytes": 7585,
+   "chunks": 0,
+   "end": 2197142.630132,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197142.630832,
+   "startEpochMs": 1796945134501,
+   "endEpochMs": 1796945135782
+  },
+  {
+   "url": "https://eu.i.posthog.com/e/",
+   "type": "Fetch",
+   "start": 2197143.601137,
+   "bytes": 297,
+   "chunks": 0,
+   "end": 2197144.271023,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197144.272145,
+   "startEpochMs": 1796945136753,
+   "endEpochMs": 1796945137423
+  },
+  {
+   "url": "https://eu.i.posthog.com/i/v0/e/",
+   "type": "Fetch",
+   "start": 2197150.643558,
+   "bytes": 297,
+   "chunks": 0,
+   "end": 2197151.280304,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197151.28114,
+   "startEpochMs": 1796945143796,
+   "endEpochMs": 1796945144433
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:ready",
+   "type": "Fetch",
+   "start": 2197201.684857,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197202.750087,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945194837,
+   "endEpochMs": 1796945195902
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:ready",
+   "type": "Other",
+   "start": 2197201.687005,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197202.147068,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945194839,
+   "endEpochMs": 1796945195299
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:set",
+   "type": "Other",
+   "start": 2197202.163544,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197202.598059,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195316,
+   "endEpochMs": 1796945195750
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:set",
+   "type": "Fetch",
+   "start": 2197202.160751,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197203.226072,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195313,
+   "endEpochMs": 1796945196378
+  },
+  {
+   "url": "https://product-api.fittingbox.com/glasses-metadata/findByApiKey?id=Blink_Round_Black_49&apiKey=(removed)&productName=vto-advanced",
+   "type": "Fetch",
+   "start": 2197202.166344,
+   "bytes": 769,
+   "chunks": 0,
+   "end": 2197202.752701,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197203.084268,
+   "startEpochMs": 1796945195319,
+   "endEpochMs": 1796945195905
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:displayed",
+   "type": "Other",
+   "start": 2197202.175997,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197202.60529,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195328,
+   "endEpochMs": 1796945195758
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:setMode:live",
+   "type": "Other",
+   "start": 2197202.179173,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197202.605947,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195331,
+   "endEpochMs": 1796945195758
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glassesCatalog:displayed",
+   "type": "Fetch",
+   "start": 2197202.173662,
+   "bytes": 258,
+   "chunks": 0,
+   "end": 2197203.274192,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195326,
+   "endEpochMs": 1796945196426
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:setMode:live",
+   "type": "Fetch",
+   "start": 2197202.17636,
+   "bytes": 255,
+   "chunks": 0,
+   "end": 2197203.289886,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195329,
+   "endEpochMs": 1796945196442
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:startVto",
+   "type": "Fetch",
+   "start": 2197202.182329,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197203.336232,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195335,
+   "endEpochMs": 1796945196489
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:startVto",
+   "type": "Other",
+   "start": 2197202.185309,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197202.618712,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195338,
+   "endEpochMs": 1796945195771
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:disclaimer:show",
+   "type": "Other",
+   "start": 2197202.18917,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197202.614066,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195341,
+   "endEpochMs": 1796945195766
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:disclaimer:show",
+   "type": "Fetch",
+   "start": 2197202.187573,
+   "bytes": 255,
+   "chunks": 0,
+   "end": 2197203.30512,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195340,
+   "endEpochMs": 1796945196457
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/assets/images/vto-illustration.svg",
+   "type": "Image",
+   "start": 2197202.193027,
+   "bytes": 12071,
+   "chunks": 0,
+   "end": 2197202.857651,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197202.901695,
+   "startEpochMs": 1796945195345,
+   "endEpochMs": 1796945196010
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/assets/images/warranty.svg",
+   "type": "Image",
+   "start": 2197202.193153,
+   "bytes": 2461,
+   "chunks": 0,
+   "end": 2197202.811076,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197202.903958,
+   "startEpochMs": 1796945195345,
+   "endEpochMs": 1796945195963
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/Sample_Brown.zip",
+   "type": "Fetch",
+   "start": 2197202.21924,
+   "bytes": 11849,
+   "chunks": 11259,
+   "end": 2197203.457923,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197203.465914,
+   "startEpochMs": 1796945195372,
+   "endEpochMs": 1796945196610
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/Sample_Green.zip",
+   "type": "Fetch",
+   "start": 2197202.220289,
+   "bytes": 11850,
+   "chunks": 11260,
+   "end": 2197203.50786,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197203.511484,
+   "startEpochMs": 1796945195373,
+   "endEpochMs": 1796945196660
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/Sample_MirrorPurple.zip",
+   "type": "Fetch",
+   "start": 2197202.220752,
+   "bytes": 11947,
+   "chunks": 11357,
+   "end": 2197203.522805,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197203.540316,
+   "startEpochMs": 1796945195373,
+   "endEpochMs": 1796945196675
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/LENSDIRECT_BrownGradient.zip",
+   "type": "Fetch",
+   "start": 2197202.221077,
+   "bytes": 166146,
+   "chunks": 165555,
+   "end": 2197207.130334,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197207.136942,
+   "startEpochMs": 1796945195373,
+   "endEpochMs": 1796945200283
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/AMV_SS_gradient_BMU_SF_50.zip",
+   "type": "Fetch",
+   "start": 2197202.221421,
+   "bytes": 178769,
+   "chunks": 178178,
+   "end": 2197207.325301,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197207.325559,
+   "startEpochMs": 1796945195374,
+   "endEpochMs": 1796945200478
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/AMV_SS_bicolor_BRS_BI_50.zip",
+   "type": "Fetch",
+   "start": 2197202.22173,
+   "bytes": 170485,
+   "chunks": 169894,
+   "end": 2197207.225106,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197207.234094,
+   "startEpochMs": 1796945195374,
+   "endEpochMs": 1796945200377
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/Sample_PhotochromaticBrown.zip",
+   "type": "Fetch",
+   "start": 2197202.22204,
+   "bytes": 12027,
+   "chunks": 11437,
+   "end": 2197204.44433,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197204.460822,
+   "startEpochMs": 1796945195374,
+   "endEpochMs": 1796945197597
+  },
+  {
+   "url": "https://lens-simulation-colors.s3.eu-west-1.amazonaws.com/Sample_PhotochromaticGreen.zip",
+   "type": "Fetch",
+   "start": 2197202.222278,
+   "bytes": 12026,
+   "chunks": 11436,
+   "end": 2197204.523025,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-zip-compressed",
+   "lastData": 2197204.539941,
+   "startEpochMs": 1796945195375,
+   "endEpochMs": 1796945197675
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:disclaimer:agree",
+   "type": "Fetch",
+   "start": 2197202.723258,
+   "bytes": 258,
+   "chunks": 0,
+   "end": 2197203.771171,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195876,
+   "endEpochMs": 1796945196923
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:disclaimer:agree",
+   "type": "Other",
+   "start": 2197202.724749,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197203.158776,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195877,
+   "endEpochMs": 1796945196311
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:camera:requested",
+   "type": "Other",
+   "start": 2197202.734739,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197203.17545,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195887,
+   "endEpochMs": 1796945196328
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:add:cart:displayed",
+   "type": "Other",
+   "start": 2197202.737275,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197203.175799,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195890,
+   "endEpochMs": 1796945196328
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:camera:requested",
+   "type": "Fetch",
+   "start": 2197202.733552,
+   "bytes": 255,
+   "chunks": 0,
+   "end": 2197203.800769,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195886,
+   "endEpochMs": 1796945196953
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:add:cart:displayed",
+   "type": "Fetch",
+   "start": 2197202.736257,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197203.819433,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945195889,
+   "endEpochMs": 1796945196972
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:find",
+   "type": "Other",
+   "start": 2197203.085733,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197203.317128,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945196238,
+   "endEpochMs": 1796945196469
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:find",
+   "type": "Fetch",
+   "start": 2197203.084878,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197203.938634,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945196237,
+   "endEpochMs": 1796945197091
+  },
+  {
+   "url": "https://assets.fittingbox.com/glasses/fitsource/datav4/7b7e88ae-73ce-40c9-bbda-1be97726a9d7_v1.bin",
+   "type": "Fetch",
+   "start": 2197203.085667,
+   "bytes": 1152832,
+   "chunks": 0,
+   "end": 2197216.748811,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "binary/octet-stream",
+   "lastData": 2197216.778365,
+   "startEpochMs": 1796945196238,
+   "endEpochMs": 1796945209901
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:camera:authorized",
+   "type": "Fetch",
+   "start": 2197203.137544,
+   "bytes": 256,
+   "chunks": 0,
+   "end": 2197203.911759,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945196290,
+   "endEpochMs": 1796945197064
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:camera:authorized",
+   "type": "Other",
+   "start": 2197203.138942,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197203.293052,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945196291,
+   "endEpochMs": 1796945196445
+  },
+  {
+   "url": "https://vto-customer-application-detectionservice.fittingbox.com/detection/8Bz0wQIrcAG63HLIckSScPVm52AvTmLGf9wad678Ef1zdZ4JQOWmGw/af51ce92-4ee0-4a65-b339-ed45ae03defc/vto-advanced",
+   "type": "Other",
+   "start": 2197203.452531,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197203.837003,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945196605,
+   "endEpochMs": 1796945196989
+  },
+  {
+   "url": "https://vto-customer-application-detectionservice.fittingbox.com/detection/8Bz0wQIrcAG63HLIckSScPVm52AvTmLGf9wad678Ef1zdZ4JQOWmGw/af51ce92-4ee0-4a65-b339-ed45ae03defc/vto-advanced",
+   "type": "Fetch",
+   "start": 2197203.449178,
+   "bytes": 580023,
+   "chunks": 487662,
+   "end": 2197214.202667,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197214.203197,
+   "startEpochMs": 1796945196601,
+   "endEpochMs": 1796945207355
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/assets/shared/images/high_latency.svg",
+   "type": "Image",
+   "start": 2197204.25287,
+   "bytes": 3651,
+   "chunks": 0,
+   "end": 2197204.926197,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197204.933215,
+   "startEpochMs": 1796945197405,
+   "endEpochMs": 1796945198078
+  },
+  {
+   "url": "https://eu.i.posthog.com/i/v0/e/",
+   "type": "Fetch",
+   "start": 2197205.745937,
+   "bytes": 297,
+   "chunks": 0,
+   "end": 2197206.433661,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197206.440921,
+   "startEpochMs": 1796945198898,
+   "endEpochMs": 1796945199586
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=Sample_Brown",
+   "type": "Fetch",
+   "start": 2197207.327513,
+   "bytes": 608,
+   "chunks": 0,
+   "end": 2197207.932614,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.960979,
+   "startEpochMs": 1796945200480,
+   "endEpochMs": 1796945201085
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=Sample_Green",
+   "type": "Fetch",
+   "start": 2197207.328112,
+   "bytes": 609,
+   "chunks": 0,
+   "end": 2197207.931519,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.959714,
+   "startEpochMs": 1796945200480,
+   "endEpochMs": 1796945201084
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=Sample_MirrorPurple",
+   "type": "Fetch",
+   "start": 2197207.328803,
+   "bytes": 630,
+   "chunks": 0,
+   "end": 2197207.936097,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.972441,
+   "startEpochMs": 1796945200481,
+   "endEpochMs": 1796945201088
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=LENSDIRECT_BrownGradient",
+   "type": "Fetch",
+   "start": 2197207.329527,
+   "bytes": 646,
+   "chunks": 0,
+   "end": 2197207.960861,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.97469,
+   "startEpochMs": 1796945200482,
+   "endEpochMs": 1796945201113
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=AMV_SS_gradient_BMU_SF_50",
+   "type": "Fetch",
+   "start": 2197207.331682,
+   "bytes": 647,
+   "chunks": 0,
+   "end": 2197207.943401,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.973262,
+   "startEpochMs": 1796945200484,
+   "endEpochMs": 1796945201096
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=AMV_SS_bicolor_BRS_BI_50",
+   "type": "Fetch",
+   "start": 2197207.335574,
+   "bytes": 644,
+   "chunks": 0,
+   "end": 2197207.960494,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.974354,
+   "startEpochMs": 1796945200488,
+   "endEpochMs": 1796945201113
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=Sample_PhotochromaticBrown",
+   "type": "Fetch",
+   "start": 2197207.33788,
+   "bytes": 660,
+   "chunks": 0,
+   "end": 2197207.99201,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.992804,
+   "startEpochMs": 1796945200490,
+   "endEpochMs": 1796945201144
+  },
+  {
+   "url": "https://product-api.fittingbox.com/lens/metadata?apiKey=(removed)&sku=Sample_PhotochromaticGreen",
+   "type": "Fetch",
+   "start": 2197207.339661,
+   "bytes": 661,
+   "chunks": 0,
+   "end": 2197207.992231,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197207.993946,
+   "startEpochMs": 1796945200492,
+   "endEpochMs": 1796945201145
+  },
+  {
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABTFSURBVHgB7Z2NUhRX2sef7hnAABFW3ySrW7rjVqx163UrUPXGXRdN8AqMV7B6BTFXoF5BzBWsXkHMFUgChDe6VZBKvVW+FVdnsYK7uhrYCBGZ6d7z7+nGAWZgntOnP07386uCGZTxA86P5+ucboeERJibm6953sZos0",
+   "type": "Image",
+   "start": 2197208.019678,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197208.019821,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197208.019816,
+   "startEpochMs": 1796945201172,
+   "endEpochMs": 1796945201172
+  },
+  {
+   "url": "https://vto-advanced.fittingbox.com/assets/images/transition/icons/divider.svg",
+   "type": "Image",
+   "start": 2197208.019903,
+   "bytes": 493,
+   "chunks": 0,
+   "end": 2197208.612282,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197208.61587,
+   "startEpochMs": 1796945201172,
+   "endEpochMs": 1796945201765
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_brown.png",
+   "type": "Image",
+   "start": 2197208.020034,
+   "bytes": 7601,
+   "chunks": 0,
+   "end": 2197209.023759,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197209.023739,
+   "startEpochMs": 1796945201172,
+   "endEpochMs": 1796945202176
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_green.png",
+   "type": "Image",
+   "start": 2197208.020117,
+   "bytes": 7507,
+   "chunks": 0,
+   "end": 2197208.95652,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197208.956469,
+   "startEpochMs": 1796945201172,
+   "endEpochMs": 1796945202109
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_mirrorpurple.png",
+   "type": "Image",
+   "start": 2197208.020176,
+   "bytes": 9508,
+   "chunks": 0,
+   "end": 2197209.09483,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197209.101282,
+   "startEpochMs": 1796945201172,
+   "endEpochMs": 1796945202247
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_gradientbrown.png",
+   "type": "Image",
+   "start": 2197208.020237,
+   "bytes": 9499,
+   "chunks": 0,
+   "end": 2197209.099361,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197209.10172,
+   "startEpochMs": 1796945201173,
+   "endEpochMs": 1796945202252
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_gradientpetrolgreen.png",
+   "type": "Image",
+   "start": 2197208.020297,
+   "bytes": 9318,
+   "chunks": 0,
+   "end": 2197209.114133,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197209.121597,
+   "startEpochMs": 1796945201173,
+   "endEpochMs": 1796945202266
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_bicolorbluepink.png",
+   "type": "Image",
+   "start": 2197208.020357,
+   "bytes": 5075,
+   "chunks": 0,
+   "end": 2197208.911308,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197208.922253,
+   "startEpochMs": 1796945201173,
+   "endEpochMs": 1796945202064
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_photochromicbrown.png",
+   "type": "Image",
+   "start": 2197208.020429,
+   "bytes": 20722,
+   "chunks": 0,
+   "end": 2197209.365193,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197209.372995,
+   "startEpochMs": 1796945201173,
+   "endEpochMs": 1796945202517
+  },
+  {
+   "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/lens-color/sample_photochromicgreen.png",
+   "type": "Image",
+   "start": 2197208.020483,
+   "bytes": 18255,
+   "chunks": 0,
+   "end": 2197209.332328,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197209.338716,
+   "startEpochMs": 1796945201173,
+   "endEpochMs": 1796945202485
+  },
+  {
+   "url": "https://eu.i.posthog.com/i/v0/e/",
+   "type": "Fetch",
+   "start": 2197209.424632,
+   "bytes": 297,
+   "chunks": 0,
+   "end": 2197210.041156,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197210.072485,
+   "startEpochMs": 1796945202577,
+   "endEpochMs": 1796945203193
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:downloaded",
+   "type": "Other",
+   "start": 2197216.782626,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197217.210486,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945209935,
+   "endEpochMs": 1796945210363
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:downloaded",
+   "type": "Fetch",
+   "start": 2197216.781288,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197217.799598,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945209934,
+   "endEpochMs": 1796945210952
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:live:success",
+   "type": "Other",
+   "start": 2197216.852766,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197217.283141,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945210005,
+   "endEpochMs": 1796945210435
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:loaded",
+   "type": "Other",
+   "start": 2197216.860697,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197217.295458,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945210013,
+   "endEpochMs": 1796945210448
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:live:success",
+   "type": "Fetch",
+   "start": 2197216.851644,
+   "bytes": 257,
+   "chunks": 0,
+   "end": 2197217.872638,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945210004,
+   "endEpochMs": 1796945211025
+  },
+  {
+   "url": "https://analytics-api.fittingbox.com/analytics/track/fitmix:glasses:loaded",
+   "type": "Fetch",
+   "start": 2197216.859205,
+   "bytes": 258,
+   "chunks": 0,
+   "end": 2197217.904205,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945210011,
+   "endEpochMs": 1796945211056
+  },
+  {
+   "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/envmaps/schadowplatz_desat_V1.bin",
+   "type": "Fetch",
+   "start": 2197216.860221,
+   "bytes": 2948443,
+   "chunks": 0,
+   "end": 2197234.368062,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/octet-stream",
+   "lastData": 2197234.396928,
+   "startEpochMs": 1796945210013,
+   "endEpochMs": 1796945227520
+  }
+ ],
+ "wsFrames": {
+  "count": 0,
+  "bytes": 0
+ },
+ "sessions": [
+  {
+   "type": "page",
+   "url": "about:blank",
+   "setup": [
+    "Page.enable ok",
+    "Page.addScriptToEvaluateOnNewDocument ok",
+    "Runtime.enable ok",
+    "DOM.enable ok",
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Network.emulateNetworkConditions ok",
+    "Target.setAutoAttach ok"
+   ]
+  }
+ ],
+ "screencastFrames": 7949,
+ "frameDir": "work\\measure\\fittingbox\\A-start-still-slow4g\\frames",
+ "endedAt": 1796945316449
+}

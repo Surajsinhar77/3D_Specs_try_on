@@ -1,0 +1,408 @@
+{
+ "set": "dev",
+ "variants": {
+  "F": {
+   "n": 19,
+   "built": 15,
+   "failed": [
+    "zenni-125221: RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)",
+    "zenni-2018921: RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)",
+    "zenni-220421: RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)",
+    "zenni-2025621: RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)"
+   ],
+   "dims": {
+    "A_boxed": {
+     "n_set": 19,
+     "n_measured": 15,
+     "median_abs": 4.101162591576575,
+     "worst_abs": 6.191078564524645,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 1,
+     "within_4.0": 7
+    },
+    "DBL_boxed": {
+     "n_set": 19,
+     "n_measured": 15,
+     "median_abs": 0.9369292110204697,
+     "worst_abs": 1.6808278620243158,
+     "within_0.5": 5,
+     "within_1.0": 10,
+     "within_2.0": 15,
+     "within_4.0": 15
+    },
+    "B_boxed": {
+     "n_set": 19,
+     "n_measured": 15,
+     "median_abs": 2.2753244563937187,
+     "worst_abs": 4.550517763197419,
+     "within_0.5": 2,
+     "within_1.0": 2,
+     "within_2.0": 6,
+     "within_4.0": 13
+    },
+    "temple_iso": {
+     "n_set": 19,
+     "n_measured": 11,
+     "median_abs": 11.566393046930557,
+     "worst_abs": 32.95357353105773,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 2,
+     "within_4.0": 3
+    },
+    "W": {
+     "n_set": 19,
+     "n_measured": 15,
+     "median_abs": 0.3999965786933899,
+     "worst_abs": 0.7615847587585449,
+     "within_0.5": 12,
+     "within_1.0": 15,
+     "within_2.0": 15,
+     "within_4.0": 15
+    },
+    "temple_far": {
+     "n_set": 19,
+     "n_measured": 11,
+     "median_abs": 9.58727189227642,
+     "worst_abs": 30.32819228640696,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 1,
+     "within_4.0": 4
+    },
+    "temple_ortho_item10": {
+     "n_set": 19,
+     "n_measured": 15,
+     "median_abs": 2.213720448454694,
+     "worst_abs": 14.151735299841619,
+     "within_0.5": 3,
+     "within_1.0": 4,
+     "within_2.0": 6,
+     "within_4.0": 10
+    }
+   },
+   "classes": {
+    "zenni-4417721": "NOT RELIABLE",
+    "zenni-125221": "NOT RELIABLE (build failed)",
+    "zenni-2010621": "NOT RELIABLE",
+    "ebd-november-matte-black-19161": "LOW CONFIDENCE",
+    "ebd-romy-black-21070": "LOW CONFIDENCE",
+    "ebd-spencer-black-21053": "LOW CONFIDENCE",
+    "ebd-morla-black-21868": "LOW CONFIDENCE",
+    "zenni-2018921": "NOT RELIABLE (build failed)",
+    "ebd-jasmine-black-22401": "LOW CONFIDENCE",
+    "ebd-bristol-matte-black-13603": "LOW CONFIDENCE",
+    "zenni-220421": "NOT RELIABLE (build failed)",
+    "zenni-2030321": "NOT RELIABLE",
+    "ebd-hubris-matte-black-19037": "LOW CONFIDENCE",
+    "ebd-aura-jet-black-18089": "LOW CONFIDENCE",
+    "zenni-2025621": "NOT RELIABLE (build failed)",
+    "zenni-4444921": "NOT RELIABLE",
+    "ebd-tower-black-20717": "LOW CONFIDENCE",
+    "ebd-surrey-burgundy-23893": "LOW CONFIDENCE",
+    "ebd-effect-black-22005": "LOW CONFIDENCE"
+   },
+   "seconds_total": {
+    "median": 15.500312566757202,
+    "max": 57.30619263648987
+   },
+   "glb_bytes": {
+    "min": 1687000,
+    "max": 2173912
+   },
+   "triangles": {
+    "min": 69424,
+    "max": 89676
+   }
+  },
+  "C": {
+   "n": 19,
+   "built": 19,
+   "failed": [],
+   "dims": {
+    "W": {
+     "n_set": 19,
+     "n_measured": 15,
+     "median_abs": 10.106923162937164,
+     "worst_abs": 13.63100379705429,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 1,
+     "within_4.0": 1
+    },
+    "B_boxed": {
+     "n_set": 19,
+     "n_measured": 19,
+     "median_abs": 0.7507445141673088,
+     "worst_abs": 2.775691904127598,
+     "within_0.5": 6,
+     "within_1.0": 13,
+     "within_2.0": 17,
+     "within_4.0": 19
+    },
+    "temple_iso": {
+     "n_set": 19,
+     "n_measured": 11,
+     "median_abs": 10.469962283061221,
+     "worst_abs": 32.35289650742632,
+     "within_0.5": 0,
+     "within_1.0": 1,
+     "within_2.0": 3,
+     "within_4.0": 4
+    },
+    "A_boxed": {
+     "n_set": 19,
+     "n_measured": 19,
+     "median_abs": 0.7353636957705021,
+     "worst_abs": 1.9570199511945248,
+     "within_0.5": 5,
+     "within_1.0": 13,
+     "within_2.0": 19,
+     "within_4.0": 19
+    },
+    "DBL_boxed": {
+     "n_set": 19,
+     "n_measured": 19,
+     "median_abs": 0.7162247598171163,
+     "worst_abs": 1.9632967337965965,
+     "within_0.5": 5,
+     "within_1.0": 13,
+     "within_2.0": 19,
+     "within_4.0": 19
+    },
+    "temple_far": {
+     "n_set": 19,
+     "n_measured": 11,
+     "median_abs": 5.327660790761485,
+     "worst_abs": 30.33999347585697,
+     "within_0.5": 0,
+     "within_1.0": 1,
+     "within_2.0": 3,
+     "within_4.0": 4
+    },
+    "temple_ortho_item10": {
+     "n_set": 19,
+     "n_measured": 19,
+     "median_abs": 13.646954844755868,
+     "worst_abs": 21.40070458324425,
+     "within_0.5": 1,
+     "within_1.0": 1,
+     "within_2.0": 2,
+     "within_4.0": 3
+    }
+   },
+   "classes": {
+    "zenni-4417721": "NOT RELIABLE",
+    "zenni-125221": "NOT RELIABLE",
+    "zenni-2010621": "NOT RELIABLE",
+    "ebd-november-matte-black-19161": "LOW CONFIDENCE",
+    "ebd-romy-black-21070": "LOW CONFIDENCE",
+    "ebd-spencer-black-21053": "LOW CONFIDENCE",
+    "ebd-morla-black-21868": "LOW CONFIDENCE",
+    "zenni-2018921": "NOT RELIABLE",
+    "ebd-jasmine-black-22401": "LOW CONFIDENCE",
+    "ebd-bristol-matte-black-13603": "LOW CONFIDENCE",
+    "zenni-220421": "NOT RELIABLE",
+    "zenni-2030321": "NOT RELIABLE",
+    "ebd-hubris-matte-black-19037": "LOW CONFIDENCE",
+    "ebd-aura-jet-black-18089": "LOW CONFIDENCE",
+    "zenni-2025621": "NOT RELIABLE",
+    "zenni-4444921": "NOT RELIABLE",
+    "ebd-tower-black-20717": "LOW CONFIDENCE",
+    "ebd-surrey-burgundy-23893": "LOW CONFIDENCE",
+    "ebd-effect-black-22005": "LOW CONFIDENCE"
+   },
+   "seconds_total": {
+    "median": 14.238744258880615,
+    "max": 53.68750786781311
+   },
+   "glb_bytes": {
+    "min": 1866380,
+    "max": 2511844
+   },
+   "triangles": {
+    "min": 76876,
+    "max": 103736
+   }
+  }
+ },
+ "honesty_dimensions_all_rules": {
+  "strict": {
+   "units": 133,
+   "fail": 115,
+   "fail_flagged": 114,
+   "share_fail_flagged": 0.991304347826087,
+   "called_reliable": 3,
+   "reliable_but_fail": 1,
+   "pass": 18,
+   "pass_flagged_false_alarm": 16,
+   "silent_failures": [
+    "zenni-220421 C B_boxed err -0.6003723710775404"
+   ]
+  },
+  "honest_reading": {
+   "units": 133,
+   "fail": 103,
+   "fail_flagged": 103,
+   "share_fail_flagged": 1.0,
+   "called_reliable": 3,
+   "reliable_but_fail": 0,
+   "pass": 30,
+   "pass_flagged_false_alarm": 27,
+   "silent_failures": []
+  }
+ },
+ "honesty_dimensions_photo_only": {
+  "strict": {
+   "units": 133,
+   "fail": 115,
+   "fail_flagged": 63,
+   "share_fail_flagged": 0.5478260869565217,
+   "called_reliable": 64,
+   "reliable_but_fail": 52,
+   "pass": 18,
+   "pass_flagged_false_alarm": 6,
+   "silent_failures": [
+    "zenni-4417721 F A_boxed err -6.191078564524645",
+    "zenni-4417721 F B_boxed err -4.113902247697112",
+    "zenni-2010621 F A_boxed err -3.3508183620870113",
+    "zenni-2010621 F B_boxed err -3.55074430257082",
+    "ebd-november-matte-black-19161 F A_boxed err -1.3261625036597238",
+    "ebd-november-matte-black-19161 F DBL_boxed err 1.0185830622911425",
+    "ebd-romy-black-21070 F A_boxed err -4.851163171231747",
+    "ebd-romy-black-21070 F DBL_boxed err -0.9983644634485245",
+    "ebd-romy-black-21070 F B_boxed err -2.4265126541256876",
+    "ebd-spencer-black-21053 F A_boxed err -4.802326176315546",
+    "ebd-spencer-black-21053 F B_boxed err -2.202325437217951",
+    "ebd-morla-black-21868 F A_boxed err -4.401162151992324",
+    "ebd-morla-black-21868 F DBL_boxed err -0.9369292110204697",
+    "ebd-morla-black-21868 F B_boxed err -2.2753244563937187",
+    "ebd-jasmine-black-22401 F A_boxed err -2.625",
+    "ebd-bristol-matte-black-13603 F A_boxed err -4.101162591576575",
+    "ebd-bristol-matte-black-13603 F DBL_boxed err -0.968587243556982",
+    "ebd-bristol-matte-black-13603 F B_boxed err -1.7261625997722092",
+    "zenni-2030321 F A_boxed err -5.6003727715462475",
+    "zenni-2030321 F DBL_boxed err -1.113798997551207",
+    "zenni-2030321 F B_boxed err -4.550517763197419",
+    "ebd-hubris-matte-black-19037 F A_boxed err -3.751162195950741",
+    "ebd-hubris-matte-black-19037 F DBL_boxed err -1.4443937525153103",
+    "ebd-hubris-matte-black-19037 F B_boxed err -1.7261630654334965",
+    "ebd-aura-jet-black-18089 F A_boxed err -2.8261623717844486",
+    "ebd-aura-jet-black-18089 F DBL_boxed err -0.5856408461928382",
+    "ebd-aura-jet-black-18089 F B_boxed err -1.3261632412672029",
+    "zenni-4444921 F A_boxed err -2.950372608751053",
+    "zenni-4444921 F DBL_boxed err 0.6788933917880087",
+    "zenni-4444921 F B_boxed err -2.3003728106617913",
+    "ebd-tower-black-20717 F A_boxed err -4.901162925362584",
+    "ebd-tower-black-20717 F DBL_boxed err -1.6808278620243158",
+    "ebd-tower-black-20717 F B_boxed err -1.926162951439622",
+    "ebd-tower-black-20717 F temple_iso err -18.81354602762005",
+    "ebd-surrey-burgundy-23893 F A_boxed err -5.674999999999997",
+    "ebd-surrey-burgundy-23893 F DBL_boxed err -1.1499999999999986",
+    "ebd-surrey-burgundy-23893 F B_boxed err -3.4749999999999943",
+    "ebd-effect-black-22005 F A_boxed err -3.801163057237858",
+    "ebd-effect-black-22005 F B_boxed err -2.5261629074811935",
+    "zenni-4417721 C B_boxed err -0.7507445141673088",
+    "zenni-125221 C B_boxed err -1.5459257513284683",
+    "zenni-2010621 C B_boxed err -2.0445655278861494",
+    "ebd-romy-black-21070 C B_boxed err 1.073837048560378",
+    "ebd-spencer-black-21053 C B_boxed err 0.7976745888590813",
+    "zenni-2018921 C B_boxed err -2.775691904127598",
+    "ebd-jasmine-black-22401 C B_boxed err 1.1738377779722242",
+    "ebd-bristol-matte-black-13603 C B_boxed err 0.9500000000000028",
+    "zenni-220421 C B_boxed err -0.6003723710775404",
+    "ebd-hubris-matte-black-19037 C B_boxed err 0.736941758543253",
+    "ebd-aura-jet-black-18089 C B_boxed err 0.7738365828990936",
+    "zenni-4444921 C B_boxed err -0.748155876994133",
+    "ebd-tower-black-20717 C B_boxed err 1.973837206512691"
+   ]
+  },
+  "honest_reading": {
+   "units": 133,
+   "fail": 103,
+   "fail_flagged": 63,
+   "share_fail_flagged": 0.6116504854368932,
+   "called_reliable": 64,
+   "reliable_but_fail": 40,
+   "pass": 30,
+   "pass_flagged_false_alarm": 6,
+   "silent_failures": [
+    "zenni-4417721 F A_boxed err -6.191078564524645",
+    "zenni-4417721 F B_boxed err -4.113902247697112",
+    "zenni-2010621 F A_boxed err -3.3508183620870113",
+    "zenni-2010621 F B_boxed err -3.55074430257082",
+    "ebd-november-matte-black-19161 F A_boxed err -1.3261625036597238",
+    "ebd-november-matte-black-19161 F DBL_boxed err 1.0185830622911425",
+    "ebd-romy-black-21070 F A_boxed err -4.851163171231747",
+    "ebd-romy-black-21070 F B_boxed err -2.4265126541256876",
+    "ebd-spencer-black-21053 F A_boxed err -4.802326176315546",
+    "ebd-spencer-black-21053 F B_boxed err -2.202325437217951",
+    "ebd-morla-black-21868 F A_boxed err -4.401162151992324",
+    "ebd-morla-black-21868 F B_boxed err -2.2753244563937187",
+    "ebd-jasmine-black-22401 F A_boxed err -2.625",
+    "ebd-bristol-matte-black-13603 F A_boxed err -4.101162591576575",
+    "ebd-bristol-matte-black-13603 F B_boxed err -1.7261625997722092",
+    "zenni-2030321 F A_boxed err -5.6003727715462475",
+    "zenni-2030321 F DBL_boxed err -1.113798997551207",
+    "zenni-2030321 F B_boxed err -4.550517763197419",
+    "ebd-hubris-matte-black-19037 F A_boxed err -3.751162195950741",
+    "ebd-hubris-matte-black-19037 F DBL_boxed err -1.4443937525153103",
+    "ebd-hubris-matte-black-19037 F B_boxed err -1.7261630654334965",
+    "ebd-aura-jet-black-18089 F A_boxed err -2.8261623717844486",
+    "ebd-aura-jet-black-18089 F B_boxed err -1.3261632412672029",
+    "zenni-4444921 F A_boxed err -2.950372608751053",
+    "zenni-4444921 F B_boxed err -2.3003728106617913",
+    "ebd-tower-black-20717 F A_boxed err -4.901162925362584",
+    "ebd-tower-black-20717 F DBL_boxed err -1.6808278620243158",
+    "ebd-tower-black-20717 F B_boxed err -1.926162951439622",
+    "ebd-tower-black-20717 F temple_iso err -18.81354602762005",
+    "ebd-surrey-burgundy-23893 F A_boxed err -5.674999999999997",
+    "ebd-surrey-burgundy-23893 F DBL_boxed err -1.1499999999999986",
+    "ebd-surrey-burgundy-23893 F B_boxed err -3.4749999999999943",
+    "ebd-effect-black-22005 F A_boxed err -3.801163057237858",
+    "ebd-effect-black-22005 F B_boxed err -2.5261629074811935",
+    "zenni-125221 C B_boxed err -1.5459257513284683",
+    "zenni-2010621 C B_boxed err -2.0445655278861494",
+    "ebd-romy-black-21070 C B_boxed err 1.073837048560378",
+    "zenni-2018921 C B_boxed err -2.775691904127598",
+    "ebd-jasmine-black-22401 C B_boxed err 1.1738377779722242",
+    "ebd-tower-black-20717 C B_boxed err 1.973837206512691"
+   ]
+  }
+ },
+ "honesty_frames": {
+  "all_rules_strict": {
+   "frame_variants": 38,
+   "fail": 38,
+   "fail_flagged": 38,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass_flagged": 0
+  },
+  "all_rules_honest_reading": {
+   "frame_variants": 38,
+   "fail": 38,
+   "fail_flagged": 38,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass_flagged": 0
+  },
+  "photo_only_strict": {
+   "frame_variants": 38,
+   "fail": 38,
+   "fail_flagged": 37,
+   "called_reliable": 1,
+   "reliable_but_fail": 1,
+   "pass_flagged": 0
+  },
+  "photo_only_honest_reading": {
+   "frame_variants": 38,
+   "fail": 38,
+   "fail_flagged": 37,
+   "called_reliable": 1,
+   "reliable_but_fail": 1,
+   "pass_flagged": 0
+  }
+ }
+}

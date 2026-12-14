@@ -1,0 +1,179 @@
+{
+ "id": "ebd-romy-black-21070",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 71.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7485_0.jpg",
+  "side": "pl7485_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7485_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 108.0
+  },
+  "front_px_box": [
+   142,
+   237,
+   2256,
+   963
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2115.0,
+  "c_px": 1036.5001205981598,
+  "mm_per_px_front": 0.06849975083362865,
+  "u0": 1205.25,
+  "v_nose": 489.0,
+  "boxes_px": {
+   "L": [
+    1381,
+    313,
+    2066,
+    910
+   ],
+   "R": [
+    336,
+    312,
+    1038,
+    912
+   ]
+  },
+  "bridge_cols": [
+   1038,
+   1381
+  ],
+  "H_front_px": 725.0,
+  "H_front_mm": 49.66231935438077,
+  "v_top_front": 238.0,
+  "Y_top_mm": 17.26193721007442
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 105.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 563.0,
+  "mm_per_px_side": 0.0882101587111559,
+  "v_top_side": 284.0,
+  "u_front": 275,
+  "u_tip": 2123,
+  "tip_start_px": [
+   2030,
+   972.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1358,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 68.0,
+  "trace_px": 1561.0119840616057,
+  "straight_px": 398.0,
+  "temple_height_mm": 7.233233014314783,
+  "temple_from_front_surface_mm": 172.80475803113063,
+  "temple_iso_mm": 146.74077937441405,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1284 columns; stop: run merged (front))",
+   "fit_one_minus_iou": 0.5165220781752607,
+   "tip_mismatch_mm": 0.034038907594677426,
+   "side": 1,
+   "params": [
+    -0.23200035912306216,
+    0.08610505870060656,
+    -0.0002922988086858287,
+    6.513788631068096,
+    8.89632540177885,
+    502.27140196497305,
+    426.67987041839376,
+    0.0004417318494357495
+   ],
+   "yaw_deg": -13.292641423270886,
+   "pitch_deg": 4.933456458270964,
+   "roll_deg": -0.016747488094399875,
+   "D_mm": 674.3765477299619,
+   "f_px": 7305.080922272743,
+   "fit_cost_px": 0.5168624672512075,
+   "wrap_deg": 0.025309370649176783,
+   "n_outline_points": 2990,
+   "xT_mm": 70.9384865065623,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 146.74077937441405,
+   "temple_far_iso_mm": 148.7002929001698,
+   "near_minus_far_mm": -1.9595135257557672,
+   "boot_near": [
+    146.80794173626447,
+    144.5890910125175,
+    146.7676509576766,
+    146.60311164434188,
+    146.75147282872177,
+    145.8297161486789,
+    144.02902565027935,
+    148.23414565993656,
+    146.65628603348262,
+    146.89242152338034,
+    146.10301002150834,
+    149.60156108692428
+   ],
+   "temple_U95_mm": 2.8554823267214613,
+   "ortho_temple_iso_mm_item10": 166.80475803113063,
+   "seconds": 7.16394305229187
+  }
+ },
+ "temple_iso_model_mm": 146.74077937441405,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-romy-black-21070_C.glb",
+ "glb_bytes": 2332316,
+ "triangles": 96320,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 9.646794319152832,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 71.0
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "ebd-suze-matte-black-24858",
+ "variant": "F",
+ "listed": {
+  "A": 53.0,
+  "DBL": 19.0,
+  "temple": 145.0,
+  "B": 40.0,
+  "W": 143.0
+ },
+ "measure_py": {
+  "overall_depth": 133.35906737484038,
+  "front_width": 143.29849183559418,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     10.401511502265933,
+     -28.616446477174758,
+     62.55151150226594,
+     9.133553522825242
+    ],
+    "from": "opening",
+    "k": 3
+   },
+   "R": {
+    "box": [
+     -63.94848849773407,
+     -28.66644647717476,
+     -11.248488497734066,
+     9.083553522825241
+    ],
+    "from": "opening",
+    "k": 2
+   }
+  },
+  "A": 52.425000000000004,
+  "B": 37.75,
+  "DBL": 21.65,
+  "A_L": 52.150000000000006,
+  "A_R": 52.7,
+  "rim_thickness": 3.725,
+  "halfw": 71.79848849773407,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 126.44406779999973,
+  "temple_L15_R": 126.44406779999973,
+  "temple_L15": 126.44406779999973
+ },
+ "model": {
+  "A_boxed": 53.425000000000004,
+  "B_boxed": 38.75,
+  "DBL_boxed": 20.65,
+  "A_visible": 52.425000000000004,
+  "B_visible": 37.75,
+  "DBL_visible": 21.65,
+  "W": 143.29849183559418,
+  "temple_iso": 130.447353742332,
+  "temple_iso_lower_bound_or_raw": 130.447353742332,
+  "temple_L15_measure_py": 126.44406779999973
+ },
+ "error_mm": {
+  "A_boxed": 0.42500000000000426,
+  "B_boxed": -1.25,
+  "DBL_boxed": 1.6499999999999986,
+  "A_visible": -0.5749999999999957,
+  "B_visible": -2.25,
+  "DBL_visible": 2.6499999999999986,
+  "W": 0.29849183559417725,
+  "temple_iso": -14.552646257667988
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 39.74337458610535,
+ "glb_bytes": 2222940,
+ "triangles": 91808,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-suze-matte-black-24858_F_overlay.png"
+}

@@ -1,0 +1,4 @@
+# r20 smoke list (design checks, NOT judged), written 22:51: does each new mode run at all?
+run=WS1-W15 mode=W clickAtMs=15000 probe=1 approach=1 rdir=warmup
+run=WS2-I15 mode=I clickAtMs=15000 probe=1 approach=1 rdir=warmup
+run=WS3-J2 mode=J clickAtMs=2000 approach=1 rdir=warmup

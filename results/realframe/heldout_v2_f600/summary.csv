@@ -1,0 +1,29 @@
+photo,f_px,rim_points,rim_within_2px,rim_median_px,iou,iou_tol2px,mean_edge_dist_px,mean_edge_dist_mm,verdict,seconds,note
+003,600.0,272,120,2.68,0.0,0.0,125.44,17.202,fails,11.0,as found
+004,600.0,265,95,3.29,0.003,0.011,152.29,66.866,fails,10.4,both
+005,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+006,600.0,330,107,5.97,0.008,0.011,90.54,18.916,fails,23.6,both
+007,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+008,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+010,600.0,629,412,1.25,0.267,0.362,42.22,13.873,fails,18.1,as found
+011,600.0,294,77,4.35,0.036,0.047,101.12,29.328,fails,9.8,as found
+012,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+013,600.0,303,185,1.49,0.004,0.009,145.66,39.469,fails,17.5,as found
+014,600.0,285,91,5.5,0.017,0.037,171.13,47.852,fails,19.6,as found
+015,600.0,274,126,2.07,0.005,0.011,255.16,49.374,fails,29.6,upside down (Z 180)
+016,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+017,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+018,600.0,355,104,6.22,0.079,0.115,47.14,7.969,fails,16.0,as found
+019,600.0,554,258,2.28,0.088,0.163,88.41,34.41,fails,20.6,turned (Y 180)
+020,600.0,332,160,2.12,0.027,0.043,149.72,25.492,fails,25.6,turned (Y 180)
+021,600.0,408,240,1.71,0.072,0.103,97.68,12.37,fails,16.8,as found
+022,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+024,600.0,290,92,4.74,0.007,0.014,77.8,16.576,fails,11.0,both
+025,600.0,,,,,,,,fails (pose not found),0.2,"two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+026,600.0,420,142,5.82,0.057,0.082,64.61,19.255,fails,11.7,as found
+027,600.0,659,403,1.33,0.105,0.154,89.83,43.406,fails,18.4,as found
+028,600.0,,,,,,,,fails (pose not found),0.3,"two lens openings not found: operands could not be broadcast together with shapes (0,) (2,) "
+029,600.0,300,85,4.01,0.03,0.041,91.36,19.179,fails,10.3,both
+030,600.0,318,173,1.7,0.0,0.0,176.12,46.4,fails,9.9,upside down (Z 180)
+031,600.0,327,101,4.1,0.007,0.018,162.64,73.756,fails,23.5,turned (Y 180)
+032,600.0,239,155,0.88,0.021,0.032,98.64,40.847,fails,18.4,both

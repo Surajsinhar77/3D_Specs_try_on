@@ -1,0 +1,99 @@
+{
+ "id": "J3",
+ "kind": "rimless",
+ "shape": "rect",
+ "printed_A_DBL_temple_mm": [
+  55,
+  17,
+  145
+ ],
+ "true_A_mm": 55.2,
+ "true_DBL_mm": 17.3,
+ "true_temple_path_mm": 144.5,
+ "B_mm": 33.0,
+ "spec": {
+  "kind": "rimless",
+  "shape": "rect",
+  "printed": [
+   55,
+   17,
+   145
+  ],
+  "true_delta": [
+   0.2,
+   0.3,
+   -0.5
+  ],
+  "B": 33.0,
+  "wire_r": 0.75,
+  "wrap_R": 300.0,
+  "frame_mat": "metal_gun",
+  "lens_mat": "tint_brown",
+  "arm_wh": [
+   1.6,
+   2.3
+  ],
+  "splay": 2.5,
+  "bend": 33.0,
+  "lens_thick": 2.4
+ },
+ "note": "for the record only; methods never read this",
+ "glb_bytes": 383400,
+ "part_faults": {
+  "lens_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "pad_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "lens_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "pad_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "bridge": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "hinge_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "hinge_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "arm_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "arm_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  }
+ },
+ "triangles": 15652
+}

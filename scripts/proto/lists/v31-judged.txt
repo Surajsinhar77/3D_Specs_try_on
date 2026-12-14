@@ -1,0 +1,11 @@
+# r18 version 3.1 judged runs (same limits L1 to L7, r18 write-up section 2; written before these
+# runs). Version 3.1 = version 3 + a pull toward or away from the camera counts (the hand's size
+# in the picture), designed from V3-J20's failure; so V3-J20's video judges nothing here.
+# NEW videos rendered after the 3.1 change (L2):
+run=V31-J10z video=head-v5-pinch-turn10z
+run=V31-Jr12z video=head-v5-pinch-turn-r12z
+# videos not used to design 3.1 (they judged version 3; their logs were not used for 3.1):
+run=V31-J20r video=head-v4-pinch-turn-r20
+run=V31-T4 video=head-v4-touch
+run=V31-P1 video=head-v3-pinch
+run=V31-N1 video=head-v3-pinch shotEveryMs=0

@@ -1,0 +1,9 @@
+# r18 version 3, speed, second list (only if the hand thread is dropped in v3-speed.txt): the gate
+# and the smaller hand input WITHOUT the hand thread, each adding ONE change to the line before,
+# the block twice. The pinch video, no screenshots, version 3 rules.
+run=SQ-a1-base video=head-v3-pinch shotEveryMs=0
+run=SQ-a2-gate video=head-v3-pinch shotEveryMs=0 extra=gate=1
+run=SQ-a3-gate-in320 video=head-v3-pinch shotEveryMs=0 extra=gate=1;handin=320
+run=SQ-b1-base video=head-v3-pinch shotEveryMs=0
+run=SQ-b2-gate video=head-v3-pinch shotEveryMs=0 extra=gate=1
+run=SQ-b3-gate-in320 video=head-v3-pinch shotEveryMs=0 extra=gate=1;handin=320

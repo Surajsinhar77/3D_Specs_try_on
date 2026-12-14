@@ -1,0 +1,28 @@
+{
+ "id": "J3",
+ "condition": "clean",
+ "view": "r10_030",
+ "params": {
+  "T_SIL": 14.0,
+  "FG_RATIO": 0.85,
+  "MC_RES": 256,
+  "THRESH": 25.0,
+  "CHUNK": 65536,
+  "PRINTED_SCALE": false
+ },
+ "crop_px": 1217,
+ "mm_per_unit": 164.25299067663968,
+ "scale_from": "camera",
+ "seconds": {
+  "prepare": 0.6545090675354004,
+  "load_model": 25.854086875915527,
+  "forward": 33.64874982833862,
+  "density_grid": 81.26639866828918,
+  "total": 142.31110620498657
+ },
+ "triangles": 24006,
+ "glb_bytes": 578412,
+ "density_max": 814.4276123046875,
+ "torch": "2.11.0+cpu",
+ "threads": 10
+}

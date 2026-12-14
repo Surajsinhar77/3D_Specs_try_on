@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Frame capture (try-ON)</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.4 system-ui, Segoe UI, sans-serif; background: #15171a; color: #e8e8e8; }
+  header { padding: 8px 14px; background: #1f2226; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  header b { color: #fff; }
+  #status { color: #9fd49f; }
+  #status.err { color: #ff8c8c; }
+  main { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; height: calc(100vh - 44px); }
+  section { background: #1c1f23; border-radius: 8px; padding: 10px; display: flex; flex-direction: column; min-height: 0; }
+  h2 { margin: 0 0 8px; font-size: 15px; }
+  #videoWrap { position: relative; background: #000; border-radius: 6px; overflow: hidden; }
+  video { width: 100%; display: block; transform: scaleX(-1); }
+  #guide { position: absolute; inset: 0; pointer-events: none; }
+  #guide .box { position: absolute; left: 15%; right: 15%; top: 25%; bottom: 25%; border: 2px dashed rgba(255,255,255,.55); border-radius: 6px; }
+  #guide .h { position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid rgba(255,255,255,.35); }
+  #guide .v { position: absolute; top: 0; bottom: 0; left: 50%; border-left: 1px solid rgba(255,255,255,.35); }
+  #count { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 120px; font-weight: 700; color: #fff; text-shadow: 0 0 20px #000; pointer-events: none; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; transition: opacity .25s; }
+  #step { margin: 10px 0 6px; padding: 8px 10px; background: #263040; border-radius: 6px; }
+  #step .title { font-size: 16px; font-weight: 700; color: #fff; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0; }
+  button, select { font: inherit; padding: 7px 12px; border-radius: 6px; border: 1px solid #3a3f46; background: #2b3036; color: #eee; cursor: pointer; }
+  button.main { background: #2f6f3e; border-color: #3f8f52; font-weight: 700; }
+  button.warn { background: #6f3a2f; border-color: #8f4f3f; }
+  button:disabled { opacity: .45; cursor: default; }
+  #steps { margin: 6px 0 0; padding-left: 20px; overflow: auto; font-size: 13px; color: #bbb; }
+  #steps li.cur { color: #fff; font-weight: 700; }
+  #steps li .n { color: #9fd49f; }
+  #gallery { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); grid-auto-rows: max-content; gap: 8px; overflow: auto; align-content: start; }
+  .shot { background: #111; border-radius: 6px; cursor: pointer; }
+  .shot img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; display: block; border-radius: 6px 6px 0 0; }
+  #banner { position: absolute; left: 8px; top: 8px; padding: 4px 10px; background: rgba(0,0,0,.65); color: #fff; font-weight: 700; border-radius: 4px; pointer-events: none; }
+  .shot div { padding: 3px 6px; font-size: 12px; color: #ccc; }
+  #big { position: fixed; inset: 0; background: rgba(0,0,0,.9); display: none; align-items: center; justify-content: center; flex-direction: column; }
+  #big img { max-width: 95vw; max-height: 88vh; }
+  #big div { margin-top: 8px; color: #ddd; }
+  .tip { font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+<header>
+  <b>Frame capture</b>
+  <span>Camera: <select id="cam"></select></span>
+  <span id="res">resolution: -</span>
+  <span>Saved: <b id="nsaved">0</b> photos</span>
+  <span class="tip" id="folder"></span>
+  <span id="status">starting...</span>
+</header>
+<main>
+  <section>
+    <h2>Live camera (shown like a mirror; photos are saved the normal way round)</h2>
+    <div id="videoWrap">
+      <video id="video" autoplay playsinline muted></video>
+      <div id="guide"><div class="box"></div><div class="h"></div><div class="v"></div></div>
+      <div id="count"></div>
+      <div id="banner"></div>
+      <div id="flash"></div>
+    </div>
+    <div id="step"><div class="title" id="stepTitle"></div><div id="stepText"></div></div>
+    <div class="row">
+      <button class="main" id="btnShot">Take photo (Space)</button>
+      <button class="main" id="btnHands">Hands-free: all steps (H)</button>
+      <button id="btnAuto">Auto: photo every 2 s (A)</button>
+      <button class="warn" id="btnRetake">Retake last (Backspace)</button>
+      <button id="btnPrev">&larr; Previous step</button>
+      <button id="btnNext">Next step &rarr; (N)</button>
+    </div>
+    <div class="tip">For every photo: the white paper is BEHIND the glasses (the glasses are between the paper and the camera).
+      Hold the glasses by the very END of one arm. Keep the laptop still. Read the box above the buttons: it says exactly what to do now.</div>
+    <ol id="steps"></ol>
+  </section>
+  <section>
+    <h2>Photos saved on the disk (newest first; click to enlarge)</h2>
+    <div id="gallery"></div>
+  </section>
+</main>
+<div id="big"><img id="bigImg" alt=""><div id="bigTxt"></div></div>
+
+<script>
+'use strict';
+const STEPS = [
+  { label: 'background', title: 'Background only: the white paper alone',
+    text: 'Hold the WHITE PAPER up in front of the camera so that it covers the dashed box. Do NOT show the glasses: keep them down on your lap, out of the picture. In the box there must be ONLY the white paper. Hold the paper where you will later hold the glasses in front of it, and keep it still. Press Space; after the 5-second countdown 1 photo is taken. Why: the computer later compares the photos with glasses against this photo; what is different is the glasses.' },
+  { label: 'front', title: 'Front: lenses facing the camera',
+    text: 'Hold the white paper in front of the camera like in the last step. With your other hand hold the glasses IN FRONT of the paper (between the paper and the camera). Lenses facing the camera, both arms open, the frame straight, not tilted. The WHOLE frame must be on the white paper, big inside the dashed box, and sharp on the screen. Hold the glasses by the very end of one arm so your fingers hide as little as possible. Press Space, then hold still: 3 photos are taken.' },
+  { label: 'side-left', title: 'Side: the glasses seen from the side',
+    text: 'Keep the white paper behind the glasses. Turn the glasses a quarter turn, so you see them from the SIDE: one arm runs left to right across the screen and the front of the frame is at one end of it. The whole glasses must be on the white paper. Press Space, then hold still: 2 photos.' },
+  { label: 'side-right', title: 'Other side',
+    text: 'The same as the last step, but turn the glasses the OTHER way, so you now see the other arm from the side. The whole glasses on the white paper. Press Space, then hold still: 2 photos.' },
+  { label: 'top', title: 'From above: the top edge of the frame',
+    text: 'Keep the white paper behind. Tilt the glasses so the camera looks at the TOP EDGE of the frame (the line above the lenses), with the arms going away from the camera, as if you were looking down at glasses lying on a table. Press Space, then hold still: 2 photos.' },
+  { label: 'back', title: 'Back: the inside of the frame',
+    text: 'Keep the white paper behind. Turn the glasses round so the INSIDE faces the camera: the side that touches your face, where the nose pads are. Arms open. Press Space, then hold still: 2 photos.' },
+  { label: 'rotate', title: 'All the way round',
+    text: 'Keep the white paper behind. Press Space; after the countdown, turn the glasses SLOWLY all the way round in front of the paper while photos are taken every 1.5 seconds (20 photos, about 30 seconds). Keep the whole glasses on the white paper all the time.' },
+  { label: 'arm-numbers', title: 'The size numbers printed inside the arm',
+    text: 'The paper is not needed now. Open one arm and turn it so its INSIDE faces the camera: the small printed numbers (for example 49 [] 21 - 145) must face the camera. Bring the arm close until the numbers look as sharp as possible on the screen. Press Space, then hold still: 3 photos. If you cannot read the numbers on the screen, read them on the glasses yourself and type them in the chat.' },
+  { label: 'card-scale', title: 'Size: the glasses with a bank-size card',
+    text: 'For the real size: an ATM / debit / credit card is always 85.60 x 53.98 mm (ISO standard). Use the BACK of the card and cover any numbers with your thumb (the photos stay on this laptop). Hang the glasses on the white paper: both arms over the TOP EDGE of the paper, so the front of the glasses lies flat on the paper, lenses facing the camera. Hold the card flat on the paper just BELOW the glasses with one thumb, its long side left-right. Glasses and the whole card must both be in the picture, flat and facing the camera straight. Press Space; after the countdown hold still: 3 photos.' },
+  { label: 'ruler', title: 'Optional: next to a ruler',
+    text: 'Only if you have a ruler: the glasses lenses-forward with the ruler just below them, both on the white paper inside the dashed box. 2 photos. If you have no ruler, skip this step.' },
+];
+
+const video = document.getElementById('video');
+const statusEl = document.getElementById('status');
+const gallery = document.getElementById('gallery');
+let stepIdx = 0, shotNo = 0, autoTimer = null, busy = false, lastName = null, track = null;
+const pad = (n, w) => String(n).padStart(w, '0');
+const now = new Date();
+const SESSION = `${now.getFullYear()}${pad(now.getMonth() + 1, 2)}${pad(now.getDate(), 2)}-${pad(now.getHours(), 2)}${pad(now.getMinutes(), 2)}${pad(now.getSeconds(), 2)}`;
+document.getElementById('folder').textContent = `folder: results/frame-capture/${SESSION}/`;
+
+function status(msg, err) { statusEl.textContent = msg; statusEl.className = err ? 'err' : ''; }
+async function note(obj) {
+  try { await fetch(`/note?session=${SESSION}`, { method: 'POST', body: JSON.stringify(obj) }); } catch (e) { status('could not write the manifest: ' + e, true); }
+}
+
+function showStep() {
+  const s = STEPS[stepIdx];
+  document.getElementById('stepTitle').textContent = `Step ${stepIdx + 1} of ${STEPS.length}: ${s.title}`;
+  document.getElementById('stepText').textContent = s.text;
+  document.getElementById('banner').textContent = `Now: ${s.title} (${s.count || 0} saved)` + (autoTimer ? '  AUTO ON' : '') + (hf ? '  HANDS-FREE' : '');
+  const ol = document.getElementById('steps');
+  ol.innerHTML = '';
+  STEPS.forEach((st, i) => {
+    const li = document.createElement('li');
+    li.className = i === stepIdx ? 'cur' : '';
+    const n = st.count || 0;
+    li.innerHTML = `${st.title} <span class="n">${n ? '(' + n + ' saved)' : ''}</span>`;
+    li.onclick = () => { stopAuto(); stepIdx = i; showStep(); };
+    ol.appendChild(li);
+  });
+}
+
+async function startCamera(deviceId) {
+  if (track) track.stop();
+  const constraints = { audio: false, video: { width: { ideal: 1920 }, height: { ideal: 1080 } } };
+  if (deviceId) constraints.video.deviceId = { exact: deviceId };
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia(constraints);
+    video.srcObject = stream;
+    track = stream.getVideoTracks()[0];
+    await video.play();
+    const st = track.getSettings();
+    document.getElementById('res').textContent = `resolution: ${video.videoWidth} x ${video.videoHeight}`;
+    status('camera on; ready');
+    await note({ time: new Date().toISOString(), event: 'camera', label: track.label, settings: st, capabilities: track.getCapabilities ? track.getCapabilities() : null, userAgent: navigator.userAgent });
+    const devs = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === 'videoinput');
+    const sel = document.getElementById('cam');
+    sel.innerHTML = '';
+    devs.forEach((d, i) => { const o = document.createElement('option'); o.value = d.deviceId; o.textContent = d.label || `camera ${i + 1}`; if (d.deviceId === st.deviceId) o.selected = true; sel.appendChild(o); });
+  } catch (e) {
+    status('camera did not start: ' + e.name + ' (' + e.message + '). Allow the camera for this page and reload.', true);
+  }
+}
+
+function flash() { const f = document.getElementById('flash'); f.style.opacity = 0.7; setTimeout(() => { f.style.opacity = 0; }, 120); }
+
+async function takePhoto() {
+  if (busy || !video.videoWidth) return;
+  busy = true;
+  const s = STEPS[stepIdx];
+  const c = document.createElement('canvas');
+  c.width = video.videoWidth; c.height = video.videoHeight;
+  c.getContext('2d').drawImage(video, 0, 0);            // not mirrored: the camera's own picture
+  flash();
+  const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.95));
+  shotNo += 1;
+  const name = `${pad(shotNo, 3)}_${s.label}.jpg`;
+  try {
+    const resp = await fetch(`/save?session=${SESSION}&name=${name}`, { method: 'POST', body: blob });
+    if (!resp.ok) throw new Error(await resp.text());
+    lastName = name;
+    s.count = (s.count || 0) + 1;
+    document.getElementById('nsaved').textContent = gallery.children.length + 1;
+    await note({ time: new Date().toISOString(), file: name, step: s.label, width: c.width, height: c.height, bytes: blob.size });
+    addToGallery(name, s.title);
+    status(`saved ${name}`);
+    showStep();
+  } catch (e) {
+    shotNo -= 1;
+    status('NOT saved: ' + e, true);
+  }
+  busy = false;
+}
+
+function addToGallery(name, title) {
+  const d = document.createElement('div');
+  d.className = 'shot'; d.dataset.name = name;
+  const img = new Image();
+  img.src = `/res/${SESSION}/${name}?t=${Date.now()}`;   // read back from the disk
+  img.onerror = () => { d.querySelector('div').textContent = name + ' (could not read back!)'; };
+  const t = document.createElement('div');
+  t.textContent = `${name}  ${title}`;
+  d.appendChild(img); d.appendChild(t);
+  d.onclick = () => { document.getElementById('bigImg').src = img.src; document.getElementById('bigTxt').textContent = `${name}  (${title}) - click anywhere to close`; document.getElementById('big').style.display = 'flex'; };
+  gallery.prepend(d);
+}
+
+async function retake() {
+  if (!lastName) { status('nothing to retake'); return; }
+  const resp = await fetch(`/discard?session=${SESSION}&name=${lastName}`, { method: 'POST' });
+  if (!resp.ok) { status('retake failed: ' + await resp.text(), true); return; }
+  const el = gallery.querySelector(`[data-name="${lastName}"]`);
+  if (el) el.remove();
+  const label = lastName.slice(4, -4);
+  const s = STEPS.find((x) => x.label === label);
+  if (s && s.count) s.count -= 1;
+  document.getElementById('nsaved').textContent = gallery.children.length;
+  status(`${lastName} moved to discarded/; take it again`);
+  lastName = null;
+  showStep();
+}
+
+function stopAuto() {
+  if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
+  document.getElementById('count').textContent = '';
+  document.getElementById('btnAuto').textContent = 'Auto: photo every 2 s (A)';
+}
+function toggleAuto() {
+  if (autoTimer) { stopAuto(); status('auto stopped'); return; }
+  document.getElementById('btnAuto').textContent = 'Stop auto (A)';
+  let n = 3;
+  const cnt = document.getElementById('count');
+  cnt.textContent = n;
+  autoTimer = setInterval(() => {
+    n -= 1;
+    if (n > 0) { cnt.textContent = n; return; }
+    cnt.textContent = '';
+    clearInterval(autoTimer);
+    let left = 30;                                        // auto stops by itself after 30 photos
+    takePhoto();
+    autoTimer = setInterval(() => {
+      left -= 1;
+      if (left <= 0) { stopAuto(); status('auto stopped after 30 photos'); showStep(); return; }
+      takePhoto();
+    }, 2000);
+    showStep();
+  }, 1000);
+}
+
+// Hands-free: press H once; the page goes through every step by itself: it says the step out loud,
+// counts down 6 s (time to pick up the paper and the glasses), takes the photos, then the next step.
+const HANDSFREE = { background: 1, front: 3, 'side-left': 2, 'side-right': 2, top: 2, back: 2, rotate: 20, 'arm-numbers': 3, 'card-scale': 3 };
+const SAY = {
+  background: 'Step 1. Hold only the white paper in front of the camera. Keep the glasses down, out of the picture.',
+  front: 'Step 2. Front. Paper behind, glasses in front of the paper, lenses facing the camera, arms open.',
+  'side-left': 'Step 3. Side. Turn the glasses a quarter turn, so you see them from the side. Paper behind.',
+  'side-right': 'Step 4. Other side. Turn the glasses the other way. Paper behind.',
+  top: 'Step 5. From above. Tilt the glasses so the camera sees the top edge of the frame. Paper behind.',
+  back: 'Step 6. Back. Turn the glasses round, the inside with the nose pads toward the camera. Paper behind.',
+  rotate: 'Step 7. All the way round. After the countdown, turn the glasses slowly in front of the paper.',
+  'arm-numbers': 'Step 8. The numbers inside the arm. Turn the inside of one arm to the camera and bring it close.',
+  'card-scale': 'Size step. Hang the glasses on the paper, arms over the top edge. Hold a bank card flat on the paper just below them, back side, numbers covered.',
+};
+let hf = null;
+let goResolver = null;                       // set while hands-free waits for the owner's Space/Enter/click
+function waitForGo() { return new Promise((r) => { goResolver = r; }); }
+function releaseGo() { if (goResolver) { const r = goResolver; goResolver = null; r(); } }
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+function say(t) { try { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t)); } catch (e) { /* no voice: the screen still shows the step */ } }
+async function handsFree() {
+  if (hf) { hf.stop = true; releaseGo(); return; }
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();  // so Space never presses a button
+  stopAuto();
+  hf = { stop: false };
+  const btn = document.getElementById('btnHands');
+  btn.textContent = 'Stop hands-free (H)';
+  const cnt = document.getElementById('count');
+  for (let i = stepIdx; i < STEPS.length && !hf.stop; i++) {
+    const s = STEPS[i];
+    const n = HANDSFREE[s.label];
+    if (!n) continue;
+    stepIdx = i; showStep();
+    say(SAY[s.label] + ' Press space when you are ready.');
+    document.getElementById('banner').textContent = `Next: ${s.title}  -  press Space or Enter (or click the camera) when ready`;
+    cnt.style.fontSize = '42px';
+    cnt.textContent = 'Press Space when ready';
+    await waitForGo();
+    cnt.style.fontSize = '';
+    if (hf.stop) break;
+    for (let c = 5; c > 0 && !hf.stop; c--) { cnt.textContent = c; await sleep(1000); }
+    cnt.textContent = '';
+    if (s.label === 'rotate') say('Turn slowly now.');
+    for (let k = 0; k < n && !hf.stop; k++) {
+      document.getElementById('banner').textContent = `Now: ${s.title}  photo ${k + 1} of ${n}  HANDS-FREE`;
+      await takePhoto();
+      if (k < n - 1) await sleep(s.label === 'rotate' ? 1500 : 2000);
+    }
+  }
+  const stopped = hf.stop;
+  hf = null;
+  goResolver = null;
+  cnt.style.fontSize = '';
+  cnt.textContent = '';
+  btn.textContent = 'Hands-free: all steps (H)';
+  say(stopped ? 'Stopped.' : 'All done. Thank you.');
+  status(stopped ? 'hands-free stopped' : 'hands-free finished: all steps done');
+  showStep();
+}
+
+document.getElementById('btnHands').onclick = handsFree;
+document.getElementById('btnShot').onclick = takePhoto;
+document.getElementById('btnAuto').onclick = toggleAuto;
+document.getElementById('btnRetake').onclick = retake;
+document.getElementById('btnPrev').onclick = () => { stopAuto(); stepIdx = Math.max(0, stepIdx - 1); showStep(); };
+document.getElementById('btnNext').onclick = () => { stopAuto(); stepIdx = Math.min(STEPS.length - 1, stepIdx + 1); showStep(); };
+document.getElementById('cam').onchange = (e) => startCamera(e.target.value);
+document.getElementById('big').onclick = () => { document.getElementById('big').style.display = 'none'; };
+document.getElementById('videoWrap').addEventListener('click', () => { if (hf) releaseGo(); });
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'SELECT') return;
+  if (hf) {                                   // during hands-free: Space/Enter = "ready", H = stop
+    if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); releaseGo(); }
+    else if (e.code === 'KeyH') handsFree();
+    return;
+  }
+  if (e.code === 'Space') { e.preventDefault(); takePhoto(); }
+  else if (e.code === 'KeyA') toggleAuto();
+  else if (e.code === 'KeyH') handsFree();
+  else if (e.code === 'Backspace') { e.preventDefault(); retake(); }
+  else if (e.code === 'KeyN') document.getElementById('btnNext').click();
+});
+
+note({ time: new Date().toISOString(), event: 'session start', session: SESSION, steps: STEPS.map((s) => s.label) });
+showStep();
+startCamera();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+ "id": "J4",
+ "model": "SunglassesKhronos.glb (Khronos glTF-Sample-Assets, CC BY 4.0, (c) 2024 Darmstadt Graphics Group GmbH, by Eric Chadwick)",
+ "printed_A_DBL_temple_mm": [66, 10, 158],
+ "written": "2026-12-12 about 17:32 (between clock reads 17:29:45 and 17:34:16; first written as 17:36 without reading the clock, corrected at 17:35), before any method run",
+ "how": "A and DBL: measure.py dims on the true model (A 66.40, DBL 10.20), rounded to whole mm. Temple: the model has no printed temple length; measure.py's temple_L15 (158.67 mm, measured from the plane 15 mm behind the front-most point, z = -10.63 mm) minus 1.07 mm (the front end of the TempleLeft part, z = -11.70 mm, taken as the hinge), rounded: 158. This is a derived stand-in for a printed number, not a real marking.",
+ "frame_type": "metal",
+ "lens_type": "tinted"
+}

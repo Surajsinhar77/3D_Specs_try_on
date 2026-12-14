@@ -1,0 +1,28 @@
+﻿V1 frame numbers read (v2)                 PASS  product 1.0, reference 1.0 (limit 0.95)
+V2 glasses lag 0                           PASS  k = 0.0 (limit 0 +-0.5)
+V4 placement, no offset                    PASS  still lens-eye 0.14 px (limit 1.0); tracking RMS all 0.110 px (limit 1.5)
+V8 start-up                                PASS  measured 2.446 s; page's own 2.421 s (+0.011 s from driver click to page click); window [2.432, 2.515]
+V9 bytes                                   PASS  6094765 counted (limit 5893813 to 6193813)
+V11 camera shared                          PASS  reference minus product 0.069 frames (limit 0 to 3)
+V3 glasses lag 4                           PASS  k = 4.0 (limit 4 +-0.5)
+V5 offset (+5, -3)                         PASS  still mean (5.05, -3.3) px (limit +-1.0 each)
+V6 display delay 200 ms                    PASS  delay rose 6.03 frames = 201 ms (limit 6.0 +-1.0 frames)
+V7 frame rate cap 15                       PASS  13.79 changes a second (limit 15 +-1.5); screencast 15.53
+   V7 rate from median interval            info  15.0 a second (median interval 66.67 ms)
+V7b frame rate cap 20 (median interval)    PASS  20.0 a second (limit 20 +-2); plain change count 18.45
+V7c uncapped 30 (median interval, v2)      PASS  29.97 a second (limit 30 +-3); plain change count 26.0
+V10 CPU 4x reaches the frame               FAIL  main thread 5.30x slower (limit 3.0-5.0); worker 0.40x (no limit); base 15.8 ms, now 83.8 ms
+V10 CPU 6x reaches the frame               PASS  main thread 7.28x slower (limit 4.5-7.5); worker 0.43x (no limit); base 15.8 ms, now 115 ms
+V12 network reaches the frame              PASS  download took 6.37 s for 5893813 bytes (limit 5.99 +-20%)
+V13 3D glasses lag 0                       PASS  k = 0.0 (limit 0 +-0.5)
+V13 3D lens points                         PASS  right [-0.001, -0.05, 0.25], left [0.001, -0.049, 0.25]; true [0.0, -0.052, 0.258]; worst axis 0.008 (limit 0.03)
+   V13 floor still                         info  tracking error RMS 0.05 px, p95 0.06 px (0.07% / 0.09% of S), n=202
+   V13 floor turn                          info  tracking error RMS 0.13 px, p95 0.22 px (0.2% / 0.34% of S), n=265
+   V13 floor nod                           info  tracking error RMS 0.21 px, p95 0.41 px (0.31% / 0.62% of S), n=138
+   V13 floor tilt                          info  tracking error RMS 0.08 px, p95 0.13 px (0.12% / 0.19% of S), n=195
+   V13 floor nearfar                       info  tracking error RMS 0.1 px, p95 0.16 px (0.16% / 0.28% of S), n=149
+   V13 floor shake                         info  tracking error RMS 0.13 px, p95 0.22 px (0.19% / 0.33% of S), n=101
+   V13 floor still2                        info  tracking error RMS 0.06 px, p95 0.07 px (0.08% / 0.1% of S), n=47
+V13b 3D glasses lag 3                      PASS  k = 3.0 (limit 3 +-0.5)
+   V14 two CPUs (information)              info  main thread 0.82x, worker 0.96x of the V2 baseline; shown 29.98 a second
+17 of 18 checks passed

@@ -1,0 +1,179 @@
+{
+ "id": "ebd-spencer-black-21053",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 75.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7185_0.jpg",
+  "side": "pl7185_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7185_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 88.0
+  },
+  "front_px_box": [
+   141,
+   249,
+   2259,
+   956
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2119.0,
+  "c_px": 1082.0041589568868,
+  "mm_per_px_front": 0.06931581489696328,
+  "u0": 1198.0,
+  "v_nose": 425.0,
+  "boxes_px": {
+   "L": [
+    1334,
+    285,
+    2144,
+    923
+   ],
+   "R": [
+    252,
+    282,
+    1062,
+    920
+   ]
+  },
+  "bridge_cols": [
+   1062,
+   1334
+  ],
+  "H_front_px": 704.0,
+  "H_front_mm": 48.798333687462154,
+  "v_top_front": 249.0,
+  "Y_top_mm": 12.199583421865539
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 75.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 577.0,
+  "mm_per_px_side": 0.08457250205799334,
+  "v_top_side": 327.0,
+  "u_front": 277,
+  "u_tip": 2126,
+  "tip_start_px": [
+   2024,
+   689.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1359,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 70.0,
+  "trace_px": 1473.2654564494383,
+  "straight_px": 389.0,
+  "temple_height_mm": 4.736060115247627,
+  "temple_from_front_surface_mm": 157.49644914810003,
+  "temple_iso_mm": 115.65580321061643,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1196 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6715139764097593,
+   "tip_mismatch_mm": 0.00022738920442577637,
+   "side": 1,
+   "params": [
+    -0.0702131524561472,
+    0.08992536086794395,
+    0.00019529676815560317,
+    7.608214652365593,
+    10.289117765440936,
+    333.41952046937536,
+    526.6123489653415,
+    0.27287139551328954
+   ],
+   "yaw_deg": -4.022917302045845,
+   "pitch_deg": 5.152343648924078,
+   "roll_deg": 0.011189680567860997,
+   "D_mm": 2014.67798437267,
+   "f_px": 29410.815665100796,
+   "fit_cost_px": 0.6715162503018035,
+   "wrap_deg": 15.634379312756518,
+   "n_outline_points": 1763,
+   "xT_mm": 71.9401058833326,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 115.65580321061643,
+   "temple_far_iso_mm": 118.35302592412441,
+   "near_minus_far_mm": -2.6972227135079834,
+   "boot_near": [
+    117.60080634754091,
+    116.88641007650428,
+    117.28253781178917,
+    116.19717600914935,
+    114.56886574236394,
+    115.17714175639563,
+    115.65771533971316,
+    118.34111219083817,
+    117.48419280560873,
+    116.05205127615395,
+    120.896335528627,
+    114.77471052603936
+   ],
+   "temple_U95_mm": 3.4664424131655327,
+   "ortho_temple_iso_mm_item10": 151.49644914810003,
+   "seconds": 8.49528455734253
+  }
+ },
+ "temple_iso_model_mm": 115.65580321061643,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-spencer-black-21053_C.glb",
+ "glb_bytes": 2396916,
+ "triangles": 99028,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 10.882590770721436,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 75.0
+ }
+}

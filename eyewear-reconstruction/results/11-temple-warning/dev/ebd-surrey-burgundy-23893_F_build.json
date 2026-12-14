@@ -1,0 +1,179 @@
+{
+ "id": "ebd-surrey-burgundy-23893",
+ "variant": "F",
+ "scale_input": {
+  "W": 126.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl8463_0.jpg",
+  "side": "pl8463_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl8463_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 104.0
+  },
+  "front_px_box": [
+   142,
+   265,
+   2258,
+   937
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2117.0,
+  "c_px": 1081.0018501371771,
+  "mm_per_px_front": 0.05951818611242324,
+  "u0": 1197.0,
+  "v_nose": 560.0,
+  "boxes_px": {
+   "L": [
+    1341,
+    306,
+    2134,
+    903
+   ],
+   "R": [
+    254,
+    304,
+    1059,
+    901
+   ]
+  },
+  "bridge_cols": [
+   1059,
+   1341
+  ],
+  "H_front_px": 671.0,
+  "H_front_mm": 39.93670288143599,
+  "v_top_front": 265.0,
+  "Y_top_mm": 17.557864903164855
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 105.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 472.0,
+  "mm_per_px_side": 0.08461165864711015,
+  "v_top_side": 243.0,
+  "u_front": 273,
+  "u_tip": 2130,
+  "tip_start_px": [
+   1862,
+   814.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1021,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 39.0,
+  "trace_px": 1142.834564548286,
+  "straight_px": 569.0,
+  "temple_height_mm": 3.553689663178626,
+  "temple_from_front_surface_mm": 144.841161835884,
+  "temple_iso_mm": 129.02654406172107,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1217 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.5747982619490999,
+   "tip_mismatch_mm": 0.8911579190841223,
+   "side": 1,
+   "params": [
+    -0.2863181304940472,
+    0.08975464212001766,
+    -0.00015090243425172362,
+    6.92380961974934,
+    9.369512308141182,
+    536.9035326721337,
+    421.44571496553954,
+    0.00021945191423852967
+   ],
+   "yaw_deg": -16.40482047538486,
+   "pitch_deg": 5.142562185184143,
+   "roll_deg": -0.008646072600874159,
+   "D_mm": 1016.1839041187369,
+   "f_px": 11725.395313006999,
+   "fit_cost_px": 0.5837098411399411,
+   "wrap_deg": 0.012573668491934647,
+   "n_outline_points": 1882,
+   "xT_mm": 61.5,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 129.02654406172107,
+   "temple_far_iso_mm": 130.41272810772358,
+   "near_minus_far_mm": -1.386184046002512,
+   "boot_near": [
+    133.10979342651888,
+    131.32225990043472,
+    128.06861412672362,
+    128.97985089723608,
+    128.40907114078172,
+    129.9678061447936,
+    127.70243214825287,
+    131.92833905086405,
+    131.10887880240327,
+    129.81787798146712,
+    129.4365590637654,
+    131.5091585636536
+   ],
+   "temple_U95_mm": 3.3127146900523563,
+   "ortho_temple_iso_mm_item10": 138.841161835884,
+   "seconds": 29.57412052154541
+  }
+ },
+ "temple_iso_model_mm": 129.02654406172107,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-surrey-burgundy-23893_F.glb",
+ "glb_bytes": 1840224,
+ "triangles": 75832,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 38.89982557296753,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 126.0
+ }
+}

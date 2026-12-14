@@ -1,0 +1,93 @@
+{
+ "id": "ebd-bristol-matte-black-13603",
+ "variant": "C",
+ "listed": {
+  "A": 54.0,
+  "DBL": 19.0,
+  "temple": 140.0,
+  "B": 39.0,
+  "W": 134.0
+ },
+ "measure_py": {
+  "overall_depth": 129.92052012123168,
+  "front_width": 144.30497586727142,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.904928612709057,
+     -28.866715037822722,
+     62.10492861270906,
+     10.08328496217728
+    ],
+    "from": "opening",
+    "k": 3
+   },
+   "R": {
+    "box": [
+     -63.34507138729096,
+     -29.016715037822724,
+     -10.545071387290953,
+     9.933284962177279
+    ],
+    "from": "opening",
+    "k": 2
+   }
+  },
+  "A": 52.5,
+  "B": 38.95,
+  "DBL": 20.45000000000001,
+  "A_L": 52.2,
+  "A_R": 52.800000000000004,
+  "rim_thickness": 2.7750000000000004,
+  "halfw": 72.39507138729095,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 119.45706214999994,
+  "temple_L15_R": 119.45706214999994,
+  "temple_L15": 119.45706214999994
+ },
+ "model": {
+  "A_boxed": 53.5,
+  "B_boxed": 39.95,
+  "DBL_boxed": 19.45000000000001,
+  "A_visible": 52.5,
+  "B_visible": 38.95,
+  "DBL_visible": 20.45000000000001,
+  "W": 144.30497586727142,
+  "temple_iso": 127.76842868932484,
+  "temple_iso_lower_bound_or_raw": 127.76842868932484,
+  "temple_L15_measure_py": 119.45706214999994
+ },
+ "error_mm": {
+  "A_boxed": -0.5,
+  "B_boxed": 0.9500000000000028,
+  "DBL_boxed": 0.45000000000000995,
+  "A_visible": -1.5,
+  "B_visible": -0.04999999999999716,
+  "DBL_visible": 1.45000000000001,
+  "W": 10.304975867271423,
+  "temple_iso": -12.231571310675164
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 9.825160503387451,
+ "glb_bytes": 2157340,
+ "triangles": 89044,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-bristol-matte-black-13603_C_overlay.png"
+}

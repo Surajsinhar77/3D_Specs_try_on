@@ -1,0 +1,30 @@
+{
+ "product": "jeeliz",
+ "run": "unnamed",
+ "video": "head-v1-front",
+ "port": 9334,
+ "profile": "measure-a",
+ "window": [
+  1280,
+  860
+ ],
+ "waitAfterLoadMs": 4000,
+ "cpu": 1,
+ "network": null,
+ "recordS": 45,
+ "reference": true,
+ "referenceAfterGumMs": 3000,
+ "screencast": {
+  "quality": 80,
+  "maxWidth": 1280,
+  "maxHeight": 1280
+ },
+ "url": "https://jeeliz.com/",
+ "start": {
+  "texts": [
+   "TRY OUR LIVE DEMO NOW",
+   "Try our live demo now"
+  ],
+  "timeoutS": 30
+ }
+}

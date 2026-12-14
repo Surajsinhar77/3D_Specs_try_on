@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rig control try-on (known lag, offset, delay, frame rate)</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #303030; font: 16px sans-serif; color: #eee; }
+  #cam { position: absolute; left: 0; top: 0; width: 640px; height: 480px; }
+  #view { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: #303030; }
+  #consent { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #fff;
+    color: #000; padding: 30px 40px; border-radius: 8px; text-align: center; }
+  #agree { font-size: 18px; padding: 10px 34px; margin-top: 18px; }
+</style>
+</head>
+<body>
+<video id="cam" muted playsinline></video>
+<canvas id="view"></canvas>
+<div id="consent"><div>Control try-on of the test rig. Rendered head only.</div><button id="agree">I agree</button></div>
+<script>
+// A "perfect" try-on with known faults, to check the measuring method (stage 4 controls).
+// It reads the frame number from each camera frame (the rig's code), looks up the ground
+// truth of that frame, and draws glasses (two rings, bridge, temples) centred on the eye
+// centres. Query parameters:
+//   video=NAME      truth file to use (results/rig/videos/NAME/NAME-truth.csv)
+//   lag=N           glasses drawn at the truth of frame (shown frame - N)        [frames]
+//   dx=, dy=        glasses moved by this many source pixels (camera picture)     [px]
+//   delay=MS        every picture shown MS later than the camera delivered it    [ms]
+//   fps=F           the picture is redrawn at most F times a second (0 = every frame)
+//   startDelay=MS   glasses appear MS after the first camera frame               [ms]
+//   fetch=URL       after "I agree", download this file (known size, for the byte count)
+//   mirror=0        do not mirror (default: mirrored, as most try-on pages)
+// window.simLog holds what the page itself did, with times in ms since 1970 (epoch).
+'use strict';
+const P = new URLSearchParams(location.search);
+const cfg = {
+  video: P.get('video') || 'head-v1-front', lag: +(P.get('lag') || 0), dx: +(P.get('dx') || 0),
+  dy: +(P.get('dy') || 0), delay: +(P.get('delay') || 0), fps: +(P.get('fps') || 0),
+  startDelay: +(P.get('startDelay') || 0), fetch: P.get('fetch') || '', mirror: P.get('mirror') !== '0',
+};
+const epoch = () => performance.timeOrigin + performance.now();
+const log = window.simLog = { cfg, framesIn: 0, framesUndecoded: 0, draws: 0, bench: [], workerBench: [] };
+const W = 640, H = 480, N = 1050;
+const CODE = { x: 208, y: 4, cell: 8, cells: 28 };   // the top copy of the frame code
+
+// ---- ground truth -------------------------------------------------------------------
+let truth = null;
+async function loadTruth() {
+  const text = await (await fetch(`/results/videos/${cfg.video}/${cfg.video}-truth.csv`)).text();
+  const lines = text.trim().split('\n');
+  const head = lines[0].split(',');
+  const col = (name) => head.indexOf(name);
+  const keys = ['eye_r_px', 'eye_r_py', 'eye_l_px', 'eye_l_py', 'ear_r_px', 'ear_r_py', 'ear_l_px',
+    'ear_l_py', 'ear_r_visible', 'ear_l_visible', 'yaw_deg', 'roll_deg', 'eye_dist_px'];
+  truth = lines.slice(1).map((line) => {
+    const v = line.split(',');
+    const row = {};
+    for (const k of keys) row[k] = Number(v[col(k)]);
+    return row;
+  });
+}
+
+// ---- frame number from the camera picture -----------------------------------------
+const grab = document.createElement('canvas');
+grab.width = W; grab.height = H;
+const grabCtx = grab.getContext('2d', { willReadFrequently: true });
+function decodeFrame() {
+  const img = grabCtx.getImageData(CODE.x, CODE.y, CODE.cell * CODE.cells, CODE.cell).data;
+  const v = [];
+  for (let k = 0; k < CODE.cells; k++) {
+    const x = k * CODE.cell + 4, y = 4;
+    const i = (y * CODE.cell * CODE.cells + x) * 4;
+    v.push((img[i] + img[i + 1] + img[i + 2]) / 3);
+  }
+  const white = (v[0] + v[27]) / 2, black = (v[1] + v[26]) / 2;
+  if (white - black < 40) return null;
+  const bits = v.map((x) => (x > (white + black) / 2 ? 1 : 0));
+  for (let k = 0; k < 28; k++) if (bits[k] !== bits[27 - k]) return null;
+  const data = bits.slice(2, 14);
+  if (data.slice(0, 11).reduce((a, b) => a + b, 0) % 2 !== data[11]) return null;
+  return data.slice(0, 11).reduce((a, b) => a * 2 + b, 0);
+}
+
+// ---- camera frames into a ring of canvases ------------------------------------------
+const RING = 40;
+const ring = [];
+for (let i = 0; i < RING; i++) {
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  ring.push({ canvas: c, ctx: c.getContext('2d'), n: -1, t: -1 });
+}
+let ringPos = 0, lastN = -1;
+const cam = document.getElementById('cam');
+function onCameraFrame() {
+  grabCtx.drawImage(cam, 0, 0, W, H);
+  let n = decodeFrame();
+  if (n === null) { log.framesUndecoded += 1; n = lastN >= 0 ? (lastN + 1) % N : 0; }
+  lastN = n;
+  const slot = ring[ringPos];
+  slot.ctx.drawImage(grab, 0, 0);
+  slot.n = n; slot.t = performance.now();
+  ringPos = (ringPos + 1) % RING;
+  log.framesIn += 1;
+  if (log.firstFrameAt === undefined) log.firstFrameAt = epoch();
+  cam.requestVideoFrameCallback(onCameraFrame);
+}
+
+// ---- drawing ------------------------------------------------------------------------
+const view = document.getElementById('view');
+const vctx = view.getContext('2d');
+let lastDrawAt = -1e9, lastDrawnSlot = null, glassesFrom = null;
+function layout() {
+  const w = view.clientWidth, h = view.clientHeight;
+  if (view.width !== w || view.height !== h) { view.width = w; view.height = h; }
+  const s = Math.max(w / W, h / H);                      // "cover", like the products
+  const ox = (w - W * s) / 2, oy = (h - H * s) / 2;
+  // source pixel (x, y) -> screen: mirrored x' = W - x
+  if (cfg.mirror) vctx.setTransform(-s, 0, 0, s, ox + W * s, oy);
+  else vctx.setTransform(s, 0, 0, s, ox, oy);
+  return s;
+}
+function drawGlasses(n) {
+  const m = ((n - cfg.lag) % N + N) % N;
+  const r = truth[m];
+  const yaw = r.yaw_deg * Math.PI / 180, roll = r.roll_deg * Math.PI / 180;
+  const cy = Math.max(Math.cos(yaw), 0.5);
+  const S = r.eye_dist_px / cy;                           // face size, about the eye distance at rest
+  const rx = 0.34 * S * cy, ry = 0.28 * S;
+  const lw = 0.06 * S;
+  const ex = Math.cos(-roll), ey = Math.sin(-roll);       // along the eye line, in the picture
+  const lens = (x, y) => [x + cfg.dx, y + cfg.dy];
+  const R = lens(r.eye_r_px, r.eye_r_py), L = lens(r.eye_l_px, r.eye_l_py);
+  vctx.lineWidth = lw; vctx.strokeStyle = '#111'; vctx.fillStyle = 'rgba(255,255,255,0.08)';
+  for (const [x, y] of [R, L]) {
+    vctx.beginPath(); vctx.ellipse(x, y, rx, ry, -roll, 0, 2 * Math.PI); vctx.fill(); vctx.stroke();
+  }
+  // bridge: from the inner edge of one ring to the other, along the eye line
+  vctx.beginPath();
+  vctx.moveTo(R[0] + ex * (rx + lw / 2), R[1] + ey * (rx + lw / 2));
+  vctx.lineTo(L[0] - ex * (rx + lw / 2), L[1] - ey * (rx + lw / 2));
+  vctx.stroke();
+  // temples: from the outer edges toward the ear points, only where the ear is not hidden
+  // by the head (a real product hides the far temple behind the head)
+  vctx.lineWidth = lw * 0.7;
+  vctx.beginPath();
+  if (r.ear_r_visible > 0.5) {
+    vctx.moveTo(R[0] - ex * (rx + lw / 2), R[1] - ey * (rx + lw / 2)); vctx.lineTo(r.ear_r_px + cfg.dx, r.ear_r_py + cfg.dy);
+  }
+  if (r.ear_l_visible > 0.5) {
+    vctx.moveTo(L[0] + ex * (rx + lw / 2), L[1] + ey * (rx + lw / 2)); vctx.lineTo(r.ear_l_px + cfg.dx, r.ear_l_py + cfg.dy);
+  }
+  vctx.stroke();
+}
+function frame(now) {
+  requestAnimationFrame(frame);
+  if (cfg.fps > 0 && now - lastDrawAt < 1000 / cfg.fps - 4) return;
+  // newest camera frame that is at least `delay` ms old
+  let pick = null;
+  for (const slot of ring) {
+    if (slot.t < 0 || slot.t > now - cfg.delay) continue;
+    if (!pick || slot.t > pick.t) pick = slot;
+  }
+  if (!pick || (pick === lastDrawnSlot && pick.n === lastDrawnSlot.drawnN)) return;
+  layout();
+  vctx.drawImage(pick.canvas, 0, 0);
+  if (glassesFrom !== null && performance.now() >= glassesFrom) {
+    drawGlasses(pick.n);
+    if (log.firstGlassesAt === undefined) log.firstGlassesAt = epoch();
+  }
+  lastDrawnSlot = pick; pick.drawnN = pick.n; lastDrawAt = now; log.draws += 1;
+}
+
+// ---- main-thread and worker speed (to check that CPU slowdown reaches this frame) -------
+function bench() {
+  const t = performance.now(); let x = 0;
+  for (let i = 0; i < 3e6; i++) x += Math.sqrt(i);
+  return performance.now() - t + (x < 0 ? 1 : 0);
+}
+const workerSrc = 'onmessage=()=>{const t=performance.now();let x=0;for(let i=0;i<3e6;i++)x+=Math.sqrt(i);postMessage(performance.now()-t+(x<0?1:0));};';
+const worker = new Worker(URL.createObjectURL(new Blob([workerSrc], { type: 'text/javascript' })));
+worker.onmessage = (e) => { log.workerBench.push(+e.data.toFixed(2)); if (log.workerBench.length > 30) log.workerBench.shift(); };
+setInterval(() => {
+  log.bench.push(+bench().toFixed(2)); if (log.bench.length > 30) log.bench.shift();
+  worker.postMessage(0);
+}, 2000);
+
+// ---- start -------------------------------------------------------------------------------
+document.getElementById('agree').addEventListener('click', async () => {
+  log.clickAt = epoch();
+  document.getElementById('consent').style.display = 'none';
+  try {
+    if (cfg.fetch) {
+      const t = epoch();
+      fetch(cfg.fetch, { cache: 'no-store' }).then((a) => a.arrayBuffer()).then((b) => {
+        log.fetch = { bytes: b.byteLength, startAt: t, endAt: epoch() };
+      });
+    }
+    await loadTruth();
+    log.gumCalledAt = epoch();
+    const stream = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false });
+    log.gumResolvedAt = epoch();
+    const track = stream.getVideoTracks()[0];
+    log.settings = track.getSettings();
+    cam.srcObject = stream;
+    await cam.play();
+    cam.requestVideoFrameCallback(onCameraFrame);
+    const waitFirst = () => new Promise((resolve) => {
+      const check = () => (log.firstFrameAt !== undefined ? resolve() : setTimeout(check, 5));
+      check();
+    });
+    await waitFirst();
+    glassesFrom = performance.now() + cfg.startDelay;
+    requestAnimationFrame(frame);
+  } catch (error) {
+    log.error = String(error);
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,441 @@
+{
+  "run": "WJ-Wc2-3",
+  "mode": "W",
+  "clickAtMs": 2000,
+  "video": "head-still-front",
+  "probe": false,
+  "afterS": 8,
+  "started": "2026-12-11T17:58:10.084Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9339",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-pre-WJ-Wc2-3\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "windowStates": [
+    {
+      "ms": 2,
+      "win": "normal"
+    },
+    {
+      "ms": 1012,
+      "win": "normal"
+    },
+    {
+      "ms": 2024,
+      "win": "normal"
+    },
+    {
+      "ms": 3026,
+      "win": "normal"
+    },
+    {
+      "ms": 4039,
+      "win": "normal"
+    },
+    {
+      "ms": 5053,
+      "win": "normal"
+    },
+    {
+      "ms": 6055,
+      "win": "normal"
+    },
+    {
+      "ms": 7074,
+      "win": "normal"
+    },
+    {
+      "ms": 8084,
+      "win": "normal"
+    },
+    {
+      "ms": 9101,
+      "win": "normal"
+    },
+    {
+      "ms": 10107,
+      "win": "normal"
+    },
+    {
+      "ms": 11113,
+      "win": "normal"
+    },
+    {
+      "ms": 12126,
+      "win": "normal"
+    },
+    {
+      "ms": 13140,
+      "win": "normal"
+    },
+    {
+      "ms": 14152,
+      "win": "normal"
+    },
+    {
+      "ms": 15155,
+      "win": "normal"
+    },
+    {
+      "ms": 16164,
+      "win": "normal"
+    },
+    {
+      "ms": 17181,
+      "win": "normal"
+    },
+    {
+      "ms": 18197,
+      "win": "normal"
+    },
+    {
+      "ms": 19203,
+      "win": "normal"
+    },
+    {
+      "ms": 20217,
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 10.6,
+  "machineBusy": [
+    {
+      "ms": 2,
+      "pct": 100
+    },
+    {
+      "ms": 1012,
+      "pct": 23.4
+    },
+    {
+      "ms": 2024,
+      "pct": 12.5
+    },
+    {
+      "ms": 3026,
+      "pct": 46.1
+    },
+    {
+      "ms": 4039,
+      "pct": 35.4
+    },
+    {
+      "ms": 5053,
+      "pct": 18.3
+    },
+    {
+      "ms": 6055,
+      "pct": 16.6
+    },
+    {
+      "ms": 7074,
+      "pct": 13.1
+    },
+    {
+      "ms": 8084,
+      "pct": 12
+    },
+    {
+      "ms": 9101,
+      "pct": 9.3
+    },
+    {
+      "ms": 10107,
+      "pct": 11.2
+    },
+    {
+      "ms": 11113,
+      "pct": 22
+    },
+    {
+      "ms": 12126,
+      "pct": 21.3
+    },
+    {
+      "ms": 13140,
+      "pct": 46.7
+    },
+    {
+      "ms": 14152,
+      "pct": 48.1
+    },
+    {
+      "ms": 15155,
+      "pct": 45.9
+    },
+    {
+      "ms": 16164,
+      "pct": 48
+    },
+    {
+      "ms": 17181,
+      "pct": 35.9
+    },
+    {
+      "ms": 18197,
+      "pct": 23.9
+    },
+    {
+      "ms": 19202,
+      "pct": 37.9
+    },
+    {
+      "ms": 20217,
+      "pct": 33.2
+    }
+  ],
+  "probesSent": [],
+  "mem": null,
+  "settleS": 10,
+  "url": "http://127.0.0.1:8792/app/shop.html?mode=W&test=1&run=WJ-Wc2-3&afterS=8&delegate=GPU&trackworker=1&rdir=warmup&fdel=CPU&hdel=CPU",
+  "extra": "fdel=CPU;hdel=CPU",
+  "loadEventMsAfterNavigate": 63,
+  "boxes": {
+    "tryBtn": [
+      818,
+      334
+    ],
+    "wishBtn": [
+      818,
+      389
+    ],
+    "photo1": [
+      175,
+      221
+    ],
+    "timeOrigin": 1797011900187.7
+  },
+  "pageTimeOrigin": 1797011900187.7,
+  "approach": {
+    "startMs": 1112,
+    "startPageMs": 1169.3,
+    "from": [
+      175,
+      221
+    ],
+    "to": [
+      818,
+      334
+    ],
+    "steps": 38,
+    "moves": [
+      [
+        1184.3,
+        192,
+        224
+      ],
+      [
+        1200.3,
+        209,
+        227
+      ],
+      [
+        1216.3,
+        226,
+        230
+      ],
+      [
+        1232.3,
+        243,
+        233
+      ],
+      [
+        1237.3,
+        260,
+        236
+      ],
+      [
+        1253.3,
+        277,
+        239
+      ],
+      [
+        1269.3,
+        293,
+        242
+      ],
+      [
+        1286.3,
+        310,
+        245
+      ],
+      [
+        1303.3,
+        327,
+        248
+      ],
+      [
+        1321.3,
+        344,
+        251
+      ],
+      [
+        1334.3,
+        361,
+        254
+      ],
+      [
+        1350.3,
+        378,
+        257
+      ],
+      [
+        1368.3,
+        395,
+        260
+      ],
+      [
+        1384.3,
+        412,
+        263
+      ],
+      [
+        1401.3,
+        429,
+        266
+      ],
+      [
+        1419.3,
+        446,
+        269
+      ],
+      [
+        1435.3,
+        463,
+        272
+      ],
+      [
+        1451.3,
+        480,
+        275
+      ],
+      [
+        1467.3,
+        497,
+        278
+      ],
+      [
+        1482.3,
+        513,
+        280
+      ],
+      [
+        1498.3,
+        530,
+        283
+      ],
+      [
+        1514.3,
+        547,
+        286
+      ],
+      [
+        1530.3,
+        564,
+        289
+      ],
+      [
+        1545.3,
+        581,
+        292
+      ],
+      [
+        1561.3,
+        598,
+        295
+      ],
+      [
+        1576.3,
+        615,
+        298
+      ],
+      [
+        1592.3,
+        632,
+        301
+      ],
+      [
+        1607.3,
+        649,
+        304
+      ],
+      [
+        1623.3,
+        666,
+        307
+      ],
+      [
+        1638.3,
+        683,
+        310
+      ],
+      [
+        1654.3,
+        700,
+        313
+      ],
+      [
+        1669.3,
+        716,
+        316
+      ],
+      [
+        1686.3,
+        733,
+        319
+      ],
+      [
+        1702.3,
+        750,
+        322
+      ],
+      [
+        1718.3,
+        767,
+        325
+      ],
+      [
+        1737.3,
+        784,
+        328
+      ],
+      [
+        1751.3,
+        801,
+        331
+      ],
+      [
+        1768.3,
+        818,
+        334
+      ]
+    ],
+    "endPageMs": 1768.3
+  },
+  "tryClick": {
+    "ms": 2002,
+    "pageMs": 2059.3,
+    "ackMs": 4
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "mediaTracksAtEnd": [
+    "live"
+  ],
+  "ended": "2026-12-11T17:58:31.942Z",
+  "machineBusyMedianPct": 23.9,
+  "machineBusyMaxPct": 48.1
+}

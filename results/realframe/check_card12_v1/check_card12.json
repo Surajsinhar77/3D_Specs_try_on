@@ -1,0 +1,87 @@
+{
+ "photo": "E:/hare krishna/stratup/try-ON/results/frame-capture/20261213-003555\\012_card-scale.jpg",
+ "mapping": "similarity (top, bottom, left; card assumed facing the camera)",
+ "n_points": 845,
+ "fits": {},
+ "fixed_scale": {
+  "flip": [
+   1.0,
+   1.0
+  ],
+  "theta_deg": 183.7053274120925,
+  "n_within_0p5mm": 409,
+  "n_within_1mm": 583,
+  "median_mm_inliers": 0.3090689913180869,
+  "rms_mm_inliers": 0.47119884124166256
+ },
+ "free_scale": {
+  "sx_along_lens_line": 1.0221379807413709,
+  "sy_across": 1.015416971399712,
+  "sd_bootstrap": [
+   0.0009585955200251554,
+   0.0018072980521130933
+  ],
+  "n_within_1mm": 667,
+  "median_mm_inliers": 0.31840292331290965,
+  "rms_mm_inliers": 0.4316584730766974
+ },
+ "dimensions": {
+  "A": {
+   "copy_mm": 46.15996050510489,
+   "card12_mm": 47.181848821789345,
+   "copy_minus_card12_mm": -1.0218883166844535,
+   "sd_parts_mm": {
+    "card_lines_depth_tilt_both_cards": 0.823557243685793,
+    "outline_fit_card12": 0.04424873134473166,
+    "outline_fit_card9_copy": 0.6236425889891636
+   },
+   "sd_total_mm": 1.0339896337265986,
+   "U95_mm": 2.067979267453197,
+   "agrees_within_U95": true,
+   "D9_10A_judgeable": false
+  },
+  "B": {
+   "copy_mm": 43.71136112561241,
+   "card12_mm": 44.385257929928464,
+   "copy_minus_card12_mm": -0.6738968043160511,
+   "sd_parts_mm": {
+    "card_lines_depth_tilt_both_cards": 0.779870859776462,
+    "outline_fit_card12": 0.0789994578175313,
+    "outline_fit_card9_copy": 0.08651945779168779
+   },
+   "sd_total_mm": 0.788622272599823,
+   "U95_mm": 1.577244545199646,
+   "agrees_within_U95": true,
+   "D9_10A_judgeable": null
+  },
+  "C": {
+   "copy_mm": 68.25880095394041,
+   "card12_mm": 69.7699129748878,
+   "copy_minus_card12_mm": -1.5111120209473938,
+   "sd_parts_mm": {
+    "card_lines_depth_tilt_both_cards": 1.2178309806982492,
+    "outline_fit_card12": 0.06543258079673608,
+    "outline_fit_card9_copy": 0.5181399203690967
+   },
+   "sd_total_mm": 1.3250896940427372,
+   "U95_mm": 2.6501793880854745,
+   "agrees_within_U95": true,
+   "D9_10A_judgeable": null
+  },
+  "DBL": {
+   "copy_mm": 22.098840448835517,
+   "card12_mm": 22.588064153098465,
+   "copy_minus_card12_mm": -0.4892237042629475,
+   "sd_parts_mm": {
+    "card_lines_depth_tilt_both_cards": 0.39427373701245616,
+    "outline_fit_card12": 0.02118384945200442,
+    "outline_fit_card9_copy": 0.1596742257499354
+   },
+   "sd_total_mm": 0.42590655494393836,
+   "U95_mm": 0.8518131098878767,
+   "agrees_within_U95": true,
+   "D9_10A_judgeable": false
+  }
+ },
+ "note": "D9_10A_judgeable uses card #12's own share of the card terms (combined / sqrt 2) against 0.25 mm; arm length is ASSUMED in the copy and not checked here"
+}

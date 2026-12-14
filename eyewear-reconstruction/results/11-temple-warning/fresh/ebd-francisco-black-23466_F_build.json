@@ -1,0 +1,179 @@
+{
+ "id": "ebd-francisco-black-23466",
+ "variant": "F",
+ "scale_input": {
+  "W": 131.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl8313_0.jpg",
+  "side": "pl8313_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl8313_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 108.0
+  },
+  "front_px_box": [
+   140,
+   254,
+   2260,
+   950
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2121.0,
+  "c_px": 1081.0,
+  "mm_per_px_front": 0.06176331918906176,
+  "u0": 1200.5,
+  "v_nose": 442.0,
+  "boxes_px": {
+   "L": [
+    1347,
+    291,
+    2135,
+    915
+   ],
+   "R": [
+    264,
+    292,
+    1056,
+    914
+   ]
+  },
+  "bridge_cols": [
+   1056,
+   1347
+  ],
+  "H_front_px": 694.0,
+  "H_front_mm": 42.86374351720887,
+  "v_top_front": 254.0,
+  "Y_top_mm": 11.611504007543612
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 107.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 564.0,
+  "mm_per_px_side": 0.07599954524327814,
+  "v_top_side": 314.0,
+  "u_front": 285,
+  "u_tip": 2127,
+  "tip_start_px": [
+   1998,
+   998.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1298,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 66.0,
+  "trace_px": 1494.6939740626995,
+  "straight_px": 416.0,
+  "temple_height_mm": 5.015969986056357,
+  "temple_from_front_surface_mm": 145.21187312783704,
+  "temple_iso_mm": 132.21459896264594,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1208 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6932861409136157,
+   "tip_mismatch_mm": 0.1027895955010365,
+   "side": 1,
+   "params": [
+    -0.0726209921659999,
+    0.1780276231840107,
+    -0.00012659497598456094,
+    8.233053315621268,
+    10.828880500344244,
+    334.9633720359893,
+    573.8364903012659,
+    0.10841174984734675
+   ],
+   "yaw_deg": -4.160876355164409,
+   "pitch_deg": 10.20023144518918,
+   "roll_deg": -0.007253357831475355,
+   "D_mm": 3763.3067911851363,
+   "f_px": 50457.18835374419,
+   "fit_cost_px": 0.6943140368686261,
+   "wrap_deg": 6.211535715881015,
+   "n_outline_points": 1578,
+   "xT_mm": 64.0,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 132.21459896264594,
+   "temple_far_iso_mm": 133.86701478974322,
+   "near_minus_far_mm": -1.6524158270972862,
+   "boot_near": [
+    132.27285986526198,
+    132.38779385083,
+    132.3396476474724,
+    133.075513301642,
+    132.04965931166248,
+    131.41033164460504,
+    132.06446964211037,
+    132.14064160806817,
+    132.2368188074021,
+    132.2763573777672,
+    131.75134442680366,
+    132.2070815863644
+   ],
+   "temple_U95_mm": 0.7705815312114842,
+   "ortho_temple_iso_mm_item10": 139.21187312783704,
+   "seconds": 31.283193826675415
+  }
+ },
+ "temple_iso_model_mm": 132.21459896264594,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-francisco-black-23466_F.glb",
+ "glb_bytes": 2000868,
+ "triangles": 82536,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 39.996745347976685,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 131.0
+ }
+}

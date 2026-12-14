@@ -1,0 +1,128 @@
+{
+ "id": "ebd-surrey-burgundy-23893",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.15 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 5.81 mm above the item 1 limit 2.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 126 mm, model 139.21 mm (tolerance 2.15). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.4707891247447902,
+   "DBL_boxed": 0.23448829236884777,
+   "B_boxed": 0.37456309890403555,
+   "W": 1.1471892930931256,
+   "temple_iso": 5.8120696606491595
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 53.197675220668316,
+  "B_boxed": 39.997674360871315,
+  "DBL_boxed": 17.596282228827477,
+  "A_visible": 52.197675220668316,
+  "B_visible": 38.997674360871315,
+  "DBL_visible": 18.596282228827477,
+  "W": 139.21428471803665,
+  "temple_iso": 138.83064519632646,
+  "temple_iso_lower_bound_or_raw": 138.83064519632646,
+  "temple_L15_measure_py": 132.22396669999998
+ },
+ "error_mm": {
+  "A_boxed": -0.8023247793316841,
+  "B_boxed": -0.0023256391286849976,
+  "DBL_boxed": 0.5962822288274765,
+  "A_visible": -1.8023247793316841,
+  "B_visible": -1.002325639128685,
+  "DBL_visible": 1.5962822288274765,
+  "W": 13.214284718036652,
+  "temple_iso": -1.1693548036735422
+ },
+ "listed": {
+  "A": 54.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 40.0,
+  "W": 126.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 138.8306451963265,
+ "temple_far": 141.00585811396468,
+ "temple_ortho_item10": 153.83586076651852,
+ "camera": {
+  "yaw_deg": -16.298254722522614,
+  "pitch_deg": 5.05050871086778,
+  "roll_deg": 0.005429450416015442,
+  "D_mm": 1037.2302543539843,
+  "f_px": 11077.452080597535,
+  "wrap_deg": 0.006786111755398311,
+  "fit_one_minus_iou": 0.574155117918794,
+  "tip_mismatch_mm": 0.04474618042821987,
+  "status": "fitted",
+  "far_trace": "found (1217 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 36.094863414764404,
+ "glb_bytes": 2123628,
+ "triangles": 87584,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

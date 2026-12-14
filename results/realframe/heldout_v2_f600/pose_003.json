@@ -1,0 +1,91 @@
+{
+ "photo": "003_front.jpg",
+ "f_px": 600.0,
+ "opening_close_px": 31,
+ "rim_points": 272,
+ "rim_within_2px": 120,
+ "rim_median_px": 2.6807685515645865,
+ "symmetric_choice": "as found",
+ "symmetric_photo_to_copy_px": {
+  "as found": 19.951854214654816,
+  "upside down (Z 180)": 19.985641438700682,
+  "turned (Y 180)": 19.985753792155815,
+  "both": 20.0
+ },
+ "symmetric_full_cost_with_penalty": {
+  "as found": 45.89836082171048,
+  "upside down (Z 180)": 45.34758000681592,
+  "turned (Y 180)": 1006.636,
+  "both": 1005.994
+ },
+ "pose_rotvec": [
+  -1.816129400498946,
+  -0.19058892728028728,
+  0.13977716455369618
+ ],
+ "pose_t_mm": [
+  -3.095265877550721,
+  5.26090209491708,
+  79.04384369162676
+ ],
+ "measures": {
+  "iou": 0.0,
+  "iou_tol2px": 0.0,
+  "dist_model_to_photo_px": 97.34832763671875,
+  "dist_photo_to_model_px": 153.5299072265625,
+  "mean_edge_dist_px": 125.43911743164062,
+  "mm_per_px": 0.13713245045747238,
+  "mean_edge_dist_mm": 17.201773556623518,
+  "depth_mm": 82.27947027448343,
+  "model_px_in_region": 14556,
+  "photo_frame_px_in_region": 4484,
+  "components": {
+   "rim_L": {
+    "px_in_region": 5440,
+    "median_dist_px": 92.87287902832031
+   },
+   "rim_R": {
+    "px_in_region": 1104,
+    "median_dist_px": 62.14263916015625
+   },
+   "bridge": {
+    "px_in_region": 2793,
+    "median_dist_px": 79.80004119873047
+   },
+   "padarm_L": {
+    "px_in_region": 288,
+    "median_dist_px": 77.76435852050781
+   },
+   "padarm_R": {
+    "px_in_region": 287,
+    "median_dist_px": 46.756591796875
+   },
+   "hinge_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_L": {
+    "px_in_region": 4779,
+    "median_dist_px": 130.42018127441406
+   },
+   "tip_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "hinge_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_R": {
+    "px_in_region": 307,
+    "median_dist_px": 72.3782958984375
+   },
+   "tip_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 10.993807315826416
+}

@@ -1,0 +1,161 @@
+{
+  "video": "head-v1-front",
+  "variant": "front",
+  "variant_note": "even front light",
+  "lighting": {
+    "note": "even front light",
+    "ambient": 2.4,
+    "lights": [
+      {
+        "dir": [
+          0.15,
+          0.45,
+          1
+        ],
+        "intensity": 2.2
+      }
+    ],
+    "bg": {
+      "gain": 1
+    },
+    "noise": 2
+  },
+  "motion": "v1",
+  "motion_segments_s": [
+    {
+      "name": "still",
+      "from": 0,
+      "to": 3
+    },
+    {
+      "name": "turn",
+      "from": 3,
+      "to": 11
+    },
+    {
+      "name": "nod",
+      "from": 11,
+      "to": 17
+    },
+    {
+      "name": "tilt",
+      "from": 17,
+      "to": 23
+    },
+    {
+      "name": "nearfar",
+      "from": 23,
+      "to": 29
+    },
+    {
+      "name": "shake",
+      "from": 29,
+      "to": 33
+    },
+    {
+      "name": "still2",
+      "from": 33,
+      "to": 35
+    }
+  ],
+  "frames": 1050,
+  "fps": 30,
+  "width": 640,
+  "height": 480,
+  "picture": "as a camera delivers it: NOT mirrored (the subject's right eye is on the image left)",
+  "camera": {
+    "vertical_fov_deg": 50,
+    "focal_px": 514.6816609222941,
+    "principal_point_px": [
+      320,
+      240
+    ],
+    "at": "origin, looking along -z, +y up, +x image right"
+  },
+  "rest": {
+    "eye_mid_px": [
+      320,
+      200
+    ],
+    "eye_dist_px": 70,
+    "distance_units": 8.538603937932672
+  },
+  "pose_conventions": {
+    "yaw_deg": "positive = the subject turns to his own left (nose moves to the image right)",
+    "pitch_deg": "positive = chin up (looking up)",
+    "roll_deg": "positive = head tilts toward the subject's right shoulder (counter-clockwise in the picture)",
+    "order": "three.js Euler YXZ of (-pitch, yaw, roll); the head turns about the pivot, the shoulders stay still",
+    "pivot_units": [
+      -0.088,
+      0.9,
+      0.2
+    ],
+    "neck_blend_y_units": [
+      -1.7,
+      -0.5
+    ]
+  },
+  "positions": "pivot_* and eyes_mid_* are camera-space positions in head-scan units (real size not known)",
+  "pixels": "px, py: picture coordinates, (0,0) = top-left corner of the top-left pixel",
+  "visible": "1 = the point is not hidden by the head itself (a ray from the camera reaches it)",
+  "landmarks_units": {
+    "eye_r": [
+      -0.66848,
+      1.65359,
+      1.93437
+    ],
+    "eye_l": [
+      0.49266,
+      1.66629,
+      1.94925
+    ],
+    "bridge": [
+      -0.11781,
+      1.85747,
+      2.13034
+    ],
+    "ear_r": [
+      -1.57926,
+      1.68018,
+      0.34404
+    ],
+    "ear_l": [
+      1.35823,
+      1.6665,
+      0.42334
+    ]
+  },
+  "landmarks_how": "eye corners and ear points picked by eye (jobs/eye-picks.json, jobs/ear-picks.json); eye centre = mid-point of its corners; bridge = deepest point of the nose ridge",
+  "code": {
+    "layout": {
+      "cells": 28,
+      "cell": 8,
+      "top": {
+        "x": 208,
+        "y": 4,
+        "horizontal": true
+      },
+      "left": {
+        "x": 4,
+        "y": 128,
+        "horizontal": false
+      },
+      "right": {
+        "x": 628,
+        "y": 128,
+        "horizontal": false
+      },
+      "border": 2,
+      "borderGrey": 128
+    },
+    "bits": "11 bits frame number, most significant first, then 1 even-parity bit; cells 1 = white, 0 = black; cells = [1,0, bits, reversed bits, 0,1]"
+  },
+  "noise_sigma_grey_levels": 2,
+  "render_seconds": 37.7,
+  "ffmpeg": {
+    "frames": 1050,
+    "exitCode": 0,
+    "bytes": 483846358
+  },
+  "head_scan": "Infinite, 3D Head Scan by Lee Perry-Smith, CC BY 3.0, Infinite Realities / www.triplegangers.com, via three.js examples"
+}

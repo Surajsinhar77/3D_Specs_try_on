@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rig control page (stage 4)</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #fff; font: 15px sans-serif; }
+  #tryon { position: absolute; left: 0; top: 0; width: 74%; height: 100%; border: 0; }
+  #panel { position: absolute; left: 76%; top: 20px; width: 22%; color: #222; }
+</style>
+</head>
+<body>
+<iframe id="tryon" allow="camera"></iframe>
+<div id="panel"><h2>Control product</h2><p>Laid out like Fittingbox's demo: the try-on in a
+cross-site frame on the left, a panel on the right. The frame is served from "localhost",
+this page from "127.0.0.1", so Chrome runs the frame in its own process, as with a
+product's try-on frame.</p></div>
+<script>
+// control.html?<the same query as sim.html>: shows sim.html (or, with page=sim3d, sim3d.html)
+// from the other host name.
+const host = location.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
+const page = new URLSearchParams(location.search).get('page') === 'sim3d' ? 'sim3d' : 'sim';
+document.getElementById('tryon').src = `http://${host}:${location.port}/rig/measure/${page}.html${location.search}`;
+</script>
+</body>
+</html>

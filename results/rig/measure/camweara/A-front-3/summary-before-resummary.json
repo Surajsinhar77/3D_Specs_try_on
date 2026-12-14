@@ -1,0 +1,109 @@
+{
+ "run": "A-front-3",
+ "product": "camweara",
+ "video": "head-v1-front",
+ "cpu": 1,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  false,
+  false
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": null,
+ "mapping_info": {
+  "why": "no mapping found in 2569 frames after the click, nor from other runs"
+ },
+ "machine_cpu_percent": {
+  "median": 45.0,
+  "max": 93.3
+ },
+ "screencast_frames": 2612,
+ "startup": {
+  "click_to_camera_shown_s": null,
+  "click_to_glasses_s": null,
+  "uncertainty_s": null,
+  "load_event_ms": 1882,
+  "page_open_to_click_s": 8.399,
+  "camera_requests": []
+ },
+ "bytes": {
+  "until_glasses": null,
+  "until_click": {
+   "bytes": 9903172,
+   "requests": 171
+  },
+  "whole_run": {
+   "bytes": 9903172,
+   "requests": 174
+  },
+  "failed_requests": 0,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 1653547,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/09/Augmented-Reality.mp4",
+    "type": "Media",
+    "done_s_after_click": -7.19
+   },
+   {
+    "bytes": 1014735,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Virtual-Hold-New.webm",
+    "type": "Media",
+    "done_s_after_click": -7.29
+   },
+   {
+    "bytes": 600515,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Clothing-Tryon-New.webm",
+    "type": "Media",
+    "done_s_after_click": -7.61
+   },
+   {
+    "bytes": 592905,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Diamond-Sizing-New.webm",
+    "type": "Media",
+    "done_s_after_click": -7.46
+   },
+   {
+    "bytes": 557779,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Shoes-Tryon-New.webm",
+    "type": "Media",
+    "done_s_after_click": -7.31
+   },
+   {
+    "bytes": 496572,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Eyewear-Tryon-New.webm",
+    "type": "Media",
+    "done_s_after_click": -7.64
+   },
+   {
+    "bytes": 392578,
+    "url": "https://camweara.com/modakatech_website/wp-content/plugins/slider-revolution/public/assets/js/rs6.min.js?ver=6.5.31",
+    "type": "Script",
+    "done_s_after_click": -7.78
+   },
+   {
+    "bytes": 375491,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Jewelry-Tryon-New.webm",
+    "type": "Media",
+    "done_s_after_click": -7.82
+   },
+   {
+    "bytes": 337454,
+    "url": "https://camweara.com/modakatech_website/wp-content/uploads/2026/10/Hat-Tryon-new-.webm",
+    "type": "Media",
+    "done_s_after_click": -7.29
+   },
+   {
+    "bytes": 329818,
+    "url": "https://camweara.com/modakatech_website/wp-content/plugins/saasland-core/assets/css/main.css?ver=7.2",
+    "type": "Stylesheet",
+    "done_s_after_click": -8.08
+   }
+  ]
+ },
+ "note": "no frame with glasses found after the click"
+}

@@ -1,0 +1,138 @@
+{
+ "photo": "E:/hare krishna/stratup/try-ON/results/frame-capture/20261213-003555\\009_card-scale.jpg",
+ "mapping": "homography (4 sides)",
+ "lens_centres_by_eye_px": [
+  [
+   590,
+   138
+  ],
+  [
+   797,
+   140
+  ]
+ ],
+ "note": "card photo 9: glasses seen from the back; card behind the rims",
+ "card_width_px_equiv": 244.13951862971058,
+ "Z_card_mm_range_for_f_600_1500": [
+  210.37151333905243,
+  525.928783347631
+ ],
+ "measured": {
+  "C_mm": 73.04398419460155,
+  "A_mm": [
+   53.69766530615701,
+   52.95173726421839
+  ],
+  "B_mm": [
+   44.061036137829376,
+   33.329984962188334
+  ],
+  "A_mean_mm": 53.3247012851877,
+  "B_mean_mm": 38.695510550008855,
+  "DBL_mm": 19.71928290941385,
+  "tilt_of_centre_line_deg": 12.610959710809357
+ },
+ "rim_wire_width_mm": [
+  1.385563917458049,
+  1.49776854142547
+ ],
+ "points": [
+  {
+   "rays_with_point": 396,
+   "inliers": 257
+  },
+  {
+   "rays_with_point": 204,
+   "inliers": 118
+  }
+ ],
+ "ellipses_rect_px": [
+  [
+   [
+    949.048583984375,
+    547.9906005859375
+   ],
+   [
+    438.75970458984375,
+    538.4898681640625
+   ],
+   95.18638610839844
+  ],
+  [
+   [
+    1661.8665771484375,
+    707.4674682617188
+   ],
+   [
+    321.27777099609375,
+    536.8966674804688
+   ],
+   90.70980072021484
+  ]
+ ],
+ "sd_fit_bootstrap": {
+  "C_mm": 0.11845660006054795,
+  "A_mean_mm": 0.1226094560850012,
+  "B_mean_mm": 0.027688609316052538,
+  "DBL_mm": 0.08204538362656062
+ },
+ "sd_card_lines_1px": {
+  "C_mm": 0.6603403465172961,
+  "A_mean_mm": 0.5001262072162487,
+  "B_mean_mm": 0.4297457501200944,
+  "DBL_mm": 0.16682129464972953
+ },
+ "depth_offset": {
+  "assumed_range_mm": [
+   0,
+   4
+  ],
+  "max_relative": 0.019013981201690854,
+  "sd_relative": 0.0054888635825813496,
+  "one_sided_bias_relative_mean": 0.009506990600845427,
+  "meaning": "the frame is nearer the camera than the card, so the measured sizes are too big by 0 to max_relative"
+ },
+ "tilt_sd_relative": 0.0,
+ "uncertainty": {
+  "C_mm": {
+   "value": 73.04398419460155,
+   "sd_total": 0.7815529241204576,
+   "U95": 1.5631058482409153,
+   "parts_sd": {
+    "fit": 0.11845660006054795,
+    "card_lines": 0.6603403465172961,
+    "depth_and_tilt": 0.40092846477239613
+   }
+  },
+  "A_mean_mm": {
+   "value": 53.3247012851877,
+   "sd_total": 0.5923072810053094,
+   "U95": 1.1846145620106188,
+   "parts_sd": {
+    "fit": 0.1226094560850012,
+    "card_lines": 0.5001262072162487,
+    "depth_and_tilt": 0.29269201093629565
+   }
+  },
+  "B_mean_mm": {
+   "value": 38.695510550008855,
+   "sd_total": 0.48016605556996983,
+   "U95": 0.9603321111399397,
+   "parts_sd": {
+    "fit": 0.027688609316052538,
+    "card_lines": 0.4297457501200944,
+    "depth_and_tilt": 0.21239437866733601
+   }
+  },
+  "DBL_mm": {
+   "value": 19.71928290941385,
+   "sd_total": 0.21511838429584695,
+   "U95": 0.4302367685916939,
+   "parts_sd": {
+    "fit": 0.08204538362656062,
+    "card_lines": 0.16682129464972953,
+    "depth_and_tilt": 0.10823645383610048
+   }
+  }
+ }
+}

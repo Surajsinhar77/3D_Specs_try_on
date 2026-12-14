@@ -1,0 +1,441 @@
+{
+ "list": "preload-judged",
+ "invalid_or_failed": [],
+ "groups": {
+  "A@2000": {
+   "runs": [
+    "PJ-A2-1",
+    "PJ-A2-2",
+    "PJ-A2-3"
+   ],
+   "click_to_first_glasses_ms": [
+    4449.3,
+    4490.1,
+    4588.5
+   ],
+   "median_click_to_first_glasses_ms": 4490.1,
+   "median_handler_ms": 3.3,
+   "median_models_ready_ms": 4055.6,
+   "median_camera_asked_ms": 4055.8,
+   "median_camera_playing_ms": 4176.7,
+   "median_drawing_ready_ms": 4279.7,
+   "median_first_picture_ms": 4285.7,
+   "median_first_face_ms": 4335.6,
+   "median_first_glasses_ms": 4490.1,
+   "median_hand_ready_ms": 4055.5,
+   "tryon_8s_median_pictures_per_s": 26.9,
+   "tryon_8s_median_total_ms_median": 31.8,
+   "tryon_8s_median_longest_gap_ms": 86.3,
+   "bytes_before_click": [
+    816796,
+    816796,
+    816796
+   ],
+   "chrome_mem_ws_MB": [
+    null,
+    null,
+    null
+   ],
+   "js_heap_at_click_MB": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    18.9,
+    21.9,
+    23
+   ]
+  },
+  "A@30000": {
+   "runs": [
+    "PJ-A30-1",
+    "PJ-A30-2",
+    "PJ-A30-3"
+   ],
+   "click_to_first_glasses_ms": [
+    4419.5,
+    4203.2,
+    4286.1
+   ],
+   "median_click_to_first_glasses_ms": 4286.1,
+   "median_handler_ms": 3.1,
+   "median_models_ready_ms": 3820.8,
+   "median_camera_asked_ms": 3821.0,
+   "median_camera_playing_ms": 3940.9,
+   "median_drawing_ready_ms": 4045.6,
+   "median_first_picture_ms": 4095.5,
+   "median_first_face_ms": 4141.7,
+   "median_first_glasses_ms": 4286.1,
+   "median_hand_ready_ms": 3820.7,
+   "tryon_8s_median_pictures_per_s": 28.1,
+   "tryon_8s_median_total_ms_median": 24.9,
+   "tryon_8s_median_longest_gap_ms": 85.5,
+   "shop_window_longest_task_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_blocking_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_anim_longest_gap_ms": [
+    17.3,
+    17.5,
+    17.3
+   ],
+   "shop_window_anim_fps_worst_second": [
+    60,
+    60,
+    60
+   ],
+   "shop_window_probe_click_to_frame_max_ms": [
+    17.4,
+    17.2,
+    17.9
+   ],
+   "shop_window_probe_click_to_frame_median_ms": [
+    11.2,
+    6.9,
+    7
+   ],
+   "shop_window_probe_sent_to_frame_max_ms": [
+    20.1,
+    20,
+    20.5
+   ],
+   "shop_window_probe_sent_to_frame_median_ms": [
+    13.7,
+    8.9,
+    9.0
+   ],
+   "shop_window_anim_fps_median": [
+    60,
+    60,
+    60
+   ],
+   "bytes_before_click": [
+    816796,
+    816796,
+    816796
+   ],
+   "chrome_mem_ws_MB": [
+    603.9,
+    604.7,
+    588.5
+   ],
+   "js_heap_at_click_MB": [
+    1.4,
+    1.4,
+    1.4
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    19.4,
+    14.8,
+    15.5
+   ]
+  },
+  "B@2000": {
+   "runs": [
+    "PJ-B2-1",
+    "PJ-B2-2",
+    "PJ-B2-3"
+   ],
+   "click_to_first_glasses_ms": [
+    2993.7,
+    2576.2,
+    2502.0
+   ],
+   "median_click_to_first_glasses_ms": 2576.2,
+   "median_handler_ms": 109.0,
+   "median_models_ready_ms": 2108.0,
+   "median_camera_asked_ms": 2108.2,
+   "median_camera_playing_ms": 2233.4,
+   "median_drawing_ready_ms": 2347.3,
+   "median_first_picture_ms": 2360.2,
+   "median_first_face_ms": 2412.8,
+   "median_first_glasses_ms": 2576.2,
+   "median_hand_ready_ms": 2107.8,
+   "tryon_8s_median_pictures_per_s": 24.1,
+   "tryon_8s_median_total_ms_median": 34.5,
+   "tryon_8s_median_longest_gap_ms": 91.2,
+   "bytes_before_click": [
+    28566924,
+    28566924,
+    28566924
+   ],
+   "chrome_mem_ws_MB": [
+    null,
+    null,
+    null
+   ],
+   "js_heap_at_click_MB": [
+    37.2,
+    37.2,
+    36.8
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    33.5,
+    23.1,
+    24
+   ]
+  },
+  "B@30000": {
+   "runs": [
+    "PJ-B30-1",
+    "PJ-B30-2",
+    "PJ-B30-3"
+   ],
+   "click_to_first_glasses_ms": [
+    423.1,
+    474.2,
+    458.1
+   ],
+   "median_click_to_first_glasses_ms": 458.1,
+   "median_handler_ms": 3.0,
+   "median_models_ready_ms": 4.3,
+   "median_camera_asked_ms": 5.0,
+   "median_camera_playing_ms": 140.7,
+   "median_drawing_ready_ms": 239.0,
+   "median_first_picture_ms": 267.8,
+   "median_first_face_ms": 310.4,
+   "median_first_glasses_ms": 458.1,
+   "median_hand_ready_ms": -25674.8,
+   "tryon_8s_median_pictures_per_s": 27.6,
+   "tryon_8s_median_total_ms_median": 24.5,
+   "tryon_8s_median_longest_gap_ms": 81.7,
+   "shop_window_longest_task_ms": [
+    2677,
+    1933,
+    2010
+   ],
+   "shop_window_blocking_ms": [
+    4379,
+    3666,
+    3654
+   ],
+   "shop_window_anim_longest_gap_ms": [
+    2666.5,
+    1933.3,
+    1999.7
+   ],
+   "shop_window_anim_fps_worst_second": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_probe_click_to_frame_max_ms": [
+    2546.7,
+    1772.3,
+    1769.9
+   ],
+   "shop_window_probe_click_to_frame_median_ms": [
+    7.9,
+    8.6,
+    11.5
+   ],
+   "shop_window_probe_sent_to_frame_max_ms": [
+    2548.5,
+    1774.0,
+    1771.3
+   ],
+   "shop_window_probe_sent_to_frame_median_ms": [
+    10.0,
+    10.4,
+    13.1
+   ],
+   "shop_window_anim_fps_median": [
+    60,
+    60,
+    60
+   ],
+   "bytes_before_click": [
+    28566924,
+    28566924,
+    28566924
+   ],
+   "chrome_mem_ws_MB": [
+    915.1,
+    915.8,
+    915.1
+   ],
+   "js_heap_at_click_MB": [
+    25.5,
+    17.9,
+    17.9
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    16.6,
+    19.2,
+    19.3
+   ]
+  },
+  "C@2000": {
+   "runs": [
+    "PJ-C2-1",
+    "PJ-C2-2",
+    "PJ-C2-3"
+   ],
+   "click_to_first_glasses_ms": [
+    548.1,
+    518.8,
+    538.7
+   ],
+   "median_click_to_first_glasses_ms": 538.7,
+   "median_handler_ms": 71.1,
+   "median_models_ready_ms": 71.6,
+   "median_camera_asked_ms": 71.7,
+   "median_camera_playing_ms": 188.2,
+   "median_drawing_ready_ms": 318.3,
+   "median_first_picture_ms": 348.2,
+   "median_first_face_ms": 405.7,
+   "median_first_glasses_ms": 538.7,
+   "median_hand_ready_ms": 2934.6,
+   "tryon_8s_median_pictures_per_s": 18.9,
+   "tryon_8s_median_total_ms_median": 29,
+   "tryon_8s_median_longest_gap_ms": 2177.0,
+   "bytes_before_click": [
+    20747519,
+    20747519,
+    20747519
+   ],
+   "chrome_mem_ws_MB": [
+    null,
+    null,
+    null
+   ],
+   "js_heap_at_click_MB": [
+    29.3,
+    29.3,
+    29.3
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    25.2,
+    24.2,
+    30.1
+   ]
+  },
+  "C@30000": {
+   "runs": [
+    "PJ-C30-1",
+    "PJ-C30-2",
+    "PJ-C30-3"
+   ],
+   "click_to_first_glasses_ms": [
+    455.6,
+    440.5,
+    467.6
+   ],
+   "median_click_to_first_glasses_ms": 455.6,
+   "median_handler_ms": 4.3,
+   "median_models_ready_ms": 5.2,
+   "median_camera_asked_ms": 5.6,
+   "median_camera_playing_ms": 142.9,
+   "median_drawing_ready_ms": 244.6,
+   "median_first_picture_ms": 282.5,
+   "median_first_face_ms": 326.5,
+   "median_first_glasses_ms": 455.6,
+   "median_hand_ready_ms": 2500.8,
+   "tryon_8s_median_pictures_per_s": 20.1,
+   "tryon_8s_median_total_ms_median": 26.4,
+   "tryon_8s_median_longest_gap_ms": 1887.5,
+   "shop_window_longest_task_ms": [
+    1735,
+    1715,
+    1750
+   ],
+   "shop_window_blocking_ms": [
+    1685,
+    1665,
+    1700
+   ],
+   "shop_window_anim_longest_gap_ms": [
+    1716.4,
+    1699.7,
+    1733.2
+   ],
+   "shop_window_anim_fps_worst_second": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_probe_click_to_frame_max_ms": [
+    1527.4,
+    1530.2,
+    1544.1
+   ],
+   "shop_window_probe_click_to_frame_median_ms": [
+    7.3,
+    11.2,
+    10.8
+   ],
+   "shop_window_probe_sent_to_frame_max_ms": [
+    1529.2,
+    1531.9,
+    1545.5
+   ],
+   "shop_window_probe_sent_to_frame_median_ms": [
+    9.5,
+    13.8,
+    13.2
+   ],
+   "shop_window_anim_fps_median": [
+    60,
+    60,
+    60
+   ],
+   "bytes_before_click": [
+    20747519,
+    20747519,
+    20747519
+   ],
+   "chrome_mem_ws_MB": [
+    749.8,
+    754.3,
+    758.2
+   ],
+   "js_heap_at_click_MB": [
+    9.2,
+    9.4,
+    9.2
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    16.2,
+    16.9,
+    17.8
+   ]
+  }
+ }
+}

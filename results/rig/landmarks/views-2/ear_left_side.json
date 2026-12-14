@@ -1,0 +1,26 @@
+{
+  "name": "ear_left_side",
+  "size": 1024,
+  "half": 0.7,
+  "target": [
+    0,
+    1.35,
+    0.1
+  ],
+  "dir": [
+    1,
+    0,
+    0
+  ],
+  "right": [
+    0,
+    0,
+    -1
+  ],
+  "up": [
+    0,
+    1,
+    0
+  ],
+  "note": "pixel (px,py) -> target + ((px+0.5)/size*2-1)*half*right + (1-(py+0.5)/size*2)*half*up"
+}

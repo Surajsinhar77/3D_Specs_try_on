@@ -1,0 +1,10 @@
+time,label,params,frame,condition,status,seconds,A,B,DBL,front_width,temple_L15,rim_thickness,front_depth,overall_depth,chamfer,h95,f05,f10,components_not_present
+18:08:35,base,{},T1,clean,ok,29.8,-0.38,-0.58,0.35,0.61,3.12,0.6,1.05,0.52,1.7,10.085,0.601,0.732,nose_pads
+18:13:29,smooth12,{SMOOTH:,T1,clean,FAILED: json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1),0.6
+18:13:30,smooth12,{SMOOTH:,T2,clean,FAILED: json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1),0.5
+18:13:30,smooth12,{SMOOTH:,T3,clean,FAILED: json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1),0.6
+18:14:27,smooth12,"{""SMOOTH"": 1.2}",T1,clean,ok,31.0,-0.25,-0.45,0.25,0.61,2.14,0.47,0.98,0.37,1.696,10.155,0.601,0.733,nose_pads
+18:26:46,smooth12,"{""SMOOTH"": 1.2}",T3,clean,ok,30.0,,,,0.54,-29.99,,,0.28,0.903,3.709,0.501,0.746,nose_pads arm_L arm_R lens_opening_L lens_opening_R
+18:30:22,k3,"{""SMOOTH"": 1.2, ""MISS_K"": 3}",T1,clean,ok,24.7,-0.6,-0.75,0.7,0.94,2.11,0.77,2.3,1.01,1.701,10.052,0.582,0.737,nose_pads
+18:33:24,k3,"{""SMOOTH"": 1.2, ""MISS_K"": 3}",T2,clean,ok,17.9,,,,0.89,-0.94,,,-0.18,6.16,27.151,0.376,0.397,rim_L nose_pads rim_R lens_opening_L lens_opening_R
+18:38:35,k3,"{""SMOOTH"": 1.2, ""MISS_K"": 3}",T3,clean,ok,17.0,,,,0.6,3.45,,,0.97,0.754,1.642,0.432,0.709,nose_pads lens_opening_L lens_opening_R

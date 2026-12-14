@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rig: render a test video of the head scan</title>
+<style>
+  body { margin: 0; background: #222; color: #ddd; font: 14px sans-serif; }
+  #status { padding: 6px 10px; }
+  #out { display: block; margin: 0 10px; }
+  #gl { display: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "/gl/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="status">loading...</div>
+<canvas id="out" width="640" height="480"></canvas>
+<script type="module">
+// render.html?video=NAME&variant=front|dim|side|back[&frames=N]
+// Renders motion script v1 with the chosen lighting, streams the frames to the rig server
+// (which writes results/rig/videos/NAME/NAME.y4m and NAME.mp4), and saves beside them:
+// NAME-truth.csv (ground truth for every frame), NAME-meta.json (camera, conventions, code
+// layout, lighting), background.png, and samples/frame_NNNNN.png every 75 frames.
+// window.rigStatus tells the driver how far it is.
+// r15 (2026-12-11): &motion=hand-front|hand-turn renders the hand-over-the-eyes videos
+// (motion scripts in rig-render.js, hand in hand-scene.js). They add truth columns
+// (event, hand_phase, hand_up, hand_visible, hand_px, hand_zone_px, zone_px, hand_zone_share,
+// eye_r_covered, eye_l_covered, bridge_covered) and save the hand's pixel mask of every
+// frame that shows the hand as masks/mask_NNNNN.png (white and opaque = hand, transparent =
+// not hand). &preview=N,N,... renders only those frames to preview/ (no video).
+import {
+  THREE, W, H, FPS, VFOV, FOCAL, EYE_TARGET_PX, EYE_DIST_PX_AT_REST, PIVOT, NECK_BLEND, CELL,
+  MOTION_V1, TOTAL_FRAMES_V1, poseAt, VARIANTS, mulberry32, makeBackground, codeCells,
+  CODE_LAYOUT, drawCode, Head, loadHead, createRenderer, postFile, canvasToPng,
+  MOTIONS, handPoseAt, HAND_EVENTS_S, HAND_RISE_S, HAND_HOLD_S, HAND_LOWER_S, HAND_TURN_DEG,
+} from './rig-render.js';
+import { loadHand, poseFingers, Arm, renderMask, UNITS_PER_M, SKIN } from './hand-scene.js';
+
+const params = new URLSearchParams(location.search);
+const name = params.get('video');
+const variantName = params.get('variant') || 'front';
+const motion = params.get('motion') || 'v1';
+const withHand = motion !== 'v1';
+const preview = params.get('preview') ? params.get('preview').split(',').map(Number) : null;
+const total = Math.min(TOTAL_FRAMES_V1, Number(params.get('frames')) || TOTAL_FRAMES_V1);
+// The hand's pose over the eyes, in head-scan units (chosen by looking at preview frames)
+const ARM_OPTS = {
+  anchorModel: [0.03, -0.075, 0.02],      // between the finger rows, at the middle joints (metres)
+  anchorHead: [0.05, 1.66, 2.50], handScale: 1.08,   // over the nose bridge, in front of the face
+  tiltDeg: 15, yawDeg: 0,
+  forearmDir: [-0.25, -1, 0.35], forearmBack: 0.02,
+  downOffset: [-0.8, -5.8, 0.9], downRollDeg: -20,
+  pivot: PIVOT,
+};
+const FINGER_POSE = { flex: [8, 12, 10], spread: { 'index-finger': -6, 'middle-finger': 0, 'ring-finger': 6, 'pinky-finger': 10 }, thumbIn: 0 };
+const statusEl = document.getElementById('status');
+window.rigStatus = { state: 'loading', frame: 0, total };
+const DEG = Math.PI / 180;
+const dir = `videos/${name}`;
+
+async function post(url, body) {
+  const answer = await fetch(url, { method: 'POST', body });
+  const text = await answer.text();
+  if (!answer.ok) throw new Error(`${url}: HTTP ${answer.status} ${text}`);
+  return text;
+}
+
+// glasses zone around the eyes (r15): centre = eye mid-point, half-width 1.0 S, half-height
+// 0.45 S, S = eye distance in pixels / max(cos(yaw), 0.5)
+function zoneOf(pix, yawDeg) {
+  const S = Math.hypot(pix.eye_r[0] - pix.eye_l[0], pix.eye_r[1] - pix.eye_l[1]) / Math.max(Math.cos(yawDeg * Math.PI / 180), 0.5);
+  const cx = (pix.eye_r[0] + pix.eye_l[0]) / 2, cy = (pix.eye_r[1] + pix.eye_l[1]) / 2;
+  return { cx, cy, hw: 1.0 * S, hh: 0.45 * S, S };
+}
+function maskStats(mask, pix, zone) {
+  let hand = 0, inZone = 0, zonePx = 0;
+  const x0 = Math.max(0, Math.floor(zone.cx - zone.hw)), x1 = Math.min(W - 1, Math.ceil(zone.cx + zone.hw));
+  const y0 = Math.max(0, Math.floor(zone.cy - zone.hh)), y1 = Math.min(H - 1, Math.ceil(zone.cy + zone.hh));
+  for (let i = 0; i < mask.length; i++) hand += mask[i];
+  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+    if (Math.abs(x + 0.5 - zone.cx) <= zone.hw && Math.abs(y + 0.5 - zone.cy) <= zone.hh) { zonePx += 1; inZone += mask[y * W + x]; }
+  }
+  const at = (k) => { const x = Math.floor(pix[k][0]), y = Math.floor(pix[k][1]); return (x >= 0 && x < W && y >= 0 && y < H) ? mask[y * W + x] : 0; };
+  return { hand, inZone, zonePx, eye_r: at('eye_r'), eye_l: at('eye_l'), bridge: at('bridge') };
+}
+function maskCanvas(mask) {
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d');
+  const img = g.createImageData(W, H);
+  for (let i = 0; i < mask.length; i++) { if (mask[i]) { const k = i * 4; img.data[k] = 255; img.data[k + 1] = 255; img.data[k + 2] = 255; img.data[k + 3] = 255; } }
+  g.putImageData(img, 0, 0);
+  return c;
+}
+
+async function main() {
+  const variant = VARIANTS[variantName];
+  if (!name || !variant) throw new Error('need ?video=NAME&variant=front|dim|side|back');
+  if (!MOTIONS.includes(motion)) throw new Error(`motion must be one of ${MOTIONS.join(', ')}`);
+  const lm = await (await fetch('/results/landmarks/landmarks.json')).json();
+  const mesh = await loadHead();
+  const head = new Head(mesh);
+  const scene = new THREE.Scene();
+  scene.add(mesh);
+  scene.add(new THREE.AmbientLight(0xffffff, variant.ambient));
+  for (const l of variant.lights) {
+    const light = new THREE.DirectionalLight(0xffffff, l.intensity);
+    light.position.set(...l.dir);
+    scene.add(light);
+  }
+  const camera = new THREE.PerspectiveCamera(VFOV, W / H, 0.05, 100);
+  camera.position.set(0, 0, 0);
+  camera.updateMatrixWorld(true);
+  const renderer = createRenderer(W, H);
+  renderer.domElement.id = 'gl';
+  document.body.appendChild(renderer.domElement);
+  const out = document.getElementById('out');
+  const ctx = out.getContext('2d', { willReadFrequently: true });
+  const background = makeBackground(variantName);
+  if (!preview) await postFile(`${dir}/background.png`, await canvasToPng(background));
+  let arm = null, maskTarget = null, maskBuffer = null;
+  if (withHand) {
+    const hand = await loadHand();
+    poseFingers(hand, FINGER_POSE);
+    arm = new Arm(hand, ARM_OPTS);
+    scene.add(arm.inHead);
+    maskTarget = new THREE.WebGLRenderTarget(W, H, { samples: 0 });
+    maskBuffer = new Uint8Array(W * H * 4);
+  }
+  const handEvents = [];
+
+  const names = ['eye_r', 'eye_l', 'bridge', 'ear_r', 'ear_l'];
+  const points = Object.fromEntries(names.map((k) => [k, new THREE.Vector3(...lm[k])]));
+  const eyeMid = points.eye_r.clone().add(points.eye_l).multiplyScalar(0.5);
+  const pivot = new THREE.Vector3(...PIVOT);
+  const eyeGap = points.eye_r.distanceTo(points.eye_l);
+  const D0 = FOCAL * eyeGap / EYE_DIST_PX_AT_REST;
+  const dx = (EYE_TARGET_PX[0] - W / 2) / FOCAL, dy = (H / 2 - EYE_TARGET_PX[1]) / FOCAL;
+  const raycaster = new THREE.Raycaster();
+
+  const header = ['frame', 'time_s', 'segment', 'yaw_deg', 'pitch_deg', 'roll_deg',
+    'pivot_x', 'pivot_y', 'pivot_z', 'eyes_mid_x', 'eyes_mid_y', 'eyes_mid_z'];
+  for (const k of names) header.push(`${k}_px`, `${k}_py`, `${k}_visible`);
+  header.push('eye_dist_px');
+  if (withHand) header.push('event', 'hand_phase', 'hand_up', 'hand_visible', 'hand_px', 'hand_zone_px', 'zone_px',
+    'hand_zone_share', 'eye_r_covered', 'eye_l_covered', 'bridge_covered');
+  const rows = [header.join(',')];
+
+  if (!preview) await post(`/stream/start?path=${encodeURIComponent(`${dir}/${name}.y4m`)}&w=${W}&h=${H}&fps=${FPS}`);
+  window.rigStatus.state = 'rendering';
+  const started = performance.now();
+  const frameList = preview || Array.from({ length: total }, (_, i) => i);
+  for (const n of frameList) {
+    const p = withHand ? handPoseAt(n, motion) : poseAt(n);
+    const D = D0 * p.scale;
+    const eyeTarget = new THREE.Vector3(dx * D, dy * D, -D);
+    const pivotWorld = eyeTarget.clone().sub(eyeMid.clone().sub(pivot));
+    const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(-p.pitch * DEG, p.yaw * DEG, p.roll * DEG, 'YXZ'));
+    head.pose(q, pivotWorld);
+    if (arm) arm.pose(p.handUp, q, pivotWorld);
+    renderer.render(scene, camera);
+
+    ctx.drawImage(background, 0, 0);
+    ctx.drawImage(renderer.domElement, 0, 0);
+    const image = ctx.getImageData(0, 0, W, H);
+    const d = image.data;
+    const rnd = mulberry32(1000003 * (n + 1) + variantName.length);
+    const sigma = variant.noise;
+    for (let i = 0; i < d.length; i += 4) {
+      // sum of three uniforms ~ a bell curve; one draw per pixel, shared by the channels
+      // at 70% plus a small per-channel part, as camera noise mostly is in brightness
+      const common = (rnd() + rnd() + rnd() - 1.5) * 2 * sigma;
+      d[i] = d[i] + common + (rnd() - 0.5) * sigma;
+      d[i + 1] = d[i + 1] + common + (rnd() - 0.5) * sigma;
+      d[i + 2] = d[i + 2] + common + (rnd() - 0.5) * sigma;
+    }
+    drawCode(d, n);
+    ctx.putImageData(image, 0, 0);
+    if (!preview) await post('/stream/frame', d);
+
+    // ground truth
+    const row = [n, (n / FPS).toFixed(4), p.segment, p.yaw.toFixed(4), p.pitch.toFixed(4), p.roll.toFixed(4),
+      pivotWorld.x.toFixed(5), pivotWorld.y.toFixed(5), pivotWorld.z.toFixed(5)];
+    const eyesWorld = eyeMid.clone().sub(pivot).applyQuaternion(q).add(pivotWorld);
+    row.push(eyesWorld.x.toFixed(5), eyesWorld.y.toFixed(5), eyesWorld.z.toFixed(5));
+    const pix = {};
+    for (const k of names) {
+      const world = points[k].clone().sub(pivot).applyQuaternion(q).add(pivotWorld);
+      const ndc = world.clone().project(camera);
+      const px = (ndc.x + 1) / 2 * W, py = (1 - ndc.y) / 2 * H;
+      raycaster.set(new THREE.Vector3(0, 0, 0), world.clone().normalize());
+      const hit = raycaster.intersectObject(mesh, false)[0];
+      const visible = !hit || hit.distance >= world.length() - 0.03 ? 1 : 0;
+      pix[k] = [px, py];
+      row.push(px.toFixed(3), py.toFixed(3), visible);
+    }
+    row.push(Math.hypot(pix.eye_r[0] - pix.eye_l[0], pix.eye_r[1] - pix.eye_l[1]).toFixed(3));
+    if (withHand) {
+      const zone = zoneOf(pix, p.yaw);
+      let st = { hand: 0, inZone: 0, zonePx: 0, eye_r: 0, eye_l: 0, bridge: 0 };
+      let mask = null;
+      if (p.handUp > 0) {
+        mask = renderMask(renderer, scene, camera, mesh, arm, maskTarget, W, H, maskBuffer);
+        st = maskStats(mask, pix, zone);
+      } else {
+        st = maskStats(new Uint8Array(W * H), pix, zone);
+      }
+      row.push(p.event, p.handPhase, p.handUp.toFixed(4), st.hand > 0 ? 1 : 0, st.hand, st.inZone, st.zonePx,
+        (st.inZone / Math.max(1, st.zonePx)).toFixed(4), st.eye_r, st.eye_l, st.bridge);
+      if (st.hand > 0) {
+        const sub = preview ? 'preview' : 'masks';
+        await postFile(`${dir}/${sub}/mask_${String(n).padStart(5, '0')}.png`, await canvasToPng(maskCanvas(mask)));
+      }
+      // zonePx added 12:05 (the first two hand videos were rendered without it, so their meta's
+      // half_zone_covered_first_frame is wrong; scripts/rig/hand/hand_events.py reads the truth instead)
+      handEvents.push({ n, event: p.event, phase: p.handPhase, hand: st.hand, inZone: st.inZone, zonePx: st.zonePx, eyes: st.eye_r + st.eye_l, bridge: st.bridge });
+    }
+    rows.push(row.join(','));
+
+    if (preview) {
+      await postFile(`${dir}/preview/frame_${String(n).padStart(5, '0')}.png`, await canvasToPng(out));
+    } else if (n % 75 === 0) {
+      await postFile(`${dir}/samples/frame_${String(n).padStart(5, '0')}.png`, await canvasToPng(out));
+    }
+    window.rigStatus.frame = n + 1;
+    if (n % 30 === 0) statusEl.textContent = `${name}: frame ${n + 1} of ${total} (${p.segment})`;
+  }
+  if (preview) {
+    await postFile(`${dir}/preview/truth-preview.csv`, rows.join('\n') + '\n');
+    window.rigStatus = { state: 'done', frame: frameList.length, total: frameList.length, seconds: 0, ffmpeg: null, preview: handEvents };
+    statusEl.textContent = `${name}: preview of ${frameList.length} frames done`;
+    return;
+  }
+  const result = JSON.parse(await post('/stream/end'));
+  const seconds = (performance.now() - started) / 1000;
+  await postFile(`${dir}/${name}-truth.csv`, rows.join('\n') + '\n');
+  // per hand event, from the masks: the frames where the hand enters and leaves the glasses zone
+  const events = [];
+  for (let e = 1; withHand && e <= HAND_EVENTS_S.length; e++) {
+    const ev = handEvents.filter((h) => h.event === e);
+    const first = (f) => { const h = ev.find(f); return h ? h.n : null; };
+    const last = (f) => { const h = ev.filter(f).pop(); return h ? h.n : null; };
+    const lastIn = last((h) => h.inZone > 0);
+    const lastHand = last((h) => h.hand > 0);
+    events.push({
+      event: e, rise_start_frame: first((h) => h.phase === 'rise'), hand_first_seen_frame: first((h) => h.hand > 0),
+      zone_enter_frame: first((h) => h.inZone > 0), eyes_covered_first_frame: first((h) => h.eyes > 0),
+      eyes_covered_last_frame: last((h) => h.eyes > 0),
+      half_zone_covered_first_frame: first((h) => h.inZone >= 0.5 * (h.zonePx || 1) && h.inZone > 0),
+      leave_frame: lastIn === null ? null : lastIn + 1,
+      leave_note: 'first frame after the cover with no hand pixel inside the glasses zone',
+      hand_gone_frame: lastHand === null ? null : lastHand + 1,
+    });
+  }
+  const meta = {
+    video: name, variant: variantName, variant_note: variant.note, lighting: variant,
+    motion, motion_segments_s: withHand ? null : MOTION_V1, frames: total, fps: FPS, width: W, height: H,
+    hand: withHand ? {
+      model: 'WebXR Input Profiles generic-hand right.glb, MIT licence, Copyright (c) 2019 Amazon (work/downloads/webxr-generic-hand/)',
+      units_per_metre: UNITS_PER_M, units_note: 'eye-centre distance 1.1613 units taken as 63 mm (assumed adult average)',
+      skin_rgb_hex: SKIN.toString(16), arm: ARM_OPTS, fingers: FINGER_POSE,
+      events_s: HAND_EVENTS_S, rise_s: HAND_RISE_S, hold_s: HAND_HOLD_S, lower_s: HAND_LOWER_S,
+      turn_deg: motion === 'hand-turn' ? HAND_TURN_DEG : 0,
+      zone: 'glasses zone: centre = eye mid-point; half-width 1.0 S, half-height 0.45 S; S = eye_dist_px / max(cos(yaw), 0.5)',
+      masks: 'masks/mask_NNNNN.png for every frame with hand_visible = 1: white and opaque = hand or forearm (not hidden by the head), transparent = not',
+      events,
+    } : null,
+    picture: 'as a camera delivers it: NOT mirrored (the subject\'s right eye is on the image left)',
+    camera: { vertical_fov_deg: VFOV, focal_px: FOCAL, principal_point_px: [W / 2, H / 2],
+      at: 'origin, looking along -z, +y up, +x image right' },
+    rest: { eye_mid_px: EYE_TARGET_PX, eye_dist_px: EYE_DIST_PX_AT_REST, distance_units: D0 },
+    pose_conventions: {
+      yaw_deg: 'positive = the subject turns to his own left (nose moves to the image right)',
+      pitch_deg: 'positive = chin up (looking up)',
+      roll_deg: "positive = head tilts toward the subject's right shoulder (counter-clockwise in the picture)",
+      order: 'three.js Euler YXZ of (-pitch, yaw, roll); the head turns about the pivot, the shoulders stay still',
+      pivot_units: PIVOT, neck_blend_y_units: NECK_BLEND,
+    },
+    positions: 'pivot_* and eyes_mid_* are camera-space positions in head-scan units (real size not known)',
+    pixels: 'px, py: picture coordinates, (0,0) = top-left corner of the top-left pixel',
+    visible: '1 = the point is not hidden by the head itself (a ray from the camera reaches it)',
+    landmarks_units: Object.fromEntries(names.map((k) => [k, lm[k]])),
+    landmarks_how: lm.how,
+    code: { layout: CODE_LAYOUT, bits: '11 bits frame number, most significant first, then 1 even-parity bit; cells 1 = white, 0 = black; cells = [1,0, bits, reversed bits, 0,1]' },
+    noise_sigma_grey_levels: variant.noise,
+    render_seconds: +seconds.toFixed(1), ffmpeg: result,
+    head_scan: 'Infinite, 3D Head Scan by Lee Perry-Smith, CC BY 3.0, Infinite Realities / www.triplegangers.com, via three.js examples',
+  };
+  if (withHand) meta.segments_note = 'segment column: still, rise, cover, lower (the hand), turn (hand-turn: the head turning with no hand)';
+  await postFile(`${dir}/${name}-meta.json`, JSON.stringify(meta, null, 2));
+  window.rigStatus = { state: 'done', frame: total, total, seconds: +seconds.toFixed(1), ffmpeg: result };
+  statusEl.textContent = `${name}: done, ${total} frames in ${seconds.toFixed(1)} s; ffmpeg exit ${result.exitCode}`;
+}
+
+main().catch((error) => {
+  window.rigStatus = { state: 'failed', error: String(error && error.stack || error) };
+  statusEl.textContent = `FAILED: ${error}`;
+  fetch('/stream/end', { method: 'POST' }).catch(() => {});
+});
+</script>
+</body>
+</html>

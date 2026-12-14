@@ -1,0 +1,439 @@
+{
+ "run": "E:\\hare krishna\\stratup\\try-ON\\results\\realframe\\heldout_v1_f600",
+ "photos": 28,
+ "verdicts": {
+  "fails (pose not found)": 26,
+  "fails": 2
+ },
+ "posed": 2,
+ "share_fits": 0.0,
+ "pass_limit_share_fits": 0.75,
+ "shape_passes": false,
+ "iou": {
+  "median": 0.14372438718547462,
+  "min": 0.02093870119360712,
+  "max": 0.2665100731773421,
+  "n": 2
+ },
+ "iou_tol2px": {
+  "median": 0.19650613079899457,
+  "min": 0.03158736505397841,
+  "max": 0.3614248965440107,
+  "n": 2
+ },
+ "mean_edge_dist_px": {
+  "median": 70.44759202003479,
+  "min": 42.252432346343994,
+  "max": 98.64275169372559,
+  "n": 2
+ },
+ "mean_edge_dist_mm": {
+  "median": 27.362279130141626,
+  "min": 13.877568657723474,
+  "max": 40.84698960255978,
+  "n": 2
+ },
+ "components": {
+  "rim_L": {
+   "views_in_region": 1,
+   "views_matching": 1,
+   "status": "not checkable (in the compared region in fewer than 2 posed views)",
+   "per_view_median_px": [
+    [
+     "010",
+     0.0
+    ]
+   ]
+  },
+  "rim_R": {
+   "views_in_region": 1,
+   "views_matching": 1,
+   "status": "not checkable (in the compared region in fewer than 2 posed views)",
+   "per_view_median_px": [
+    [
+     "010",
+     1.0
+    ]
+   ]
+  },
+  "bridge": {
+   "views_in_region": 1,
+   "views_matching": 0,
+   "status": "not checkable (in the compared region in fewer than 2 posed views)",
+   "per_view_median_px": [
+    [
+     "010",
+     4.0
+    ]
+   ]
+  },
+  "pad_arms (nose-pad arms)": {
+   "views_in_region": 1,
+   "views_matching": 1,
+   "status": "not checkable (in the compared region in fewer than 2 posed views)",
+   "per_view_median_px": [
+    [
+     "010",
+     0.7
+    ]
+   ]
+  },
+  "hinge_L": {
+   "views_in_region": 0,
+   "views_matching": 0,
+   "status": "not checkable (in the compared region in fewer than 2 posed views)",
+   "per_view_median_px": []
+  },
+  "hinge_R": {
+   "views_in_region": 1,
+   "views_matching": 1,
+   "status": "not checkable (in the compared region in fewer than 2 posed views)",
+   "per_view_median_px": [
+    [
+     "010",
+     1.4
+    ]
+   ]
+  },
+  "arm_L (with tip)": {
+   "views_in_region": 2,
+   "views_matching": 0,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "010",
+     33.56
+    ],
+    [
+     "032",
+     19.67
+    ]
+   ]
+  },
+  "arm_R (with tip)": {
+   "views_in_region": 2,
+   "views_matching": 0,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "010",
+     46.64
+    ],
+    [
+     "032",
+     174.5
+    ]
+   ]
+  }
+ },
+ "per_photo": [
+  {
+   "photo": "003_front.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "004_front.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "005_side-left.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "006_side-left.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "007_side-right.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "008_side-right.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "010_top.jpg",
+   "verdict": "fails",
+   "iou": 0.2665100731773421,
+   "iou_tol2px": 0.3614248965440107,
+   "edge_mm": 13.877568657723474,
+   "rim_within_2px": 418,
+   "rim_points": 629,
+   "symmetric_choice": "turned (Y 180)",
+   "note": null
+  },
+  {
+   "photo": "011_back.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "012_back.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 1 lens openings in the front photo"
+  },
+  {
+   "photo": "013_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 1 lens openings in the front photo"
+  },
+  {
+   "photo": "014_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "015_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "016_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "017_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "018_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "019_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 1 lens openings in the front photo"
+  },
+  {
+   "photo": "020_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 1 lens openings in the front photo"
+  },
+  {
+   "photo": "021_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "022_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "024_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "025_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "026_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 1 lens openings in the front photo"
+  },
+  {
+   "photo": "027_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 1 lens openings in the front photo"
+  },
+  {
+   "photo": "028_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "029_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "030_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "031_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: found 0 lens openings in the front photo"
+  },
+  {
+   "photo": "032_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.02093870119360712,
+   "iou_tol2px": 0.03158736505397841,
+   "edge_mm": 40.84698960255978,
+   "rim_within_2px": 155,
+   "rim_points": 239,
+   "symmetric_choice": "both",
+   "note": null
+  }
+ ]
+}

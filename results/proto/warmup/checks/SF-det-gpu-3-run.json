@@ -1,0 +1,35 @@
+{
+ "run": "SF-det-gpu-3",
+ "which": "detector",
+ "delegate": "GPU",
+ "set": "head-v1-front:0,75,150,225,300,375,450,525,600,675,750,825,900,975;head-v1-side:0,75,150,225,300,375,450,525,600,675,750,825,900,975",
+ "started": "2026-12-11T18:04:38.607Z",
+ "validity": "VALID",
+ "windowStates": [
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal"
+ ],
+ "notes": [],
+ "result": {
+  "saved": true,
+  "vis": "visible",
+  "times": {
+   "setup_ms": 154.2,
+   "warm1_ms": 827.7,
+   "warm2_ms": 7,
+   "page_start_to_ready_ms": 1030,
+   "detect_median_ms": 7.7
+  }
+ },
+ "ended": "2026-12-11T18:04:51.772Z"
+}

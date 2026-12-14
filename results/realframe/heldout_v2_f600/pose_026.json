@@ -1,0 +1,91 @@
+{
+ "photo": "026_rotate.jpg",
+ "f_px": 600.0,
+ "opening_close_px": 45,
+ "rim_points": 420,
+ "rim_within_2px": 142,
+ "rim_median_px": 5.817574863370792,
+ "symmetric_choice": "as found",
+ "symmetric_photo_to_copy_px": {
+  "as found": 15.609740314183277,
+  "upside down (Z 180)": 16.264378898143057,
+  "turned (Y 180)": 16.674865913935044,
+  "both": 16.725549285007812
+ },
+ "symmetric_full_cost_with_penalty": {
+  "as found": 31.179454578099293,
+  "upside down (Z 180)": 1005.752,
+  "turned (Y 180)": 33.44679148919139,
+  "both": 32.493564513279296
+ },
+ "pose_rotvec": [
+  -0.3781003951725059,
+  -0.2659306039353291,
+  -0.0452972127218048
+ ],
+ "pose_t_mm": [
+  -90.69773172863772,
+  -66.05840416620414,
+  196.8011842106966
+ ],
+ "measures": {
+  "iou": 0.05721153846153846,
+  "iou_tol2px": 0.08232198474922135,
+  "dist_model_to_photo_px": 19.13584327697754,
+  "dist_photo_to_model_px": 110.08778381347656,
+  "mean_edge_dist_px": 64.61181354522705,
+  "mm_per_px": 0.2980154070716396,
+  "mean_edge_dist_mm": 19.255315915317716,
+  "depth_mm": 178.80924424298377,
+  "model_px_in_region": 4454,
+  "photo_frame_px_in_region": 6541,
+  "components": {
+   "rim_L": {
+    "px_in_region": 1309,
+    "median_dist_px": 2.196899890899658
+   },
+   "rim_R": {
+    "px_in_region": 174,
+    "median_dist_px": 69.1968994140625
+   },
+   "bridge": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "hinge_L": {
+    "px_in_region": 217,
+    "median_dist_px": 4.196899890899658
+   },
+   "arm_L": {
+    "px_in_region": 1214,
+    "median_dist_px": 12.5906982421875
+   },
+   "tip_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "hinge_R": {
+    "px_in_region": 74,
+    "median_dist_px": 45.67364501953125
+   },
+   "arm_R": {
+    "px_in_region": 1495,
+    "median_dist_px": 31.596893310546875
+   },
+   "tip_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 11.675410032272339
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "frame": 108,
+  "phase": "wait",
+  "truth_c": 0,
+  "truth_ratio": 0.9274,
+  "face": true,
+  "hand": true,
+  "eye_r": [
+   284,
+   200.1
+  ],
+  "eye_l": [
+   353,
+   200.4
+  ],
+  "truth_eye_r": [
+   285,
+   200.4
+  ],
+  "ratio": 0.588,
+  "pinch": [
+   226.3,
+   190.4
+  ],
+  "score": 0.9794921875,
+  "handedness": "Right",
+  "truth_pinch": [
+   244.7,
+   190.9
+  ],
+  "pinch_err_px": 18.4
+ },
+ {
+  "frame": 116,
+  "phase": "wait",
+  "truth_c": 0,
+  "truth_ratio": 0.9274,
+  "face": true,
+  "hand": true,
+  "eye_r": [
+   284.4,
+   200.3
+  ],
+  "eye_l": [
+   352.5,
+   200.1
+  ],
+  "truth_eye_r": [
+   285,
+   200.4
+  ],
+  "ratio": 0.598,
+  "pinch": [
+   225.8,
+   188.9
+  ],
+  "score": 0.97900390625,
+  "handedness": "Right",
+  "truth_pinch": [
+   244.7,
+   190.9
+  ],
+  "pinch_err_px": 19
+ },
+ {
+  "frame": 126,
+  "phase": "hold",
+  "truth_c": 1,
+  "truth_ratio": 0.1306,
+  "face": true,
+  "hand": true,
+  "eye_r": [
+   283.6,
+   200.1
+  ],
+  "eye_l": [
+   352.9,
+   200.2
+  ],
+  "truth_eye_r": [
+   285,
+   200.4
+  ],
+  "ratio": 0.269,
+  "pinch": [
+   243.6,
+   184.6
+  ],
+  "score": 0.99658203125,
+  "handedness": "Right",
+  "truth_pinch": [
+   244.7,
+   190.9
+  ],
+  "pinch_err_px": 6.4
+ },
+ {
+  "frame": 140,
+  "phase": "away",
+  "truth_c": 1,
+  "truth_ratio": 0.1306,
+  "face": true,
+  "hand": true,
+  "eye_r": [
+   283.9,
+   200.9
+  ],
+  "eye_l": [
+   352.5,
+   200.6
+  ],
+  "truth_eye_r": [
+   285,
+   200.4
+  ],
+  "ratio": 0.204,
+  "pinch": [
+   211.4,
+   206.2
+  ],
+  "score": 0.93896484375,
+  "handedness": "Right",
+  "truth_pinch": [
+   208.1,
+   215.4
+  ],
+  "pinch_err_px": 9.8
+ },
+ {
+  "frame": 162,
+  "phase": "pause",
+  "truth_c": 1,
+  "truth_ratio": 0.1306,
+  "face": true,
+  "hand": true,
+  "eye_r": [
+   283.4,
+   200.6
+  ],
+  "eye_l": [
+   352.4,
+   200.4
+  ],
+  "truth_eye_r": [
+   285,
+   200.4
+  ],
+  "ratio": 0.178,
+  "pinch": [
+   85.8,
+   294.1
+  ],
+  "score": 0.99462890625,
+  "handedness": "Right",
+  "truth_pinch": [
+   90.6,
+   294
+  ],
+  "pinch_err_px": 4.8
+ },
+ {
+  "frame": 185,
+  "phase": "back",
+  "truth_c": 1,
+  "truth_ratio": 0.1306,
+  "face": true,
+  "hand": true,
+  "eye_r": [
+   283.5,
+   200.6
+  ],
+  "eye_l": [
+   352.2,
+   200.3
+  ],
+  "truth_eye_r": [
+   285,
+   200.4
+  ],
+  "ratio": 0.24,
+  "pinch": [
+   193.3,
+   216.4
+  ],
+  "score": 0.93017578125,
+  "handedness": "Right",
+  "truth_pinch": [
+   195.1,
+   224.1
+  ],
+  "pinch_err_px": 7.9
+ }
+]

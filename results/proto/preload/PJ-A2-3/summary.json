@@ -1,0 +1,90 @@
+{
+ "run": "PJ-A2-3",
+ "mode": "A",
+ "clickAtMs": 2000,
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 3.6,
+ "machine_busy_median_pct": 23,
+ "machine_busy_max_pct": 58.7,
+ "page_status": "saved",
+ "probes_sent": 0,
+ "probes_answered": 0,
+ "click_event_minus_sent_ms": 2.1,
+ "click_after_load_ms": 2005.0,
+ "click_handler_delay_ms": 3.8,
+ "preload_state_at_click": "none",
+ "click_to_first_glasses_ms": 4588.5,
+ "split": {
+  "handler_ms": 3.8,
+  "import_done_ms": 73.3,
+  "models_ready_ms": 4114.3,
+  "camera_asked_ms": 4114.5,
+  "camera_stream_ms": 4195.1,
+  "camera_playing_ms": 4239.3,
+  "drawing_ready_ms": 4368.1,
+  "first_picture_ms": 4383.8,
+  "first_face_ms": 4431.4,
+  "first_glasses_ms": 4588.5,
+  "hand_ready_ms": 4114.2
+ },
+ "prepare_times_page_ms": {
+  "startAt": 2169.2,
+  "faceModelAt": 2405.9,
+  "faceWarmAt": 4277.8,
+  "handModelAt": 4385.6,
+  "endAt": 6210
+ },
+ "preload": null,
+ "preload_start_after_load_ms": null,
+ "preload_duration_ms": null,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 0,
+ "webgl_contexts_total": 3,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "hand_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "bytes_before_click": 816796,
+ "tryon_bytes_before_click": 0,
+ "first_tryon_request_after_load_ms": null,
+ "bytes_total": 28566924,
+ "mem_js": [
+  {
+   "label": "load",
+   "at": 90.7,
+   "used": 840959,
+   "total": 1585127
+  },
+  {
+   "label": "click",
+   "at": 2100,
+   "used": 1000503,
+   "total": 2109739
+  },
+  {
+   "label": "end",
+   "at": 14728.9,
+   "used": 24876598,
+   "total": 33529206
+  }
+ ],
+ "chrome_mem_before_click": null,
+ "downloaded_twice": {},
+ "tryon_8s": {
+  "pictures": 219,
+  "pictures_per_s": 27.38,
+  "total_ms_median": 27.5,
+  "face_ms_median": 18.9,
+  "hand_ms_median": 20.9,
+  "longest_gap_ms": 77.9,
+  "face_found_share": 1.0
+ }
+}

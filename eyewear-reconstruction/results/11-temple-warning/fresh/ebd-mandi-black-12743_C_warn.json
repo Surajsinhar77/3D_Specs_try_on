@@ -1,0 +1,138 @@
+{
+ "id": "ebd-mandi-black-12743",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.18 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "iii",
+     "level": "LOW CONFIDENCE",
+     "reason": "far temple not found or not measurable: not cross-checked"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 38.84 mm above the item 1 limit 2.0 mm"
+    },
+    {
+     "rule": "vi",
+     "level": "LOW CONFIDENCE",
+     "reason": "side-camera fit poor (1 - IoU = 0.61 > 0.6)"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 128 mm, model 134.68 mm (tolerance 2.18). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.5608380831206118,
+   "DBL_boxed": 0.384621358257854,
+   "B_boxed": 0.4471884766584629,
+   "W": 1.181967909998411,
+   "temple_iso": 38.8423144812142
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 51.74763993248344,
+  "B_boxed": 32.27277083694935,
+  "DBL_boxed": 17.26812321096658,
+  "A_visible": 50.74763993248344,
+  "B_visible": 31.27277083694935,
+  "DBL_visible": 18.26812321096658,
+  "W": 134.68218594789505,
+  "temple_iso": 141.13159449368695,
+  "temple_iso_lower_bound_or_raw": 141.13159449368695,
+  "temple_L15_measure_py": 133.2151353000001
+ },
+ "error_mm": {
+  "A_boxed": -0.2523600675165625,
+  "B_boxed": 0.27277083694934845,
+  "DBL_boxed": 0.26812321096657854,
+  "A_visible": -1.2523600675165625,
+  "B_visible": -0.7272291630506516,
+  "DBL_visible": 1.2681232109665785,
+  "W": 6.68218594789505,
+  "temple_iso": 1.131594493686947
+ },
+ "listed": {
+  "A": 52.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 32.0,
+  "W": 128.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 141.13159449368695,
+ "temple_far": null,
+ "temple_ortho_item10": 148.05726622024295,
+ "camera": {
+  "yaw_deg": 8.296686736759359,
+  "pitch_deg": -0.0058935409680103325,
+  "roll_deg": 0.005032867903817269,
+  "D_mm": 682.4788936474464,
+  "f_px": 4558.305797283551,
+  "wrap_deg": 14.553004694794199,
+  "fit_one_minus_iou": 0.6121951219512195,
+  "tip_mismatch_mm": null,
+  "status": "fitted",
+  "far_trace": "far temple not found (trace too short)"
+ },
+ "seconds_build": 9.343958377838135,
+ "glb_bytes": 1840432,
+ "triangles": 75780,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

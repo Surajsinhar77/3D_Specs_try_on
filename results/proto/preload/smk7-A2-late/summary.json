@@ -1,0 +1,90 @@
+{
+ "run": "smk7-A2-late",
+ "mode": "A",
+ "clickAtMs": 2000,
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 4.7,
+ "machine_busy_median_pct": 23.3,
+ "machine_busy_max_pct": 57.5,
+ "page_status": "saved",
+ "probes_sent": 0,
+ "probes_answered": 0,
+ "click_event_minus_sent_ms": 1.4,
+ "click_after_load_ms": 2007.4,
+ "click_handler_delay_ms": 2.7,
+ "preload_state_at_click": "none",
+ "click_to_first_glasses_ms": 12954.7,
+ "split": {
+  "handler_ms": 2.7,
+  "import_done_ms": 82.7,
+  "models_ready_ms": 12026.6,
+  "camera_asked_ms": 12027.4,
+  "camera_stream_ms": 12127.3,
+  "camera_playing_ms": 12179.4,
+  "drawing_ready_ms": 12440.4,
+  "first_picture_ms": 12471.2,
+  "first_face_ms": 12569.1,
+  "first_glasses_ms": 12954.7,
+  "hand_ready_ms": 12026.5
+ },
+ "prepare_times_page_ms": {
+  "startAt": 2192.7,
+  "faceModelAt": 2652.1,
+  "faceWarmAt": 8268.3,
+  "handModelAt": 8615.5,
+  "endAt": 14136.2
+ },
+ "preload": null,
+ "preload_start_after_load_ms": null,
+ "preload_duration_ms": null,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 0,
+ "webgl_contexts_total": 3,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "hand_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "bytes_before_click": 816102,
+ "tryon_bytes_before_click": 0,
+ "first_tryon_request_after_load_ms": null,
+ "bytes_total": 28566230,
+ "mem_js": [
+  {
+   "label": "load",
+   "at": 102.1,
+   "used": 839848,
+   "total": 1584468
+  },
+  {
+   "label": "click",
+   "at": 2113.1,
+   "used": 999429,
+   "total": 2109065
+  },
+  {
+   "label": "end",
+   "at": 23160.5,
+   "used": 23753546,
+   "total": 28303170
+  }
+ ],
+ "chrome_mem_before_click": null,
+ "downloaded_twice": {},
+ "tryon_8s": {
+  "pictures": 130,
+  "pictures_per_s": 16.25,
+  "total_ms_median": 55.3,
+  "face_ms_median": 39.5,
+  "hand_ms_median": 30.5,
+  "longest_gap_ms": 114.2,
+  "face_found_share": 1.0
+ }
+}

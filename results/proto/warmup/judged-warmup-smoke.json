@@ -1,0 +1,84 @@
+{
+ "list": "scripts\\proto\\lists\\warmup-smoke.txt",
+ "missing": [],
+ "invalid_or_failed": [],
+ "cases": {
+  "J (sign of interest + worker, graphics chip) @ 2 s": {
+   "runs": [
+    "WS3-J2"
+   ],
+   "n": 1,
+   "click_to_glasses_ms": [
+    4727.4
+   ],
+   "click_to_glasses_median_ms": 4727.4,
+   "click_handled_ms": [
+    3.1
+   ],
+   "L2d": "PASS",
+   "shop_load_to_click": {
+    "longest_task_ms": [
+     0
+    ],
+    "strip_longest_stop_ms": [
+     17.0
+    ]
+   },
+   "L4a": "FAIL",
+   "L4b": "FAIL",
+   "shop_click_to_glasses_strip_longest_stop_ms": [
+    633.3
+   ],
+   "interest_lead_before_click_ms": [
+    513.4
+   ],
+   "L1": "PASS",
+   "tryon_pictures_per_s": [
+    22.5
+   ],
+   "tryon_total_ms": [
+    26.6
+   ],
+   "tryon_longest_gap_ms": [
+    113.0
+   ],
+   "tryon_face_ms": [
+    16.4
+   ],
+   "tryon_hand_ms": [
+    16.9
+   ],
+   "L6": "PASS",
+   "preload_ms": [
+    4662.4
+   ],
+   "worker_ms": [
+    {
+     "lib": 9,
+     "faceModel": 132,
+     "faceWarm": 2058,
+     "handModel": 130,
+     "handWarm": 1990
+    }
+   ],
+   "bytes_before_click": [
+    28578817
+   ],
+   "chrome_mem_ws_MB": [
+    null
+   ],
+   "chrome_mem_private_MB": [
+    null
+   ],
+   "machine_busy_before_pct": [
+    12
+   ],
+   "machine_busy_median_pct": [
+    23.7
+   ],
+   "machine_busy_max_pct": [
+    48.7
+   ]
+  }
+ }
+}

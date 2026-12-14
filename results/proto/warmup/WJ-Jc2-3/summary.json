@@ -1,0 +1,183 @@
+{
+ "run": "WJ-Jc2-3",
+ "mode": "J",
+ "extra": "fdel=CPU;hdel=CPU",
+ "clickAtMs": 2000,
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 8.5,
+ "machine_busy_median_pct": 18.9,
+ "machine_busy_max_pct": 49.8,
+ "page_status": "saved",
+ "probes_sent": 0,
+ "probes_answered": 0,
+ "click_event_minus_sent_ms": 1.9,
+ "click_after_load_ms": 2015.8,
+ "click_handler_delay_ms": 3.2,
+ "preload_state_at_click": "running",
+ "click_to_first_glasses_ms": 594.3,
+ "split": {
+  "handler_ms": 3.2,
+  "import_done_ms": null,
+  "models_ready_ms": 118.9,
+  "camera_asked_ms": 119.3,
+  "camera_stream_ms": 191.9,
+  "camera_playing_ms": 235.8,
+  "drawing_ready_ms": 343.0,
+  "first_picture_ms": 390.4,
+  "first_face_ms": 460.3,
+  "first_glasses_ms": 594.3,
+  "hand_ready_ms": 118.6
+ },
+ "prepare_times_page_ms": {
+  "startAt": 1794.1,
+  "faceModelAt": 1929.5,
+  "faceWarmAt": 2016.1,
+  "handModelAt": 2114.5,
+  "endAt": 2196.9
+ },
+ "preload": {
+  "startAt": 1551.5,
+  "filesAt": 1752.2,
+  "importAt": 1794.1,
+  "doneAt": 2196.9,
+  "clickedBeforeDone": true,
+  "error": null
+ },
+ "preload_start_after_load_ms": 1489.2,
+ "preload_duration_ms": 645.4,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 1,
+ "webgl_contexts_total": 3,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "hand_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "bytes_before_click": 28578817,
+ "tryon_bytes_before_click": 27679480,
+ "first_tryon_request_after_load_ms": 1489.8,
+ "bytes_total": 28578817,
+ "mem_js": [
+  {
+   "label": "load",
+   "at": 62.1,
+   "used": 848938,
+   "total": 1587282
+  },
+  {
+   "label": "preload-start",
+   "at": 1551.5,
+   "used": 993753,
+   "total": 1849541
+  },
+  {
+   "label": "click",
+   "at": 2081.7,
+   "used": 31144599,
+   "total": 32801619
+  },
+  {
+   "label": "preload-done",
+   "at": 2197,
+   "used": 31162402,
+   "total": 32801678
+  },
+  {
+   "label": "end",
+   "at": 10684,
+   "used": 6286998,
+   "total": 19306954
+  }
+ ],
+ "chrome_mem_before_click": null,
+ "downloaded_twice": {},
+ "shop_until_click": {
+  "from_ms": 62.3,
+  "to_ms": 2078.1,
+  "longtasks": 0,
+  "longest_task_ms": 0,
+  "blocking_ms": 0,
+  "loaf_longest_ms": 0,
+  "loaf_blocking_ms": 0,
+  "anim_frames": 121,
+  "anim_longest_gap_ms": 17.6,
+  "anim_gaps_over_100ms": 0,
+  "anim_fps_median": 60.0,
+  "anim_fps_worst_second": 60,
+  "probes": 0,
+  "probe_click_to_frame_median_ms": null,
+  "probe_click_to_frame_p90_ms": null,
+  "probe_click_to_frame_max_ms": null,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "shop_click_to_glasses": {
+  "from_ms": 2078.1,
+  "to_ms": 2672.4,
+  "longtasks": 2,
+  "longest_task_ms": 134,
+  "blocking_ms": 141,
+  "loaf_longest_ms": 140,
+  "loaf_blocking_ms": 143.9,
+  "anim_frames": 25,
+  "anim_longest_gap_ms": 116.6,
+  "anim_gaps_over_100ms": 1,
+  "anim_fps_median": null,
+  "anim_fps_worst_second": null,
+  "probes": 0,
+  "probe_click_to_frame_median_ms": null,
+  "probe_click_to_frame_p90_ms": null,
+  "probe_click_to_frame_max_ms": null,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "interest": {
+  "why": "pointer-zone",
+  "at_after_load_ms": 1488.7,
+  "lead_before_click_ms": 527.1
+ },
+ "shop_interest_to_click": {
+  "from_ms": 1551,
+  "to_ms": 2078.1,
+  "longtasks": 0,
+  "longest_task_ms": 0,
+  "blocking_ms": 0,
+  "loaf_longest_ms": 0,
+  "loaf_blocking_ms": 0,
+  "anim_frames": 31,
+  "anim_longest_gap_ms": 17.6,
+  "anim_gaps_over_100ms": 0,
+  "anim_fps_median": null,
+  "anim_fps_worst_second": null,
+  "probes": 0,
+  "probe_click_to_frame_median_ms": null,
+  "probe_click_to_frame_p90_ms": null,
+  "probe_click_to_frame_max_ms": null,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "approach_start_before_click_ms": 903.0,
+ "worker_ms": {
+  "lib": 7,
+  "faceModel": 118,
+  "faceWarm": 87,
+  "handModel": 98,
+  "handWarm": 82
+ },
+ "tryon_8s": {
+  "pictures": 160,
+  "pictures_per_s": 20.0,
+  "total_ms_median": 33.1,
+  "face_ms_median": 16.0,
+  "hand_ms_median": 24.5,
+  "longest_gap_ms": 84.2,
+  "face_found_share": 1.0
+ }
+}

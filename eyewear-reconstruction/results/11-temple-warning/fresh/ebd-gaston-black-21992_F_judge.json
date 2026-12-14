@@ -1,0 +1,93 @@
+{
+ "id": "ebd-gaston-black-21992",
+ "variant": "F",
+ "listed": {
+  "A": 58.0,
+  "DBL": 20.0,
+  "temple": 150.0,
+  "B": 52.0,
+  "W": 145.0
+ },
+ "measure_py": {
+  "overall_depth": 153.07446592487395,
+  "front_width": 145.19470930099487,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.505288612842563,
+     -34.080248820781705,
+     61.605288612842564,
+     14.4697511792183
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -62.36084923148155,
+     -33.99723395705223,
+     -10.76317299157381,
+     14.600441791117191
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 51.84883811995387,
+  "B": 48.57383787408472,
+  "DBL": 20.268461604416373,
+  "A_L": 52.1,
+  "A_R": 51.59767623990774,
+  "rim_thickness": 3.6500000000000004,
+  "halfw": 72.69471138715744,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 147.10214094999984,
+  "temple_L15_R": 147.10214094999984,
+  "temple_L15": 147.10214094999984
+ },
+ "model": {
+  "A_boxed": 52.84883811995387,
+  "B_boxed": 49.57383787408472,
+  "DBL_boxed": 19.268461604416373,
+  "A_visible": 51.84883811995387,
+  "B_visible": 48.57383787408472,
+  "DBL_visible": 20.268461604416373,
+  "W": 145.19470930099487,
+  "temple_iso": 153.54852106185072,
+  "temple_iso_lower_bound_or_raw": 153.54852106185072,
+  "temple_L15_measure_py": 147.10214094999984
+ },
+ "error_mm": {
+  "A_boxed": -5.151161880046132,
+  "B_boxed": -2.4261621259152832,
+  "DBL_boxed": -0.7315383955836268,
+  "A_visible": -6.151161880046132,
+  "B_visible": -3.4261621259152832,
+  "DBL_visible": 0.26846160441637323,
+  "W": 0.19470930099487305,
+  "temple_iso": 3.548521061850721
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 40.21639394760132,
+ "glb_bytes": 2502980,
+ "triangles": 103468,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-gaston-black-21992_F_overlay.png"
+}

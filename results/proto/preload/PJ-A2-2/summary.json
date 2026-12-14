@@ -1,0 +1,90 @@
+{
+ "run": "PJ-A2-2",
+ "mode": "A",
+ "clickAtMs": 2000,
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 10.8,
+ "machine_busy_median_pct": 21.9,
+ "machine_busy_max_pct": 47.9,
+ "page_status": "saved",
+ "probes_sent": 0,
+ "probes_answered": 0,
+ "click_event_minus_sent_ms": 2.0,
+ "click_after_load_ms": 2001.8,
+ "click_handler_delay_ms": 3.3,
+ "preload_state_at_click": "none",
+ "click_to_first_glasses_ms": 4490.1,
+ "split": {
+  "handler_ms": 3.3,
+  "import_done_ms": 41.5,
+  "models_ready_ms": 4055.6,
+  "camera_asked_ms": 4055.8,
+  "camera_stream_ms": 4139.8,
+  "camera_playing_ms": 4176.7,
+  "drawing_ready_ms": 4279.7,
+  "first_picture_ms": 4285.7,
+  "first_face_ms": 4335.6,
+  "first_glasses_ms": 4490.1,
+  "hand_ready_ms": 4055.5
+ },
+ "prepare_times_page_ms": {
+  "startAt": 2099.3,
+  "faceModelAt": 2308.7,
+  "faceWarmAt": 4120.4,
+  "handModelAt": 4264.7,
+  "endAt": 6113.2
+ },
+ "preload": null,
+ "preload_start_after_load_ms": null,
+ "preload_duration_ms": null,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 0,
+ "webgl_contexts_total": 3,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "hand_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "bytes_before_click": 816796,
+ "tryon_bytes_before_click": 0,
+ "first_tryon_request_after_load_ms": null,
+ "bytes_total": 28566924,
+ "mem_js": [
+  {
+   "label": "load",
+   "at": 55.8,
+   "used": 846306,
+   "total": 1585150
+  },
+  {
+   "label": "click",
+   "at": 2061.3,
+   "used": 996159,
+   "total": 2109739
+  },
+  {
+   "label": "end",
+   "at": 14579.4,
+   "used": 23817394,
+   "total": 33245558
+  }
+ ],
+ "chrome_mem_before_click": null,
+ "downloaded_twice": {},
+ "tryon_8s": {
+  "pictures": 212,
+  "pictures_per_s": 26.5,
+  "total_ms_median": 31.8,
+  "face_ms_median": 20.0,
+  "hand_ms_median": 20.4,
+  "longest_gap_ms": 86.3,
+  "face_found_share": 1.0
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "name": "try2_missk1",
+ "miss_k": 1,
+ "seconds_total": 4.515807151794434,
+ "m2_info": {
+  "id": "glasses_002",
+  "condition": "alpha",
+  "params": {
+   "T_SIL": 14.0,
+   "LEVELS": [
+    1.2,
+    0.6,
+    0.3
+   ],
+   "BOX_MM": [
+    [
+     -80,
+     80
+    ],
+    [
+     -80,
+     80
+    ],
+    [
+     -80,
+     80
+    ]
+   ],
+   "SMOOTH": 1.2,
+   "CLOSE": 3,
+   "MISS_K": 1
+  },
+  "voxels_per_level": [
+   20974,
+   125361,
+   807989
+  ],
+  "seconds_silhouettes": 0.12069034576416016,
+  "seconds_carving": 2.9058244228363037,
+  "seconds_total": 4.340399980545044,
+  "triangles": 462584,
+  "glb_bytes": 11103040,
+  "colour_srgb_bgr": [
+   132.0,
+   114.0,
+   121.0
+  ]
+ },
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\05-routes\\route_a\\try2_missk1\\try2_missk1.glb",
+ "glb_bytes": 11103084,
+ "triangles": 462584,
+ "peak_memory": {
+  "peak_working_set_mb": 447.84375,
+  "peak_commit_mb": 1218.40234375
+ }
+}

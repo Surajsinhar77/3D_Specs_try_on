@@ -1,0 +1,281 @@
+{
+ "run": "A-front-1",
+ "product": "webarrocks",
+ "video": "head-v1-front",
+ "cpu": 1,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  false,
+  false
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": {
+  "M": [
+   [
+    -1.47597,
+    -0.00043,
+    1104.30967
+   ],
+   [
+    -0.00349,
+    1.48046,
+    0.96287
+   ]
+  ],
+  "scale": 1.4782,
+  "mirrored": true
+ },
+ "mapping_info": {
+  "inliers": 38,
+  "matches": 81,
+  "mirrored": true,
+  "residual_px_median": 0.18779622838957247,
+  "ecc": 0.9220218730195457,
+  "frame_file": "f_00060.jpg",
+  "shown_frame": 169,
+  "copies": {
+   "top": "ok",
+   "left": "guards not clear (white 192, black 192)",
+   "right": "guards not clear (white 192, black 192)"
+  },
+  "via": "camera frame of the reference strip"
+ },
+ "machine_cpu_percent": {
+  "median": 32.4,
+  "max": 71.9
+ },
+ "screencast_frames": 1044,
+ "startup": {
+  "click_to_camera_shown_s": 11.55,
+  "click_to_glasses_s": null,
+  "uncertainty_s": null,
+  "load_event_ms": 5992,
+  "page_open_to_click_s": 0.0,
+  "camera_requests": [
+   {
+    "called_s": 5.987,
+    "answered_s": 6.072,
+    "frame": "page",
+    "origin": "https://webar.rocks",
+    "constraints": "{\"video\":{\"facingMode\":{\"ideal\":\"user\"},\"width\":{\"min\":480,\"max\":1920,\"ideal\":800},\"height\":{\"min\":480,\"max\":1920,\"ideal\":600}},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   },
+   {
+    "called_s": 10.054,
+    "answered_s": 10.057,
+    "frame": "page",
+    "origin": "https://webar.rocks",
+    "constraints": "{\"video\":{\"width\":640,\"height\":480},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   }
+  ]
+ },
+ "bytes": {
+  "until_glasses": null,
+  "until_click": {
+   "bytes": 0,
+   "requests": 0
+  },
+  "whole_run": {
+   "bytes": 3271342,
+   "requests": 23
+  },
+  "failed_requests": 1,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 1398797,
+    "url": "https://webar.rocks/demos/face/demos/VTOGlasses/assets/envmaps/venice_sunset_1k.hdr",
+    "type": "Fetch",
+    "done_s_after_click": 13.01
+   },
+   {
+    "bytes": 1249037,
+    "url": "https://webar.rocks/demos/face/neuralNets/NN_GLASSES_9.json",
+    "type": "XHR",
+    "done_s_after_click": 10.85
+   },
+   {
+    "bytes": 249026,
+    "url": "https://webar.rocks/demos/face/demos/VTOGlasses/assets/models3D/glasses1.glb",
+    "type": "Fetch",
+    "done_s_after_click": 12.68
+   },
+   {
+    "bytes": 237077,
+    "url": "https://webar.rocks/demos/face/libs/three/v136/build/three.js",
+    "type": "Script",
+    "done_s_after_click": 5.79
+   },
+   {
+    "bytes": 56660,
+    "url": "https://webar.rocks/demos/face/dist/WebARRocksFace.js",
+    "type": "Script",
+    "done_s_after_click": 5.85
+   },
+   {
+    "bytes": 22970,
+    "url": "https://webar.rocks/demos/face/libs/three/v136/examples/js/loaders/GLTFLoader.js",
+    "type": "Script",
+    "done_s_after_click": 3.5
+   },
+   {
+    "bytes": 17069,
+    "url": "https://webar.rocks/demos/face/demos/VTOGlasses/assets/models3D/occluder.glb",
+    "type": "Fetch",
+    "done_s_after_click": 12.21
+   },
+   {
+    "bytes": 9375,
+    "url": "https://webar.rocks/demos/face/helpers/WebARRocksFaceThreeHelper.js",
+    "type": "Script",
+    "done_s_after_click": 3.22
+   },
+   {
+    "bytes": 5222,
+    "url": "https://webar.rocks/demos/face/helpers/WebARRocksMirror.js",
+    "type": "Script",
+    "done_s_after_click": 3.22
+   },
+   {
+    "bytes": 4018,
+    "url": "https://webar.rocks/demos/face/libs/three/v136/examples/js/loaders/RGBELoader.js",
+    "type": "Script",
+    "done_s_after_click": 3.05
+   }
+  ]
+ },
+ "note": "no frame with glasses found after the click",
+ "finder_saw_no_glasses": true,
+ "rates_interval": {
+  "median_ms": 34.0,
+  "rate_from_median": 29.41,
+  "p90_ms": 83.0,
+  "max_ms": 266.0
+ },
+ "rates": {
+  "seconds": 31.8,
+  "screencast_frames_per_s": 28.15,
+  "reference_changes_per_s": 22.3,
+  "product_picture_changes_per_s": 21.51,
+  "product_frame_read_share": 1.0,
+  "reference_read_share": 1.0,
+  "glasses_moved_when_picture_changed_share": null
+ },
+ "picture_delay_frames": {
+  "n": 896,
+  "mean": 0.319,
+  "median": 0.0,
+  "p10": 0.0,
+  "p90": 1.0,
+  "mean_ms": 10.6
+ },
+ "reference_capture_to_expected_display_ms": {
+  "n": 1011,
+  "median": 54.9
+ },
+ "fake_camera_wrapped": true,
+ "missing_per_segment": {
+  "still": {
+   "frames": 68,
+   "glasses_missing": 1.0,
+   "two_lenses_found": 0.0
+  },
+  "turn": {
+   "frames": 269,
+   "glasses_missing": 0.9888,
+   "two_lenses_found": 0.0
+  },
+  "nod": {
+   "frames": 201,
+   "glasses_missing": 1.0,
+   "two_lenses_found": 0.0
+  },
+  "tilt": {
+   "frames": 150,
+   "glasses_missing": 1.0,
+   "two_lenses_found": 0.0
+  },
+  "nearfar": {
+   "frames": 165,
+   "glasses_missing": 1.0,
+   "two_lenses_found": 0.0
+  },
+  "shake": {
+   "frames": 75,
+   "glasses_missing": 0.9467,
+   "two_lenses_found": 0.0
+  },
+  "still2": {
+   "frames": 68,
+   "glasses_missing": 1.0,
+   "two_lenses_found": 0.0
+  }
+ },
+ "missing_per_angle": {
+  "yaw": {
+   "0-10": {
+    "frames": 700,
+    "glasses_missing": 0.9971,
+    "two_lenses_found": 0.0
+   },
+   "10-25": {
+    "frames": 99,
+    "glasses_missing": 0.9596,
+    "two_lenses_found": 0.0
+   },
+   "25-35": {
+    "frames": 98,
+    "glasses_missing": 0.9898,
+    "two_lenses_found": 0.0
+   },
+   "35-46": {
+    "frames": 99,
+    "glasses_missing": 1.0,
+    "two_lenses_found": 0.0
+   }
+  },
+  "pitch": {
+   "0-10": {
+    "frames": 834,
+    "glasses_missing": 0.9916,
+    "two_lenses_found": 0.0
+   },
+   "10-20": {
+    "frames": 64,
+    "glasses_missing": 1.0,
+    "two_lenses_found": 0.0
+   },
+   "20-26": {
+    "frames": 98,
+    "glasses_missing": 1.0,
+    "two_lenses_found": 0.0
+   }
+  },
+  "roll": {
+   "0-10": {
+    "frames": 897,
+    "glasses_missing": 0.9922,
+    "two_lenses_found": 0.0
+   },
+   "10-21": {
+    "frames": 99,
+    "glasses_missing": 1.0,
+    "two_lenses_found": 0.0
+   }
+  }
+ },
+ "resummarised_from_csv": true
+}

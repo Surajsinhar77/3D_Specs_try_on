@@ -1,0 +1,4 @@
+﻿# r23 test 2 SMOKE list (driver checks, NOT judged): compression, throttling, the frame file, worker downloads.
+run=S2c-c1-fast4g-5 net=fast4g clickAtMs=5000 shot=1 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=S2c-A1-fast4g-5 net=fast4g clickAtMs=5000 shot=1 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=S2c-c1-slow4g-5 net=slow4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1

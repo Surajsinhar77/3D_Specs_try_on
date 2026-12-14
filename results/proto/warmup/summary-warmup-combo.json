@@ -1,0 +1,521 @@
+{
+ "list": "warmup-combo",
+ "invalid_or_failed": [],
+ "groups": {
+  "I+fdel=CPU;hdel=CPU@2000": {
+   "runs": [
+    "WK-Ic2-1",
+    "WK-Ic2-2",
+    "WK-Ic2-3"
+   ],
+   "click_to_first_glasses_ms": [
+    634.5,
+    629.9,
+    688.2
+   ],
+   "median_click_to_first_glasses_ms": 634.5,
+   "median_handler_ms": 15.3,
+   "median_models_ready_ms": 217.9,
+   "median_camera_asked_ms": 218.2,
+   "median_camera_playing_ms": 328.1,
+   "median_drawing_ready_ms": 425.3,
+   "median_first_picture_ms": 445.2,
+   "median_first_face_ms": 477.3,
+   "median_first_glasses_ms": 634.5,
+   "median_hand_ready_ms": 217.6,
+   "tryon_8s_median_pictures_per_s": 27.4,
+   "tryon_8s_median_total_ms_median": 36.7,
+   "tryon_8s_median_longest_gap_ms": 89.7,
+   "click_handler_delay_ms": [
+    21.5,
+    8.7,
+    15.3
+   ],
+   "shop_until_click_longest_task_ms": [
+    79,
+    82,
+    95
+   ],
+   "shop_click_to_glasses_longest_task_ms": [
+    193,
+    200,
+    213
+   ],
+   "shop_until_click_anim_longest_gap_ms": [
+    33.3,
+    66.6,
+    33.2
+   ],
+   "shop_click_to_glasses_anim_longest_gap_ms": [
+    183.2,
+    99.9,
+    200.0
+   ],
+   "interest_lead_before_click_ms": [
+    522.7,
+    499.4,
+    504.8
+   ],
+   "shop_interest_to_click_longest_task_ms": [
+    79,
+    82,
+    95
+   ],
+   "shop_interest_to_click_anim_longest_gap_ms": [
+    33.3,
+    66.6,
+    33.2
+   ],
+   "tryon_8s_longest_gap_ms": [
+    83.6,
+    89.7,
+    98.8
+   ],
+   "webgl_lost": [
+    0,
+    0,
+    0
+   ],
+   "loop_errors": [
+    0,
+    0,
+    0
+   ],
+   "page_errors": [
+    0,
+    0,
+    0
+   ],
+   "bytes_before_click": [
+    28574126,
+    28574126,
+    28574126
+   ],
+   "chrome_mem_ws_MB": [
+    null,
+    null,
+    null
+   ],
+   "js_heap_at_click_MB": [
+    16.6,
+    17.2,
+    16.7
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    27,
+    21.4,
+    18.9
+   ]
+  },
+  "I+fdel=CPU;hdel=CPU@30000": {
+   "runs": [
+    "WK-Ic30-1",
+    "WK-Ic30-2",
+    "WK-Ic30-3"
+   ],
+   "click_to_first_glasses_ms": [
+    556.0,
+    567.2,
+    658.1
+   ],
+   "median_click_to_first_glasses_ms": 567.2,
+   "median_handler_ms": 10.0,
+   "median_models_ready_ms": 140.1,
+   "median_camera_asked_ms": 142.3,
+   "median_camera_playing_ms": 266.1,
+   "median_drawing_ready_ms": 360.3,
+   "median_first_picture_ms": 383.7,
+   "median_first_face_ms": 414.6,
+   "median_first_glasses_ms": 567.2,
+   "median_hand_ready_ms": 139.9,
+   "tryon_8s_median_pictures_per_s": 30.0,
+   "tryon_8s_median_total_ms_median": 31.8,
+   "tryon_8s_median_longest_gap_ms": 83.4,
+   "click_handler_delay_ms": [
+    3.2,
+    10.0,
+    23.9
+   ],
+   "shop_until_click_longest_task_ms": [
+    81,
+    77,
+    102
+   ],
+   "shop_click_to_glasses_longest_task_ms": [
+    181,
+    186,
+    185
+   ],
+   "shop_until_click_anim_longest_gap_ms": [
+    66.7,
+    49.9,
+    33.2
+   ],
+   "shop_click_to_glasses_anim_longest_gap_ms": [
+    166.7,
+    183.3,
+    183.5
+   ],
+   "interest_lead_before_click_ms": [
+    506.1,
+    499.9,
+    507.8
+   ],
+   "shop_interest_to_click_longest_task_ms": [
+    81,
+    77,
+    102
+   ],
+   "shop_interest_to_click_anim_longest_gap_ms": [
+    66.7,
+    49.9,
+    33.2
+   ],
+   "tryon_8s_longest_gap_ms": [
+    83.2,
+    83.4,
+    89.6
+   ],
+   "webgl_lost": [
+    0,
+    0,
+    0
+   ],
+   "loop_errors": [
+    0,
+    0,
+    0
+   ],
+   "page_errors": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_longest_task_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_blocking_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_anim_longest_gap_ms": [
+    18.7,
+    17.4,
+    18.7
+   ],
+   "shop_window_anim_fps_worst_second": [
+    60,
+    60,
+    60
+   ],
+   "shop_window_probe_click_to_frame_max_ms": [
+    17.6,
+    16.6,
+    17.8
+   ],
+   "shop_window_probe_click_to_frame_median_ms": [
+    6.6,
+    7,
+    10
+   ],
+   "shop_window_probe_sent_to_frame_max_ms": [
+    20.0,
+    18.0,
+    20.5
+   ],
+   "shop_window_probe_sent_to_frame_median_ms": [
+    8.7,
+    8.9,
+    12.3
+   ],
+   "shop_window_anim_fps_median": [
+    60,
+    60,
+    60
+   ],
+   "bytes_before_click": [
+    28574126,
+    28574126,
+    28574126
+   ],
+   "chrome_mem_ws_MB": [
+    616.1,
+    603.4,
+    612.7
+   ],
+   "js_heap_at_click_MB": [
+    17.5,
+    17.0,
+    17.4
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    15.2,
+    17.4,
+    15.1
+   ]
+  },
+  "J+fdel=CPU;hdel=CPU;catchup=1@2000": {
+   "runs": [
+    "WK-Jck2-1",
+    "WK-Jck2-2",
+    "WK-Jck2-3"
+   ],
+   "click_to_first_glasses_ms": [
+    670.3,
+    692.6,
+    645.8
+   ],
+   "median_click_to_first_glasses_ms": 670.3,
+   "median_handler_ms": 2.9,
+   "median_models_ready_ms": 201.1,
+   "median_camera_asked_ms": 201.4,
+   "median_camera_playing_ms": 330.1,
+   "median_drawing_ready_ms": 436.3,
+   "median_first_picture_ms": 460.8,
+   "median_first_face_ms": 527.6,
+   "median_first_glasses_ms": 670.3,
+   "median_hand_ready_ms": 200.5,
+   "tryon_8s_median_pictures_per_s": 26.9,
+   "tryon_8s_median_total_ms_median": 41.0,
+   "tryon_8s_median_longest_gap_ms": 91.8,
+   "click_handler_delay_ms": [
+    2.8,
+    2.9,
+    3.2
+   ],
+   "shop_until_click_longest_task_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_click_to_glasses_longest_task_ms": [
+    143,
+    139,
+    138
+   ],
+   "shop_until_click_anim_longest_gap_ms": [
+    17.2,
+    17.3,
+    16.9
+   ],
+   "shop_click_to_glasses_anim_longest_gap_ms": [
+    116.7,
+    116.6,
+    133.2
+   ],
+   "interest_lead_before_click_ms": [
+    506.4,
+    503.0,
+    504.9
+   ],
+   "shop_interest_to_click_longest_task_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_interest_to_click_anim_longest_gap_ms": [
+    16.9,
+    16.8,
+    16.9
+   ],
+   "tryon_8s_longest_gap_ms": [
+    91.8,
+    78.5,
+    97.9
+   ],
+   "webgl_lost": [
+    0,
+    0,
+    0
+   ],
+   "loop_errors": [
+    0,
+    0,
+    0
+   ],
+   "page_errors": [
+    0,
+    0,
+    0
+   ],
+   "bytes_before_click": [
+    28579440,
+    28579440,
+    28579440
+   ],
+   "chrome_mem_ws_MB": [
+    null,
+    null,
+    null
+   ],
+   "js_heap_at_click_MB": [
+    29.7,
+    29.7,
+    29.7
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    26,
+    25.9,
+    26.1
+   ]
+  },
+  "W+fdel=CPU;hdel=CPU;catchup=1@30000": {
+   "runs": [
+    "WK-Wck30-1",
+    "WK-Wck30-2",
+    "WK-Wck30-3"
+   ],
+   "click_to_first_glasses_ms": [
+    438.9,
+    472.5,
+    497.2
+   ],
+   "median_click_to_first_glasses_ms": 472.5,
+   "median_handler_ms": 2.8,
+   "median_models_ready_ms": 3.2,
+   "median_camera_asked_ms": 3.4,
+   "median_camera_playing_ms": 129.1,
+   "median_drawing_ready_ms": 243.4,
+   "median_first_picture_ms": 277.3,
+   "median_first_face_ms": 337.5,
+   "median_first_glasses_ms": 472.5,
+   "median_hand_ready_ms": -29383,
+   "tryon_8s_median_pictures_per_s": 28.4,
+   "tryon_8s_median_total_ms_median": 38.1,
+   "tryon_8s_median_longest_gap_ms": 101.6,
+   "click_handler_delay_ms": [
+    3.7,
+    2.8,
+    2.6
+   ],
+   "shop_until_click_longest_task_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_click_to_glasses_longest_task_ms": [
+    138,
+    135,
+    139
+   ],
+   "shop_until_click_anim_longest_gap_ms": [
+    33.2,
+    18,
+    17.9
+   ],
+   "shop_click_to_glasses_anim_longest_gap_ms": [
+    116.7,
+    116.8,
+    83.3
+   ],
+   "tryon_8s_longest_gap_ms": [
+    101.6,
+    85.6,
+    129.9
+   ],
+   "webgl_lost": [
+    0,
+    0,
+    0
+   ],
+   "loop_errors": [
+    0,
+    0,
+    0
+   ],
+   "page_errors": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_longest_task_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_blocking_ms": [
+    0,
+    0,
+    0
+   ],
+   "shop_window_anim_longest_gap_ms": [
+    33.2,
+    18,
+    17.9
+   ],
+   "shop_window_anim_fps_worst_second": [
+    59,
+    60,
+    59
+   ],
+   "shop_window_probe_click_to_frame_max_ms": [
+    17.2,
+    16.8,
+    17.4
+   ],
+   "shop_window_probe_click_to_frame_median_ms": [
+    6.9,
+    9.9,
+    11.9
+   ],
+   "shop_window_probe_sent_to_frame_max_ms": [
+    21.3,
+    36.0,
+    33.8
+   ],
+   "shop_window_probe_sent_to_frame_median_ms": [
+    9.5,
+    12.6,
+    14.2
+   ],
+   "shop_window_anim_fps_median": [
+    60,
+    60.0,
+    60
+   ],
+   "bytes_before_click": [
+    28579440,
+    28579440,
+    28579440
+   ],
+   "chrome_mem_ws_MB": [
+    813.6,
+    811.6,
+    813.9
+   ],
+   "js_heap_at_click_MB": [
+    30.3,
+    29.9,
+    29.8
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "machine_busy_median_pct": [
+    14.8,
+    14.2,
+    13.2
+   ]
+  }
+ }
+}

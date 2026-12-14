@@ -1,0 +1,1031 @@
+{
+ "which": "detector",
+ "model": "/models/face_detector.tflite",
+ "delegate": "CPU",
+ "sets": [
+  {
+   "video": "head-v1-front",
+   "frames": [
+    0,
+    75,
+    150,
+    225,
+    300,
+    375,
+    450,
+    525,
+    600,
+    675,
+    750,
+    825,
+    900,
+    975
+   ]
+  },
+  {
+   "video": "head-v1-side",
+   "frames": [
+    0,
+    75,
+    150,
+    225,
+    300,
+    375,
+    450,
+    525,
+    600,
+    675,
+    750,
+    825,
+    900,
+    975
+   ]
+  }
+ ],
+ "times": {
+  "setup_ms": 145.4,
+  "warm1_ms": 43.5,
+  "warm2_ms": 6.6,
+  "page_start_to_ready_ms": 230.4,
+  "detect_median_ms": 5.5
+ },
+ "frames": [
+  {
+   "video": "head-v1-front",
+   "frame": 0,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     286.17,
+     203.15
+    ],
+    [
+     357.5,
+     200.97
+    ]
+   ],
+   "err": [
+    2.96,
+    2.84
+   ],
+   "midErr": 2.74,
+   "eyeDist": 71.36,
+   "rollErrDeg": -1.06
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 75,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     286.19,
+     202.67
+    ],
+    [
+     357.49,
+     200.97
+    ]
+   ],
+   "err": [
+    2.53,
+    2.83
+   ],
+   "midErr": 2.57,
+   "eyeDist": 71.32,
+   "rollErrDeg": -0.68
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 150,
+   "yaw": 45,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 41.192,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     356.06,
+     200.16
+    ],
+    [
+     407.2,
+     196.32
+    ]
+   ],
+   "err": [
+    12.54,
+    7.62
+   ],
+   "midErr": 8.48,
+   "eyeDist": 51.29,
+   "rollErrDeg": -8
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 225,
+   "yaw": -17.2208,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 64.777,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     263.06,
+     201.96
+    ],
+    [
+     326.31,
+     203.69
+    ]
+   ],
+   "err": [
+    5.57,
+    6.11
+   ],
+   "midErr": 5.42,
+   "eyeDist": 63.27,
+   "rollErrDeg": 3.7
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 300,
+   "yaw": -31.8198,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 53.612,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     247.77,
+     198.53
+    ],
+    [
+     294.24,
+     204.46
+    ]
+   ],
+   "err": [
+    8.48,
+    5.09
+   ],
+   "midErr": 3.78,
+   "eyeDist": 46.84,
+   "rollErrDeg": 11.02
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 375,
+   "yaw": 0,
+   "pitch": 25,
+   "roll": 0,
+   "eyeDistTrue": 66.242,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     290.42,
+     165.93
+    ],
+    [
+     355.12,
+     164.42
+    ]
+   ],
+   "err": [
+    3.71,
+    2.12
+   ],
+   "midErr": 2.91,
+   "eyeDist": 64.72,
+   "rollErrDeg": -0.4
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 450,
+   "yaw": 0,
+   "pitch": -21.6506,
+   "roll": 0,
+   "eyeDistTrue": 71.306,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     284.39,
+     238.69
+    ],
+    [
+     358.99,
+     239.4
+    ]
+   ],
+   "err": [
+    3.51,
+    4.09
+   ],
+   "midErr": 3.39,
+   "eyeDist": 74.61,
+   "rollErrDeg": 0.86
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 525,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 10,
+   "eyeDistTrue": 69.993,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     275.49,
+     211.93
+    ],
+    [
+     347.29,
+     195.01
+    ]
+   ],
+   "err": [
+    5.23,
+    1.15
+   ],
+   "midErr": 2.86,
+   "eyeDist": 73.76,
+   "rollErrDeg": -2.58
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 600,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.78,
+     203.2
+    ],
+    [
+     357.48,
+     200.46
+    ]
+   ],
+   "err": [
+    2.88,
+    2.61
+   ],
+   "midErr": 2.43,
+   "eyeDist": 71.76,
+   "rollErrDeg": -1.51
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 675,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": -10,
+   "eyeDistTrue": 69.997,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     293.27,
+     194.55
+    ],
+    [
+     364.74,
+     206.42
+    ]
+   ],
+   "err": [
+    0.52,
+    2.22
+   ],
+   "midErr": 1.04,
+   "eyeDist": 72.45,
+   "rollErrDeg": 0.11
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 750,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 94.563,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     273.93,
+     198.25
+    ],
+    [
+     368.96,
+     199.49
+    ]
+   ],
+   "err": [
+    2.58,
+    1.63
+   ],
+   "midErr": 1.79,
+   "eyeDist": 95.05,
+   "rollErrDeg": 1.43
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 825,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 49.996,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     292.58,
+     204.69
+    ],
+    [
+     345.86,
+     199.37
+    ]
+   ],
+   "err": [
+    5.02,
+    0.91
+   ],
+   "midErr": 2.18,
+   "eyeDist": 53.54,
+   "rollErrDeg": -5.01
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 900,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.57,
+     203.53
+    ],
+    [
+     356.83,
+     200.91
+    ]
+   ],
+   "err": [
+    3.16,
+    2.24
+   ],
+   "midErr": 2.51,
+   "eyeDist": 71.31,
+   "rollErrDeg": -1.42
+  },
+  {
+   "video": "head-v1-front",
+   "frame": 975,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.98,
+     201.8
+    ],
+    [
+     358.18,
+     200.3
+    ]
+   ],
+   "err": [
+    1.67,
+    3.23
+   ],
+   "midErr": 2.3,
+   "eyeDist": 72.21,
+   "rollErrDeg": -0.5
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 0,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.27,
+     207.46
+    ],
+    [
+     352.9,
+     204.98
+    ]
+   ],
+   "err": [
+    7.05,
+    5.8
+   ],
+   "midErr": 6.29,
+   "eyeDist": 67.68,
+   "rollErrDeg": -1.42
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 75,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.57,
+     206.57
+    ],
+    [
+     353.18,
+     204.04
+    ]
+   ],
+   "err": [
+    6.18,
+    4.82
+   ],
+   "midErr": 5.35,
+   "eyeDist": 67.66,
+   "rollErrDeg": -1.46
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 150,
+   "yaw": 45,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 41.192,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     340.24,
+     204.91
+    ],
+    [
+     391.54,
+     198.1
+    ]
+   ],
+   "err": [
+    28.63,
+    18.94
+   ],
+   "midErr": 23.25,
+   "eyeDist": 51.75,
+   "rollErrDeg": -11.26
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 225,
+   "yaw": -17.2208,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 64.777,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     264.14,
+     198.67
+    ],
+    [
+     321.76,
+     201.89
+    ]
+   ],
+   "err": [
+    7.23,
+    2.8
+   ],
+   "midErr": 3.08,
+   "eyeDist": 57.71,
+   "rollErrDeg": 5.33
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 300,
+   "yaw": -31.8198,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 53.612,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     255.39,
+     207.42
+    ],
+    [
+     295.11,
+     208.01
+    ]
+   ],
+   "err": [
+    15.58,
+    8.7
+   ],
+   "midErr": 10.37,
+   "eyeDist": 39.73,
+   "rollErrDeg": 4.6
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 375,
+   "yaw": 0,
+   "pitch": 25,
+   "roll": 0,
+   "eyeDistTrue": 66.242,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     289.79,
+     164.06
+    ],
+    [
+     351.64,
+     165.42
+    ]
+   ],
+   "err": [
+    2.98,
+    2.3
+   ],
+   "midErr": 0.87,
+   "eyeDist": 61.86,
+   "rollErrDeg": 2.19
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 450,
+   "yaw": 0,
+   "pitch": -21.6506,
+   "roll": 0,
+   "eyeDistTrue": 71.306,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     280.22,
+     234.72
+    ],
+    [
+     344.23,
+     237.94
+    ]
+   ],
+   "err": [
+    8.56,
+    12.1
+   ],
+   "midErr": 9.66,
+   "eyeDist": 64.1,
+   "rollErrDeg": 3.18
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 525,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 10,
+   "eyeDistTrue": 69.993,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     277.74,
+     211.77
+    ],
+    [
+     344.12,
+     195.41
+    ]
+   ],
+   "err": [
+    4.59,
+    2.63
+   ],
+   "midErr": 3.12,
+   "eyeDist": 68.37,
+   "rollErrDeg": -3.17
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 600,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.41,
+     206.67
+    ],
+    [
+     353.02,
+     203.01
+    ]
+   ],
+   "err": [
+    6.26,
+    3.98
+   ],
+   "midErr": 4.91,
+   "eyeDist": 67.71,
+   "rollErrDeg": -2.41
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 675,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": -10,
+   "eyeDistTrue": 69.997,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     292.85,
+     197.88
+    ],
+    [
+     360.64,
+     206.68
+    ]
+   ],
+   "err": [
+    2.91,
+    1.9
+   ],
+   "midErr": 2.01,
+   "eyeDist": 68.36,
+   "rollErrDeg": -1.92
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 750,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 94.563,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     274.41,
+     201.54
+    ],
+    [
+     364.9,
+     205.58
+    ]
+   ],
+   "err": [
+    1.9,
+    6.61
+   ],
+   "midErr": 3.58,
+   "eyeDist": 90.57,
+   "rollErrDeg": 3.24
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 825,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 49.996,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     294.58,
+     200.56
+    ],
+    [
+     344.99,
+     202.6
+    ]
+   ],
+   "err": [
+    0.51,
+    2.9
+   ],
+   "midErr": 1.6,
+   "eyeDist": 50.45,
+   "rollErrDeg": 3
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 900,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     285.87,
+     206.71
+    ],
+    [
+     353.95,
+     203.55
+    ]
+   ],
+   "err": [
+    6.35,
+    4.11
+   ],
+   "midErr": 5.13,
+   "eyeDist": 68.15,
+   "rollErrDeg": -1.98
+  },
+  {
+   "video": "head-v1-side",
+   "frame": 975,
+   "yaw": 0,
+   "pitch": 0,
+   "roll": 0,
+   "eyeDistTrue": 69.995,
+   "visible": [
+    1,
+    1
+   ],
+   "found": true,
+   "size": [
+    640,
+    480
+   ],
+   "eyes": [
+    [
+     287.04,
+     205.62
+    ],
+    [
+     355.66,
+     204.51
+    ]
+   ],
+   "err": [
+    5.57,
+    4.96
+   ],
+   "midErr": 5.23,
+   "eyeDist": 68.62,
+   "rollErrDeg": -0.24
+  }
+ ],
+ "errors": [],
+ "bytes": [
+  {
+   "name": "/mp/vision_bundle.mjs",
+   "size": 155808
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.js",
+   "size": 336957
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.wasm",
+   "size": 14936533
+  },
+  {
+   "name": "/models/face_detector.tflite",
+   "size": 229746
+  }
+ ],
+ "longtasks": [
+  [
+   148,
+   82
+  ]
+ ]
+}

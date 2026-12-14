@@ -1,0 +1,356 @@
+{
+ "set": "fresh",
+ "variants": {
+  "F": {
+   "n": 10,
+   "built": 10,
+   "failed": [],
+   "dims": {
+    "A_boxed": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 4.609305502846837,
+     "worst_abs": 5.451162125915289,
+     "within_0.5": 1,
+     "within_1.0": 1,
+     "within_2.0": 1,
+     "within_4.0": 2
+    },
+    "DBL_boxed": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 0.6984933406114564,
+     "worst_abs": 1.6499999999999986,
+     "within_0.5": 3,
+     "within_1.0": 7,
+     "within_2.0": 10,
+     "within_4.0": 10
+    },
+    "B_boxed": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 2.438081062957643,
+     "worst_abs": 3.7023248039186,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 3,
+     "within_4.0": 10
+    },
+    "temple_iso": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 10.934794466025267,
+     "worst_abs": 41.120270760395385,
+     "within_0.5": 1,
+     "within_1.0": 1,
+     "within_2.0": 1,
+     "within_4.0": 3
+    },
+    "W": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 0.37762486934661865,
+     "worst_abs": 0.7643062472343445,
+     "within_0.5": 7,
+     "within_1.0": 10,
+     "within_2.0": 10,
+     "within_4.0": 10
+    },
+    "temple_far": {
+     "n_set": 10,
+     "n_measured": 9,
+     "median_abs": 11.132985210256777,
+     "worst_abs": 39.26526009152485,
+     "within_0.5": 1,
+     "within_1.0": 1,
+     "within_2.0": 2,
+     "within_4.0": 2
+    },
+    "temple_ortho_item10": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 5.505378633098061,
+     "worst_abs": 19.312608277659137,
+     "within_0.5": 0,
+     "within_1.0": 1,
+     "within_2.0": 2,
+     "within_4.0": 3
+    }
+   },
+   "classes": {
+    "ebd-botanist-black-19655": "LOW CONFIDENCE",
+    "ebd-emory-black-12579": "LOW CONFIDENCE",
+    "ebd-finn-black-21730": "LOW CONFIDENCE",
+    "ebd-firefly-matte-navy-16015": "LOW CONFIDENCE",
+    "ebd-francisco-black-23466": "LOW CONFIDENCE",
+    "ebd-gaston-black-21992": "LOW CONFIDENCE",
+    "ebd-kenneth-black-21986": "LOW CONFIDENCE",
+    "ebd-mandi-black-12743": "LOW CONFIDENCE",
+    "ebd-pacific-black-17061": "LOW CONFIDENCE",
+    "ebd-suze-matte-black-24858": "LOW CONFIDENCE"
+   },
+   "seconds_total": {
+    "median": 54.340718507766724,
+    "max": 57.26013445854187
+   },
+   "glb_bytes": {
+    "min": 1679720,
+    "max": 2503952
+   },
+   "triangles": {
+    "min": 69120,
+    "max": 103468
+   }
+  },
+  "C": {
+   "n": 10,
+   "built": 10,
+   "failed": [],
+   "dims": {
+    "W": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 11.555976748466492,
+     "worst_abs": 13.687867283821106,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 0,
+     "within_4.0": 1
+    },
+    "B_boxed": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 0.8534775936976082,
+     "worst_abs": 2.1499999999999986,
+     "within_0.5": 3,
+     "within_1.0": 6,
+     "within_2.0": 9,
+     "within_4.0": 10
+    },
+    "temple_iso": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 6.808193951359101,
+     "worst_abs": 23.331168154905214,
+     "within_0.5": 0,
+     "within_1.0": 1,
+     "within_2.0": 2,
+     "within_4.0": 4
+    },
+    "A_boxed": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 0.768950218334794,
+     "worst_abs": 1.1011619240045576,
+     "within_0.5": 3,
+     "within_1.0": 8,
+     "within_2.0": 10,
+     "within_4.0": 10
+    },
+    "DBL_boxed": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 0.6849667400121646,
+     "worst_abs": 1.133521407842636,
+     "within_0.5": 3,
+     "within_1.0": 7,
+     "within_2.0": 10,
+     "within_4.0": 10
+    },
+    "temple_far": {
+     "n_set": 10,
+     "n_measured": 9,
+     "median_abs": 7.395595496417542,
+     "worst_abs": 26.09299136390706,
+     "within_0.5": 1,
+     "within_1.0": 1,
+     "within_2.0": 1,
+     "within_4.0": 1
+    },
+    "temple_ortho_item10": {
+     "n_set": 10,
+     "n_measured": 10,
+     "median_abs": 8.572246915334702,
+     "worst_abs": 11.268651493593325,
+     "within_0.5": 0,
+     "within_1.0": 0,
+     "within_2.0": 0,
+     "within_4.0": 1
+    }
+   },
+   "classes": {
+    "ebd-botanist-black-19655": "LOW CONFIDENCE",
+    "ebd-emory-black-12579": "LOW CONFIDENCE",
+    "ebd-finn-black-21730": "LOW CONFIDENCE",
+    "ebd-firefly-matte-navy-16015": "LOW CONFIDENCE",
+    "ebd-francisco-black-23466": "LOW CONFIDENCE",
+    "ebd-gaston-black-21992": "LOW CONFIDENCE",
+    "ebd-kenneth-black-21986": "LOW CONFIDENCE",
+    "ebd-mandi-black-12743": "LOW CONFIDENCE",
+    "ebd-pacific-black-17061": "LOW CONFIDENCE",
+    "ebd-suze-matte-black-24858": "LOW CONFIDENCE"
+   },
+   "seconds_total": {
+    "median": 51.47556400299072,
+    "max": 56.72561430931091
+   },
+   "glb_bytes": {
+    "min": 1840432,
+    "max": 2838224
+   },
+   "triangles": {
+    "min": 75780,
+    "max": 117368
+   }
+  }
+ },
+ "honesty_dimensions_all_rules": {
+  "strict": {
+   "units": 70,
+   "fail": 60,
+   "fail_flagged": 60,
+   "share_fail_flagged": 1.0,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass": 10,
+   "pass_flagged_false_alarm": 10,
+   "silent_failures": []
+  },
+  "honest_reading": {
+   "units": 70,
+   "fail": 53,
+   "fail_flagged": 53,
+   "share_fail_flagged": 1.0,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass": 17,
+   "pass_flagged_false_alarm": 17,
+   "silent_failures": []
+  }
+ },
+ "honesty_dimensions_photo_only": {
+  "strict": {
+   "units": 70,
+   "fail": 60,
+   "fail_flagged": 24,
+   "share_fail_flagged": 0.4,
+   "called_reliable": 43,
+   "reliable_but_fail": 36,
+   "pass": 10,
+   "pass_flagged_false_alarm": 3,
+   "silent_failures": [
+    "ebd-botanist-black-19655 F A_boxed err -4.469815198332071",
+    "ebd-botanist-black-19655 F DBL_boxed err -1.4040820822119713",
+    "ebd-botanist-black-19655 F B_boxed err -3.7023248039186",
+    "ebd-emory-black-12579 F A_boxed err -5.401162837445739",
+    "ebd-emory-black-12579 F DBL_boxed err -0.8578436404466601",
+    "ebd-emory-black-12579 F B_boxed err -1.9761626258492484",
+    "ebd-finn-black-21730 F A_boxed err -4.202325824648142",
+    "ebd-finn-black-21730 F B_boxed err -2.0023265443742275",
+    "ebd-firefly-matte-navy-16015 F A_boxed err -4.748795807361603",
+    "ebd-firefly-matte-navy-16015 F B_boxed err -3.4023255724459887",
+    "ebd-francisco-black-23466 F A_boxed err -5.451162125915289",
+    "ebd-francisco-black-23466 F DBL_boxed err -0.607487274706358",
+    "ebd-francisco-black-23466 F B_boxed err -3.3262084104120717",
+    "ebd-gaston-black-21992 F A_boxed err -5.151161880046132",
+    "ebd-gaston-black-21992 F DBL_boxed err -0.7315383955836268",
+    "ebd-gaston-black-21992 F B_boxed err -2.4261621259152832",
+    "ebd-kenneth-black-21986 F A_boxed err -5.375",
+    "ebd-kenneth-black-21986 F DBL_boxed err -1.1499999999999986",
+    "ebd-kenneth-black-21986 F B_boxed err -2.450000000000003",
+    "ebd-mandi-black-12743 F A_boxed err -3.073581051081419",
+    "ebd-mandi-black-12743 F B_boxed err -1.2084478922188282",
+    "ebd-pacific-black-17061 F A_boxed err -4.302325051277876",
+    "ebd-pacific-black-17061 F DBL_boxed err -0.665448285639286",
+    "ebd-pacific-black-17061 F B_boxed err -2.6023260429501534",
+    "ebd-suze-matte-black-24858 F DBL_boxed err 1.6499999999999986",
+    "ebd-suze-matte-black-24858 F B_boxed err -1.25",
+    "ebd-botanist-black-19655 C B_boxed err -0.7023252435028553",
+    "ebd-emory-black-12579 C B_boxed err 0.9738369215279832",
+    "ebd-emory-black-12579 C temple_iso err 7.3136490672421814",
+    "ebd-finn-black-21730 C B_boxed err 0.7331182658672333",
+    "ebd-firefly-matte-navy-16015 C B_boxed err -1.0023252256214619",
+    "ebd-gaston-black-21992 C B_boxed err 1.7976751327514648",
+    "ebd-kenneth-black-21986 C B_boxed err 1.3738365650176974",
+    "ebd-pacific-black-17061 C temple_iso err -7.258532246031393",
+    "ebd-suze-matte-black-24858 C B_boxed err -2.1499999999999986",
+    "ebd-suze-matte-black-24858 C temple_iso err -15.073929587286528"
+   ]
+  },
+  "honest_reading": {
+   "units": 70,
+   "fail": 53,
+   "fail_flagged": 24,
+   "share_fail_flagged": 0.4528301886792453,
+   "called_reliable": 43,
+   "reliable_but_fail": 29,
+   "pass": 17,
+   "pass_flagged_false_alarm": 3,
+   "silent_failures": [
+    "ebd-botanist-black-19655 F A_boxed err -4.469815198332071",
+    "ebd-botanist-black-19655 F DBL_boxed err -1.4040820822119713",
+    "ebd-botanist-black-19655 F B_boxed err -3.7023248039186",
+    "ebd-emory-black-12579 F A_boxed err -5.401162837445739",
+    "ebd-emory-black-12579 F B_boxed err -1.9761626258492484",
+    "ebd-finn-black-21730 F A_boxed err -4.202325824648142",
+    "ebd-finn-black-21730 F B_boxed err -2.0023265443742275",
+    "ebd-firefly-matte-navy-16015 F A_boxed err -4.748795807361603",
+    "ebd-firefly-matte-navy-16015 F B_boxed err -3.4023255724459887",
+    "ebd-francisco-black-23466 F A_boxed err -5.451162125915289",
+    "ebd-francisco-black-23466 F B_boxed err -3.3262084104120717",
+    "ebd-gaston-black-21992 F A_boxed err -5.151161880046132",
+    "ebd-gaston-black-21992 F B_boxed err -2.4261621259152832",
+    "ebd-kenneth-black-21986 F A_boxed err -5.375",
+    "ebd-kenneth-black-21986 F DBL_boxed err -1.1499999999999986",
+    "ebd-kenneth-black-21986 F B_boxed err -2.450000000000003",
+    "ebd-mandi-black-12743 F A_boxed err -3.073581051081419",
+    "ebd-mandi-black-12743 F B_boxed err -1.2084478922188282",
+    "ebd-pacific-black-17061 F A_boxed err -4.302325051277876",
+    "ebd-pacific-black-17061 F B_boxed err -2.6023260429501534",
+    "ebd-suze-matte-black-24858 F DBL_boxed err 1.6499999999999986",
+    "ebd-suze-matte-black-24858 F B_boxed err -1.25",
+    "ebd-emory-black-12579 C temple_iso err 7.3136490672421814",
+    "ebd-firefly-matte-navy-16015 C B_boxed err -1.0023252256214619",
+    "ebd-gaston-black-21992 C B_boxed err 1.7976751327514648",
+    "ebd-kenneth-black-21986 C B_boxed err 1.3738365650176974",
+    "ebd-pacific-black-17061 C temple_iso err -7.258532246031393",
+    "ebd-suze-matte-black-24858 C B_boxed err -2.1499999999999986",
+    "ebd-suze-matte-black-24858 C temple_iso err -15.073929587286528"
+   ]
+  }
+ },
+ "honesty_frames": {
+  "all_rules_strict": {
+   "frame_variants": 20,
+   "fail": 20,
+   "fail_flagged": 20,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass_flagged": 0
+  },
+  "all_rules_honest_reading": {
+   "frame_variants": 20,
+   "fail": 20,
+   "fail_flagged": 20,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass_flagged": 0
+  },
+  "photo_only_strict": {
+   "frame_variants": 20,
+   "fail": 20,
+   "fail_flagged": 20,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass_flagged": 0
+  },
+  "photo_only_honest_reading": {
+   "frame_variants": 20,
+   "fail": 20,
+   "fail_flagged": 20,
+   "called_reliable": 0,
+   "reliable_but_fail": 0,
+   "pass_flagged": 0
+  }
+ }
+}

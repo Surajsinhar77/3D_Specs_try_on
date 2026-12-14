@@ -1,0 +1,17 @@
+{
+  "outDir": "landmarks/views-1",
+  "views": [
+    { "name": "front_full", "dir": [0, 0, 1], "target": [0, 0, 0], "half": 4.6, "size": 1024 },
+    { "name": "left_full", "dir": [1, 0, 0], "target": [0, 0, 0], "half": 4.6, "size": 1024 },
+    { "name": "right_full", "dir": [-1, 0, 0], "target": [0, 0, 0], "half": 4.6, "size": 1024 },
+    { "name": "top_full", "dir": [0, 1, 0], "up": [0, 0, -1], "target": [0, 0, 0], "half": 4.6, "size": 1024 },
+    { "name": "face_front_markers", "dir": [0, 0, 1], "target": [-0.105, 1.5, 0], "half": 1.2, "size": 1024,
+      "markerRadius": 0.025,
+      "markers": [
+        { "p": [-0.48028, 1.7537, 1.76893], "color": "#00ff00" },
+        { "p": [0.27031, 1.74752, 1.78912], "color": "#00ff00" },
+        { "p": [-0.1153, 1.85911, 2.1306], "color": "#ffff00" },
+        { "p": [-0.08781, 1.09747, 2.59036], "color": "#ff0000" }
+      ] }
+  ]
+}

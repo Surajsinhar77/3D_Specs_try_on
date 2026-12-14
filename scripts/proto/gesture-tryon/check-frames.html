@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Check: face and hand trackers on still rig frames (r17)</title>
+<style> body { margin: 0; background: #222; color: #ddd; font: 13px sans-serif; } canvas { display: block; } </style>
+</head>
+<body>
+<div id="status">loading...</div>
+<canvas id="sheet"></canvas>
+<script type="module">
+// check-frames.html?video=NAME&dir=preview|samples&frames=N,N,...
+// Runs Google's Face Landmarker and Hand Landmarker (IMAGE mode, GPU) on still frames of a rig
+// video (/rigvideos/NAME/DIR/frame_NNNNN.png) and compares with the truth (preview/truth-preview.csv
+// for dir=preview, else NAME-truth.csv): hand found or not, pinch measure (as the page computes
+// it), detected pinch point against the true pinch point. Draws a sheet (hand points yellow,
+// detected pinch point red, true pinch point green) and saves it with the numbers to
+// results/proto/gesture-tryon/checks/. Result in window.checkResult.
+import { FaceLandmarker, HandLandmarker } from '/mp/vision_bundle.mjs';
+const Q = new URLSearchParams(location.search);
+const video = Q.get('video'), dir = Q.get('dir') || 'preview';
+const frames = (Q.get('frames') || '').split(',').filter(Boolean).map(Number);
+const statusEl = document.getElementById('status');
+window.checkResult = null;
+
+function parseCsv(text) {
+  const lines = text.trim().split('\n');
+  const head = lines[0].split(',');
+  return lines.slice(1).map((l) => { const v = l.split(','); return Object.fromEntries(head.map((h, i) => [h, v[i]])); });
+}
+
+async function main() {
+  const fileset = { wasmLoaderPath: '/mp/wasm/vision_wasm_internal.js', wasmBinaryPath: '/mp/wasm/vision_wasm_internal.wasm' };
+  const face = await FaceLandmarker.createFromOptions(fileset, { baseOptions: { modelAssetPath: '/models/face_landmarker.task', delegate: 'GPU' }, runningMode: 'IMAGE', numFaces: 1 });
+  const hand = await HandLandmarker.createFromOptions(fileset, { baseOptions: { modelAssetPath: '/models/hand_landmarker.task', delegate: 'GPU' }, runningMode: 'IMAGE', numHands: 1 });
+  const truthUrl = dir === 'preview' ? `/rigvideos/${video}/preview/truth-preview.csv` : `/rigvideos/${video}/${video}-truth.csv`;
+  const truth = parseCsv(await (await fetch(truthUrl)).text());
+  const byFrame = Object.fromEntries(truth.map((r) => [Number(r.frame), r]));
+  const cols = 4, tw = 320, th = 240;
+  const sheet = document.getElementById('sheet');
+  sheet.width = cols * tw; sheet.height = Math.ceil(frames.length / cols) * th;
+  const g = sheet.getContext('2d');
+  const out = [];
+  for (let k = 0; k < frames.length; k++) {
+    const n = frames[k];
+    const img = new Image();
+    img.src = `/rigvideos/${video}/${dir}/frame_${String(n).padStart(5, '0')}.png`;
+    await img.decode();
+    const W = img.naturalWidth, H = img.naturalHeight;
+    const fr = face.detect(img), hr = hand.detect(img);
+    const t = byFrame[n] || {};
+    const rec = { frame: n, phase: t.phase, truth_c: Number(t.pinch_c), truth_ratio: Number(t.tip_ratio), face: fr.faceLandmarks.length > 0, hand: hr.landmarks.length > 0 };
+    if (fr.faceLandmarks.length) {
+      const lm = fr.faceLandmarks[0];
+      const P = (i) => [lm[i].x * W, lm[i].y * H];
+      const er = [(P(33)[0] + P(133)[0]) / 2, (P(33)[1] + P(133)[1]) / 2], el = [(P(263)[0] + P(362)[0]) / 2, (P(263)[1] + P(362)[1]) / 2];
+      rec.eye_r = er.map((v) => +v.toFixed(1)); rec.eye_l = el.map((v) => +v.toFixed(1));
+      rec.truth_eye_r = [Number(t.eye_r_px), Number(t.eye_r_py)].map((v) => +v.toFixed(1));
+    }
+    const x0 = (k % cols) * tw, y0 = Math.floor(k / cols) * th, s = tw / W;
+    g.drawImage(img, x0, y0, tw, th);
+    if (hr.landmarks.length) {
+      const lm = hr.landmarks[0], wl = hr.worldLandmarks[0];
+      const d = (a, b) => Math.hypot(wl[a].x - wl[b].x, wl[a].y - wl[b].y, wl[a].z - wl[b].z);
+      rec.ratio = +(d(4, 8) / d(0, 9)).toFixed(3);
+      rec.pinch = [((lm[4].x + lm[8].x) / 2 * W), ((lm[4].y + lm[8].y) / 2 * H)].map((v) => +v.toFixed(1));
+      rec.score = hr.handedness[0][0].score; rec.handedness = hr.handedness[0][0].categoryName;
+      g.fillStyle = 'yellow';
+      for (const p of lm) g.fillRect(x0 + p.x * W * s - 1.5, y0 + p.y * H * s - 1.5, 3, 3);
+      g.fillStyle = 'red'; g.beginPath(); g.arc(x0 + rec.pinch[0] * s, y0 + rec.pinch[1] * s, 4, 0, 7); g.fill();
+    }
+    if (t.pinch_px) {
+      rec.truth_pinch = [Number(t.pinch_px), Number(t.pinch_py)].map((v) => +v.toFixed(1));
+      if (rec.pinch) rec.pinch_err_px = +Math.hypot(rec.pinch[0] - rec.truth_pinch[0], rec.pinch[1] - rec.truth_pinch[1]).toFixed(1);
+      g.strokeStyle = 'lime'; g.lineWidth = 2; const cx = x0 + rec.truth_pinch[0] * s, cy = y0 + rec.truth_pinch[1] * s;
+      g.beginPath(); g.moveTo(cx - 6, cy); g.lineTo(cx + 6, cy); g.moveTo(cx, cy - 6); g.lineTo(cx, cy + 6); g.stroke();
+    }
+    g.fillStyle = 'rgba(0,0,0,0.7)'; g.fillRect(x0, y0 + th - 18, tw, 18);
+    g.fillStyle = 'white'; g.fillText(`f${n} ${t.phase || ''} c=${t.pinch_c || ''} hand=${rec.hand ? rec.ratio : 'none'}`, x0 + 4, y0 + th - 5);
+    out.push(rec);
+  }
+  const blob = await new Promise((r) => sheet.toBlob(r, 'image/png'));
+  await fetch(`/save?path=${encodeURIComponent(`checks/${video}-${dir}-check.png`)}`, { method: 'POST', body: blob });
+  await fetch(`/save?path=${encodeURIComponent(`checks/${video}-${dir}-check.json`)}`, { method: 'POST', body: JSON.stringify(out, null, 1) });
+  window.checkResult = out;
+  statusEl.textContent = 'done';
+}
+main().catch((e) => { window.checkResult = { error: String(e && e.stack || e) }; statusEl.textContent = `FAILED ${e}`; });
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rig: camera check</title>
+<style>
+  body { margin: 0; background: #202020; color: #ddd; font: 13px sans-serif; }
+  video { position: absolute; top: 40px; width: 640px; height: 480px; object-fit: fill; background: #000; }
+  #raw { left: 10px; }
+  #mirror { left: 670px; transform: scaleX(-1); }
+  .label { position: absolute; top: 14px; }
+  #status { position: absolute; top: 530px; left: 10px; white-space: pre; }
+</style>
+</head>
+<body>
+<div class="label" style="left:10px">as the camera delivers it</div>
+<div class="label" style="left:670px">mirrored (as most try-on pages show it)</div>
+<video id="raw" autoplay playsinline muted></video>
+<video id="mirror" autoplay playsinline muted></video>
+<div id="status">asking for the camera...</div>
+<script>
+// Shows the camera (here Chrome's fake camera playing a .y4m) twice: as delivered and
+// mirrored, each exactly 640x480 CSS pixels. window.camStatus holds the track settings,
+// the number of frames the page has been given, and their rate.
+window.camStatus = { state: 'starting' };
+const statusEl = document.getElementById('status');
+async function main() {
+  const t0 = performance.now();
+  const stream = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480 }, audio: false });
+  const raw = document.getElementById('raw');
+  const mirror = document.getElementById('mirror');
+  raw.srcObject = stream; mirror.srcObject = stream;
+  await raw.play(); await mirror.play();
+  const track = stream.getVideoTracks()[0];
+  let frames = 0, firstAt = null, lastAt = null;
+  const onFrame = (now) => {
+    frames += 1; if (firstAt === null) firstAt = now; lastAt = now;
+    raw.requestVideoFrameCallback(onFrame);
+  };
+  raw.requestVideoFrameCallback(onFrame);
+  const rect = (el) => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height }; };
+  const update = () => {
+    const fps = frames > 1 ? (frames - 1) / ((lastAt - firstAt) / 1000) : 0;
+    window.camStatus = {
+      state: 'running', label: track.label, settings: track.getSettings(),
+      videoSize: [raw.videoWidth, raw.videoHeight], framesSeen: frames, fps: +fps.toFixed(2),
+      msToFirstFrame: firstAt === null ? null : +(firstAt - t0).toFixed(0),
+      rects: { raw: rect(raw), mirror: rect(mirror) }, dpr: window.devicePixelRatio,
+    };
+    statusEl.textContent = JSON.stringify(window.camStatus, null, 1);
+  };
+  setInterval(update, 250);
+  update();
+}
+main().catch((error) => { window.camStatus = { state: 'failed', error: String(error) }; statusEl.textContent = 'FAILED: ' + error; });
+</script>
+</body>
+</html>

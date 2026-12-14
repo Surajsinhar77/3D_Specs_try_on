@@ -1,0 +1,91 @@
+{
+ "id": "ebd-gaston-black-21992",
+ "variant": "C",
+ "listed": {
+  "A": 58.0,
+  "DBL": 20.0,
+  "temple": 150.0,
+  "B": 52.0,
+  "W": 145.0
+ },
+ "measure_py": {
+  "overall_depth": 168.6492043081671,
+  "front_width": 157.438725233078,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     10.2510005235672,
+     -36.76413744688034,
+     66.64867699146271,
+     16.033537685871124
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -67.60042905807495,
+     -36.8383526802063,
+     -11.202753521502018,
+     15.959322452545166
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 56.39767600223422,
+  "B": 52.797675132751465,
+  "DBL": 21.453754045069218,
+  "A_L": 56.39767646789551,
+  "A_R": 56.39767553657293,
+  "rim_thickness": null,
+  "halfw": 78.80803942680359,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 163.8862027999998,
+  "temple_L15_R": 163.8862027999998,
+  "temple_L15": 163.8862027999998
+ },
+ "model": {
+  "A_boxed": 57.39767600223422,
+  "B_boxed": 53.797675132751465,
+  "DBL_boxed": 20.453754045069218,
+  "A_visible": 56.39767600223422,
+  "B_visible": 52.797675132751465,
+  "DBL_visible": 21.453754045069218,
+  "W": 157.438725233078,
+  "temple_iso": 169.83312541443868,
+  "temple_iso_lower_bound_or_raw": 169.83312541443868,
+  "temple_L15_measure_py": 163.8862027999998
+ },
+ "error_mm": {
+  "A_boxed": -0.6023239977657795,
+  "B_boxed": 1.7976751327514648,
+  "DBL_boxed": 0.4537540450692177,
+  "A_visible": -1.6023239977657795,
+  "B_visible": 0.7976751327514648,
+  "DBL_visible": 1.4537540450692177,
+  "W": 12.438725233078003,
+  "temple_iso": 19.833125414438683
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 34.47636079788208,
+ "glb_bytes": 2837364,
+ "triangles": 117368,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-gaston-black-21992_C_overlay.png"
+}

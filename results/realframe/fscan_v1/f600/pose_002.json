@@ -1,0 +1,90 @@
+{
+ "photo": "002_front.jpg",
+ "f_px": 600.0,
+ "rim_points": 639,
+ "rim_within_2px": 542,
+ "rim_median_px": 0.904173924429593,
+ "symmetric_choice": "turned (Y 180)",
+ "symmetric_photo_to_copy_px": {
+  "turned (Y 180)": 7.978966910457831,
+  "as found": 10.30644063203144,
+  "both": 10.788048425766354,
+  "upside down (Z 180)": 12.217343816059884
+ },
+ "symmetric_full_cost_with_penalty": {
+  "turned (Y 180)": 15.64143437871955,
+  "as found": 17.194743683026314,
+  "both": 23.203897501083738,
+  "upside down (Z 180)": 22.867173039692695
+ },
+ "pose_rotvec": [
+  -2.3916705416978896,
+  0.006523540916435643,
+  0.3620700233533256
+ ],
+ "pose_t_mm": [
+  -37.46634312203859,
+  6.708236908522782,
+  187.06212480204633
+ ],
+ "measures": {
+  "iou": 0.2743985918247604,
+  "iou_tol2px": 0.356889414547605,
+  "dist_model_to_photo_px": 10.546721458435059,
+  "dist_photo_to_model_px": 58.742122650146484,
+  "mean_edge_dist_px": 34.64442205429077,
+  "mm_per_px": 0.3329546612664112,
+  "mean_edge_dist_mm": 11.53502180985697,
+  "depth_mm": 199.77279675984673,
+  "model_px_in_region": 6472,
+  "photo_frame_px_in_region": 6560,
+  "components": {
+   "rim_L": {
+    "px_in_region": 1989,
+    "median_dist_px": 0.0
+   },
+   "rim_R": {
+    "px_in_region": 1354,
+    "median_dist_px": 0.0
+   },
+   "bridge": {
+    "px_in_region": 509,
+    "median_dist_px": 0.0
+   },
+   "padarm_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_R": {
+    "px_in_region": 67,
+    "median_dist_px": 7.0
+   },
+   "hinge_L": {
+    "px_in_region": 329,
+    "median_dist_px": 2.0
+   },
+   "arm_L": {
+    "px_in_region": 1010,
+    "median_dist_px": 25.165895462036133
+   },
+   "tip_L": {
+    "px_in_region": 238,
+    "median_dist_px": 101.98455047607422
+   },
+   "hinge_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_R": {
+    "px_in_region": 743,
+    "median_dist_px": 11.19999885559082
+   },
+   "tip_R": {
+    "px_in_region": 356,
+    "median_dist_px": 1.0
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 16.50453495979309
+}

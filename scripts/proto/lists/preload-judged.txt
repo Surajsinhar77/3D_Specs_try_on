@@ -1,0 +1,20 @@
+# r19 judged list (written 17:50, after the pass limits of 17:38): shop page test, video head-still-front.
+# Three rounds; inside each round the modes take turns. 30-s runs: wishlist clicks and memory reading.
+run=PJ-A30-1 mode=A clickAtMs=30000 probe=1 mem=1
+run=PJ-B30-1 mode=B clickAtMs=30000 probe=1 mem=1
+run=PJ-C30-1 mode=C clickAtMs=30000 probe=1 mem=1
+run=PJ-A2-1 mode=A clickAtMs=2000
+run=PJ-B2-1 mode=B clickAtMs=2000
+run=PJ-C2-1 mode=C clickAtMs=2000
+run=PJ-A30-2 mode=A clickAtMs=30000 probe=1 mem=1
+run=PJ-B30-2 mode=B clickAtMs=30000 probe=1 mem=1
+run=PJ-C30-2 mode=C clickAtMs=30000 probe=1 mem=1
+run=PJ-A2-2 mode=A clickAtMs=2000
+run=PJ-B2-2 mode=B clickAtMs=2000
+run=PJ-C2-2 mode=C clickAtMs=2000
+run=PJ-A30-3 mode=A clickAtMs=30000 probe=1 mem=1
+run=PJ-B30-3 mode=B clickAtMs=30000 probe=1 mem=1
+run=PJ-C30-3 mode=C clickAtMs=30000 probe=1 mem=1
+run=PJ-A2-3 mode=A clickAtMs=2000
+run=PJ-B2-3 mode=B clickAtMs=2000
+run=PJ-C2-3 mode=C clickAtMs=2000

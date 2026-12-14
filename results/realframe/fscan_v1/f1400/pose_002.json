@@ -1,0 +1,90 @@
+{
+ "photo": "002_front.jpg",
+ "f_px": 1400.0,
+ "rim_points": 639,
+ "rim_within_2px": 374,
+ "rim_median_px": 1.5408409734290853,
+ "symmetric_choice": "turned (Y 180)",
+ "symmetric_photo_to_copy_px": {
+  "turned (Y 180)": 9.678161749149073,
+  "as found": 10.709679631564626,
+  "both": 11.432260211571734,
+  "upside down (Z 180)": 12.501920386292033
+ },
+ "symmetric_full_cost_with_penalty": {
+  "turned (Y 180)": 21.697488378787746,
+  "as found": 17.063103097293386,
+  "both": 24.991691501244585,
+  "upside down (Z 180)": 23.747843687988812
+ },
+ "pose_rotvec": [
+  -2.313863306731293,
+  0.0724172949429656,
+  0.48686553803856963
+ ],
+ "pose_t_mm": [
+  -35.954270949997635,
+  5.847407839090111,
+  421.80845440405227
+ ],
+ "measures": {
+  "iou": 0.18978227327275846,
+  "iou_tol2px": 0.2630861933455593,
+  "dist_model_to_photo_px": 27.777883529663086,
+  "dist_photo_to_model_px": 60.36833953857422,
+  "mean_edge_dist_px": 44.07311153411865,
+  "mm_per_px": 0.3093786850320775,
+  "mean_edge_dist_mm": 13.635281291697716,
+  "depth_mm": 433.13015904490845,
+  "model_px_in_region": 7320,
+  "photo_frame_px_in_region": 6560,
+  "components": {
+   "rim_L": {
+    "px_in_region": 1981,
+    "median_dist_px": 1.0
+   },
+   "rim_R": {
+    "px_in_region": 1391,
+    "median_dist_px": 0.0
+   },
+   "bridge": {
+    "px_in_region": 515,
+    "median_dist_px": 0.0
+   },
+   "padarm_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_R": {
+    "px_in_region": 68,
+    "median_dist_px": 5.295350074768066
+   },
+   "hinge_L": {
+    "px_in_region": 363,
+    "median_dist_px": 3.196899890899658
+   },
+   "arm_L": {
+    "px_in_region": 1577,
+    "median_dist_px": 58.519386291503906
+   },
+   "tip_L": {
+    "px_in_region": 252,
+    "median_dist_px": 179.78125
+   },
+   "hinge_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_R": {
+    "px_in_region": 798,
+    "median_dist_px": 27.067445755004883
+   },
+   "tip_R": {
+    "px_in_region": 512,
+    "median_dist_px": 59.0
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 18.661814212799072
+}

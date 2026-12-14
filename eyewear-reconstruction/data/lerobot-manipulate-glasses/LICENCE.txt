@@ -1,0 +1,10 @@
+One episode (front camera video) of the Hugging Face dataset "villekuosmanen/manipulate_glasses",
+plus its README.md and meta/info.json, for development only (real camera, unworn eyeglasses on a
+table handled by a robot arm; no size reference, no camera calibration given).
+
+Licence: Apache License 2.0. Words of the dataset card (README.md beside this file, read 2026-12-13
+20:26): "license: apache-2.0" and "- **License:** apache-2.0".
+Apache-2.0 text: https://www.apache.org/licenses/LICENSE-2.0
+
+Episode 20's task (meta/episodes.jsonl, read 20:27): "Pick up the glasses and open them, then place
+them back on the table". Video: 640 x 480, 20 fps, AV1 (meta/info.json).

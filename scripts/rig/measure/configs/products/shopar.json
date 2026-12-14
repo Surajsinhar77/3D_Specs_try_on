@@ -1,0 +1,24 @@
+{
+ "product": "shopar",
+ "run": "unnamed",
+ "video": "head-v1-front",
+ "port": 9334,
+ "profile": "measure-a",
+ "window": [
+  1280,
+  860
+ ],
+ "waitAfterLoadMs": 4000,
+ "cpu": 1,
+ "network": null,
+ "recordS": 45,
+ "reference": true,
+ "referenceAfterGumMs": 3000,
+ "screencast": {
+  "quality": 80,
+  "maxWidth": 1280,
+  "maxHeight": 1280
+ },
+ "url": "https://www.shopar.ai/collection/glasses?product=64ef6a1267b04264b123ff80&mode=ar",
+ "startOnLoad": true
+}

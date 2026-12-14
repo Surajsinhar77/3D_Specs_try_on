@@ -1,0 +1,92 @@
+{
+ "id": "ebd-firefly-matte-navy-16015",
+ "variant": "F",
+ "listed": {
+  "A": 54.0,
+  "DBL": 16.0,
+  "temple": 146.0,
+  "B": 35.0,
+  "W": 126.0
+ },
+ "measure_py": {
+  "overall_depth": 106.93315439857543,
+  "front_width": 126.35525315999985,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     7.878861390054226,
+     -23.964177817106247,
+     55.876534432172775,
+     6.633496377617121
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -57.14954808354378,
+     -23.90451915562153,
+     -8.644812740385532,
+     6.693155504763126
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 48.2512041926384,
+  "B": 30.59767442755401,
+  "DBL": 16.52367413043976,
+  "A_L": 47.99767304211855,
+  "A_R": 48.504735343158245,
+  "rim_thickness": null,
+  "halfw": 63.355252146720886,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 98.48010704999984,
+  "temple_L15_R": 98.48010704999984,
+  "temple_L15": 98.48010704999984
+ },
+ "model": {
+  "A_boxed": 49.2512041926384,
+  "B_boxed": 31.59767442755401,
+  "DBL_boxed": 15.523674130439758,
+  "A_visible": 48.2512041926384,
+  "B_visible": 30.59767442755401,
+  "DBL_visible": 16.52367413043976,
+  "W": 126.35525315999985,
+  "temple_iso": 104.87972923960461,
+  "temple_iso_lower_bound_or_raw": 104.87972923960461,
+  "temple_L15_measure_py": 98.48010704999984
+ },
+ "error_mm": {
+  "A_boxed": -4.748795807361603,
+  "B_boxed": -3.4023255724459887,
+  "DBL_boxed": -0.4763258695602417,
+  "A_visible": -5.748795807361603,
+  "B_visible": -4.402325572445989,
+  "DBL_visible": 0.5236741304397583,
+  "W": 0.3552531599998474,
+  "temple_iso": -41.120270760395385
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 36.47120714187622,
+ "glb_bytes": 1678788,
+ "triangles": 69120,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-firefly-matte-navy-16015_F_overlay.png"
+}

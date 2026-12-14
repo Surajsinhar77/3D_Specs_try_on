@@ -1,0 +1,26 @@
+{
+  "name": "threequarter_left_markers",
+  "size": 800,
+  "half": 2,
+  "target": [
+    -0.09,
+    1.5,
+    0.5
+  ],
+  "dir": [
+    0.7,
+    0.15,
+    0.7
+  ],
+  "right": [
+    0.707107,
+    0,
+    -0.707107
+  ],
+  "up": [
+    -0.105934,
+    0.988714,
+    -0.105934
+  ],
+  "note": "pixel (px,py) -> target + ((px+0.5)/size*2-1)*half*right + (1-(py+0.5)/size*2)*half*up"
+}

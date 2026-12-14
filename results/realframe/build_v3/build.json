@@ -1,0 +1,219 @@
+{
+ "config": {
+  "note": "r22 build v1, written 01:1x on 2026-12-13 before the first build run. Photos: only build photo #2 (paper session) and card #9. Values marked ASSUMED are not measured on this frame.",
+  "front_photo": "E:/hare krishna/stratup/try-ON/results/frame-capture/20261213-001931/002_front.jpg",
+  "front_masks": "E:/hare krishna/stratup/try-ON/results/realframe/masks/002_front_masks.png",
+  "card_edges": "E:/hare krishna/stratup/try-ON/results/realframe/card/edges_009.json",
+  "lens_centres_by_eye": "E:/hare krishna/stratup/try-ON/scripts/realframe/lens_centres_by_eye.json",
+  "card_key": "card009",
+  "symmetrise": true,
+  "lens_thickness_mm": 2.0,
+  "hinge_block_mm": [
+   3.0,
+   3.5,
+   6.0
+  ],
+  "pad_rule": {
+   "inward_mm": 3.0,
+   "height_frac": 0.45,
+   "behind_mm": 6.0,
+   "turn_deg": 20.0,
+   "w_mm": 9.0,
+   "h_mm": 14.0,
+   "thick_mm": 1.5,
+   "arm_r_mm": 0.4,
+   "label": "the rule of the research file A.1 (JUDGEMENT typical values, not measured)"
+  },
+  "arm": {
+   "length_mm": 140.0,
+   "bend_at_frac": 0.72,
+   "bend_radius_mm": 15.0,
+   "drop_deg": 40.0,
+   "spread_deg": 5.0,
+   "wire_r_mm": 0.75,
+   "tip_len_mm": 35.0,
+   "tip_r_mm": 1.6,
+   "label": "ALL ASSUMED (JUDGEMENT): arm length cannot be measured from these photos (research file B.4 change 3)"
+  },
+  "materials": [
+   {
+    "name": "metal_dark",
+    "pbrMetallicRoughness": {
+     "baseColorFactor": [
+      0.1,
+      0.1,
+      0.11,
+      1.0
+     ],
+     "metallicFactor": 1.0,
+     "roughnessFactor": 0.35
+    }
+   },
+   {
+    "name": "lens_clear",
+    "pbrMetallicRoughness": {
+     "baseColorFactor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metallicFactor": 0.0,
+     "roughnessFactor": 0.03
+    },
+    "extensions": {
+     "KHR_materials_transmission": {
+      "transmissionFactor": 1.0
+     },
+     "KHR_materials_ior": {
+      "ior": 1.5
+     },
+     "KHR_materials_volume": {
+      "thicknessFactor": 0.002
+     }
+    }
+   },
+   {
+    "name": "pad_amber",
+    "alphaMode": "BLEND",
+    "pbrMetallicRoughness": {
+     "baseColorFactor": [
+      0.85,
+      0.65,
+      0.35,
+      0.6
+     ],
+     "metallicFactor": 0.0,
+     "roughnessFactor": 0.3
+    },
+    "extensions": {
+     "KHR_materials_transmission": {
+      "transmissionFactor": 0.5
+     }
+    }
+   },
+   {
+    "name": "tip_plastic",
+    "pbrMetallicRoughness": {
+     "baseColorFactor": [
+      0.02,
+      0.02,
+      0.02,
+      1.0
+     ],
+     "metallicFactor": 0.0,
+     "roughnessFactor": 0.45
+    }
+   }
+  ]
+ },
+ "labels": {
+  "symmetrise": "JUDGEMENT: the two lenses made identical (mirror average); real frames are symmetric",
+  "hinge_R": "mirrored from the left (hidden in photo #2)"
+ },
+ "opening_tries": [
+  "close 5: found 0 lens openings in the front photo",
+  "close 9: found 0 lens openings in the front photo",
+  "close 13: found 0 lens openings in the front photo"
+ ],
+ "opening_close_px": 31,
+ "opening_method": "rays from the rough centre (v3)",
+ "scale": {
+  "source": "card #9 rim edge points matched to photo #2's front shape (similarity)",
+  "mm_per_px_photo2": 0.37750650048890483,
+  "sd_bootstrap": 0.014132944790370982,
+  "sd_rel": 0.03743761967560174,
+  "mirrored": true,
+  "card_mapping": "homography (4 sides)",
+  "turn_deg": -166.94673719556968,
+  "n_card_points": 600,
+  "n_within_1mm": 159,
+  "median_dist_mm_inliers": 0.4682736070528204,
+  "cost_mirror": 493.2997298981271,
+  "cost_no_mirror": 515.4601082288908
+ },
+ "front": {
+  "rim_wire_mm": 1.6987792522000718,
+  "rim_w_px": 4.5,
+  "fourier_rms_px": [
+   0.47986010682243857,
+   0.42609574642943226
+  ],
+  "bridge_found": true,
+  "bridge_width_mm": 2.2002691272175436,
+  "end_pieces_px": {
+   "img_left": null,
+   "img_right": {
+    "attach_px": [
+     707.0,
+     376.0
+    ],
+    "n_px": 172
+   }
+  }
+ },
+ "copy_dimensions_mm": {
+  "A_L": 49.939580781795364,
+  "A_R": 49.939580781795364,
+  "B_L": 36.21093511346339,
+  "B_R": 36.21093511346339,
+  "C": 0.15335426312423733,
+  "DBL": -49.78622651867113,
+  "front_width_total": 138.31332421156355,
+  "arm_length_L": 139.99149554965285,
+  "arm_length_R": 139.99149554965285,
+  "rim_wire": 1.6987792522000718
+ },
+ "pads_mm": {
+  "L": [
+   -27.74696271772482,
+   -1.8036135300923881,
+   -6.0
+  ],
+  "R": [
+   27.74696271772482,
+   -1.8036135300923881,
+   -6.0
+  ]
+ },
+ "arms": {
+  "L": {
+   "path_length_mm": 139.99149554965285,
+   "hinge_mm": [
+    66.15666210578178,
+    7.842137167211569
+   ]
+  },
+  "R": {
+   "path_length_mm": 139.99149554965285,
+   "hinge_mm": [
+    -66.15666210578178,
+    7.842137167211569
+   ]
+  }
+ },
+ "glb_bytes": 240908,
+ "triangles": 9544,
+ "parts": [
+  "rim_L",
+  "lens_L",
+  "rim_R",
+  "lens_R",
+  "bridge",
+  "pad_L",
+  "padarm_L",
+  "pad_R",
+  "padarm_R",
+  "hinge_L",
+  "arm_L",
+  "tip_L",
+  "hinge_R",
+  "arm_R",
+  "tip_R"
+ ],
+ "seconds": {
+  "front_shape": 0.5338263511657715,
+  "scale_fit_incl_bootstrap": 53.10018730163574,
+  "total_photos_to_glb": 53.68801927566528
+ }
+}

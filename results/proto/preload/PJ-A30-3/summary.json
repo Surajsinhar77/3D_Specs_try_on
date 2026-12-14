@@ -1,0 +1,114 @@
+{
+ "run": "PJ-A30-3",
+ "mode": "A",
+ "clickAtMs": 30000,
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 11,
+ "machine_busy_median_pct": 15.5,
+ "machine_busy_max_pct": 48.4,
+ "page_status": "saved",
+ "probes_sent": 99,
+ "probes_answered": 99,
+ "click_event_minus_sent_ms": 1.8,
+ "click_after_load_ms": 30008.5,
+ "click_handler_delay_ms": 2.3,
+ "preload_state_at_click": "none",
+ "click_to_first_glasses_ms": 4286.1,
+ "split": {
+  "handler_ms": 2.3,
+  "import_done_ms": 42.3,
+  "models_ready_ms": 3820.8,
+  "camera_asked_ms": 3821.0,
+  "camera_stream_ms": 3898.8,
+  "camera_playing_ms": 3940.9,
+  "drawing_ready_ms": 4045.6,
+  "first_picture_ms": 4095.5,
+  "first_face_ms": 4141.7,
+  "first_glasses_ms": 4286.1,
+  "hand_ready_ms": 3820.7
+ },
+ "prepare_times_page_ms": {
+  "startAt": 30107.2,
+  "faceModelAt": 30338.3,
+  "faceWarmAt": 32050.7,
+  "handModelAt": 32167.6,
+  "endAt": 33885.6
+ },
+ "preload": null,
+ "preload_start_after_load_ms": null,
+ "preload_duration_ms": null,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 0,
+ "webgl_contexts_total": 3,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "hand_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "bytes_before_click": 816796,
+ "tryon_bytes_before_click": 0,
+ "first_tryon_request_after_load_ms": null,
+ "bytes_total": 28566924,
+ "mem_js": [
+  {
+   "label": "load",
+   "at": 56.4,
+   "used": 846309,
+   "total": 1585153
+  },
+  {
+   "label": "click",
+   "at": 30067.6,
+   "used": 1422610,
+   "total": 2371966
+  },
+  {
+   "label": "end",
+   "at": 42406.3,
+   "used": 23274905,
+   "total": 33799425
+  }
+ ],
+ "chrome_mem_before_click": {
+  "count": 9,
+  "workingSetMB": 588.5,
+  "privateMB": 293.5
+ },
+ "downloaded_twice": {},
+ "shop_window": {
+  "from_ms": 56.4,
+  "to_ms": 25064.9,
+  "longtasks": 0,
+  "longest_task_ms": 0,
+  "blocking_ms": 0,
+  "loaf_longest_ms": 0,
+  "loaf_blocking_ms": 0,
+  "anim_frames": 1501,
+  "anim_longest_gap_ms": 17.3,
+  "anim_gaps_over_100ms": 0,
+  "anim_fps_median": 60,
+  "anim_fps_worst_second": 60,
+  "probes": 99,
+  "probe_click_to_frame_median_ms": 7,
+  "probe_click_to_frame_p90_ms": 15.4,
+  "probe_click_to_frame_max_ms": 17.9,
+  "probe_sent_to_frame_median_ms": 9.0,
+  "probe_sent_to_frame_max_ms": 20.5
+ },
+ "tryon_8s": {
+  "pictures": 223,
+  "pictures_per_s": 27.88,
+  "total_ms_median": 26.4,
+  "face_ms_median": 18.3,
+  "hand_ms_median": 18.2,
+  "longest_gap_ms": 85.5,
+  "face_found_share": 1.0
+ }
+}

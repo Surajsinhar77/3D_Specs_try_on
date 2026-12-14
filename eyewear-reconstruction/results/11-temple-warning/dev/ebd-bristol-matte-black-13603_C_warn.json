@@ -1,0 +1,128 @@
+{
+ "id": "ebd-bristol-matte-black-13603",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "LOW CONFIDENCE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.16 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    }
+   ],
+   "temple_iso": [
+    {
+     "rule": "i",
+     "level": "LOW CONFIDENCE",
+     "reason": "size conflict between the listed numbers and the photos"
+    },
+    {
+     "rule": "iii",
+     "level": "LOW CONFIDENCE",
+     "reason": "near and far temples disagree by -8.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [
+   {
+    "rule": "i",
+    "reason": "size conflict: listed W = 134 mm, model 144.30 mm (tolerance 2.16). The scale number is in doubt: see both scalings (F and C)."
+   }
+  ],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.4649390467994505,
+   "DBL_boxed": 0.24656714695872822,
+   "B_boxed": 0.3700857935268031,
+   "W": 1.1574480243413705,
+   "temple_iso": 1.8990481131665269
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 53.5,
+  "B_boxed": 39.95,
+  "DBL_boxed": 19.45000000000001,
+  "A_visible": 52.5,
+  "B_visible": 38.95,
+  "DBL_visible": 20.45000000000001,
+  "W": 144.30497586727142,
+  "temple_iso": 127.76842868932484,
+  "temple_iso_lower_bound_or_raw": 127.76842868932484,
+  "temple_L15_measure_py": 119.45706214999994
+ },
+ "error_mm": {
+  "A_boxed": -0.5,
+  "B_boxed": 0.9500000000000028,
+  "DBL_boxed": 0.45000000000000995,
+  "A_visible": -1.5,
+  "B_visible": -0.04999999999999716,
+  "DBL_visible": 1.45000000000001,
+  "W": 10.304975867271423,
+  "temple_iso": -12.231571310675164
+ },
+ "listed": {
+  "A": 54.0,
+  "DBL": 19.0,
+  "temple": 140.0,
+  "B": 39.0,
+  "W": 134.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 127.76842868932485,
+ "temple_far": 135.7222653496904,
+ "temple_ortho_item10": 147.19755295146413,
+ "camera": {
+  "yaw_deg": -4.543088691657446,
+  "pitch_deg": 4.733014742537608,
+  "roll_deg": -0.045431876599835885,
+  "D_mm": 1809.2955706278492,
+  "f_px": 24833.57837164107,
+  "wrap_deg": 19.664494288212975,
+  "fit_one_minus_iou": 0.5792556857339766,
+  "tip_mismatch_mm": 0.05157852145049446,
+  "status": "fitted",
+  "far_trace": "found (1117 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 9.825160503387451,
+ "glb_bytes": 2158104,
+ "triangles": 89044,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

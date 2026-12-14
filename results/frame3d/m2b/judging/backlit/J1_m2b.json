@@ -1,0 +1,46 @@
+{
+ "id": "J1",
+ "condition": "backlit",
+ "params": {
+  "T_ALL": 12.0,
+  "T_DARK": 120.0,
+  "LEVELS": [
+   1.2,
+   0.6,
+   0.3
+  ],
+  "BOX_MM": [
+   [
+    -85,
+    85
+   ],
+   [
+    -40,
+    70
+   ],
+   [
+    -170,
+    15
+   ]
+  ],
+  "SMOOTH": 1.0,
+  "CLOSE": 3,
+  "MISS_K": 2,
+  "LENS_MIN_VOX": 2000
+ },
+ "voxels_all": 1723038,
+ "voxels_frame": 564907,
+ "lens_voxels": {
+  "L": 549295,
+  "R": 549177
+ },
+ "lens_transmission_rgb": [
+  0.8184154530174759,
+  0.8184154530174759,
+  0.8184154530174759
+ ],
+ "seconds_carving": 68.60023832321167,
+ "seconds_total": 85.81100058555603,
+ "triangles": 658128,
+ "glb_bytes": 15798236
+}

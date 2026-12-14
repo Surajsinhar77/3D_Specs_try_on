@@ -1,0 +1,358 @@
+{
+  "run": "smk1-B",
+  "mode": "B",
+  "clickAtMs": 15000,
+  "video": "head-still-front",
+  "probe": true,
+  "afterS": 8,
+  "started": "2026-12-11T12:04:54.132Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9339",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-pre-smk1-B\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "windowStates": [
+    {
+      "ms": 3,
+      "win": "normal"
+    },
+    {
+      "ms": 1019,
+      "win": "normal"
+    },
+    {
+      "ms": 2033,
+      "win": "normal"
+    },
+    {
+      "ms": 3051,
+      "win": "normal"
+    },
+    {
+      "ms": 4065,
+      "win": "normal"
+    },
+    {
+      "ms": 5085,
+      "win": "normal"
+    },
+    {
+      "ms": 6091,
+      "win": "normal"
+    },
+    {
+      "ms": 7104,
+      "win": "normal"
+    },
+    {
+      "ms": 8115,
+      "win": "normal"
+    },
+    {
+      "ms": 9133,
+      "win": "normal"
+    },
+    {
+      "ms": 10149,
+      "win": "normal"
+    },
+    {
+      "ms": 11166,
+      "win": "normal"
+    },
+    {
+      "ms": 12171,
+      "win": "normal"
+    },
+    {
+      "ms": 13181,
+      "win": "normal"
+    },
+    {
+      "ms": 14191,
+      "win": "normal"
+    },
+    {
+      "ms": 15203,
+      "win": "normal"
+    },
+    {
+      "ms": 16213,
+      "win": "normal"
+    },
+    {
+      "ms": 17222,
+      "win": "normal"
+    },
+    {
+      "ms": 18235,
+      "win": "normal"
+    },
+    {
+      "ms": 19244,
+      "win": "normal"
+    },
+    {
+      "ms": 20262,
+      "win": "normal"
+    },
+    {
+      "ms": 21265,
+      "win": "normal"
+    },
+    {
+      "ms": 22279,
+      "win": "normal"
+    },
+    {
+      "ms": 23290,
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 3.4,
+  "machineBusy": [
+    {
+      "ms": 3,
+      "pct": 100
+    },
+    {
+      "ms": 1019,
+      "pct": 43.5
+    },
+    {
+      "ms": 2033,
+      "pct": 29.7
+    },
+    {
+      "ms": 3051,
+      "pct": 29.1
+    },
+    {
+      "ms": 4065,
+      "pct": 40
+    },
+    {
+      "ms": 5085,
+      "pct": 19.3
+    },
+    {
+      "ms": 6091,
+      "pct": 16
+    },
+    {
+      "ms": 7104,
+      "pct": 21.5
+    },
+    {
+      "ms": 8115,
+      "pct": 56.1
+    },
+    {
+      "ms": 9133,
+      "pct": 15.4
+    },
+    {
+      "ms": 10149,
+      "pct": 14.1
+    },
+    {
+      "ms": 11166,
+      "pct": 14.9
+    },
+    {
+      "ms": 12171,
+      "pct": 24.1
+    },
+    {
+      "ms": 13181,
+      "pct": 29.8
+    },
+    {
+      "ms": 14191,
+      "pct": 25.1
+    },
+    {
+      "ms": 15203,
+      "pct": 21.2
+    },
+    {
+      "ms": 16213,
+      "pct": 35.2
+    },
+    {
+      "ms": 17222,
+      "pct": 29.2
+    },
+    {
+      "ms": 18235,
+      "pct": 24.3
+    },
+    {
+      "ms": 19244,
+      "pct": 24.3
+    },
+    {
+      "ms": 20262,
+      "pct": 27.2
+    },
+    {
+      "ms": 21265,
+      "pct": 21.5
+    },
+    {
+      "ms": 22279,
+      "pct": 16.5
+    },
+    {
+      "ms": 23290,
+      "pct": 13.4
+    }
+  ],
+  "probesSent": [
+    {
+      "ms": 313,
+      "ackMs": 14
+    },
+    {
+      "ms": 564,
+      "ackMs": 14
+    },
+    {
+      "ms": 828,
+      "ackMs": 1658
+    },
+    {
+      "ms": 2499,
+      "ackMs": 12
+    },
+    {
+      "ms": 2752,
+      "ackMs": 1823
+    },
+    {
+      "ms": 4578,
+      "ackMs": 13
+    },
+    {
+      "ms": 4843,
+      "ackMs": 20
+    },
+    {
+      "ms": 5094,
+      "ackMs": 17
+    },
+    {
+      "ms": 5358,
+      "ackMs": 20
+    },
+    {
+      "ms": 5623,
+      "ackMs": 24
+    },
+    {
+      "ms": 5886,
+      "ackMs": 8
+    },
+    {
+      "ms": 6137,
+      "ackMs": 24
+    },
+    {
+      "ms": 6400,
+      "ackMs": 10
+    },
+    {
+      "ms": 6665,
+      "ackMs": 10
+    },
+    {
+      "ms": 6914,
+      "ackMs": 11
+    },
+    {
+      "ms": 7165,
+      "ackMs": 13
+    },
+    {
+      "ms": 7429,
+      "ackMs": 14
+    },
+    {
+      "ms": 7695,
+      "ackMs": 12
+    },
+    {
+      "ms": 7959,
+      "ackMs": 16
+    },
+    {
+      "ms": 8224,
+      "ackMs": 17
+    },
+    {
+      "ms": 8473,
+      "ackMs": 18
+    },
+    {
+      "ms": 8738,
+      "ackMs": 23
+    },
+    {
+      "ms": 8989,
+      "ackMs": 24
+    },
+    {
+      "ms": 9252,
+      "ackMs": 7
+    },
+    {
+      "ms": 9505,
+      "ackMs": 20
+    },
+    {
+      "ms": 9770,
+      "ackMs": 24
+    }
+  ],
+  "mem": {
+    "error": "Command failed: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\hare krishna\\stratup\\try-ON\\scripts\\proto\\chrome-mem.ps1 -RootPid 30332\nAt E:\\hare krishna\\stratup\\try-ON\\scripts\\proto\\chrome-mem.ps1:17 char:77\r\n+ ... e -match '--utility-sub-type=([A-Za-z.]+)') { $type = \"$type:$($Match ...\r\n+                                                            ~~~~~~\r\nVariable reference is not valid. ':' was not followed by a valid variable name character. Consider using ${} to \r\ndelimit the name.\r\n    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException\r\n    + FullyQualifiedErrorId : InvalidVariableReferenceWithDrive\r\n \r\n",
+    "ms": 376
+  },
+  "url": "http://127.0.0.1:8792/app/shop.html?mode=B&test=1&run=smk1-B&afterS=8&delegate=GPU",
+  "loadEventMsAfterNavigate": 141,
+  "boxes": {
+    "tryBtn": [
+      818,
+      334
+    ],
+    "wishBtn": [
+      818,
+      389
+    ]
+  },
+  "tryClick": {
+    "ms": 14999,
+    "ackMs": 11
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "mediaTracksAtEnd": [
+    "live"
+  ],
+  "ended": "2026-12-11T12:05:19.035Z",
+  "machineBusyMedianPct": 24.3,
+  "machineBusyMaxPct": 56.1
+}

@@ -1,0 +1,7 @@
+# Controls, the rest (known offset, known display delay, frame-rate cap, CPU slowdown 4x and 6x)
+control-base.json run=v5-offset query=dx=5&dy=-3
+control-base.json run=v6-delay200 query=delay=200
+control-base.json run=v7-fps15 query=fps=15
+control-base.json run=v10-cpu4 cpu=4
+control-base.json run=v10-cpu6 cpu=6
+control-base.json run=v12-net-fast4g network=fast4g recordS=25 query=fetch=/results/videos/head-v1-back/head-v1-back.mp4

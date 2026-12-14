@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try-ON prototype: take the glasses off and put them on by hand</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111; color: #eee; font: 15px/1.35 system-ui, sans-serif; overflow: hidden; }
+  #wrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  body.test #wrap { display: block; }
+  #stage { position: relative; transform-origin: center; }
+  #stage canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  #cam { display: none; }
+  #ref { display: none; position: fixed; right: 0; bottom: 0; width: 320px; height: 240px; }
+  #hud { position: fixed; left: 10px; top: 10px; white-space: pre; background: rgba(0,0,0,0.55); padding: 6px 10px;
+         border-radius: 6px; font-size: 13px; pointer-events: none; }
+  #hud.state-HELD { color: #8ef0b0; } #hud.state-ARMED, #hud.state-CLOSING { color: #ffe08a; } #hud.state-FREE { color: #9fd0ff; }
+  #help { position: fixed; right: 10px; top: 10px; max-width: 300px; background: rgba(0,0,0,0.55); padding: 8px 12px;
+          border-radius: 6px; font-size: 13px; }
+  #help b { color: #fff; }
+  #status { position: fixed; left: 0; right: 0; bottom: 18px; text-align: center; font-size: 17px; }
+  body.test #help { display: none; }
+  body.test #hud { top: 490px; }   /* test mode: below the 640x480 picture, so screenshots of the picture stay clean */
+</style>
+<script type="importmap">{ "imports": { "three": "/gl/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="wrap">
+  <div id="stage">
+    <canvas id="bg"></canvas>
+    <canvas id="gl"></canvas>
+    <canvas id="hint"></canvas>
+  </div>
+</div>
+<video id="cam" playsinline muted></video>
+<video id="ref" playsinline muted></video>
+<div id="hud"></div>
+<div id="help">
+  <b>How to use</b><br>
+  1. Look at the camera: the glasses appear on your face.<br>
+  2. Bring your thumb and index finger, held apart, to the side of the frame near the hinge
+  (where the arm meets the front, beside your eye). A white ring shows it is ready.<br>
+  3. Close thumb and index (pinch). The ring turns green: you hold the frame.
+  Keep thumb and index where the camera can see them (not hidden behind the back of your hand).<br>
+  4. Pull: the glasses come off with your hand and follow it.<br>
+  5. Bring them back to your eyes and open your fingers: they go back on.<br>
+  Open your fingers away from the face: the glasses stay there; pinch them again to pick them up.<br>
+  Good light helps. Key <b>d</b> shows the tracking points; key <b>h</b> hides or shows this help
+  (it hides by itself after your first grab).
+</div>
+<div id="status">Loading...</div>
+<script>if (new URLSearchParams(location.search).get('test') === '1') document.body.classList.add('test');</script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

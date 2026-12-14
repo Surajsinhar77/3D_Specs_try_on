@@ -1,0 +1,389 @@
+{
+  "run": "SP-b5-worker-gate-cpu",
+  "video": "head-v3-pinch",
+  "cpu": 1,
+  "delegate": "CPU",
+  "recordS": 36,
+  "shotEveryMs": 0,
+  "smooth": true,
+  "started": "2026-12-11T09:30:12.304Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9337",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-SP-b5-worker-gate-cpu\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-v3-pinch\\head-v3-pinch.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "shots": [],
+  "visibility": [
+    {
+      "ms": 1,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 1006,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 2034,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 3012,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 4020,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 5018,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 6035,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 7004,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 8016,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 9062,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 10042,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 11008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 12029,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 13029,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 14045,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 15009,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 16037,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 17008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 18034,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 19041,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 20013,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 21003,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 22028,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 23042,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 24008,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 25010,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 26020,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 27001,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 28021,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 29036,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 30061,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 31038,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 32003,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 33002,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 34042,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 35009,
+      "vis": "visible",
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 8,
+  "machineBusy": [
+    {
+      "ms": 1,
+      "pct": 51.5
+    },
+    {
+      "ms": 1006,
+      "pct": 27.9
+    },
+    {
+      "ms": 2034,
+      "pct": 48.9
+    },
+    {
+      "ms": 3012,
+      "pct": 22.7
+    },
+    {
+      "ms": 4020,
+      "pct": 23.9
+    },
+    {
+      "ms": 5018,
+      "pct": 34.1
+    },
+    {
+      "ms": 6035,
+      "pct": 16.2
+    },
+    {
+      "ms": 7004,
+      "pct": 16
+    },
+    {
+      "ms": 8016,
+      "pct": 18.7
+    },
+    {
+      "ms": 9062,
+      "pct": 26.4
+    },
+    {
+      "ms": 10042,
+      "pct": 24
+    },
+    {
+      "ms": 11008,
+      "pct": 18.2
+    },
+    {
+      "ms": 12029,
+      "pct": 24.9
+    },
+    {
+      "ms": 13029,
+      "pct": 15.7
+    },
+    {
+      "ms": 14045,
+      "pct": 10.2
+    },
+    {
+      "ms": 15009,
+      "pct": 9.9
+    },
+    {
+      "ms": 16037,
+      "pct": 13.4
+    },
+    {
+      "ms": 17008,
+      "pct": 17.8
+    },
+    {
+      "ms": 18034,
+      "pct": 21.8
+    },
+    {
+      "ms": 19041,
+      "pct": 27.3
+    },
+    {
+      "ms": 20013,
+      "pct": 29.9
+    },
+    {
+      "ms": 21003,
+      "pct": 29.8
+    },
+    {
+      "ms": 22028,
+      "pct": 27.7
+    },
+    {
+      "ms": 23042,
+      "pct": 14.9
+    },
+    {
+      "ms": 24008,
+      "pct": 11.5
+    },
+    {
+      "ms": 25010,
+      "pct": 10
+    },
+    {
+      "ms": 26020,
+      "pct": 28.7
+    },
+    {
+      "ms": 27001,
+      "pct": 32.9
+    },
+    {
+      "ms": 28021,
+      "pct": 26.4
+    },
+    {
+      "ms": 29036,
+      "pct": 27.6
+    },
+    {
+      "ms": 30061,
+      "pct": 16.7
+    },
+    {
+      "ms": 31038,
+      "pct": 14.7
+    },
+    {
+      "ms": 32003,
+      "pct": 20.6
+    },
+    {
+      "ms": 33002,
+      "pct": 16.1
+    },
+    {
+      "ms": 34042,
+      "pct": 19.9
+    },
+    {
+      "ms": 35009,
+      "pct": 17.5
+    }
+  ],
+  "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=SP-b5-worker-gate-cpu&recordS=36&delegate=CPU&handworker=1&gate=1",
+  "startup": {
+    "face_model_ms": 365,
+    "face_warm_and_hand_ms": 356,
+    "lazy_hand": false,
+    "camera_ms": 115,
+    "size": [
+      640,
+      480
+    ],
+    "camera_open_at_ms": 944,
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "9f672a540720562bc402a73024b2cedb1b84b2da9b00d1e0c27ac33e4c19bd2f",
+      "frameRate": 30,
+      "groupId": "a2b593364608695c97f8106eb9e43c7b75396afd63c28dc44128e81d5ce1fb88",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "viewport": {
+    "w": 1264,
+    "h": 709,
+    "dpr": 1
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "ended": "2026-12-11T09:30:50.116Z",
+  "machineBusyMedianPct": 20.6,
+  "machineBusyMaxPct": 48.9
+}

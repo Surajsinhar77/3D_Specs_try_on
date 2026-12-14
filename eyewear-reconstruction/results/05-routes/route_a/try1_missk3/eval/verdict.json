@@ -1,0 +1,87 @@
+{
+ "label": "computer-made renders of a real scan, exact cameras; not real photos",
+ "gate1": {
+  "A": [
+   null,
+   false
+  ],
+  "B": [
+   null,
+   false
+  ],
+  "DBL": [
+   null,
+   false
+  ],
+  "front_width": [
+   -119.40792948007584,
+   false
+  ],
+  "temple_L15": [
+   28.175840024999843,
+   false
+  ]
+ },
+ "gate1_pass": false,
+ "gate3": {
+  "chamfer": [
+   8.870646967516581,
+   false
+  ],
+  "h95": [
+   52.16542974912873,
+   false
+  ],
+  "f05": [
+   0.11821464786650461,
+   false
+  ],
+  "f1": [
+   0.2986996411039527,
+   false
+  ],
+  "parts_all_present": false
+ },
+ "gate3_pass": false,
+ "parts": {
+  "rim_R": "distorted",
+  "bridge": "missing",
+  "rim_L": "distorted",
+  "temple_R": "missing",
+  "temple_L": "missing",
+  "hinge_R": "missing",
+  "hinge_L": "missing",
+  "lens_opening_L": "missing",
+  "lens_opening_R": "missing"
+ },
+ "gate4": {
+  "heldout_iou": {
+   "3": 0.4840552322460111,
+   "7": 0.6035688573485549,
+   "11": 0.3504050469567711,
+   "15": 0.4495903756734814
+  },
+  "min": 0.3504050469567711,
+  "pass": false,
+  "build_iou_mean": 0.6875069545577231
+ },
+ "file": {
+  "bytes": 25795400,
+  "triangles": 1074676,
+  "pass": false
+ },
+ "dims_recon": {
+  "A": null,
+  "B": null,
+  "DBL": null,
+  "front_width": 8.118681609630585,
+  "temple_L15": 66.6688373499999
+ },
+ "dims_true": {
+  "A": 42.47500000000001,
+  "B": 42.575,
+  "DBL": 20.29999999999999,
+  "front_width": 127.52661108970642,
+  "temple_L15": 38.49299732500006
+ }
+}

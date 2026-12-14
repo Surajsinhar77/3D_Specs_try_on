@@ -1,0 +1,153 @@
+{
+ "schema": "anyco-omniobject3d-object-v8",
+ "asset_id": "glasses/glasses_002",
+ "sha256": "4ec6f327fc95e6c4126da0bd97af0de76d20d167359c1b406b5f00986e76d617",
+ "category": "glasses",
+ "caption": "Summary: A creative glasses Appearance: The frame of the glasses is purple, the legs are silver, and the top of the glasses is decorated with the shape of purple cat ears Material: resin, surface similar to frosted, non-reflective, harder Style: cartoon Functions: entertainment, decoration",
+ "caption_source": "official OmniObject3D English annotation",
+ "view_selection": {
+  "method": "all successful official 24-view renders in official order",
+  "global_seed": 1117,
+  "view_seed": 1107017143,
+  "selected_indices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "excluded": [],
+  "all_view_alpha_consistency_median": 0.858154296875
+ },
+ "point_cloud": {
+  "source": "ply_files/16384/glasses/glasses_002/pcd_16384.ply",
+  "source_points": 16384,
+  "file_path": "pointclouds.npz",
+  "partial_coordinates": "official Blender camera frame",
+  "partial_construction": "official-camera projection of the official complete point cloud, official alpha filtering, then local z-buffer visibility",
+  "alpha_dilation_pixels": 3,
+  "z_buffer_cell_size": 4,
+  "z_buffer_depth_tolerance": 0.01,
+  "minimum_points": 1024,
+  "partial_is_strict_complete_subset": true,
+  "point_seed": 574994809
+ },
+ "mesh": {
+  "source_archive": "/raw/raw_scans/glasses.tar.gz",
+  "source_member": "./glasses_002/Scan/Scan.obj",
+  "file_path": "mesh.npz",
+  "official_raw_vertices": 599478,
+  "official_raw_faces": 1198976,
+  "cached_vertices": 49990,
+  "cached_faces": 100000,
+  "simplification": "Open3D quadric decimation after exact seam welding",
+  "target_faces": 100000
+ },
+ "raw_to_render_alignment": {
+  "method": "official fixed axes plus origin-preserving max-abs scale",
+  "fixed_axes": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "raw_max_abs": 68.836151,
+  "render_aabb": [
+   [
+    -0.4,
+    -0.4,
+    -0.4
+   ],
+   [
+    0.4,
+    0.4,
+    0.4
+   ]
+  ],
+  "scale": 0.005810900147511153,
+  "matrix": [
+   [
+    0.005810900147511153,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -0.005810900147511153,
+    0.0
+   ],
+   [
+    0.0,
+    0.005810900147511153,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "mesh_point_metrics": {
+   "target_to_source_median": 0.0031103836369628496,
+   "target_to_source_p95": 0.006434720942359806,
+   "source_to_target_median": 0.0021874538461622212,
+   "source_to_target_p95": 0.0045309868733548215
+  }
+ },
+ "official_render": {
+  "source_archive": "/raw/blender_renders_24_views/img/glasses.tar.gz",
+  "source_views": 24
+ },
+ "views": [
+  0,
+  2,
+  3,
+  5,
+  6,
+  8,
+  9,
+  11,
+  12,
+  14,
+  15,
+  17,
+  18,
+  20,
+  21,
+  23
+ ]
+}

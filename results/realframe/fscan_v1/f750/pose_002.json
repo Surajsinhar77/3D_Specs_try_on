@@ -1,0 +1,90 @@
+{
+ "photo": "002_front.jpg",
+ "f_px": 750.0,
+ "rim_points": 639,
+ "rim_within_2px": 467,
+ "rim_median_px": 1.0590928249415688,
+ "symmetric_choice": "turned (Y 180)",
+ "symmetric_photo_to_copy_px": {
+  "turned (Y 180)": 8.589060962137289,
+  "as found": 10.383571021196612,
+  "both": 11.05641755760588,
+  "upside down (Z 180)": 12.274795076913524
+ },
+ "symmetric_full_cost_with_penalty": {
+  "turned (Y 180)": 18.290966105875082,
+  "as found": 17.11398508751131,
+  "both": 23.878372513660565,
+  "upside down (Z 180)": 23.01024550110786
+ },
+ "pose_rotvec": [
+  -2.3665422545649277,
+  0.02512240636825536,
+  0.3992973791708697
+ ],
+ "pose_t_mm": [
+  -37.028968480837804,
+  6.405765455863611,
+  231.28786828198307
+ ],
+ "measures": {
+  "iou": 0.23724634932675895,
+  "iou_tol2px": 0.31741379310344825,
+  "dist_model_to_photo_px": 14.908819198608398,
+  "dist_photo_to_model_px": 58.658512115478516,
+  "mean_edge_dist_px": 36.78366565704346,
+  "mm_per_px": 0.32475406632662523,
+  "mean_edge_dist_mm": 11.945644996523898,
+  "depth_mm": 243.56554974496893,
+  "model_px_in_region": 6488,
+  "photo_frame_px_in_region": 6560,
+  "components": {
+   "rim_L": {
+    "px_in_region": 1983,
+    "median_dist_px": 0.0
+   },
+   "rim_R": {
+    "px_in_region": 1358,
+    "median_dist_px": 0.0
+   },
+   "bridge": {
+    "px_in_region": 506,
+    "median_dist_px": 0.0
+   },
+   "padarm_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_R": {
+    "px_in_region": 68,
+    "median_dist_px": 6.295350074768066
+   },
+   "hinge_L": {
+    "px_in_region": 340,
+    "median_dist_px": 2.098449945449829
+   },
+   "arm_L": {
+    "px_in_region": 1170,
+    "median_dist_px": 35.5596923828125
+   },
+   "tip_L": {
+    "px_in_region": 274,
+    "median_dist_px": 127.98147583007812
+   },
+   "hinge_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_R": {
+    "px_in_region": 518,
+    "median_dist_px": 6.590699672698975
+   },
+   "tip_R": {
+    "px_in_region": 399,
+    "median_dist_px": 13.0
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 17.91178274154663
+}

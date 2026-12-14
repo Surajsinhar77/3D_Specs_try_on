@@ -1,0 +1,580 @@
+{
+  "run": "T1-REF-2-3",
+  "page": "app",
+  "mode": "B",
+  "clickAtMs": 2000,
+  "clickFrom": "load",
+  "net": "none",
+  "netConditions": null,
+  "video": "head-still-front",
+  "probe": false,
+  "afterS": 8,
+  "started": "2026-12-12T20:59:42.581Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9339",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\r23-T1-REF-2-3\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "windowStates": [
+    {
+      "ms": 2,
+      "win": "normal"
+    },
+    {
+      "ms": 1009,
+      "win": "normal"
+    },
+    {
+      "ms": 2026,
+      "win": "normal"
+    },
+    {
+      "ms": 3028,
+      "win": "normal"
+    },
+    {
+      "ms": 4045,
+      "win": "normal"
+    },
+    {
+      "ms": 5048,
+      "win": "normal"
+    },
+    {
+      "ms": 6053,
+      "win": "normal"
+    },
+    {
+      "ms": 7071,
+      "win": "normal"
+    },
+    {
+      "ms": 8075,
+      "win": "normal"
+    },
+    {
+      "ms": 9081,
+      "win": "normal"
+    },
+    {
+      "ms": 10085,
+      "win": "normal"
+    },
+    {
+      "ms": 11087,
+      "win": "normal"
+    },
+    {
+      "ms": 12099,
+      "win": "normal"
+    },
+    {
+      "ms": 13103,
+      "win": "normal"
+    },
+    {
+      "ms": 14114,
+      "win": "normal"
+    },
+    {
+      "ms": 15125,
+      "win": "normal"
+    },
+    {
+      "ms": 16130,
+      "win": "normal"
+    },
+    {
+      "ms": 17133,
+      "win": "normal"
+    },
+    {
+      "ms": 18140,
+      "win": "normal"
+    },
+    {
+      "ms": 19141,
+      "win": "normal"
+    },
+    {
+      "ms": 20156,
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 6.2,
+  "machineBusy": [
+    {
+      "ms": 2,
+      "pct": 98.7
+    },
+    {
+      "ms": 1009,
+      "pct": 26.3
+    },
+    {
+      "ms": 2026,
+      "pct": 3.7
+    },
+    {
+      "ms": 3028,
+      "pct": 50.7
+    },
+    {
+      "ms": 4045,
+      "pct": 19.1
+    },
+    {
+      "ms": 5048,
+      "pct": 11.5
+    },
+    {
+      "ms": 6053,
+      "pct": 5.7
+    },
+    {
+      "ms": 7071,
+      "pct": 3.4
+    },
+    {
+      "ms": 8075,
+      "pct": 3.2
+    },
+    {
+      "ms": 9081,
+      "pct": 3.7
+    },
+    {
+      "ms": 10085,
+      "pct": 5.1
+    },
+    {
+      "ms": 11087,
+      "pct": 29.8
+    },
+    {
+      "ms": 12099,
+      "pct": 17.5
+    },
+    {
+      "ms": 13103,
+      "pct": 39.7
+    },
+    {
+      "ms": 14114,
+      "pct": 31
+    },
+    {
+      "ms": 15125,
+      "pct": 20
+    },
+    {
+      "ms": 16130,
+      "pct": 12.3
+    },
+    {
+      "ms": 17133,
+      "pct": 18.7
+    },
+    {
+      "ms": 18140,
+      "pct": 18.7
+    },
+    {
+      "ms": 19141,
+      "pct": 30.2
+    },
+    {
+      "ms": 20156,
+      "pct": 24.2
+    }
+  ],
+  "probesSent": [],
+  "mem": null,
+  "settleS": 10,
+  "url": "http://127.0.0.1:8793/app/shop.html?mode=B&test=1&run=T1-REF-2-3&afterS=8&delegate=GPU&rdir=warmup&fdel=CPU&hdel=CPU",
+  "extra": "fdel=CPU;hdel=CPU",
+  "loadEventMsAfterNavigate": 56,
+  "boxes": {
+    "tryBtn": [
+      818,
+      334
+    ],
+    "wishBtn": [
+      818,
+      389
+    ],
+    "photo1": [
+      175,
+      221
+    ],
+    "timeOrigin": 1797109192670.7,
+    "pageNow": 56
+  },
+  "pageTimeOrigin": 1797109192670.7,
+  "shopReadyPageMs": 56.3,
+  "approach": {
+    "startMs": 1106,
+    "startPageMs": 1158.3,
+    "from": [
+      175,
+      221
+    ],
+    "to": [
+      818,
+      334
+    ],
+    "steps": 38,
+    "moves": [
+      [
+        1174.3,
+        192,
+        224
+      ],
+      [
+        1205.3,
+        209,
+        227
+      ],
+      [
+        1211.3,
+        226,
+        230
+      ],
+      [
+        1228.3,
+        243,
+        233
+      ],
+      [
+        1244.3,
+        260,
+        236
+      ],
+      [
+        1261.3,
+        277,
+        239
+      ],
+      [
+        1278.3,
+        293,
+        242
+      ],
+      [
+        1294.3,
+        310,
+        245
+      ],
+      [
+        1311.3,
+        327,
+        248
+      ],
+      [
+        1327.3,
+        344,
+        251
+      ],
+      [
+        1344.3,
+        361,
+        254
+      ],
+      [
+        1360.3,
+        378,
+        257
+      ],
+      [
+        1375.3,
+        395,
+        260
+      ],
+      [
+        1390.3,
+        412,
+        263
+      ],
+      [
+        1406.3,
+        429,
+        266
+      ],
+      [
+        1421.3,
+        446,
+        269
+      ],
+      [
+        1437.3,
+        463,
+        272
+      ],
+      [
+        1454.3,
+        480,
+        275
+      ],
+      [
+        1470.3,
+        497,
+        278
+      ],
+      [
+        1478.3,
+        513,
+        280
+      ],
+      [
+        1495.3,
+        530,
+        283
+      ],
+      [
+        1511.3,
+        547,
+        286
+      ],
+      [
+        1528.3,
+        564,
+        289
+      ],
+      [
+        1545.3,
+        581,
+        292
+      ],
+      [
+        1561.3,
+        598,
+        295
+      ],
+      [
+        1579.3,
+        615,
+        298
+      ],
+      [
+        1595.3,
+        632,
+        301
+      ],
+      [
+        1612.3,
+        649,
+        304
+      ],
+      [
+        1627.3,
+        666,
+        307
+      ],
+      [
+        1643.3,
+        683,
+        310
+      ],
+      [
+        1659.3,
+        700,
+        313
+      ],
+      [
+        1674.3,
+        716,
+        316
+      ],
+      [
+        1690.3,
+        733,
+        319
+      ],
+      [
+        1705.3,
+        750,
+        322
+      ],
+      [
+        1720.3,
+        767,
+        325
+      ],
+      [
+        1736.3,
+        784,
+        328
+      ],
+      [
+        1751.3,
+        801,
+        331
+      ],
+      [
+        1766.3,
+        818,
+        334
+      ]
+    ],
+    "endPageMs": 1766.3
+  },
+  "tryClick": {
+    "ms": 2010,
+    "pageMs": 2062.3,
+    "ackMs": 5
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "mediaTracksAtEnd": [
+    "live"
+  ],
+  "ended": "2026-12-12T21:00:04.094Z",
+  "serverSent": {
+    "compress": false,
+    "sent": [
+      {
+        "path": "/app/shop.html",
+        "enc": null,
+        "raw": 6768,
+        "sent": 6768,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192675
+      },
+      {
+        "path": "/app/shop-img/product-1.jpg",
+        "enc": null,
+        "raw": 200262,
+        "sent": 200262,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192692
+      },
+      {
+        "path": "/app/shop-img/product-2.jpg",
+        "enc": null,
+        "raw": 200122,
+        "sent": 200122,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192695
+      },
+      {
+        "path": "/app/shop.js",
+        "enc": null,
+        "raw": 11077,
+        "sent": 11077,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192698
+      },
+      {
+        "path": "/app/shop-img/product-3.jpg",
+        "enc": null,
+        "raw": 199218,
+        "sent": 199218,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192700
+      },
+      {
+        "path": "/app/shop-img/product-4.jpg",
+        "enc": null,
+        "raw": 199271,
+        "sent": 199271,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192702
+      },
+      {
+        "path": "/gl/vendor/three.module.min.js",
+        "enc": null,
+        "raw": 670681,
+        "sent": 670681,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192739
+      },
+      {
+        "path": "/mp/vision_bundle.mjs",
+        "enc": null,
+        "raw": 155808,
+        "sent": 155808,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192769
+      },
+      {
+        "path": "/mp/wasm/vision_wasm_internal.js",
+        "enc": null,
+        "raw": 336957,
+        "sent": 336957,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192786
+      },
+      {
+        "path": "/mp/wasm/vision_wasm_internal.wasm",
+        "enc": null,
+        "raw": 14936533,
+        "sent": 14936533,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192816
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "enc": null,
+        "raw": 3758596,
+        "sent": 3758596,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192887
+      },
+      {
+        "path": "/models/hand_landmarker.task",
+        "enc": null,
+        "raw": 7819105,
+        "sent": 7819105,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109192922
+      },
+      {
+        "path": "/app/app.js",
+        "enc": null,
+        "raw": 43858,
+        "sent": 43858,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109193004
+      },
+      {
+        "path": "/app/gesture.js",
+        "enc": null,
+        "raw": 18032,
+        "sent": 18032,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109193009
+      },
+      {
+        "path": "/app/pinch.js",
+        "enc": null,
+        "raw": 3873,
+        "sent": 3873,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109193010
+      },
+      {
+        "path": "/app/glasses.js",
+        "enc": null,
+        "raw": 8856,
+        "sent": 8856,
+        "ae": "gzip, deflate, br, zstd",
+        "at": 1797109193011
+      }
+    ]
+  },
+  "machineBusyMedianPct": 18.7,
+  "machineBusyMaxPct": 50.7
+}

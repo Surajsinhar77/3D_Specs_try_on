@@ -1,0 +1,451 @@
+{
+  "run": "V2-S4-v1way",
+  "video": "head-v3-pinch",
+  "cpu": 4,
+  "delegate": "GPU",
+  "recordS": 36,
+  "shotEveryMs": 333,
+  "smooth": true,
+  "started": "2026-12-11T08:25:32.133Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9337",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-V2-S4-v1way\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-v3-pinch\\head-v3-pinch.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "shots": [
+    {
+      "n": 0,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0000.png",
+      "ms": 2,
+      "took_ms": 438
+    },
+    {
+      "n": 1,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0001.png",
+      "ms": 666,
+      "took_ms": 478
+    },
+    {
+      "n": 2,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0002.png",
+      "ms": 1491,
+      "took_ms": 972
+    },
+    {
+      "n": 3,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0003.png",
+      "ms": 2849,
+      "took_ms": 846
+    },
+    {
+      "n": 4,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0004.png",
+      "ms": 4035,
+      "took_ms": 792
+    },
+    {
+      "n": 5,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0005.png",
+      "ms": 5032,
+      "took_ms": 646
+    },
+    {
+      "n": 6,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0006.png",
+      "ms": 5999,
+      "took_ms": 948
+    },
+    {
+      "n": 7,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0007.png",
+      "ms": 7089,
+      "took_ms": 831
+    },
+    {
+      "n": 8,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0008.png",
+      "ms": 8165,
+      "took_ms": 843
+    },
+    {
+      "n": 9,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0009.png",
+      "ms": 9316,
+      "took_ms": 819
+    },
+    {
+      "n": 10,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0010.png",
+      "ms": 10544,
+      "took_ms": 419
+    },
+    {
+      "n": 11,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0011.png",
+      "ms": 11418,
+      "took_ms": 455
+    },
+    {
+      "n": 12,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0012.png",
+      "ms": 12071,
+      "took_ms": 729
+    },
+    {
+      "n": 13,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0013.png",
+      "ms": 12986,
+      "took_ms": 713
+    },
+    {
+      "n": 14,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0014.png",
+      "ms": 14010,
+      "took_ms": 935
+    },
+    {
+      "n": 15,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0015.png",
+      "ms": 15192,
+      "took_ms": 594
+    },
+    {
+      "n": 16,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0016.png",
+      "ms": 15923,
+      "took_ms": 994
+    },
+    {
+      "n": 17,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0017.png",
+      "ms": 17074,
+      "took_ms": 966
+    },
+    {
+      "n": 18,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0018.png",
+      "ms": 18475,
+      "took_ms": 468
+    },
+    {
+      "n": 19,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0019.png",
+      "ms": 19268,
+      "took_ms": 846
+    },
+    {
+      "n": 20,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0020.png",
+      "ms": 20434,
+      "took_ms": 526
+    },
+    {
+      "n": 21,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0021.png",
+      "ms": 21386,
+      "took_ms": 417
+    },
+    {
+      "n": 22,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0022.png",
+      "ms": 22539,
+      "took_ms": 416
+    },
+    {
+      "n": 23,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0023.png",
+      "ms": 23120,
+      "took_ms": 802
+    },
+    {
+      "n": 24,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0024.png",
+      "ms": 24180,
+      "took_ms": 533
+    },
+    {
+      "n": 25,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0025.png",
+      "ms": 25157,
+      "took_ms": 898
+    },
+    {
+      "n": 26,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0026.png",
+      "ms": 26201,
+      "took_ms": 609
+    },
+    {
+      "n": 27,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0027.png",
+      "ms": 27151,
+      "took_ms": 692
+    },
+    {
+      "n": 28,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0028.png",
+      "ms": 28159,
+      "took_ms": 982
+    },
+    {
+      "n": 29,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0029.png",
+      "ms": 29363,
+      "took_ms": 532
+    },
+    {
+      "n": 30,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0030.png",
+      "ms": 30062,
+      "took_ms": 929
+    },
+    {
+      "n": 31,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0031.png",
+      "ms": 31170,
+      "took_ms": 543
+    },
+    {
+      "n": 32,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0032.png",
+      "ms": 31947,
+      "took_ms": 632
+    },
+    {
+      "n": 33,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0033.png",
+      "ms": 32879,
+      "took_ms": 579
+    },
+    {
+      "n": 34,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0034.png",
+      "ms": 33729,
+      "took_ms": 891
+    },
+    {
+      "n": 35,
+      "file": "work\\proto\\V2-S4-v1way\\shots\\shot_0035.png",
+      "ms": 34881,
+      "took_ms": 942
+    }
+  ],
+  "visibility": [
+    {
+      "ms": 2,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 1491,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 2849,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 4035,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 5032,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 5999,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 7089,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 8165,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 9316,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 10544,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 11418,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 12071,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 12986,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 14010,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 15192,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 15923,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 17074,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 18475,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 19268,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 20434,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 21386,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 22539,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 23120,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 24180,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 25157,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 26201,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 27151,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 28159,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 29363,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 30062,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 31170,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 31947,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 32879,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 33729,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 34881,
+      "vis": "visible",
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=V2-S4-v1way&recordS=36&delegate=GPU&early=0&codewait=1",
+  "startup": {
+    "face_model_ms": 911,
+    "hand_model_ms": 289,
+    "warmup_ms": 4204,
+    "camera_ms": 109,
+    "size": [
+      640,
+      480
+    ],
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "cc66c6bd5b5055f5d8eef19dc8aace8db4cfb1e8d4f2165bd26e82b36040dabf",
+      "frameRate": 30,
+      "groupId": "8b69e6b1e5baceb10301456e6532d8d86515f44d7b9876367ff9f0c144f7da46",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "viewport": {
+    "w": 1264,
+    "h": 709,
+    "dpr": 1
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "ended": "2026-12-11T08:26:15.523Z"
+}

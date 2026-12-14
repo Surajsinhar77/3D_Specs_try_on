@@ -1,0 +1,31 @@
+PASS  C1-occlude valid run (never hidden or minimized): measured {'everHidden': False, 'everMinimized': False, 'windowSamples': 39, 'valid': True}; limit valid
+PASS  C1-occlude three events judged: measured 3; limit 3
+PASS  C1-occlude (a) back within 1 frame: measured [0, 0, 0]; limit <= 1 frame each
+PASS  C1-occlude (b) on-hand share pooled: measured 0.0; limit <= 0.02
+PASS  C1-occlude (c) no wrong-place screen: measured [0, 0, 0]; limit 0 each
+PASS  C6-occlude-turn valid run (never hidden or minimized): measured {'everHidden': False, 'everMinimized': False, 'windowSamples': 39, 'valid': True}; limit valid
+PASS  C6-occlude-turn three events judged: measured 3; limit 3
+PASS  C6-occlude-turn (a) back within 1 frame: measured [0, 0, 0]; limit <= 1 frame each
+PASS  C6-occlude-turn (b) on-hand share pooled: measured 0.0; limit <= 0.02
+PASS  C6-occlude-turn (c) no wrong-place screen: measured [0, 0, 0]; limit 0 each
+PASS  C2-over valid run (never hidden or minimized): measured {'everHidden': False, 'everMinimized': False, 'windowSamples': 39, 'valid': True}; limit valid
+PASS  C2-over three events judged: measured 3; limit 3
+PASS  C2 (b) on-hand share pooled: measured 0.9362; limit >= 0.5
+PASS  C2 full-cover screens classed over the hand: measured 1.0; limit >= 0.9
+PASS  C2 method says FAIL on (b): measured FAIL; limit FAIL
+PASS  C2 (a) back within 1 frame: measured [0, 0, 0]; limit <= 1 each
+PASS  C3-hide6 valid run (never hidden or minimized): measured {'everHidden': False, 'everMinimized': False, 'windowSamples': 39, 'valid': True}; limit valid
+PASS  C3-hide6 three events judged: measured 3; limit 3
+PASS  C3-hide6 (a) back after 6 +-1 frames: measured [6, 6, 6]; limit 5 to 7 each
+PASS  C3 full-cover screens classed nothing drawn: measured 1.0; limit >= 0.9
+PASS  C4-hide15 valid run (never hidden or minimized): measured {'everHidden': False, 'everMinimized': False, 'windowSamples': 39, 'valid': True}; limit valid
+PASS  C4-hide15 three events judged: measured 3; limit 3
+PASS  C4-hide15 (a) back after 15 +-1 frames: measured [16, 15, 15]; limit 14 to 16 each
+PASS  C4 method says FAIL on (a): measured FAIL; limit FAIL
+PASS  C5-float3 valid run (never hidden or minimized): measured {'everHidden': False, 'everMinimized': False, 'windowSamples': 39, 'valid': True}; limit valid
+PASS  C5-float3 three events judged: measured 3; limit 3
+PASS  C5 (c) screens with floating glasses classed wrong place: measured 88 of 94 = 0.936; limit >= 0.8
+PASS  C5 method says FAIL on (c): measured FAIL; limit FAIL
+PASS  C5 (a) back after 3 +-1 frames: measured [3, 3, 3]; limit 2 to 4 each
+PASS  C5 (b) on-hand share pooled: measured 0.0; limit <= 0.02
+30 of 30 checks passed

@@ -1,0 +1,4366 @@
+{
+ "test": "2",
+ "lists": [
+  "E:\\hare krishna\\stratup\\try-ON\\scripts\\proto\\r23\\lists\\t2-judged.txt"
+ ],
+ "missing": [],
+ "invalid_or_failed": [],
+ "cases": {
+  "T2-c1-slow4g-5": {
+   "runs": [
+    "T2-c1-slow4g-5-1",
+    "T2-c1-slow4g-5-2",
+    "T2-c1-slow4g-5-3"
+   ],
+   "n": 3,
+   "net": [
+    "slow4g",
+    "slow4g",
+    "slow4g"
+   ],
+   "click_page_ms": [
+    5000.9,
+    5000.9,
+    5003.2
+   ],
+   "load_event_ms": [
+    5673.5,
+    5707,
+    5670.8
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    48803.4,
+    48437.6,
+    48456.5
+   ],
+   "click_to_glasses_ms": [
+    44487.3,
+    44061.2,
+    44086.5
+   ],
+   "page_open_to_glasses_ms": [
+    49488.2,
+    49062.1,
+    49089.7
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 6967,
+     "shop_unpacked": 19914,
+     "files": 2
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 6967,
+     "shop_unpacked": 19914,
+     "files": 2
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 6967,
+     "shop_unpacked": 19914,
+     "files": 2
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     93,
+     377
+    ],
+    [
+     93,
+     352
+    ],
+    [
+     92,
+     364
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    377,
+    352,
+    364
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18626.5,
+     "expected_ms": 18048.0,
+     "ratio": 1.032,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18343.1,
+     "expected_ms": 18048.0,
+     "ratio": 1.016,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18491.0,
+     "expected_ms": 18048.0,
+     "ratio": 1.025,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 48786.59999990463,
+     "readerAt": 48791.5,
+     "fetchedAt": 48799.199999809265,
+     "bytes": 240900,
+     "parsedAt": 48803.09999990463,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48803.39999961853
+    },
+    {
+     "startAt": 48425.5,
+     "readerAt": 48430.199999809265,
+     "fetchedAt": 48433,
+     "bytes": 240900,
+     "parsedAt": 48437,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48437.59999990463
+    },
+    {
+     "startAt": 48443.5,
+     "readerAt": 48448.300000190735,
+     "fetchedAt": 48451.199999809265,
+     "bytes": 240900,
+     "parsedAt": 48455.90000009537,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48456.300000190735
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 3.5,
+     "import_done_ms": 42891.3,
+     "models_ready_ms": 43802.7,
+     "camera_asked_ms": 43802.8,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43873.3,
+     "camera_playing_ms": 43914.9,
+     "drawing_ready_ms": 44008.6,
+     "first_picture_ms": 44063.7,
+     "first_face_ms": 44110.1,
+     "first_glasses_ms": 44487.3
+    },
+    {
+     "handler_ms": 2.3,
+     "import_done_ms": 42536.7,
+     "models_ready_ms": 43436.8,
+     "camera_asked_ms": 43436.9,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43510.7,
+     "camera_playing_ms": 43548.7,
+     "drawing_ready_ms": 43642.4,
+     "first_picture_ms": 43669.9,
+     "first_face_ms": 43708.8,
+     "first_glasses_ms": 44061.2
+    },
+    {
+     "handler_ms": 2.4,
+     "import_done_ms": 42553.0,
+     "models_ready_ms": 43453.2,
+     "camera_asked_ms": 43453.4,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43528.2,
+     "camera_playing_ms": 43564.0,
+     "drawing_ready_ms": 43656.1,
+     "first_picture_ms": 43685.3,
+     "first_face_ms": 43722.8,
+     "first_glasses_ms": 44086.5
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    240,
+    241,
+    242
+   ],
+   "whole_picture_median_ms": [
+    32.3,
+    31.8,
+    20.0
+   ],
+   "machine_busy": [
+    [
+     2.1,
+     13.5,
+     57
+    ],
+    [
+     8.6,
+     15.7,
+     48.6
+    ],
+    [
+     10.5,
+     12.4,
+     55.2
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    false,
+    false,
+    false
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": "FAIL",
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 44086.5
+  },
+  "T2-A1-slow4g-5": {
+   "runs": [
+    "T2-A1-slow4g-5-1",
+    "T2-A1-slow4g-5-2",
+    "T2-A1-slow4g-5-3"
+   ],
+   "n": 3,
+   "net": [
+    "slow4g",
+    "slow4g",
+    "slow4g"
+   ],
+   "click_page_ms": [
+    5011.4,
+    5008.2,
+    5009.2
+   ],
+   "load_event_ms": [
+    5663.7,
+    5676.3,
+    5651
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    null,
+    null,
+    null
+   ],
+   "click_to_glasses_ms": [
+    44336.0,
+    44377.2,
+    43942.5
+   ],
+   "page_open_to_glasses_ms": [
+    49347.4,
+    49385.4,
+    48951.7
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 6967,
+     "shop_unpacked": 19914,
+     "files": 2
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 6967,
+     "shop_unpacked": 19914,
+     "files": 2
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 6967,
+     "shop_unpacked": 19914,
+     "files": 2
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     101,
+     356
+    ],
+    [
+     96,
+     372
+    ],
+    [
+     97,
+     374
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    356,
+    372,
+    374
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18552.2,
+     "expected_ms": 18048.0,
+     "ratio": 1.028,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18466.8,
+     "expected_ms": 18048.0,
+     "ratio": 1.023,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18372.9,
+     "expected_ms": 18048.0,
+     "ratio": 1.018,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 48706.09999990463,
+     "readerAt": 48710.90000009537,
+     "fetchedAt": 48718.699999809265,
+     "bytes": 240900,
+     "parsedAt": 48723.2999997139,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48723.699999809265
+    },
+    {
+     "startAt": 48713.800000190735,
+     "readerAt": 48719.40000009537,
+     "fetchedAt": 48723.40000009537,
+     "bytes": 240900,
+     "parsedAt": 48729.09999990463,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48729.59999990463
+    },
+    {
+     "startAt": 48287.5,
+     "readerAt": 48292.59999990463,
+     "fetchedAt": 48295.199999809265,
+     "bytes": 240900,
+     "parsedAt": 48300.300000190735,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48301
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.5,
+     "import_done_ms": 42797.0,
+     "models_ready_ms": 43712.3,
+     "camera_asked_ms": 43712.5,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43782.9,
+     "camera_playing_ms": 43824.2,
+     "drawing_ready_ms": 43925.4,
+     "first_picture_ms": 43939.6,
+     "first_face_ms": 43980.2,
+     "first_glasses_ms": 44336.0
+    },
+    {
+     "handler_ms": 2.3,
+     "import_done_ms": 42829.5,
+     "models_ready_ms": 43721.4,
+     "camera_asked_ms": 43721.5,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43802.1,
+     "camera_playing_ms": 43842.2,
+     "drawing_ready_ms": 43938.6,
+     "first_picture_ms": 43967.8,
+     "first_face_ms": 44005.4,
+     "first_glasses_ms": 44377.2
+    },
+    {
+     "handler_ms": 2.1,
+     "import_done_ms": 42409.4,
+     "models_ready_ms": 43291.8,
+     "camera_asked_ms": 43291.9,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43363.3,
+     "camera_playing_ms": 43401.7,
+     "drawing_ready_ms": 43498.9,
+     "first_picture_ms": 43524.2,
+     "first_face_ms": 43568.6,
+     "first_glasses_ms": 43942.5
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    240,
+    240,
+    242
+   ],
+   "whole_picture_median_ms": [
+    19.6,
+    32.1,
+    31.7
+   ],
+   "machine_busy": [
+    [
+     4.2,
+     12.5,
+     52.5
+    ],
+    [
+     8.6,
+     12.8,
+     49.8
+    ],
+    [
+     3.8,
+     15,
+     52.6
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    false,
+    false,
+    false
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": "FAIL",
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 44336.0
+  },
+  "T2-c1-slow4g-15": {
+   "runs": [
+    "T2-c1-slow4g-15-1",
+    "T2-c1-slow4g-15-2",
+    "T2-c1-slow4g-15-3"
+   ],
+   "n": 3,
+   "net": [
+    "slow4g",
+    "slow4g",
+    "slow4g"
+   ],
+   "click_page_ms": [
+    15000.4,
+    15007.5,
+    14999.1
+   ],
+   "load_event_ms": [
+    5649.9,
+    5654,
+    5667.2
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    49437,
+    49175.3,
+    49055.7
+   ],
+   "click_to_glasses_ms": [
+    35138.0,
+    34803.3,
+    34687.3
+   ],
+   "page_open_to_glasses_ms": [
+    50138.4,
+    49810.8,
+    49686.4
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 241723,
+     "tryon_body_wire": 240823,
+     "tryon_unpacked": 1163446,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 9
+    },
+    {
+     "tryon_wire": 241723,
+     "tryon_body_wire": 240823,
+     "tryon_unpacked": 1163446,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 9
+    },
+    {
+     "tryon_wire": 241723,
+     "tryon_body_wire": 240823,
+     "tryon_unpacked": 1163446,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 9
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     103,
+     391
+    ],
+    [
+     95,
+     364
+    ],
+    [
+     103,
+     362
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    391,
+    364,
+    362
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18617.7,
+     "expected_ms": 18048.0,
+     "ratio": 1.032,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18449.8,
+     "expected_ms": 18048.0,
+     "ratio": 1.022,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18482.2,
+     "expected_ms": 18048.0,
+     "ratio": 1.024,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 49421.89999961853,
+     "readerAt": 49429,
+     "fetchedAt": 49431.699999809265,
+     "bytes": 240900,
+     "parsedAt": 49436.5,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 49437
+    },
+    {
+     "startAt": 49157.5,
+     "readerAt": 49166.2999997139,
+     "fetchedAt": 49169.39999961853,
+     "bytes": 240900,
+     "parsedAt": 49174.5,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 49175.09999990463
+    },
+    {
+     "startAt": 49039.7000002861,
+     "readerAt": 49044.59999990463,
+     "fetchedAt": 49050.90000009537,
+     "bytes": 240900,
+     "parsedAt": 49055,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 49055.5
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.3,
+     "import_done_ms": 33485.1,
+     "models_ready_ms": 34436.6,
+     "camera_asked_ms": 34436.8,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 34514.8,
+     "camera_playing_ms": 34560.1,
+     "drawing_ready_ms": 34663.3,
+     "first_picture_ms": 34700.7,
+     "first_face_ms": 34747.0,
+     "first_glasses_ms": 35138.0
+    },
+    {
+     "handler_ms": 3.8,
+     "import_done_ms": 33279.9,
+     "models_ready_ms": 34167.6,
+     "camera_asked_ms": 34167.8,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 34240.4,
+     "camera_playing_ms": 34275.9,
+     "drawing_ready_ms": 34371.3,
+     "first_picture_ms": 34395.4,
+     "first_face_ms": 34439.9,
+     "first_glasses_ms": 34803.3
+    },
+    {
+     "handler_ms": 3.2,
+     "import_done_ms": 33156.1,
+     "models_ready_ms": 34056.5,
+     "camera_asked_ms": 34056.7,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 34132.1,
+     "camera_playing_ms": 34167.6,
+     "drawing_ready_ms": 34270.5,
+     "first_picture_ms": 34285.9,
+     "first_face_ms": 34326.0,
+     "first_glasses_ms": 34687.3
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    241,
+    241,
+    241
+   ],
+   "whole_picture_median_ms": [
+    32.9,
+    32.7,
+    19.7
+   ],
+   "machine_busy": [
+    [
+     3.9,
+     11.8,
+     50.4
+    ],
+    [
+     11.5,
+     13.1,
+     47.6
+    ],
+    [
+     10.4,
+     13.3,
+     43.9
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    false,
+    false,
+    false
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": "FAIL",
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 34803.3
+  },
+  "T2-A1-slow4g-15": {
+   "runs": [
+    "T2-A1-slow4g-15-1",
+    "T2-A1-slow4g-15-2",
+    "T2-A1-slow4g-15-3"
+   ],
+   "n": 3,
+   "net": [
+    "slow4g",
+    "slow4g",
+    "slow4g"
+   ],
+   "click_page_ms": [
+    15007,
+    15004.5,
+    15003.6
+   ],
+   "load_event_ms": [
+    5647.4,
+    5655.5,
+    5664
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    null,
+    null,
+    null
+   ],
+   "click_to_glasses_ms": [
+    44147.4,
+    44311.3,
+    44237.6
+   ],
+   "page_open_to_glasses_ms": [
+    59154.4,
+    59315.8,
+    59241.2
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     100,
+     362
+    ],
+    [
+     102,
+     363
+    ],
+    [
+     92,
+     369
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    362,
+    363,
+    369
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18467.8,
+     "expected_ms": 18048.0,
+     "ratio": 1.023,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18499.5,
+     "expected_ms": 18048.0,
+     "ratio": 1.025,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18510.9,
+     "expected_ms": 18048.0,
+     "ratio": 1.026,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 58473.5,
+     "readerAt": 58481.2000002861,
+     "fetchedAt": 58483.7000002861,
+     "bytes": 240900,
+     "parsedAt": 58488,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 58488.60000038147
+    },
+    {
+     "startAt": 58645,
+     "readerAt": 58652.90000009537,
+     "fetchedAt": 58657.10000038147,
+     "bytes": 240900,
+     "parsedAt": 58662,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 58662.5
+    },
+    {
+     "startAt": 58582.300000190735,
+     "readerAt": 58587.300000190735,
+     "fetchedAt": 58592.5,
+     "bytes": 240900,
+     "parsedAt": 58596.90000009537,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 58597.5
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.4,
+     "import_done_ms": 42564.7,
+     "models_ready_ms": 43481.6,
+     "camera_asked_ms": 43481.7,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43555.3,
+     "camera_playing_ms": 43596.6,
+     "drawing_ready_ms": 43696.4,
+     "first_picture_ms": 43745.2,
+     "first_face_ms": 43785.1,
+     "first_glasses_ms": 44147.4
+    },
+    {
+     "handler_ms": 3.4,
+     "import_done_ms": 42743.4,
+     "models_ready_ms": 43658.0,
+     "camera_asked_ms": 43658.1,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43723.7,
+     "camera_playing_ms": 43770.5,
+     "drawing_ready_ms": 43872.5,
+     "first_picture_ms": 43903.0,
+     "first_face_ms": 43948.8,
+     "first_glasses_ms": 44311.3
+    },
+    {
+     "handler_ms": 2.5,
+     "import_done_ms": 42699.4,
+     "models_ready_ms": 43593.9,
+     "camera_asked_ms": 43594.0,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43667.4,
+     "camera_playing_ms": 43714.9,
+     "drawing_ready_ms": 43806.9,
+     "first_picture_ms": 43824.2,
+     "first_face_ms": 43868.5,
+     "first_glasses_ms": 44237.6
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    241,
+    239,
+    240
+   ],
+   "whole_picture_median_ms": [
+    19.8,
+    31.7,
+    19.6
+   ],
+   "machine_busy": [
+    [
+     2.9,
+     12.1,
+     48.3
+    ],
+    [
+     9,
+     11.7,
+     49.2
+    ],
+    [
+     18,
+     12.9,
+     50
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    false,
+    false,
+    false
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": "FAIL",
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 44237.6
+  },
+  "T2-c1-slow4g-30": {
+   "runs": [
+    "T2-c1-slow4g-30-1",
+    "T2-c1-slow4g-30-2",
+    "T2-c1-slow4g-30-3"
+   ],
+   "n": 3,
+   "net": [
+    "slow4g",
+    "slow4g",
+    "slow4g"
+   ],
+   "click_page_ms": [
+    30007.2,
+    30004,
+    30009
+   ],
+   "load_event_ms": [
+    5672.1,
+    5640.1,
+    5668.3
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    49472.6,
+    48982.1,
+    49334.9
+   ],
+   "click_to_glasses_ms": [
+    20147.1,
+    19620.2,
+    19948.3
+   ],
+   "page_open_to_glasses_ms": [
+    50154.3,
+    49624.2,
+    49957.3
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 3215850,
+     "tryon_body_wire": 3214650,
+     "tryon_unpacked": 16099979,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 10
+    },
+    {
+     "tryon_wire": 3215850,
+     "tryon_body_wire": 3214650,
+     "tryon_unpacked": 16099979,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 10
+    },
+    {
+     "tryon_wire": 3215850,
+     "tryon_body_wire": 3214650,
+     "tryon_unpacked": 16099979,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 10
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     99,
+     366
+    ],
+    [
+     105,
+     374
+    ],
+    [
+     94,
+     359
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    366,
+    374,
+    359
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18621.3,
+     "expected_ms": 18048.0,
+     "ratio": 1.032,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18473.7,
+     "expected_ms": 18048.0,
+     "ratio": 1.024,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18592.1,
+     "expected_ms": 18048.0,
+     "ratio": 1.03,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 49448.7000002861,
+     "readerAt": 49457.7000002861,
+     "fetchedAt": 49468,
+     "bytes": 240900,
+     "parsedAt": 49471.90000009537,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 49472.40000009537
+    },
+    {
+     "startAt": 48960.199999809265,
+     "readerAt": 48965.7999997139,
+     "fetchedAt": 48977.199999809265,
+     "bytes": 240900,
+     "parsedAt": 48981.5,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 48982
+    },
+    {
+     "startAt": 49315.699999809265,
+     "readerAt": 49324.2999997139,
+     "fetchedAt": 49329.5,
+     "bytes": 240900,
+     "parsedAt": 49334.2999997139,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 49334.699999809265
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.2,
+     "import_done_ms": 18550.4,
+     "models_ready_ms": 19465.2,
+     "camera_asked_ms": 19465.5,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 19544.1,
+     "camera_playing_ms": 19584.9,
+     "drawing_ready_ms": 19683.8,
+     "first_picture_ms": 19736.9,
+     "first_face_ms": 19781.4,
+     "first_glasses_ms": 20147.1
+    },
+    {
+     "handler_ms": 7.1,
+     "import_done_ms": 18061.9,
+     "models_ready_ms": 18978.2,
+     "camera_asked_ms": 18978.3,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 19045.4,
+     "camera_playing_ms": 19082.2,
+     "drawing_ready_ms": 19187,
+     "first_picture_ms": 19201.3,
+     "first_face_ms": 19246.6,
+     "first_glasses_ms": 19620.2
+    },
+    {
+     "handler_ms": 7.5,
+     "import_done_ms": 18413,
+     "models_ready_ms": 19325.7,
+     "camera_asked_ms": 19326,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 19399.8,
+     "camera_playing_ms": 19438.9,
+     "drawing_ready_ms": 19532.8,
+     "first_picture_ms": 19551.8,
+     "first_face_ms": 19589.7,
+     "first_glasses_ms": 19948.3
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    240,
+    240,
+    242
+   ],
+   "whole_picture_median_ms": [
+    32.2,
+    32.3,
+    19.7
+   ],
+   "machine_busy": [
+    [
+     6.6,
+     14.5,
+     42.9
+    ],
+    [
+     5.9,
+     14.9,
+     47.8
+    ],
+    [
+     10.3,
+     15.7,
+     50.5
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    false,
+    false,
+    false
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": "FAIL",
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 19948.3
+  },
+  "T2-A1-slow4g-30": {
+   "runs": [
+    "T2-A1-slow4g-30-1",
+    "T2-A1-slow4g-30-2",
+    "T2-A1-slow4g-30-3"
+   ],
+   "n": 3,
+   "net": [
+    "slow4g",
+    "slow4g",
+    "slow4g"
+   ],
+   "click_page_ms": [
+    30008.7,
+    30011.1,
+    30013.9
+   ],
+   "load_event_ms": [
+    5652.7,
+    5643.2,
+    5638.5
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    null,
+    null,
+    null
+   ],
+   "click_to_glasses_ms": [
+    44335.7,
+    44427.7,
+    44406.1
+   ],
+   "page_open_to_glasses_ms": [
+    74344.4,
+    74438.8,
+    74420
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     97,
+     362
+    ],
+    [
+     129,
+     365
+    ],
+    [
+     102,
+     364
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    362,
+    365,
+    364
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18590.9,
+     "expected_ms": 18048.0,
+     "ratio": 1.03,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18506.2,
+     "expected_ms": 18048.0,
+     "ratio": 1.025,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 18489.7,
+     "expected_ms": 18048.0,
+     "ratio": 1.024,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 73642.5,
+     "readerAt": 73647.09999990463,
+     "fetchedAt": 73654,
+     "bytes": 240900,
+     "parsedAt": 73658.19999980927,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 73658.69999980927
+    },
+    {
+     "startAt": 73732.59999990463,
+     "readerAt": 73738.80000019073,
+     "fetchedAt": 73741.2000002861,
+     "bytes": 240900,
+     "parsedAt": 73745.59999990463,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 73746.09999990463
+    },
+    {
+     "startAt": 73732.89999961853,
+     "readerAt": 73737.89999961853,
+     "fetchedAt": 73740.59999990463,
+     "bytes": 240900,
+     "parsedAt": 73745.19999980927,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 73745.59999990463
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 3.0,
+     "import_done_ms": 42749.6,
+     "models_ready_ms": 43650.0,
+     "camera_asked_ms": 43650.2,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43731.0,
+     "camera_playing_ms": 43770.2,
+     "drawing_ready_ms": 43867.1,
+     "first_picture_ms": 43929.3,
+     "first_face_ms": 43974.0,
+     "first_glasses_ms": 44335.7
+    },
+    {
+     "handler_ms": 6.7,
+     "import_done_ms": 42823.1,
+     "models_ready_ms": 43735.0,
+     "camera_asked_ms": 43735.2,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43808.6,
+     "camera_playing_ms": 43857.1,
+     "drawing_ready_ms": 43986.7,
+     "first_picture_ms": 44016.3,
+     "first_face_ms": 44063.4,
+     "first_glasses_ms": 44427.7
+    },
+    {
+     "handler_ms": 5.4,
+     "import_done_ms": 42841.0,
+     "models_ready_ms": 43731.8,
+     "camera_asked_ms": 43731.9,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 43806.3,
+     "camera_playing_ms": 43848.5,
+     "drawing_ready_ms": 43951.0,
+     "first_picture_ms": 43997.7,
+     "first_face_ms": 44042.3,
+     "first_glasses_ms": 44406.1
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    240,
+    241,
+    241
+   ],
+   "whole_picture_median_ms": [
+    32.2,
+    19.7,
+    32.5
+   ],
+   "machine_busy": [
+    [
+     5.9,
+     12,
+     31.5
+    ],
+    [
+     8.2,
+     12.3,
+     50.2
+    ],
+    [
+     9.9,
+     14,
+     61.3
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    false,
+    false,
+    false
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": "FAIL",
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 44406.1
+  },
+  "T2-c1-fast4g-5": {
+   "runs": [
+    "T2-c1-fast4g-5-1",
+    "T2-c1-fast4g-5-2",
+    "T2-c1-fast4g-5-3"
+   ],
+   "n": 3,
+   "net": [
+    "fast4g",
+    "fast4g",
+    "fast4g"
+   ],
+   "click_page_ms": [
+    5001.2,
+    4998.9,
+    5000.6
+   ],
+   "load_event_ms": [
+    1197,
+    1200.6,
+    1190.7
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    10563.1,
+    10246.2,
+    10246.3
+   ],
+   "click_to_glasses_ms": [
+    6229.5,
+    5899.6,
+    5896.9
+   ],
+   "page_open_to_glasses_ms": [
+    11230.7,
+    10898.5,
+    10897.5
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 241723,
+     "tryon_body_wire": 240823,
+     "tryon_unpacked": 1163446,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 9
+    },
+    {
+     "tryon_wire": 241723,
+     "tryon_body_wire": 240823,
+     "tryon_unpacked": 1163446,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 9
+    },
+    {
+     "tryon_wire": 241723,
+     "tryon_body_wire": 240823,
+     "tryon_unpacked": 1163446,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 9
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     94,
+     357
+    ],
+    [
+     104,
+     381
+    ],
+    [
+     107,
+     378
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    357,
+    381,
+    378
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3544.2,
+     "expected_ms": 3273.5,
+     "ratio": 1.083,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3392.6,
+     "expected_ms": 3273.5,
+     "ratio": 1.036,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3403.8,
+     "expected_ms": 3273.5,
+     "ratio": 1.04,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 10546.700000286102,
+     "readerAt": 10551.300000190735,
+     "fetchedAt": 10557.300000190735,
+     "bytes": 240900,
+     "parsedAt": 10561.800000190735,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10562.900000095367
+    },
+    {
+     "startAt": 10230.60000038147,
+     "readerAt": 10236.60000038147,
+     "fetchedAt": 10240.60000038147,
+     "bytes": 240900,
+     "parsedAt": 10245.200000286102,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10246.200000286102
+    },
+    {
+     "startAt": 10231.300000190735,
+     "readerAt": 10236.5,
+     "fetchedAt": 10240.200000286102,
+     "bytes": 240900,
+     "parsedAt": 10245.200000286102,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10246.300000190735
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.6,
+     "import_done_ms": 5051.0,
+     "models_ready_ms": 5561.7,
+     "camera_asked_ms": 5561.9,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 5690.1,
+     "camera_playing_ms": 5732.3,
+     "drawing_ready_ms": 5826.9,
+     "first_picture_ms": 5829.9,
+     "first_face_ms": 5872.2,
+     "first_glasses_ms": 6229.5
+    },
+    {
+     "handler_ms": 2.3,
+     "import_done_ms": 4746.2,
+     "models_ready_ms": 5247.3,
+     "camera_asked_ms": 5247.6,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 5317.2,
+     "camera_playing_ms": 5354.4,
+     "drawing_ready_ms": 5458.9,
+     "first_picture_ms": 5474.7,
+     "first_face_ms": 5519.3,
+     "first_glasses_ms": 5899.6
+    },
+    {
+     "handler_ms": 2.7,
+     "import_done_ms": 4717.0,
+     "models_ready_ms": 5245.9,
+     "camera_asked_ms": 5246.0,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 5320.6,
+     "camera_playing_ms": 5361.4,
+     "drawing_ready_ms": 5468.2,
+     "first_picture_ms": 5470.4,
+     "first_face_ms": 5519.0,
+     "first_glasses_ms": 5896.9
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    240,
+    240,
+    241
+   ],
+   "whole_picture_median_ms": [
+    33.0,
+    32.2,
+    32.8
+   ],
+   "machine_busy": [
+    [
+     8.3,
+     15.1,
+     45
+    ],
+    [
+     12,
+     16.7,
+     55
+    ],
+    [
+     9.1,
+     17.4,
+     72.2
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    null,
+    null,
+    null
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": null,
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 5899.6
+  },
+  "T2-A1-fast4g-5": {
+   "runs": [
+    "T2-A1-fast4g-5-1",
+    "T2-A1-fast4g-5-2",
+    "T2-A1-fast4g-5-3"
+   ],
+   "n": 3,
+   "net": [
+    "fast4g",
+    "fast4g",
+    "fast4g"
+   ],
+   "click_page_ms": [
+    5010.7,
+    5005,
+    4999.4
+   ],
+   "load_event_ms": [
+    1206.7,
+    1185,
+    1180.4
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    null,
+    null,
+    null
+   ],
+   "click_to_glasses_ms": [
+    9941.3,
+    9542.2,
+    9519.7
+   ],
+   "page_open_to_glasses_ms": [
+    14952,
+    14547.2,
+    14519.1
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     92,
+     362
+    ],
+    [
+     95,
+     363
+    ],
+    [
+     121,
+     401
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    362,
+    363,
+    401
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3643.5,
+     "expected_ms": 3273.5,
+     "ratio": 1.113,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3374.8,
+     "expected_ms": 3273.5,
+     "ratio": 1.031,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3381.9,
+     "expected_ms": 3273.5,
+     "ratio": 1.033,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 14303,
+     "readerAt": 14308.599999904633,
+     "fetchedAt": 14315.300000190735,
+     "bytes": 240900,
+     "parsedAt": 14319.400000095367,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 14320.400000095367
+    },
+    {
+     "startAt": 13865.299999713898,
+     "readerAt": 13870.5,
+     "fetchedAt": 13873.299999713898,
+     "bytes": 240900,
+     "parsedAt": 13878,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 13879.299999713898
+    },
+    {
+     "startAt": 13809,
+     "readerAt": 13814.89999961853,
+     "fetchedAt": 13817.89999961853,
+     "bytes": 240900,
+     "parsedAt": 13822.5,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 13823.699999809265
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.9,
+     "import_done_ms": 8793.8,
+     "models_ready_ms": 9309.7,
+     "camera_asked_ms": 9309.8,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9382.3,
+     "camera_playing_ms": 9431.8,
+     "drawing_ready_ms": 9523.5,
+     "first_picture_ms": 9537.7,
+     "first_face_ms": 9579.3,
+     "first_glasses_ms": 9941.3
+    },
+    {
+     "handler_ms": 2.2,
+     "import_done_ms": 8386.2,
+     "models_ready_ms": 8874.3,
+     "camera_asked_ms": 8874.4,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 8952.1,
+     "camera_playing_ms": 8996.1,
+     "drawing_ready_ms": 9091.8,
+     "first_picture_ms": 9138.7,
+     "first_face_ms": 9179.5,
+     "first_glasses_ms": 9542.2
+    },
+    {
+     "handler_ms": 3.0,
+     "import_done_ms": 8326.0,
+     "models_ready_ms": 8824.4,
+     "camera_asked_ms": 8824.6,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 8896.5,
+     "camera_playing_ms": 8932.3,
+     "drawing_ready_ms": 9053.1,
+     "first_picture_ms": 9071.0,
+     "first_face_ms": 9119.3,
+     "first_glasses_ms": 9519.7
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    242,
+    242,
+    239
+   ],
+   "whole_picture_median_ms": [
+    32.9,
+    20.1,
+    31.9
+   ],
+   "machine_busy": [
+    [
+     7.2,
+     15.7,
+     36.5
+    ],
+    [
+     5.6,
+     14.9,
+     62.7
+    ],
+    [
+     5.6,
+     17,
+     56.3
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    null,
+    null,
+    null
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": null,
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 9542.2
+  },
+  "T2-c1-fast4g-15": {
+   "runs": [
+    "T2-c1-fast4g-15-1",
+    "T2-c1-fast4g-15-2",
+    "T2-c1-fast4g-15-3"
+   ],
+   "n": 3,
+   "net": [
+    "fast4g",
+    "fast4g",
+    "fast4g"
+   ],
+   "click_page_ms": [
+    15014,
+    15007.4,
+    15003.6
+   ],
+   "load_event_ms": [
+    1217.5,
+    1197.3,
+    1186.3
+   ],
+   "preload_done_before_click": [
+    true,
+    true,
+    true
+   ],
+   "preload_done_page_ms": [
+    10548.8,
+    10332.7,
+    10240.6
+   ],
+   "click_to_glasses_ms": [
+    634,
+    682.3,
+    669.9
+   ],
+   "page_open_to_glasses_ms": [
+    15648,
+    15689.7,
+    15673.5
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     95,
+     356
+    ],
+    [
+     106,
+     376
+    ],
+    [
+     103,
+     372
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    356,
+    376,
+    372
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3534.1,
+     "expected_ms": 3273.5,
+     "ratio": 1.08,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3420.2,
+     "expected_ms": 3273.5,
+     "ratio": 1.045,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3376.1,
+     "expected_ms": 3273.5,
+     "ratio": 1.031,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 10534.800000190735,
+     "readerAt": 10540.60000038147,
+     "fetchedAt": 10543.800000190735,
+     "bytes": 240900,
+     "parsedAt": 10547.800000190735,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10548.800000190735
+    },
+    {
+     "startAt": 10318.599999904633,
+     "readerAt": 10324.599999904633,
+     "fetchedAt": 10327.799999713898,
+     "bytes": 240900,
+     "parsedAt": 10331.599999904633,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10332.199999809265
+    },
+    {
+     "startAt": 10227.400000095367,
+     "readerAt": 10232.599999904633,
+     "fetchedAt": 10235.400000095367,
+     "bytes": 240900,
+     "parsedAt": 10239.400000095367,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10240.5
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 2.6,
+     "import_done_ms": null,
+     "models_ready_ms": 3,
+     "camera_asked_ms": 3.2,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 78.6,
+     "camera_playing_ms": 126,
+     "drawing_ready_ms": 221.2,
+     "first_picture_ms": 237.7,
+     "first_face_ms": 278.1,
+     "first_glasses_ms": 634
+    },
+    {
+     "handler_ms": 2.7,
+     "import_done_ms": null,
+     "models_ready_ms": 3.1,
+     "camera_asked_ms": 3.2,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 73.4,
+     "camera_playing_ms": 111.7,
+     "drawing_ready_ms": 217.6,
+     "first_picture_ms": 261.0,
+     "first_face_ms": 307.0,
+     "first_glasses_ms": 682.3
+    },
+    {
+     "handler_ms": 4.0,
+     "import_done_ms": null,
+     "models_ready_ms": 4.6,
+     "camera_asked_ms": 4.8,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 79.1,
+     "camera_playing_ms": 124.7,
+     "drawing_ready_ms": 228.0,
+     "first_picture_ms": 256.5,
+     "first_face_ms": 298.0,
+     "first_glasses_ms": 669.9
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    242,
+    240,
+    241
+   ],
+   "whole_picture_median_ms": [
+    19.7,
+    32.7,
+    19.6
+   ],
+   "machine_busy": [
+    [
+     5.1,
+     14.7,
+     53.4
+    ],
+    [
+     5,
+     17,
+     50.9
+    ],
+    [
+     7.5,
+     13.7,
+     40.7
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    true,
+    true,
+    true
+   ],
+   "N3": [
+    null,
+    null,
+    null
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "PASS",
+   "N3_case": null,
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 669.9
+  },
+  "T2-A1-fast4g-15": {
+   "runs": [
+    "T2-A1-fast4g-15-1",
+    "T2-A1-fast4g-15-2",
+    "T2-A1-fast4g-15-3"
+   ],
+   "n": 3,
+   "net": [
+    "fast4g",
+    "fast4g",
+    "fast4g"
+   ],
+   "click_page_ms": [
+    15008.6,
+    15001.3,
+    15007.9
+   ],
+   "load_event_ms": [
+    1202.2,
+    1196.5,
+    1199.9
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    null,
+    null,
+    null
+   ],
+   "click_to_glasses_ms": [
+    10177.5,
+    9816.3,
+    10224.1
+   ],
+   "page_open_to_glasses_ms": [
+    25186.1,
+    24817.6,
+    25232
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     93,
+     359
+    ],
+    [
+     92,
+     369
+    ],
+    [
+     145,
+     397
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    359,
+    369,
+    397
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3581.9,
+     "expected_ms": 3273.5,
+     "ratio": 1.094,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3586.9,
+     "expected_ms": 3273.5,
+     "ratio": 1.096,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3706.4,
+     "expected_ms": 3273.5,
+     "ratio": 1.132,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 24530.599999904633,
+     "readerAt": 24535.300000190735,
+     "fetchedAt": 24538.700000286102,
+     "bytes": 240900,
+     "parsedAt": 24542.800000190735,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 24543.800000190735
+    },
+    {
+     "startAt": 24163,
+     "readerAt": 24167.799999713898,
+     "fetchedAt": 24170.299999713898,
+     "bytes": 240900,
+     "parsedAt": 24174.5,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 24175.699999809265
+    },
+    {
+     "startAt": 24470.400000095367,
+     "readerAt": 24478.5,
+     "fetchedAt": 24484.099999904633,
+     "bytes": 240900,
+     "parsedAt": 24488.400000095367,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 24490.099999904633
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 4.5,
+     "import_done_ms": 9039.6,
+     "models_ready_ms": 9535.3,
+     "camera_asked_ms": 9535.4,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9609.0,
+     "camera_playing_ms": 9652.7,
+     "drawing_ready_ms": 9746.2,
+     "first_picture_ms": 9779.5,
+     "first_face_ms": 9818.7,
+     "first_glasses_ms": 10177.5
+    },
+    {
+     "handler_ms": 4.2,
+     "import_done_ms": 8679.1,
+     "models_ready_ms": 9174.4,
+     "camera_asked_ms": 9174.6,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9248.4,
+     "camera_playing_ms": 9294.9,
+     "drawing_ready_ms": 9387.7,
+     "first_picture_ms": 9407.1,
+     "first_face_ms": 9447.1,
+     "first_glasses_ms": 9816.3
+    },
+    {
+     "handler_ms": 3.5,
+     "import_done_ms": 8919.8,
+     "models_ready_ms": 9482.2,
+     "camera_asked_ms": 9482.5,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9559.4,
+     "camera_playing_ms": 9597.9,
+     "drawing_ready_ms": 9743.6,
+     "first_picture_ms": 9773.5,
+     "first_face_ms": 9827.4,
+     "first_glasses_ms": 10224.1
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    242,
+    241,
+    241
+   ],
+   "whole_picture_median_ms": [
+    19.6,
+    32.1,
+    31.8
+   ],
+   "machine_busy": [
+    [
+     10.8,
+     11.6,
+     36.8
+    ],
+    [
+     7.7,
+     17.3,
+     57.7
+    ],
+    [
+     3.5,
+     14.2,
+     58.5
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    null,
+    null,
+    null
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": null,
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 10177.5
+  },
+  "T2-c1-fast4g-30": {
+   "runs": [
+    "T2-c1-fast4g-30-1",
+    "T2-c1-fast4g-30-2",
+    "T2-c1-fast4g-30-3"
+   ],
+   "n": 3,
+   "net": [
+    "fast4g",
+    "fast4g",
+    "fast4g"
+   ],
+   "click_page_ms": [
+    30010.3,
+    29999.8,
+    30013.9
+   ],
+   "load_event_ms": [
+    1190.3,
+    1177.9,
+    1188.8
+   ],
+   "preload_done_before_click": [
+    true,
+    true,
+    true
+   ],
+   "preload_done_page_ms": [
+    10573.3,
+    10278.8,
+    10295.8
+   ],
+   "click_to_glasses_ms": [
+    723.3,
+    693.8,
+    667.4
+   ],
+   "page_open_to_glasses_ms": [
+    30733.6,
+    30693.6,
+    30681.3
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     97,
+     368
+    ],
+    [
+     99,
+     351
+    ],
+    [
+     111,
+     360
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    368,
+    351,
+    360
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3530.6,
+     "expected_ms": 3273.5,
+     "ratio": 1.079,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3404.8,
+     "expected_ms": 3273.5,
+     "ratio": 1.04,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3452.1,
+     "expected_ms": 3273.5,
+     "ratio": 1.055,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 10560,
+     "readerAt": 10565.599999904633,
+     "fetchedAt": 10568.299999713898,
+     "bytes": 240900,
+     "parsedAt": 10572.199999809265,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10573.199999809265
+    },
+    {
+     "startAt": 10265,
+     "readerAt": 10271.299999713898,
+     "fetchedAt": 10274.400000095367,
+     "bytes": 240900,
+     "parsedAt": 10278.400000095367,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10278.799999713898
+    },
+    {
+     "startAt": 10273.800000190735,
+     "readerAt": 10279.200000286102,
+     "fetchedAt": 10287.900000095367,
+     "bytes": 240900,
+     "parsedAt": 10294.700000286102,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 10295.800000190735
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 4.1,
+     "import_done_ms": null,
+     "models_ready_ms": 5.1,
+     "camera_asked_ms": 5.7,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 116.6,
+     "camera_playing_ms": 156.7,
+     "drawing_ready_ms": 254.6,
+     "first_picture_ms": 314.3,
+     "first_face_ms": 355.7,
+     "first_glasses_ms": 723.3
+    },
+    {
+     "handler_ms": 3.7,
+     "import_done_ms": null,
+     "models_ready_ms": 4.1,
+     "camera_asked_ms": 4.3,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 115.8,
+     "camera_playing_ms": 158.3,
+     "drawing_ready_ms": 257.5,
+     "first_picture_ms": 296.4,
+     "first_face_ms": 342.6,
+     "first_glasses_ms": 693.8
+    },
+    {
+     "handler_ms": 2.7,
+     "import_done_ms": null,
+     "models_ready_ms": 3.0,
+     "camera_asked_ms": 3.1,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 69.5,
+     "camera_playing_ms": 109.9,
+     "drawing_ready_ms": 221.1,
+     "first_picture_ms": 256.8,
+     "first_face_ms": 307.3,
+     "first_glasses_ms": 667.4
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    241,
+    241,
+    240
+   ],
+   "whole_picture_median_ms": [
+    31.8,
+    19.2,
+    32.8
+   ],
+   "machine_busy": [
+    [
+     7.3,
+     12.8,
+     48.5
+    ],
+    [
+     12.1,
+     13.2,
+     31.3
+    ],
+    [
+     9.7,
+     14.7,
+     49.1
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    true,
+    true,
+    true
+   ],
+   "N3": [
+    null,
+    null,
+    null
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "PASS",
+   "N3_case": null,
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 693.8
+  },
+  "T2-A1-fast4g-30": {
+   "runs": [
+    "T2-A1-fast4g-30-1",
+    "T2-A1-fast4g-30-2",
+    "T2-A1-fast4g-30-3"
+   ],
+   "n": 3,
+   "net": [
+    "fast4g",
+    "fast4g",
+    "fast4g"
+   ],
+   "click_page_ms": [
+    30013.2,
+    30011.9,
+    30010.2
+   ],
+   "load_event_ms": [
+    1191.5,
+    1180.9,
+    1198
+   ],
+   "preload_done_before_click": [
+    false,
+    false,
+    false
+   ],
+   "preload_done_page_ms": [
+    null,
+    null,
+    null
+   ],
+   "click_to_glasses_ms": [
+    10296.6,
+    10444.6,
+    10284.6
+   ],
+   "page_open_to_glasses_ms": [
+    40309.8,
+    40456.5,
+    40294.8
+   ],
+   "bytes_before_click": [
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    },
+    {
+     "tryon_wire": 0,
+     "tryon_body_wire": 0,
+     "tryon_unpacked": 0,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 6
+    }
+   ],
+   "bytes_by_first_glasses": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "bytes_whole_run": [
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    },
+    {
+     "tryon_wire": 6465937,
+     "tryon_body_wire": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_wire": 807040,
+     "shop_unpacked": 818787,
+     "files": 19
+    }
+   ],
+   "server": [
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    },
+    {
+     "compress": true,
+     "files": 19,
+     "tryon_sent": 6462037,
+     "tryon_unpacked": 20324624,
+     "shop_sent": 805240,
+     "encodings": [
+      "None",
+      "br"
+     ],
+     "accept_encoding": [
+      "gzip, deflate, br, zstd"
+     ]
+    }
+   ],
+   "longtasks_all_ms": [
+    [
+     103,
+     371
+    ],
+    [
+     105,
+     359
+    ],
+    [
+     95,
+     356
+    ]
+   ],
+   "longest_task_whole_run_ms": [
+    371,
+    359,
+    356
+   ],
+   "camera_requests_before_click": [
+    0,
+    0,
+    0
+   ],
+   "throttle_check": [
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3794.3,
+     "expected_ms": 3273.5,
+     "ratio": 1.159,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3832.9,
+     "expected_ms": 3273.5,
+     "ratio": 1.171,
+     "overlapping_downloads": [],
+     "valid": true
+    },
+    {
+     "file": "/models/face_landmarker.task",
+     "body_bytes": 3147397,
+     "measured_ms": 3731.3,
+     "expected_ms": 3273.5,
+     "ratio": 1.14,
+     "overlapping_downloads": [],
+     "valid": true
+    }
+   ],
+   "frame_load": [
+    {
+     "startAt": 39654,
+     "readerAt": 39658.800000190735,
+     "fetchedAt": 39661.800000190735,
+     "bytes": 240900,
+     "parsedAt": 39665.800000190735,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 39666.40000009537
+    },
+    {
+     "startAt": 39790.89999961853,
+     "readerAt": 39798.89999961853,
+     "fetchedAt": 39801.5,
+     "bytes": 240900,
+     "parsedAt": 39806,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 39806.5
+    },
+    {
+     "startAt": 39622.800000190735,
+     "readerAt": 39627.699999809265,
+     "fetchedAt": 39633,
+     "bytes": 240900,
+     "parsedAt": 39637.300000190735,
+     "sizeMm": [
+      151,
+      46.5,
+      140.2
+     ],
+     "scale": 1000,
+     "doneAt": 39637.90000009537
+    }
+   ],
+   "split": [
+    {
+     "handler_ms": 6.3,
+     "import_done_ms": 9138.7,
+     "models_ready_ms": 9653.2,
+     "camera_asked_ms": 9653.4,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9726.4,
+     "camera_playing_ms": 9764.6,
+     "drawing_ready_ms": 9868.1,
+     "first_picture_ms": 9886.3,
+     "first_face_ms": 9925.6,
+     "first_glasses_ms": 10296.6
+    },
+    {
+     "handler_ms": 6.2,
+     "import_done_ms": 9281.6,
+     "models_ready_ms": 9794.7,
+     "camera_asked_ms": 9794.7,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9866.8,
+     "camera_playing_ms": 9911.4,
+     "drawing_ready_ms": 10016.6,
+     "first_picture_ms": 10041.6,
+     "first_face_ms": 10085.4,
+     "first_glasses_ms": 10444.6
+    },
+    {
+     "handler_ms": 5.5,
+     "import_done_ms": 9121.0,
+     "models_ready_ms": 9627.7,
+     "camera_asked_ms": 9627.8,
+     "late_warm_start_ms": null,
+     "late_warm_done_ms": null,
+     "camera_stream_ms": 9703.9,
+     "camera_playing_ms": 9753.8,
+     "drawing_ready_ms": 9849.4,
+     "first_picture_ms": 9891.3,
+     "first_face_ms": 9928.6,
+     "first_glasses_ms": 10284.6
+    }
+   ],
+   "worker_resources_seen": [
+    4,
+    4,
+    4
+   ],
+   "pictures_8s": [
+    241,
+    240,
+    241
+   ],
+   "whole_picture_median_ms": [
+    19.8,
+    32.4,
+    19.4
+   ],
+   "machine_busy": [
+    [
+     4.3,
+     14.8,
+     56.1
+    ],
+    [
+     2.3,
+     11.9,
+     54.6
+    ],
+    [
+     2.3,
+     14.5,
+     57.5
+    ]
+   ],
+   "N1": [
+    false,
+    false,
+    false
+   ],
+   "N2": [
+    false,
+    false,
+    false
+   ],
+   "N3": [
+    null,
+    null,
+    null
+   ],
+   "N4": [
+    false,
+    false,
+    false
+   ],
+   "N1_case": "FAIL",
+   "N2_case": "FAIL",
+   "N3_case": null,
+   "N4_case": "FAIL",
+   "click_to_glasses_median_ms": 10296.6
+  }
+ }
+}

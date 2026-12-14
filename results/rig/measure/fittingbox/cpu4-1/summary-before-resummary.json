@@ -1,0 +1,661 @@
+{
+ "run": "cpu4-1",
+ "product": "fittingbox",
+ "video": "head-v1-front",
+ "cpu": 4,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  true,
+  true
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": {
+  "M": [
+   [
+    -1.47566,
+    -0.00029,
+    856.04425
+   ],
+   [
+    0.00011,
+    1.47705,
+    -0.00574
+   ]
+  ],
+  "scale": 1.4764,
+  "mirrored": true
+ },
+ "mapping_info": {
+  "inliers": 26,
+  "matches": 49,
+  "mirrored": true,
+  "residual_px_median": 0.4508768878339503,
+  "ecc": 0.997089256305346,
+  "frame_file": "f_00297.jpg",
+  "shown_frame": 246,
+  "copies": {
+   "top": "ok",
+   "left": "guards not clear (white 247, black 248)",
+   "right": "outside the picture"
+  }
+ },
+ "machine_cpu_percent": {
+  "median": 85.5,
+  "max": 100
+ },
+ "screencast_frames": 1056,
+ "startup": {
+  "click_to_camera_shown_s": 3.522,
+  "click_to_glasses_s": 10.454,
+  "uncertainty_s": 0.017,
+  "load_event_ms": 1067,
+  "page_open_to_click_s": 11.672,
+  "camera_requests": [
+   {
+    "called_s": 2.133,
+    "answered_s": 2.663,
+    "frame": "page",
+    "origin": "https://vto-advanced.fittingbox.com",
+    "constraints": "{\"video\":{\"facingMode\":{\"ideal\":\"user\"},\"width\":{\"ideal\":640},\"height\":{\"ideal\":480}},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   },
+   {
+    "called_s": 6.694,
+    "answered_s": 7.261,
+    "frame": "page",
+    "origin": "https://vto-demo-native-frame-carousel.fittingbox.com",
+    "constraints": "{\"video\":{\"width\":640,\"height\":480},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   }
+  ]
+ },
+ "bytes": {
+  "until_glasses": {
+   "bytes": 14820029,
+   "requests": 151
+  },
+  "until_click": {
+   "bytes": 14141877,
+   "requests": 120
+  },
+  "whole_run": {
+   "bytes": 18960383,
+   "requests": 164
+  },
+  "failed_requests": 1,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 3202602,
+    "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/FBxLive.wasm",
+    "type": "Fetch",
+    "done_s_after_click": -5.44
+   },
+   {
+    "bytes": 2948444,
+    "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/envmaps/schadowplatz_desat_V1.bin",
+    "type": "Fetch",
+    "done_s_after_click": 11.0
+   },
+   {
+    "bytes": 2061629,
+    "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/tortoise-yellow.svg",
+    "type": "Image",
+    "done_s_after_click": -5.85
+   },
+   {
+    "bytes": 1883514,
+    "url": "https://vto-demo-native-frame-carousel.fittingbox.com/assets/frame-color/tortoise-blue.svg",
+    "type": "Image",
+    "done_s_after_click": -5.86
+   },
+   {
+    "bytes": 1723337,
+    "url": "https://static.fittingbox.com/libs/FBxLive/12.2.4/FBxLive.data",
+    "type": "XHR",
+    "done_s_after_click": -8.01
+   },
+   {
+    "bytes": 1152850,
+    "url": "https://assets.fittingbox.com/glasses/fitsource/datav4/7b7e88ae-73ce-40c9-bbda-1be97726a9d7_v1.bin",
+    "type": "Fetch",
+    "done_s_after_click": -1.33
+   },
+   {
+    "bytes": 802732,
+    "url": "https://images.fittingbox.com/images/glasses/50_black-quarter.png",
+    "type": "Image",
+    "done_s_after_click": -6.61
+   },
+   {
+    "bytes": 765629,
+    "url": "https://vto-advanced.fittingbox.com/chunk-3Q6DSVT3.js",
+    "type": "Script",
+    "done_s_after_click": -9.72
+   },
+   {
+    "bytes": 739254,
+    "url": "https://vto-advanced.fittingbox.com/chunk-K3TEVAXF.js",
+    "type": "Script",
+    "done_s_after_click": -10.16
+   },
+   {
+    "bytes": 600326,
+    "url": "https://vto-customer-application-detectionservice.fittingbox.com/detection/8Bz0wQIrcAG63HLIckSScPVm52AvTmLGf9wad678Ef1zdZ4JQOWmGw/f8b2d22b-f",
+    "type": "Fetch",
+    "done_s_after_click": 46.96
+   }
+  ]
+ },
+ "rates_interval": {
+  "median_ms": 116.71,
+  "rate_from_median": 8.57,
+  "p90_ms": 216.59,
+  "max_ms": 516.5
+ },
+ "rates": {
+  "seconds": 47.61,
+  "screencast_frames_per_s": 18.57,
+  "reference_changes_per_s": 16.11,
+  "product_picture_changes_per_s": 7.88,
+  "product_frame_read_share": 1.0,
+  "reference_read_share": 1.0,
+  "glasses_moved_when_picture_changed_share": 0.958
+ },
+ "picture_delay_frames": {
+  "n": 885,
+  "mean": 5.944,
+  "median": 5.0,
+  "p10": 3.0,
+  "p90": 9.0,
+  "mean_ms": 198.1
+ },
+ "reference_capture_to_expected_display_ms": {
+  "n": 488,
+  "median": 30.75
+ },
+ "fake_camera_wrapped": true,
+ "glasses_lag_frames": -0.12,
+ "glasses_lag_ms": -4.2,
+ "fit_rms_px": 5.561,
+ "lens_points_vs_eyes_in_eye_distances": {
+  "right": [
+   -0.146,
+   -0.09,
+   0.173
+  ],
+  "left": [
+   0.102,
+   -0.089,
+   0.141
+  ]
+ },
+ "lag_curve": [
+  [
+   -4.0,
+   6.114
+  ],
+  [
+   -3.5,
+   5.984
+  ],
+  [
+   -3.0,
+   5.87
+  ],
+  [
+   -2.5,
+   5.774
+  ],
+  [
+   -2.0,
+   5.695
+  ],
+  [
+   -1.5,
+   5.635
+  ],
+  [
+   -1.0,
+   5.593
+  ],
+  [
+   -0.5,
+   5.568
+  ],
+  [
+   -0.375,
+   5.564
+  ],
+  [
+   -0.25,
+   5.562
+  ],
+  [
+   -0.125,
+   5.561
+  ],
+  [
+   0.0,
+   5.561
+  ],
+  [
+   0.125,
+   5.563
+  ],
+  [
+   0.25,
+   5.566
+  ],
+  [
+   0.375,
+   5.57
+  ],
+  [
+   0.5,
+   5.576
+  ],
+  [
+   1.0,
+   5.613
+  ],
+  [
+   1.5,
+   5.667
+  ],
+  [
+   2.0,
+   5.738
+  ],
+  [
+   2.5,
+   5.825
+  ],
+  [
+   3.0,
+   5.927
+  ],
+  [
+   3.5,
+   6.043
+  ],
+  [
+   4.0,
+   6.173
+  ],
+  [
+   4.5,
+   6.317
+  ],
+  [
+   5.0,
+   6.473
+  ],
+  [
+   5.5,
+   6.642
+  ],
+  [
+   6.0,
+   6.822
+  ],
+  [
+   6.5,
+   7.027
+  ],
+  [
+   7.0,
+   7.278
+  ],
+  [
+   7.5,
+   7.546
+  ],
+  [
+   8.0,
+   7.833
+  ],
+  [
+   8.5,
+   8.096
+  ],
+  [
+   9.0,
+   8.363
+  ],
+  [
+   9.5,
+   8.592
+  ],
+  [
+   10.0,
+   8.841
+  ],
+  [
+   10.5,
+   9.057
+  ],
+  [
+   11.0,
+   9.286
+  ],
+  [
+   11.5,
+   9.474
+  ],
+  [
+   12.0,
+   9.679
+  ],
+  [
+   12.5,
+   9.865
+  ],
+  [
+   13.0,
+   10.074
+  ],
+  [
+   13.5,
+   10.273
+  ],
+  [
+   14.0,
+   10.494
+  ],
+  [
+   14.5,
+   10.72
+  ],
+  [
+   15.0,
+   10.967
+  ],
+  [
+   15.5,
+   11.211
+  ],
+  [
+   16.0,
+   11.473
+  ]
+ ],
+ "per_segment": {
+  "still": {
+   "frames": 56,
+   "tracking_error_px": {
+    "rms": 0.48,
+    "p95": 0.61
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 0.68,
+    "p95": 0.87
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 11.17,
+    "p95": 11.22
+   },
+   "lens_to_eye_centre_pct_of_S": 15.96,
+   "lens_mid_minus_eye_mid_px": [
+    -1.49,
+    5.23
+   ],
+   "lag_frames_this_segment": null
+  },
+  "turn": {
+   "frames": 170,
+   "tracking_error_px": {
+    "rms": 20.44,
+    "p95": 51.14
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 32.47,
+    "p95": 83.74
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 14.93,
+    "p95": 47.96
+   },
+   "lens_to_eye_centre_pct_of_S": 23.43,
+   "lens_mid_minus_eye_mid_px": [
+    2.68,
+    5.86
+   ],
+   "lag_frames_this_segment": -2.5
+  },
+  "nod": {
+   "frames": 225,
+   "tracking_error_px": {
+    "rms": 1.03,
+    "p95": 1.66
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 1.49,
+    "p95": 2.33
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 11.25,
+    "p95": 14.41
+   },
+   "lens_to_eye_centre_pct_of_S": 16.21,
+   "lens_mid_minus_eye_mid_px": [
+    -1.82,
+    4.88
+   ],
+   "lag_frames_this_segment": 0.12
+  },
+  "tilt": {
+   "frames": 186,
+   "tracking_error_px": {
+    "rms": 0.71,
+    "p95": 1.18
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 1.01,
+    "p95": 1.69
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 11.17,
+    "p95": 11.34
+   },
+   "lens_to_eye_centre_pct_of_S": 15.95,
+   "lens_mid_minus_eye_mid_px": [
+    -1.64,
+    5.47
+   ],
+   "lag_frames_this_segment": 0.5
+  },
+  "nearfar": {
+   "frames": 109,
+   "tracking_error_px": {
+    "rms": 0.52,
+    "p95": 0.7
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 0.81,
+    "p95": 1.21
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 10.89,
+    "p95": 16.56
+   },
+   "lens_to_eye_centre_pct_of_S": 15.78,
+   "lens_mid_minus_eye_mid_px": [
+    -1.54,
+    5.07
+   ],
+   "lag_frames_this_segment": 0.0
+  },
+  "shake": {
+   "frames": 42,
+   "tracking_error_px": {
+    "rms": 21.62,
+    "p95": 61.58
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 32.17,
+    "p95": 91.02
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 17.41,
+    "p95": 55.39
+   },
+   "lens_to_eye_centre_pct_of_S": 25.9,
+   "lens_mid_minus_eye_mid_px": [
+    4.43,
+    5.39
+   ],
+   "lag_frames_this_segment": 14.88
+  },
+  "still2": {
+   "frames": 34,
+   "tracking_error_px": {
+    "rms": 0.47,
+    "p95": 0.59
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 0.67,
+    "p95": 0.84
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 11.16,
+    "p95": 11.21
+   },
+   "lens_to_eye_centre_pct_of_S": 15.95,
+   "lens_mid_minus_eye_mid_px": [
+    -1.46,
+    5.26
+   ],
+   "lag_frames_this_segment": null
+  }
+ },
+ "off_share_of_frames_with_two_lenses": 0.0438,
+ "near_far_by_yaw": {
+  "0-10": {
+   "near_rms_px": 0.98,
+   "far_rms_px": 0.87,
+   "near_n": 633,
+   "far_n": 631
+  },
+  "10-20": {
+   "near_rms_px": 13.45,
+   "far_rms_px": 27.5,
+   "near_n": 61,
+   "far_n": 61
+  },
+  "20-30": {
+   "near_rms_px": 21.53,
+   "far_rms_px": 38.99,
+   "near_n": 35,
+   "far_n": 35
+  },
+  "30-46": {
+   "near_rms_px": 22.94,
+   "far_rms_px": 14.75,
+   "near_n": 93,
+   "far_n": 75
+  }
+ },
+ "missing_per_segment": {
+  "still": {
+   "frames": 56,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "turn": {
+   "frames": 188,
+   "glasses_missing": 0.0957,
+   "two_lenses_found": 0.7979
+  },
+  "nod": {
+   "frames": 230,
+   "glasses_missing": 0.0217,
+   "two_lenses_found": 0.9783
+  },
+  "tilt": {
+   "frames": 186,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "nearfar": {
+   "frames": 109,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "shake": {
+   "frames": 115,
+   "glasses_missing": 0.6348,
+   "two_lenses_found": 0.3652
+  },
+  "still2": {
+   "frames": 38,
+   "glasses_missing": 0.1053,
+   "two_lenses_found": 0.8947
+  }
+ },
+ "missing_per_angle": {
+  "yaw": {
+   "0-10": {
+    "frames": 652,
+    "glasses_missing": 0.0291,
+    "two_lenses_found": 0.9678
+   },
+   "10-25": {
+    "frames": 115,
+    "glasses_missing": 0.3652,
+    "two_lenses_found": 0.6348
+   },
+   "25-35": {
+    "frames": 64,
+    "glasses_missing": 0.375,
+    "two_lenses_found": 0.5625
+   },
+   "35-46": {
+    "frames": 91,
+    "glasses_missing": 0.1648,
+    "two_lenses_found": 0.6813
+   }
+  },
+  "pitch": {
+   "0-10": {
+    "frames": 754,
+    "glasses_missing": 0.1326,
+    "two_lenses_found": 0.8408
+   },
+   "10-20": {
+    "frames": 74,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "20-26": {
+    "frames": 94,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   }
+  },
+  "roll": {
+   "0-10": {
+    "frames": 785,
+    "glasses_missing": 0.1274,
+    "two_lenses_found": 0.8471
+   },
+   "10-21": {
+    "frames": 137,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   }
+  }
+ }
+}

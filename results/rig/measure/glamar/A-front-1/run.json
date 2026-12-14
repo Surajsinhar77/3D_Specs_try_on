@@ -1,0 +1,2062 @@
+{
+ "config": {
+  "product": "glamar",
+  "run": "A-front-1",
+  "video": "head-v1-front",
+  "port": 9334,
+  "profile": "measure-a",
+  "window": [
+   1280,
+   860
+  ],
+  "waitAfterLoadMs": 4000,
+  "cpu": 1,
+  "network": null,
+  "recordS": 45,
+  "reference": true,
+  "referenceAfterGumMs": 3000,
+  "screencast": {
+   "quality": 80,
+   "maxWidth": 1280,
+   "maxHeight": 1280
+  },
+  "url": "https://www.glamar.io/demo-store/eyewear",
+  "preClicks": [
+   {
+    "texts": [
+     "Reject",
+     "Reject All",
+     "Decline"
+    ],
+    "timeoutS": 12,
+    "waitMs": 1500,
+    "optional": true
+   }
+  ],
+  "start": {
+   "texts": [
+    "Try on",
+    "Try On"
+   ],
+   "timeoutS": 30
+  }
+ },
+ "startedAt": 1796945708200,
+ "events": [
+  {
+   "what": "free memory ok",
+   "at": 1796945708200,
+   "freeMb": 4030
+  },
+  {
+   "what": "chrome started",
+   "at": 1796945709027,
+   "pid": 43284,
+   "port": 9334
+  },
+  {
+   "what": "attached",
+   "at": 1796945709198,
+   "type": "page",
+   "url": "about:blank",
+   "steps": []
+  },
+  {
+   "what": "navigate",
+   "at": 1796945709214,
+   "url": "https://www.glamar.io/demo-store/eyewear"
+  },
+  {
+   "what": "load event",
+   "at": 1796945709807,
+   "ms": 593
+  },
+  {
+   "what": "screencast started",
+   "at": 1796945709812
+  },
+  {
+   "what": "optional pre-click not found",
+   "at": 1796945726093,
+   "texts": [
+    "Reject",
+    "Reject All",
+    "Decline"
+   ]
+  },
+  {
+   "what": "start clicked",
+   "at": 1796945727697,
+   "x": 487,
+   "y": 547,
+   "target": "page",
+   "fallback": false
+  },
+  {
+   "what": "attached",
+   "at": 1796945728296,
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "steps": []
+  },
+  {
+   "what": "attached",
+   "at": 1796945728301,
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "steps": []
+  },
+  {
+   "what": "attached",
+   "at": 1796945728317,
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "steps": []
+  },
+  {
+   "what": "attached",
+   "at": 1796945728322,
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "steps": []
+  },
+  {
+   "what": "screencast stopped",
+   "at": 1796945772976,
+   "frames": 2519
+  }
+ ],
+ "errors": [],
+ "freeMemMbAtStart": 4030,
+ "othersAtStart": {
+  "r5Chrome9335": false,
+  "r7Chrome9337": false,
+  "r7Heavy": false
+ },
+ "otherAgentChromeAtStart": false,
+ "browserVersion": "Chrome/159.0.8154.58",
+ "navAt": 1796945709214,
+ "loadAt": 1796945709807,
+ "clickAt": 1796945727686,
+ "clickWhere": {
+  "x": 486.5078125,
+  "y": 547.4609375,
+  "frame": "1949C26AAA26E8DF127DD2686ECA80FC",
+  "target": "page"
+ },
+ "gum": [],
+ "pageLogs": [],
+ "cpuSamples": [
+  [
+   1796945710217,
+   56.5
+  ],
+  [
+   1796945711231,
+   18.4
+  ],
+  [
+   1796945712246,
+   16
+  ],
+  [
+   1796945713245,
+   63.9
+  ],
+  [
+   1796945714260,
+   20.1
+  ],
+  [
+   1796945715265,
+   11.9
+  ],
+  [
+   1796945716269,
+   2.1
+  ],
+  [
+   1796945717276,
+   10.9
+  ],
+  [
+   1796945718280,
+   11.7
+  ],
+  [
+   1796945719285,
+   18.3
+  ],
+  [
+   1796945720291,
+   8.1
+  ],
+  [
+   1796945721305,
+   5.8
+  ],
+  [
+   1796945722310,
+   12.6
+  ],
+  [
+   1796945723319,
+   18.6
+  ],
+  [
+   1796945724328,
+   8.7
+  ],
+  [
+   1796945725340,
+   9.6
+  ],
+  [
+   1796945726344,
+   16.2
+  ],
+  [
+   1796945727348,
+   12.1
+  ],
+  [
+   1796945728361,
+   25.1
+  ],
+  [
+   1796945729371,
+   36.7
+  ],
+  [
+   1796945730372,
+   23.1
+  ],
+  [
+   1796945731377,
+   33.6
+  ],
+  [
+   1796945732377,
+   29.2
+  ],
+  [
+   1796945733377,
+   31
+  ],
+  [
+   1796945734377,
+   39.4
+  ],
+  [
+   1796945735378,
+   40.9
+  ],
+  [
+   1796945736378,
+   39.2
+  ],
+  [
+   1796945737381,
+   31.9
+  ],
+  [
+   1796945738381,
+   36
+  ],
+  [
+   1796945739384,
+   40.3
+  ],
+  [
+   1796945740386,
+   30.6
+  ],
+  [
+   1796945741391,
+   23.6
+  ],
+  [
+   1796945742394,
+   28.4
+  ],
+  [
+   1796945743396,
+   36.8
+  ],
+  [
+   1796945744396,
+   41.6
+  ],
+  [
+   1796945745396,
+   32.5
+  ],
+  [
+   1796945746396,
+   24.5
+  ],
+  [
+   1796945747396,
+   22.6
+  ],
+  [
+   1796945748396,
+   26.3
+  ],
+  [
+   1796945749396,
+   23.9
+  ],
+  [
+   1796945750396,
+   20.8
+  ],
+  [
+   1796945751397,
+   34.2
+  ],
+  [
+   1796945752399,
+   41
+  ],
+  [
+   1796945753397,
+   35.5
+  ],
+  [
+   1796945754405,
+   36.9
+  ],
+  [
+   1796945755407,
+   24.4
+  ],
+  [
+   1796945756411,
+   22.4
+  ],
+  [
+   1796945757414,
+   28.2
+  ],
+  [
+   1796945758413,
+   23.9
+  ],
+  [
+   1796945759413,
+   23.3
+  ],
+  [
+   1796945760413,
+   35.8
+  ],
+  [
+   1796945761413,
+   39.6
+  ],
+  [
+   1796945762413,
+   31.3
+  ],
+  [
+   1796945763425,
+   32.4
+  ],
+  [
+   1796945764428,
+   27.9
+  ],
+  [
+   1796945765428,
+   27.5
+  ],
+  [
+   1796945766428,
+   20.4
+  ],
+  [
+   1796945767428,
+   34
+  ],
+  [
+   1796945768429,
+   32.2
+  ],
+  [
+   1796945769433,
+   41.8
+  ],
+  [
+   1796945770435,
+   38.8
+  ],
+  [
+   1796945771437,
+   28.9
+  ],
+  [
+   1796945772443,
+   27.5
+  ]
+ ],
+ "othersAtEnd": {
+  "r5Chrome9335": false,
+  "r7Chrome9337": false,
+  "r7Heavy": false
+ },
+ "otherAgentChromeAtEnd": false,
+ "wallOffset": 1794747993.152252,
+ "requests": [
+  {
+   "url": "https://www.glamar.io/demo-store/eyewear",
+   "type": "Document",
+   "start": 2197716.071576,
+   "bytes": 22626,
+   "chunks": 0,
+   "end": 2197716.347432,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "lastData": 2197716.352272,
+   "startEpochMs": 1796945709224,
+   "endEpochMs": 1796945709500
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/layout/navbar/fynd-glamar-logo.svg",
+   "type": "Image",
+   "start": 2197716.335171,
+   "bytes": 5977,
+   "chunks": 5189,
+   "end": 2197716.41386,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197716.415867,
+   "startEpochMs": 1796945709487,
+   "endEpochMs": 1796945709566
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/webflow-migration/icons/3d-6784bc27.svg",
+   "type": "Image",
+   "start": 2197716.33579,
+   "bytes": 1942,
+   "chunks": 1155,
+   "end": 2197716.40932,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197716.413756,
+   "startEpochMs": 1796945709488,
+   "endEpochMs": 1796945709562
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/hamleys.avif",
+   "type": "Image",
+   "start": 2197716.335924,
+   "bytes": 3199,
+   "chunks": 0,
+   "end": 2197716.409807,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.414298,
+   "startEpochMs": 1796945709488,
+   "endEpochMs": 1796945709562
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/sunglass-hut.avif",
+   "type": "Image",
+   "start": 2197716.336065,
+   "bytes": 4240,
+   "chunks": 0,
+   "end": 2197716.41438,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.418604,
+   "startEpochMs": 1796945709488,
+   "endEpochMs": 1796945709567
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/jio.avif",
+   "type": "Image",
+   "start": 2197716.337228,
+   "bytes": 2256,
+   "chunks": 0,
+   "end": 2197716.406581,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.411726,
+   "startEpochMs": 1796945709489,
+   "endEpochMs": 1796945709559
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/sephora.avif",
+   "type": "Image",
+   "start": 2197716.337324,
+   "bytes": 1989,
+   "chunks": 0,
+   "end": 2197716.409552,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.413963,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709562
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/foxtale.avif",
+   "type": "Image",
+   "start": 2197716.337359,
+   "bytes": 3586,
+   "chunks": 0,
+   "end": 2197716.432764,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.533248,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709585
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/low-cost-glasses.avif",
+   "type": "Image",
+   "start": 2197716.337395,
+   "bytes": 2636,
+   "chunks": 2130,
+   "end": 2197716.426198,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.524014,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709578
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/brands/white-cut-diamonds.avif",
+   "type": "Image",
+   "start": 2197716.337427,
+   "bytes": 8849,
+   "chunks": 0,
+   "end": 2197716.429158,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.525246,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709581
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/security/soc2.avif",
+   "type": "Image",
+   "start": 2197716.337456,
+   "bytes": 29294,
+   "chunks": 28786,
+   "end": 2197716.444027,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.530508,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709596
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/security/gdpr.avif",
+   "type": "Image",
+   "start": 2197716.337487,
+   "bytes": 10707,
+   "chunks": 0,
+   "end": 2197716.430914,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.52918,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709583
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/security/iso-certified.avif",
+   "type": "Image",
+   "start": 2197716.337516,
+   "bytes": 15344,
+   "chunks": 14836,
+   "end": 2197716.429285,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.524958,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709582
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/layout/footer/certificates/soc2.avif",
+   "type": "Image",
+   "start": 2197716.33755,
+   "bytes": 29293,
+   "chunks": 28786,
+   "end": 2197716.444232,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.533114,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709596
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/layout/footer/certificates/gdpr.avif",
+   "type": "Image",
+   "start": 2197716.337576,
+   "bytes": 10708,
+   "chunks": 10199,
+   "end": 2197716.442941,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.532741,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709595
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/2v2639n8pmdy9.css",
+   "type": "Stylesheet",
+   "start": 2197716.33762,
+   "bytes": 17826,
+   "chunks": 17717,
+   "end": 2197716.409697,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197716.411559,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709562
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/1e0wsh7uxqaot.css",
+   "type": "Stylesheet",
+   "start": 2197716.33767,
+   "bytes": 2875,
+   "chunks": 1326,
+   "end": 2197716.396653,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197716.397347,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709549
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/1argizma-8mvh.css",
+   "type": "Stylesheet",
+   "start": 2197716.33785,
+   "bytes": 3251,
+   "chunks": 1773,
+   "end": 2197716.41906,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197716.419492,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709571
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/35884koi9bpfy.js",
+   "type": "Script",
+   "start": 2197716.337977,
+   "bytes": 4174,
+   "chunks": 4076,
+   "end": 2197716.414656,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.421031,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709567
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/0637v33xsjp-6.js",
+   "type": "Script",
+   "start": 2197716.338073,
+   "bytes": 8259,
+   "chunks": 1240,
+   "end": 2197716.416173,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.534726,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709568
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/3fick808z0_eh.js",
+   "type": "Script",
+   "start": 2197716.338142,
+   "bytes": 71647,
+   "chunks": 67406,
+   "end": 2197716.485943,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.536356,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709638
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/0cq0d-9uzmij1.js",
+   "type": "Script",
+   "start": 2197716.338223,
+   "bytes": 44559,
+   "chunks": 44470,
+   "end": 2197716.480704,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.53614,
+   "startEpochMs": 1796945709490,
+   "endEpochMs": 1796945709633
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/turbopack-077hmtqrhcoji.js",
+   "type": "Script",
+   "start": 2197716.338321,
+   "bytes": 4433,
+   "chunks": 2974,
+   "end": 2197716.42189,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.535125,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709574
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/3pg5kauj7dhv_.js",
+   "type": "Script",
+   "start": 2197716.338405,
+   "bytes": 7172,
+   "chunks": 7083,
+   "end": 2197716.448908,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.535909,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709601
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/40hiyp2j4jkdm.js",
+   "type": "Script",
+   "start": 2197716.338475,
+   "bytes": 162111,
+   "chunks": 162022,
+   "end": 2197716.533063,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.545804,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709685
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/2b3yg8-3whmir.js",
+   "type": "Script",
+   "start": 2197716.338558,
+   "bytes": 10193,
+   "chunks": 0,
+   "end": 2197716.4903,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.536513,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709643
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/chunks/2yw0oy6v2pp08.js",
+   "type": "Script",
+   "start": 2197716.338653,
+   "bytes": 18675,
+   "chunks": 10319,
+   "end": 2197716.494379,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197716.536854,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709647
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/layout/footer/certificates/iso-27001.avif",
+   "type": "Image",
+   "start": 2197716.338775,
+   "bytes": 15341,
+   "chunks": 14833,
+   "end": 2197716.443473,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.53362,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709596
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/layout/footer/social/linkedin.svg",
+   "type": "Image",
+   "start": 2197716.338888,
+   "bytes": 1528,
+   "chunks": 994,
+   "end": 2197716.432945,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197716.532191,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709585
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/layout/footer/social/youtube.svg",
+   "type": "Image",
+   "start": 2197716.338977,
+   "bytes": 1247,
+   "chunks": 713,
+   "end": 2197716.431144,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197716.5288,
+   "startEpochMs": 1796945709491,
+   "endEpochMs": 1796945709583
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/shared/contact/backgrounds/contact-card-bg.avif",
+   "type": "Image",
+   "start": 2197716.427449,
+   "bytes": 2750,
+   "chunks": 0,
+   "end": 2197716.449676,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.533764,
+   "startEpochMs": 1796945709580,
+   "endEpochMs": 1796945709602
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/media/inter-latin-500-normal.1d14jwmkqqa0f.woff2",
+   "type": "Font",
+   "start": 2197716.429462,
+   "bytes": 24303,
+   "chunks": 24275,
+   "end": 2197716.613822,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197716.621363,
+   "startEpochMs": 1796945709582,
+   "endEpochMs": 1796945709766
+  },
+  {
+   "url": "https://www.glamar.io/fonts/FyndSans.otf",
+   "type": "Font",
+   "start": 2197716.429575,
+   "bytes": 33509,
+   "chunks": 33481,
+   "end": 2197716.627164,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/otf",
+   "lastData": 2197716.633144,
+   "startEpochMs": 1796945709582,
+   "endEpochMs": 1796945709779
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/media/inter-latin-400-normal.2qdljeg3s-lsl.woff2",
+   "type": "Font",
+   "start": 2197716.429599,
+   "bytes": 23698,
+   "chunks": 23670,
+   "end": 2197716.621502,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197716.627175,
+   "startEpochMs": 1796945709582,
+   "endEpochMs": 1796945709774
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/media/inter-latin-600-normal.2dov6rjg62vru.woff2",
+   "type": "Font",
+   "start": 2197716.429661,
+   "bytes": 24483,
+   "chunks": 24455,
+   "end": 2197716.621817,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197716.627443,
+   "startEpochMs": 1796945709582,
+   "endEpochMs": 1796945709774
+  },
+  {
+   "url": "https://www.glamar.io/_next/static/media/inter-latin-700-normal.4421omqeymgmp.woff2",
+   "type": "Font",
+   "start": 2197716.429949,
+   "bytes": 24387,
+   "chunks": 24359,
+   "end": 2197716.626677,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197716.632915,
+   "startEpochMs": 1796945709582,
+   "endEpochMs": 1796945709779
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/09/09.webp",
+   "type": "Image",
+   "start": 2197716.523082,
+   "bytes": 3759,
+   "chunks": 0,
+   "end": 2197716.542346,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.544597,
+   "startEpochMs": 1796945709675,
+   "endEpochMs": 1796945709695
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/08/08.webp",
+   "type": "Image",
+   "start": 2197716.523166,
+   "bytes": 6731,
+   "chunks": 0,
+   "end": 2197716.546666,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.58603,
+   "startEpochMs": 1796945709675,
+   "endEpochMs": 1796945709699
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/07/07.webp",
+   "type": "Image",
+   "start": 2197716.523196,
+   "bytes": 6551,
+   "chunks": 0,
+   "end": 2197716.542683,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.545146,
+   "startEpochMs": 1796945709675,
+   "endEpochMs": 1796945709695
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/06/06.webp",
+   "type": "Image",
+   "start": 2197716.523222,
+   "bytes": 9718,
+   "chunks": 0,
+   "end": 2197716.546319,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.58551,
+   "startEpochMs": 1796945709675,
+   "endEpochMs": 1796945709699
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/05/05.webp",
+   "type": "Image",
+   "start": 2197716.523242,
+   "bytes": 5794,
+   "chunks": 0,
+   "end": 2197716.551609,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.588042,
+   "startEpochMs": 1796945709675,
+   "endEpochMs": 1796945709704
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/Product_Image/Ginny.png",
+   "type": "Image",
+   "start": 2197716.523267,
+   "bytes": 11364,
+   "chunks": 0,
+   "end": 2197716.551875,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.588326,
+   "startEpochMs": 1796945709676,
+   "endEpochMs": 1796945709704
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/04/04.webp",
+   "type": "Image",
+   "start": 2197716.523285,
+   "bytes": 7169,
+   "chunks": 0,
+   "end": 2197716.551068,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.587402,
+   "startEpochMs": 1796945709676,
+   "endEpochMs": 1796945709703
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/Product_Image/John.png",
+   "type": "Image",
+   "start": 2197716.523306,
+   "bytes": 14436,
+   "chunks": 13921,
+   "end": 2197716.549092,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.586524,
+   "startEpochMs": 1796945709676,
+   "endEpochMs": 1796945709701
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/dummy-cloudname/dtSIl9/t.resize%28w%3A282%29~t.toFormat%28f%3Awebp%29/Demo_Store/Icon_image/eyeglasses/02.png",
+   "type": "Image",
+   "start": 2197716.523334,
+   "bytes": 7312,
+   "chunks": 6799,
+   "end": 2197716.548869,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.586861,
+   "startEpochMs": 1796945709676,
+   "endEpochMs": 1796945709701
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/02/02.webp",
+   "type": "Image",
+   "start": 2197716.523354,
+   "bytes": 7542,
+   "chunks": 0,
+   "end": 2197716.550823,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.587046,
+   "startEpochMs": 1796945709676,
+   "endEpochMs": 1796945709703
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/01/01.webp",
+   "type": "Image",
+   "start": 2197716.523374,
+   "bytes": 6087,
+   "chunks": 0,
+   "end": 2197716.551344,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197716.58773,
+   "startEpochMs": 1796945709676,
+   "endEpochMs": 1796945709704
+  },
+  {
+   "url": "https://www.glamar.io/icon.png?icon.04yr_9yp8sr53.png",
+   "type": "Other",
+   "start": 2197716.686805,
+   "bytes": 705,
+   "chunks": 681,
+   "end": 2197716.729631,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2197716.732406,
+   "startEpochMs": 1796945709839,
+   "endEpochMs": 1796945709882
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/webflow-migration/icons/starmakesvg-679c5ca1.svg",
+   "type": "Image",
+   "start": 2197716.703018,
+   "bytes": 796,
+   "chunks": 254,
+   "end": 2197716.719909,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2197716.726769,
+   "startEpochMs": 1796945709855,
+   "endEpochMs": 1796945709872
+  },
+  {
+   "url": "https://www.glamar.io/?_rsc=qkkFtaMYcqxAAedD",
+   "type": "Fetch",
+   "start": 2197716.711743,
+   "bytes": 189,
+   "chunks": 164,
+   "end": 2197716.75367,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.760827,
+   "startEpochMs": 1796945709864,
+   "endEpochMs": 1796945709906
+  },
+  {
+   "url": "https://www.glamar.io/pricing?_rsc=qkkFtaMYcqxAAedD",
+   "type": "Fetch",
+   "start": 2197716.712112,
+   "bytes": 207,
+   "chunks": 183,
+   "end": 2197716.753512,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.759462,
+   "startEpochMs": 1796945709864,
+   "endEpochMs": 1796945709906
+  },
+  {
+   "url": "https://www.glamar.io/demo-store?_rsc=qkkFtaMYcqxAAedD",
+   "type": "Fetch",
+   "start": 2197716.712332,
+   "bytes": 209,
+   "chunks": 187,
+   "end": 2197716.753842,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.757636,
+   "startEpochMs": 1796945709865,
+   "endEpochMs": 1796945709906
+  },
+  {
+   "url": "https://www.glamar.io/contact-us?_rsc=qkkFtaMYcqxAAedD",
+   "type": "Fetch",
+   "start": 2197716.712511,
+   "bytes": 207,
+   "chunks": 182,
+   "end": 2197716.754675,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.762325,
+   "startEpochMs": 1796945709865,
+   "endEpochMs": 1796945709907
+  },
+  {
+   "url": "https://www.glamar.io/demo-store?_rsc=ZMnLyY2DHim36IuV",
+   "type": "Fetch",
+   "start": 2197716.759263,
+   "bytes": 1248,
+   "chunks": 1223,
+   "end": 2197716.797982,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.800605,
+   "startEpochMs": 1796945709912,
+   "endEpochMs": 1796945709950
+  },
+  {
+   "url": "https://www.glamar.io/pricing?_rsc=ZMnLyY2DHim36IuV",
+   "type": "Fetch",
+   "start": 2197716.760483,
+   "bytes": 1256,
+   "chunks": 1231,
+   "end": 2197716.806961,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.810567,
+   "startEpochMs": 1796945709913,
+   "endEpochMs": 1796945709959
+  },
+  {
+   "url": "https://www.glamar.io/?_rsc=ZMnLyY2DHim36IuV",
+   "type": "Fetch",
+   "start": 2197716.762003,
+   "bytes": 1263,
+   "chunks": 1241,
+   "end": 2197716.809152,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.810869,
+   "startEpochMs": 1796945709914,
+   "endEpochMs": 1796945709961
+  },
+  {
+   "url": "https://www.glamar.io/contact-us?_rsc=ZMnLyY2DHim36IuV",
+   "type": "Fetch",
+   "start": 2197716.76362,
+   "bytes": 1225,
+   "chunks": 1200,
+   "end": 2197716.806322,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/x-component",
+   "lastData": 2197716.810088,
+   "startEpochMs": 1796945709916,
+   "endEpochMs": 1796945709959
+  },
+  {
+   "url": "https://app.termly.io/resource-blocker/a35426aa-abd3-4a6d-be47-95430d12a3aa?autoBlock=on",
+   "type": "Script",
+   "start": 2197734.535793,
+   "bytes": 157815,
+   "chunks": 157558,
+   "end": 2197735.12215,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197735.134842,
+   "startEpochMs": 1796945727688,
+   "endEpochMs": 1796945728274
+  },
+  {
+   "url": "https://script.copilot.live/v1/copilot.min.js?tkn=cat-qs37fr4s",
+   "type": "Script",
+   "start": 2197734.536315,
+   "bytes": 424718,
+   "chunks": 423936,
+   "end": 2197734.817365,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197734.874135,
+   "startEpochMs": 1796945727689,
+   "endEpochMs": 1796945727970
+  },
+  {
+   "url": "https://unpkg.com/@google/model-viewer@4.4.0/dist/model-viewer.min.js",
+   "type": "Script",
+   "start": 2197734.605097,
+   "bytes": 289882,
+   "chunks": 289446,
+   "end": 2197734.716236,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197734.722202,
+   "startEpochMs": 1796945727757,
+   "endEpochMs": 1796945727868
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/nameless-waterfall-bf6e98/original/GlamAR/Website_images/hdri/loadergif.gif",
+   "type": "Image",
+   "start": 2197734.541428,
+   "bytes": 101341,
+   "chunks": 100810,
+   "end": 2197734.781493,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2197734.871829,
+   "startEpochMs": 1796945727694,
+   "endEpochMs": 1796945727934
+  },
+  {
+   "url": "https://cdn.pixelbin.io/v2/glamar-fynd-835885/original/glamar-3d-models/Demo_Store_02/eyeglasses/GLB/09/09.glb",
+   "type": "Fetch",
+   "start": 2197734.75993,
+   "bytes": 223072,
+   "chunks": 222288,
+   "end": 2197734.897709,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "model/gltf-binary",
+   "lastData": 2197735.040243,
+   "startEpochMs": 1796945727912,
+   "endEpochMs": 1796945728050
+  },
+  {
+   "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700;900&display=swap",
+   "type": "Stylesheet",
+   "start": 2197735.032874,
+   "bytes": 925,
+   "chunks": 0,
+   "end": 2197735.131626,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197735.134145,
+   "startEpochMs": 1796945728185,
+   "endEpochMs": 1796945728284
+  },
+  {
+   "url": "https://script.copilot.live/v1/copilot-202610231330.min.css",
+   "type": "Stylesheet",
+   "start": 2197735.034865,
+   "bytes": 21681,
+   "chunks": 20932,
+   "end": 2197735.065496,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197735.06577,
+   "startEpochMs": 1796945728187,
+   "endEpochMs": 1796945728218
+  },
+  {
+   "url": "https://public.copilot.live/v1/copilotapps/init?token=cat-qs37fr4s&namespace=conversations&client=web",
+   "type": "XHR",
+   "start": 2197735.037705,
+   "bytes": 6181,
+   "chunks": 5112,
+   "end": 2197735.210828,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197735.263889,
+   "startEpochMs": 1796945728190,
+   "endEpochMs": 1796945728363
+  },
+  {
+   "url": "https://public.copilot.live/v1/copilotapps/init?token=cat-qs37fr4s&namespace=conversations&client=web",
+   "type": "Other",
+   "start": 2197735.039537,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.13057,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945728192,
+   "endEpochMs": 1796945728283
+  },
+  {
+   "url": "https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_wasm_wrapper.js",
+   "type": "Fetch",
+   "start": 2197735.041999,
+   "bytes": 12357,
+   "chunks": 11857,
+   "end": 2197735.091382,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2197735.091848,
+   "startEpochMs": 1796945728194,
+   "endEpochMs": 1796945728244
+  },
+  {
+   "url": "https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_decoder.wasm",
+   "type": "Fetch",
+   "start": 2197735.04212,
+   "bytes": 88996,
+   "chunks": 83315,
+   "end": 2197735.122007,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/wasm",
+   "lastData": 2197735.122552,
+   "startEpochMs": 1796945728194,
+   "endEpochMs": 1796945728274
+  },
+  {
+   "url": "blob:https://www.glamar.io/7e2883dd-d4ea-4ab8-9df2-fe350da8dad0",
+   "type": "Fetch",
+   "start": 2197735.046007,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.046604,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/jpeg",
+   "startEpochMs": 1796945728198,
+   "endEpochMs": 1796945728199
+  },
+  {
+   "url": "blob:https://www.glamar.io/4e5e7925-22d8-4c72-ad75-14372bc5e7cd",
+   "type": "Fetch",
+   "start": 2197735.046202,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.046754,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/jpeg",
+   "startEpochMs": 1796945728198,
+   "endEpochMs": 1796945728199
+  },
+  {
+   "url": "blob:https://www.glamar.io/d6d9c76b-4e7a-4232-8e89-88bed7f28567",
+   "type": "Fetch",
+   "start": 2197735.046264,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.046866,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "startEpochMs": 1796945728199,
+   "endEpochMs": 1796945728199
+  },
+  {
+   "url": "blob:https://www.glamar.io/489b750d-988f-4e1f-9b63-80b96fb28f4b",
+   "type": "Fetch",
+   "start": 2197735.0464,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.047,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "startEpochMs": 1796945728199,
+   "endEpochMs": 1796945728199
+  },
+  {
+   "url": "blob:https://www.glamar.io/046da519-065f-4912-907b-0c1504801649",
+   "type": "Fetch",
+   "start": 2197735.046444,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.047525,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "startEpochMs": 1796945728199,
+   "endEpochMs": 1796945728200
+  },
+  {
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "type": "Script",
+   "start": 2197735.125561,
+   "bytes": 0,
+   "chunks": 0,
+   "end": null,
+   "status": null,
+   "fromCache": false,
+   "failed": null,
+   "startEpochMs": 1796945728278,
+   "endEpochMs": null
+  },
+  {
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "type": "Script",
+   "start": 2197735.126498,
+   "bytes": 0,
+   "chunks": 0,
+   "end": null,
+   "status": null,
+   "fromCache": false,
+   "failed": null,
+   "startEpochMs": 1796945728279,
+   "endEpochMs": null
+  },
+  {
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "type": "Script",
+   "start": 2197735.127082,
+   "bytes": 0,
+   "chunks": 0,
+   "end": null,
+   "status": null,
+   "fromCache": false,
+   "failed": null,
+   "startEpochMs": 1796945728279,
+   "endEpochMs": null
+  },
+  {
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "type": "Script",
+   "start": 2197735.127484,
+   "bytes": 0,
+   "chunks": 0,
+   "end": null,
+   "status": null,
+   "fromCache": false,
+   "failed": null,
+   "startEpochMs": 1796945728280,
+   "endEpochMs": null
+  },
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/a35426aa-abd3-4a6d-be47-95430d12a3aa/statistics",
+   "type": "XHR",
+   "start": 2197735.240129,
+   "bytes": 686,
+   "chunks": 5,
+   "end": 2197735.704299,
+   "status": 201,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197736.353107,
+   "startEpochMs": 1796945728392,
+   "endEpochMs": 1796945728857
+  },
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/a35426aa-abd3-4a6d-be47-95430d12a3aa/cookies?lang=en",
+   "type": "XHR",
+   "start": 2197735.240878,
+   "bytes": 3685,
+   "chunks": 2982,
+   "end": 2197735.609569,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197736.351138,
+   "startEpochMs": 1796945728393,
+   "endEpochMs": 1796945728762
+  },
+  {
+   "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KD78CWVZ",
+   "type": "Script",
+   "start": 2197735.242674,
+   "bytes": 170208,
+   "chunks": 155169,
+   "end": 2197735.487721,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197736.348369,
+   "startEpochMs": 1796945728395,
+   "endEpochMs": 1796945728640
+  },
+  {
+   "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+   "type": "Script",
+   "start": 2197735.243055,
+   "bytes": 21975,
+   "chunks": 0,
+   "end": 2197735.329469,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197736.347731,
+   "startEpochMs": 1796945728395,
+   "endEpochMs": 1796945728482
+  },
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/a35426aa-abd3-4a6d-be47-95430d12a3aa/statistics",
+   "type": "Other",
+   "start": 2197735.244047,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.47627,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945728396,
+   "endEpochMs": 1796945728629
+  },
+  {
+   "url": "https://cdn.copilot.live/v2/original/orgs/5e783d02-4b43-4967-9801-9040a76aa2d0/copilotapps/icons/Creative_Chatting_App_Logo_(1)-mzAbYMLS.png",
+   "type": "Image",
+   "start": 2197735.263704,
+   "bytes": 9209,
+   "chunks": 0,
+   "end": 2197735.358445,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/avif",
+   "lastData": 2197736.343589,
+   "startEpochMs": 1796945728416,
+   "endEpochMs": 1796945728511
+  },
+  {
+   "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=27de2f5",
+   "type": "XHR",
+   "start": 2197735.281411,
+   "bytes": 3680,
+   "chunks": 3412,
+   "end": 2197735.783255,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197736.355968,
+   "startEpochMs": 1796945728434,
+   "endEpochMs": 1796945728936
+  },
+  {
+   "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=27de2f5",
+   "type": "Other",
+   "start": 2197735.282815,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197735.507618,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945728435,
+   "endEpochMs": 1796945728660
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+   "type": "Font",
+   "start": 2197735.282065,
+   "bytes": 23609,
+   "chunks": 23580,
+   "end": 2197735.304917,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197735.310757,
+   "startEpochMs": 1796945728434,
+   "endEpochMs": 1796945728457
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+   "type": "Font",
+   "start": 2197735.28216,
+   "bytes": 23069,
+   "chunks": 23040,
+   "end": 2197735.313499,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197735.317633,
+   "startEpochMs": 1796945728434,
+   "endEpochMs": 1796945728466
+  },
+  {
+   "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+   "type": "Stylesheet",
+   "start": 2197735.316466,
+   "bytes": 951,
+   "chunks": 0,
+   "end": 2197735.374092,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2197736.345399,
+   "startEpochMs": 1796945728469,
+   "endEpochMs": 1796945728526
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+   "type": "Font",
+   "start": 2197736.369187,
+   "bytes": 48400,
+   "chunks": 48376,
+   "end": 2197736.388494,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197736.415862,
+   "startEpochMs": 1796945729521,
+   "endEpochMs": 1796945729541
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+   "type": "Font",
+   "start": 2197736.369484,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.38865,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197736.416006,
+   "startEpochMs": 1796945729522,
+   "endEpochMs": 1796945729541
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+   "type": "Font",
+   "start": 2197736.369849,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.388841,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197736.41631,
+   "startEpochMs": 1796945729522,
+   "endEpochMs": 1796945729541
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+   "type": "Font",
+   "start": 2197736.371304,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.388755,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2197736.416161,
+   "startEpochMs": 1796945729524,
+   "endEpochMs": 1796945729541
+  },
+  {
+   "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=7997433&time=1796945729533&li_adsId=044be787-74e5-4b11-9c77-9acbc3c0a728&pageLoadId=a803d7c6-3975-4e5c-b621-af289eb98760&url=https%3A%2F%2Fwww.glamar.io%2Fdemo-store%2Feyewear&cookiesTest=true&liSync=true",
+   "type": "Image",
+   "start": 2197737.288856,
+   "bytes": 456,
+   "chunks": 0,
+   "end": 2197737.596499,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "startEpochMs": 1796945730441,
+   "endEpochMs": 1796945730749
+  },
+  {
+   "url": "https://cdn.copilot.live/v2/original/web/audio/send.mp3",
+   "type": "Media",
+   "start": 2197736.447091,
+   "bytes": 9063,
+   "chunks": 8393,
+   "end": 2197736.475117,
+   "status": 206,
+   "fromCache": false,
+   "failed": null,
+   "mime": "audio/mpeg",
+   "lastData": 2197736.49851,
+   "startEpochMs": 1796945729599,
+   "endEpochMs": 1796945729627
+  },
+  {
+   "url": "https://cdn.copilot.live/v2/original/web/audio/recieve.mp3",
+   "type": "Media",
+   "start": 2197736.447444,
+   "bytes": 28510,
+   "chunks": 27838,
+   "end": 2197736.475725,
+   "status": 206,
+   "fromCache": false,
+   "failed": null,
+   "mime": "audio/mpeg",
+   "lastData": 2197736.50603,
+   "startEpochMs": 1796945729600,
+   "endEpochMs": 1796945729628
+  },
+  {
+   "url": "https://www.googletagmanager.com/gtag/js?id=G-TM1C8ES9FJ&cx=c&gtm=4e6c91",
+   "type": "Script",
+   "start": 2197736.466042,
+   "bytes": 205414,
+   "chunks": 198387,
+   "end": 2197736.691233,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197736.697944,
+   "startEpochMs": 1796945729618,
+   "endEpochMs": 1796945729843
+  },
+  {
+   "url": "https://www.clarity.ms/tag/ncbvy3b22s?ref=gtm2",
+   "type": "Script",
+   "start": 2197736.476541,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.577069,
+   "status": null,
+   "fromCache": false,
+   "failed": "net::ERR_SSL_PROTOCOL_ERROR",
+   "startEpochMs": 1796945729629,
+   "endEpochMs": 1796945729729
+  },
+  {
+   "url": "https://b2bjsstore.s3.us-west-2.amazonaws.com/b/EN4M0H1W05OM/EN4M0H1W05OM.js.gz",
+   "type": "Script",
+   "start": 2197736.47721,
+   "bytes": 10488,
+   "chunks": 0,
+   "end": 2197737.293403,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2197737.294487,
+   "startEpochMs": 1796945729629,
+   "endEpochMs": 1796945730446
+  },
+  {
+   "url": "https://app.lemlist.com/api/visitors/tracking?k=&t=tea_WYejQnCiTGdSCoYmH",
+   "type": "Script",
+   "start": 2197736.477797,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.772643,
+   "status": 400,
+   "fromCache": false,
+   "failed": "net::ERR_ABORTED",
+   "mime": "text/javascript",
+   "startEpochMs": 1796945729630,
+   "endEpochMs": 1796945729925
+  },
+  {
+   "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=1&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.glamar.io%2Fdemo-store%2Feyewear&scrsrc=www.googletagmanager.com&rnd=618776993.1796945730&navt=n&npa=1&ep.ads_data_redaction=0&gdid=dNzg2MD&gtm=45He6c91v9177029440za200zd9177029440xeaxf1&gcs=G",
+   "type": "Fetch",
+   "start": 2197736.479157,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.56907,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796945729631,
+   "endEpochMs": 1796945729721
+  },
+  {
+   "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=7997433&time=1796945729626&li_adsId=044be787-74e5-4b11-9c77-9acbc3c0a728&pageLoadId=a803d7c6-3975-4e5c-b621-af289eb98760&url=https%3A%2F%2Fwww.glamar.io%2Fdemo-store%2Feyewear&tm=gtmv2&cookiesTest=true&liSync=true",
+   "type": "Image",
+   "start": 2197737.345665,
+   "bytes": 457,
+   "chunks": 0,
+   "end": 2197737.64956,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "startEpochMs": 1796945730498,
+   "endEpochMs": 1796945730802
+  },
+  {
+   "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+   "type": "Fetch",
+   "start": 2197736.51085,
+   "bytes": 653,
+   "chunks": 0,
+   "end": 2197736.830552,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945729663,
+   "endEpochMs": 1796945729983
+  },
+  {
+   "url": "https://pagead2.googlesyndication.com/measurement/conversion?random=1796945729892&cv=11&tid=G-TM1C8ES9FJ&fst=1796945729892&fmt=8&en=page_view&gtm=45je6c91v869228478za20ozb9177029440zd9177029440xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938469~120213116~120385422~",
+   "type": "Fetch",
+   "start": 2197736.757445,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.806925,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796945729910,
+   "endEpochMs": 1796945729959
+  },
+  {
+   "url": "https://pagead2.googlesyndication.com/measurement/conversion?random=1796945729892&cv=11&tid=G-TM1C8ES9FJ&fst=1796945729892&fmt=8&en=first_visit&gtm=45je6c91v869228478za20ozb9177029440zd9177029440xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938469~120213116~12038542",
+   "type": "Fetch",
+   "start": 2197736.758666,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.972814,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796945729911,
+   "endEpochMs": 1796945730125
+  },
+  {
+   "url": "https://pagead2.googlesyndication.com/measurement/conversion?random=1796945729892&cv=11&tid=G-TM1C8ES9FJ&fst=1796945729892&fmt=8&en=session_start&gtm=45je6c91v869228478za20ozb9177029440zd9177029440xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938469~120213116~120385",
+   "type": "Fetch",
+   "start": 2197736.76002,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.974573,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796945729912,
+   "endEpochMs": 1796945730127
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TM1C8ES9FJ&gtm=45je6c91v869228478za20ozb9177029440zd9177029440xf1&_p=1796945728393&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dNzg2MD&ecid=505914258&_eu=AAAAAGAC&_prs=ok&cid=1759801438.1796945730&ec_mode=a&frm=0&pscdl=denied&rcb=12&sr=19",
+   "type": "Fetch",
+   "start": 2197736.763847,
+   "bytes": 557,
+   "chunks": 0,
+   "end": 2197736.837165,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796945729916,
+   "endEpochMs": 1796945729989
+  },
+  {
+   "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=12&frm=0&apvc=0&tid=AW-16950206511&en=page_view&dl=https%3A%2F%2Fwww.glamar.io%2Fdemo-store%2Feyewear&scrsrc=www.googletagmanager.com&rnd=618776993.1796945730&navt=n&npa=1&did=dNzg2MD&gdid=dNzg2MD&gtm=45je6c91v869228478za20ozb9177029440zd91770294",
+   "type": "Fetch",
+   "start": 2197736.770026,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2197736.815779,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796945729922,
+   "endEpochMs": 1796945729968
+  },
+  {
+   "url": "https://pro.ip-api.com/json?key=zPwv6i0dpmS2yR5&fields=proxy,hosting,isp,lat,long,zip,city,region,status,country,timezone,regionName,countryCode",
+   "type": "Fetch",
+   "start": 2197740.303486,
+   "bytes": 401,
+   "chunks": 245,
+   "end": 2197740.388484,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2197740.389347,
+   "startEpochMs": 1796945733456,
+   "endEpochMs": 1796945733541
+  }
+ ],
+ "wsFrames": {
+  "count": 0,
+  "bytes": 0
+ },
+ "sessions": [
+  {
+   "type": "page",
+   "url": "about:blank",
+   "setup": [
+    "Page.enable ok",
+    "Page.addScriptToEvaluateOnNewDocument ok",
+    "Runtime.enable ok",
+    "DOM.enable ok",
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  },
+  {
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "setup": [
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  },
+  {
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "setup": [
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  },
+  {
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "setup": [
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  },
+  {
+   "type": "worker",
+   "url": "blob:https://www.glamar.io/02f91124-975e-4d63-af0d-eb7711b38e35",
+   "setup": [
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  }
+ ],
+ "screencastFrames": 2519,
+ "frameDir": "work\\measure\\glamar\\A-front-1\\frames",
+ "endedAt": 1796945773159
+}

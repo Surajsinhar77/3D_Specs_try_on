@@ -1,0 +1,111 @@
+{
+ "id": "T2",
+ "kind": "metal",
+ "shape": "oval",
+ "printed_A_DBL_temple_mm": [
+  51,
+  19,
+  140
+ ],
+ "true_A_mm": 50.8,
+ "true_DBL_mm": 19.2,
+ "true_temple_path_mm": 139.4,
+ "B_mm": 38.0,
+ "spec": {
+  "kind": "metal",
+  "shape": "oval",
+  "printed": [
+   51,
+   19,
+   140
+  ],
+  "true_delta": [
+   -0.2,
+   0.2,
+   -0.6
+  ],
+  "B": 38.0,
+  "wire_r": 0.65,
+  "groove": 0.0,
+  "wrap_R": 400.0,
+  "frame_mat": "metal_gold",
+  "lens_mat": "clear",
+  "arm_wh": [
+   1.5,
+   2.2
+  ],
+  "splay": 2.0,
+  "bend": 36.0
+ },
+ "note": "for the record only; methods never read this",
+ "glb_bytes": 607420,
+ "part_faults": {
+  "rim_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "lens_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "pad_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "rim_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "lens_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "pad_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "bridge": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "hinge_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "hinge_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 2,
+   "watertight": true
+  },
+  "arm_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "arm_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  }
+ },
+ "triangles": 24932
+}

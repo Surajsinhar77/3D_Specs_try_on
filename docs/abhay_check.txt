@@ -1,0 +1,860 @@
+claude never write and edit this text file.
+You're not starting from zero. A big part of the hard work is already done:
+1. **The research report:** what to build, where others fail, and the targets.
+2. **The test rig:** it measures any try-on, ours or Fittingbox's, frame by frame.
+3. **A working prototype:** camera → face tracking → 3D glasses on the face, running in the browser.
+
+**So start from the prototype, and build in this order.** One step at a time, and measure each step on the rig against Fittingbox's numbers.
+
+**Step 1: Version 1 = only the core try-on. Nothing extra.**
+- Camera, face tracking, a 3D frame on the face, live in the browser.
+- **Leave out for now:** hand gesture, 4D, shadows, glasses removal.
+
+**Step 2: Turn the prototype into clean product code.**
+- A proper project folder for the app (separate from the research scripts).
+- The engine in clear parts: camera → face tracking → glasses position → drawing.
+
+**Step 3: Put real glasses in.**
+- Get 2–3 real 3D frame models. Today it's a block shape.
+
+**Step 4: Beat Fittingbox on the 4 measured numbers, one by one, checked on the rig:**
+1. **30 pictures a second** (Fittingbox: 15).
+2. **Never lose the glasses on a fast head move** (Fittingbox loses them for about 3 s).
+3. **Glasses within about 1.5 s** of "Try on" (Fittingbox: 3.4–4.9 s). The preload test running now feeds into this.
+4. **The same size every visit** (Fittingbox swung about 10%).
+
+**Step 5: Then add, in this order:**
+1. true size from the iris;
+2. arms hidden behind the ears;
+3. fingers drawn in front of the frame;
+4. shadow and lenses.
+
+**Step 6: Only after that:**
+- the 4D personal face shape;
+- natural hand interaction (your idea);
+- the seller side: a script to put on a shop's website, and uploading their frames.
+
+**The very first thing to do tomorrow:** decide Step 1, the exact list of what version 1 must do and must not do. Everything else follows from that list.
+
+**Status at 22:46: 1 task running,** the "warm-up without freezing the shop page" test (until about 00:30). It feeds into Step 4, point 3.
+
+
+
+
+
+
+___________________________________________________________________________
+
+
+
+step 1 question in details 
+**Step 1, question 1 of 5: when, and where, should our app get the AI ready?**
+
+Step 1 has 5 open questions: when to prepare the AI, frame size, real-looking frames, version 1 targets, and what waits until later. This is the first.
+
+## The problem
+Before glasses can show on a face, the app must do three things:
+1. Download the AI files: the face tracker and the hand tracker, about 27.7 MB, or about 13.7 MB compressed.
+2. Set them up in the browser.
+3. Give each tracker a first "warm-up" run.
+
+Today all of this starts only after the shopper clicks "Try on". So the shopper looks at a waiting screen for **4.2 to 4.8 s**. A shopper who waits 4 to 5 seconds feels it is slow, not live.
+
+## What the tests found
+- **Get the AI ready before the click (your idea):** glasses in **about 0.43 to 0.54 s**, about 9 to 10 times faster than today.
+- **The warm-up must run on the processor (CPU), not the graphics chip (GPU).** On the graphics chip the shop page froze twice, for about 2 s each. On the processor no stop went over the 200 ms limit.
+- The camera still opens only after the click, so consent is kept.
+
+## What is left to decide
+**Part A: when to start getting ready.** Three choices:
+- **When the shop page opens.**
+  - Glasses 0.43 to 0.54 s after the click.
+  - Every visitor downloads the AI files, even those who never try on: about 13.7 MB, and 155 to 210 MB more memory.
+  - Over a real internet connection this works only if the download finishes before the click. As a rough sum: at 10 MB a second it takes about 1.4 s; at 1 MB a second, about 14 s.
+- **When the shopper shows interest** (the mouse comes near "Try on").
+  - Glasses 0.56 to 0.69 s, and nothing is downloaded for visitors who never come near.
+  - But the mouse gave only about 0.5 s of warning. That was enough only because the files came from the laptop's disk. Over the internet, 13.7 MB will not arrive in 0.5 s, so the shopper would still wait.
+  - Touch screens have no mouse, so there is no warning at all.
+- **Only after the click, as today:** 4.2 to 4.8 s. Nothing is wasted, but it is slow.
+
+**Part B: where the AI runs.** Two choices:
+- **On the page itself:**
+  - Each picture takes 27 to 44 ms of work.
+  - The shop page gets short stops of up to about 0.1 s, once, while it gets ready.
+  - Tested in both cases: a click 2 s after the page opened and a click 30 s after.
+- **In a separate worker thread:**
+  - The shop page has no stops at all.
+  - Each live picture takes about 8 ms more: 37 to 40 ms.
+  - Tested only with the click 30 s after the page opened, and the test was set up after earlier results had been seen.
+
+## My recommendation and why
+1. **Start getting ready when the page opens, but decide automatically per visitor.** On a fast connection with enough memory, start at page open. On a slow connection, with data saver on, or with low memory, wait for the first sign of interest.
+   - This matches your point that nothing should be hard-coded and the app should adapt to the internet, CPU and memory.
+   - Chrome can report the connection type and device memory (desk check, docs/10 section G).
+   - It is also the only choice that keeps about 0.5 s on a real network for most shoppers.
+   - You said the data size is not a concern.
+2. **Run on the page, on the processor.** Your goal is "real, live and fast". Each live picture is the product, while the 0.1 s stop happens once and is under Google's 200 ms "good" limit. This way was also tested better than the worker.
+3. **Before we build, one more test on the test head:** the same test with Chrome's built-in slow-internet settings, to see whether the download finishes before the click.
+
+**Your answer needed:** for question 1, do you agree to get the AI ready when the page opens (choosing automatically for slow connections or low memory), running on the page on the processor? Or do you want a different "when" or "where"?
+
+___________________________________________________________________________
+
+
+ans1:
+
+
+For answer 1, I saved this in [docs/11-STEP1-VERSION1-DECISIONS.md](docs/11-STEP1-VERSION1-DECISIONS.md) as **D7**:
+
+**Decided (your words):**
+- **When:** get the AI ready when the shop page opens.
+- **Fast internet and enough memory:** start at page open.
+- **Slow internet, data saver on, or low memory:** wait until the shopper shows interest.
+- **Camera:** opens only after the "Try on" click.
+- **Processor:** the CPU is the base.
+
+**Not decided yet:**
+- Whether the AI runs on the page itself or in a separate thread. That waits for the deep look at the 0.1 s page stop.
+
+**Saved for later, to do after all Step 1 answers and before the design:**
+- **The deep look at the 0.1 s stop.**
+  - Already found from the saved data, with no new test: the stops are the two AI warm-ups, face and hand, about 75 to 100 ms each.
+  - Three ideas to test then:
+    - do the warm-ups after the click, while the camera is starting;
+    - with no hand tracker in version 1, only one stop is left;
+    - the separate-thread way, made faster.
+- **The slow-internet test:** does the download finish before the click?
+
+I also marked recommendation R1 as answered, and noted the same in CLAUDE.md so it survives a restart.
+
+___________________________________________________________________________
+
+
+
+
+we need person's actual dimensions
+
+A generic 3D face model does not magically give us the person's actual dimensions. 
+The physical scale must be established, and the 3D reconstruction must be validated.
+
+
+
+
+___________________________________________________________________________
+
+
+step1 question 2:
+
+Your answer to question 1 is saved in docs/11 as decision D7. The deep look at the 0.1 s stop and the slow-internet test are noted to run after all the Step 1 questions, before the design. One thing found from the saved data, no new test: the 0.1 s stops are exactly the two warm-ups of the AI (face and hand), about 75 to 100 ms each.
+
+---
+
+**Step 1, question 2 of 5: how big should the glasses look on the face?**
+
+This is not about training a model. It is about measuring the face in millimetres, so the frame shows at its true size.
+
+## The problem
+- **Every real frame has a real size.** It is printed on the arm, for example "52-18-140": lens 52 mm wide, bridge 18 mm, arm 140 mm.
+- **Seeing the size is one of the main reasons people try on.** They want to know whether a frame is too wide or too narrow for their face.
+- **If the try-on shows the wrong size, it misleads the shopper.** A frame that is too wide in real life looks fine on screen, the shopper buys it, it doesn't fit, and it comes back. That is the opposite of "real".
+- **The camera sees only pixels, not millimetres.** A small face close to the camera and a big face far away look the same size in the picture. The picture has no ruler.
+- **Google's free face tracker makes it worse.** Its team wrote in 2021 that "all faces are assumed to have the same size". I haven't checked whether today's version still does this. If we used its numbers as they are, every shopper would get the same face size.
+
+## What others do (evidence in the report)
+- **Fittingbox:**
+  - By default it uses an average eye distance.
+  - In July 2025 it added automatic true size, then rolled it back 14 days later "due to performance issues on user detection".
+  - Until December 2026 it asked the shopper's gender to guess the size.
+  - In our test, the same head got a frame about 10% bigger or smaller in each of 3 sessions.
+- **GlamAR** uses "Default PD: 60mm" until the shopper measures, and **Perfect Corp** shows "PD 65". PD is the distance between the pupils.
+- **Warby Parker's** own patent says assuming an average head "would generate unrealistic results" for smaller or larger heads.
+
+So nobody we tested gives true size by default, reliably. This is a place where we can beat them, and also a hard problem: Fittingbox itself pulled its attempt back.
+
+## Ways to get a ruler (nothing to buy, no extra hardware)
+1. **The same average for everyone.**
+   - Easy.
+   - Wrong for small and large faces, so not real.
+2. **The eye's iris as the ruler, automatic.**
+   - The coloured part of the eye is about **11.7 mm** wide in most adults, give or take about 4% (Google's figure), and the face tracker already finds it.
+   - Google's method was off by 4.3% on average when measuring distance to the face, on over 200 people, but it knew the camera's lens data.
+   - Problems:
+     - **The iris is small in the picture.** On our test head at 640×480 the eyes are about 70 px apart. If eyes are 60 to 65 mm apart (GlamAR's and Perfect Corp's defaults), the iris is only about 13 to 14 px wide, so 1 px of error means about 7% size error. That is a rough sum, not a measurement. The fixes are to average over many pictures and use a sharper camera picture.
+     - **The eyes must be open and visible.** Closed eyes, dark rooms, and the shopper's own glasses (glare, thick lenses) make it unreliable.
+     - **Lens data:** a web page does not get the camera's lens data. My judgement, not yet tested: for the **size** alone, the iris in pixels may be enough. The lens data matters for the **distance** and the 3D perspective.
+     - **Our test head has closed eyes, so we can't test this yet.** We'd need a rendered head with open eyes and a known size in millimetres, which we can make for free.
+3. **A card as the ruler.** The shopper holds a bank card (85.6 mm wide) against the forehead.
+   - Accurate.
+   - It adds an extra step, and a bank card in front of the camera shows its numbers, which is a privacy risk.
+4. **The shopper types a number.**
+   - Their PD from their prescription, or the size printed on their current glasses' arm.
+   - Accurate if they know it; how many shoppers know it is not measured.
+5. **A depth camera.** Phones with Face ID have one; most laptops don't. Not for version 1, which is web on a laptop.
+
+**"Same size every visit"** is a second part. If we keep the measured size on the shopper's own device (nothing sent anywhere), the next visit shows exactly the same size. Our target in the report is within 2% between visits, where Fittingbox swung about 10%.
+
+## My recommendation and why
+- **Default: the iris ruler, automatic, measured over the first second or two** (many pictures, not one).
+- **When the measurement is unsure** (eyes closed, glasses on, too dark, too far): fall back to the average and tell the shopper honestly "size approximate". Never pretend.
+- **Optional:** the shopper can type the size from their current glasses to confirm or correct it.
+- **Remember the size on the shopper's device**, so it is the same every visit.
+- **Why:**
+  - it matches your rule that everything must be real;
+  - it costs nothing;
+  - the shopper does nothing extra;
+  - it is exactly where Fittingbox failed.
+- **The risk:** its accuracy on webcams is untested by us, and Fittingbox's own pull-back shows it is hard. It goes into the later tests, with an open-eyed test head of known size.
+
+**Your answer needed:** do you agree with real size from the iris, automatic, with an honest "approximate" fallback, an optional typed size, and the size remembered on the device? Or do you want another way, such as the card?
+
+___________________________________________________________________________
+
+
+
+ans2: 
+
+I saved answer 2 in [docs/11-STEP1-VERSION1-DECISIONS.md](docs/11-STEP1-VERSION1-DECISIONS.md) as **D8**:
+
+- **Now, while we develop on this laptop:** we use my suggested way.
+  - The frame size comes from the eye's iris, measured automatically in the first 1 to 2 seconds.
+  - If the measurement is unsure, the app uses the average size and says "size approximate".
+  - The shopper can type the size printed on their own glasses, for example 52-18-140.
+  - The size is kept on the shopper's device for the next visit.
+- **Later:** your team mate builds a separate app, as its own project, that measures a person's real size. When it is ready, we join it into this product.
+- **My suggestion for the code (my judgement, not your decision):** keep the size part as one piece that can be swapped out. Then your team mate's app can replace it without changing the rest.
+- **Still open:** the iris way needs the camera's focal length, which a web page does not get directly. Not tested yet.
+
+I also marked R2 as answered and noted the same in docs/10 and CLAUDE.md.
+
+
+
+
+___________________________________________________________________________
+
+
+steps 1 question 3:
+
+
+# Step 1, question 3 (updated after the r21 research): how do we get real-looking frames without buying anything?
+
+**Important:** every result from our own test (r21) below comes from computer-made pictures of 7 known 3D frames. No physical pair of glasses was photographed with a real camera, so none of these numbers is proven for real frames or a real camera. Real photos will most likely give worse numbers (my judgement, not tested).
+
+## The problem
+
+To show a frame on the face, the app needs a 3D model of that exact frame: its shape, its true size, and what it is made of. Today our prototype has no real frame; it draws a simple black frame made in code.
+
+The question has two parts:
+- **Part A, the shape:** where the 3D model of each frame comes from.
+- **Part B, the look:** how the frame is drawn so it looks like a photo.
+
+## Part A: why the shape is hard
+
+**What others found (report 15.6, 10.12):**
+- Fittingbox builds 3D frames for shops itself: "it usually requires 3 weeks after reception of the frames". Its own pages say 4,000 or 5,000 frames a month; they disagree.
+- Warby Parker needed "3D artists" and "lots of revisions". Fynd (GlamAR) needed a quarter of a year for 1,000 frames.
+- Fittingbox's 2-photo method "cannot ensure quality rendering for thin-framed or rimless glasses, sports-style frames" (its own words).
+- A 2024 paper says the thickest part of a frame is "usually less than 5 mm", so scanning struggles.
+
+**What our own test found (r21, computer-made pictures, report 8.64 to 8.73):**
+- No method was good enough: 0 of 35 runs met every limit.
+- Nose pads were never right in any method.
+- Real size was the weakest part: lens width within ±0.5 mm in only 2 to 4 of 7 or 8 runs, depending on the method.
+- The usable 3D files were 6 to 47 MB, against a 3 MB web limit.
+
+## Part B: why the look is hard
+
+**What others found (report 8.22, 15.5):**
+- None of the products we tested looked real: no shadow of the frame on the face, and stock or white-glare lens reflections.
+- Fittingbox's shadows took three rounds of fixes, and only "Premium Experience" customers get them. Its manager says see-through frames and tinted lenses drawn the usual way look "not very realistic".
+- On iPhones, one large lighting file was the cause found for crashes.
+
+**What our own test found (r21, computer-made pictures):**
+- The 3D file format (glTF) can hold everything a frame needs: see-through lenses, tint, clear coat, lens coating and metal. The browser draws them all.
+- Reading those values from photos failed in places:
+  - dark metal came out too bright;
+  - lens tint came out too light;
+  - clear lenses got a false grey;
+  - the coated lenses lost their colours;
+  - no logos or patterns were rebuilt.
+
+## The five ways to get frames without buying
+
+**1. Free ready-made models from the internet.**
+- There are few, and their licences differ.
+- The Khronos sunglasses: CC BY 4.0, so company use is allowed with credit. Real size, about 15 cm wide.
+- But they are sunglasses with Khronos logos, not a frame a shop sells. Good only for testing lenses and materials.
+
+**2. Build the frame ourselves from 3 photos plus the size printed on the frame (tested: best of the methods).**
+- How: front, side and top photos; the printed numbers such as "52-18-140" (lens width, bridge, arm length) set the size.
+- Measured, computer-made pictures only:
+  - surface error 0.20 to 0.34 mm on simple frames, but 1.09 mm on the frame made by someone else;
+  - lens width within ±0.5 mm in 4 of 7 runs; arms up to 6 mm too long;
+  - nose pads never right; failed once on a thin metal frame;
+  - 1 to 2 s per frame; files 6 to 14 MB.
+- The size is not exact from the numbers alone: a real frame itself may differ ±0.5 mm from its printed size (ISO standard).
+
+**3. AI that turns one photo into a 3D model (TripoSR, MIT licence): tested, dropped.**
+- 3 to 24 mm off; arms, rims and bridge missing; 67 to 154 s per frame and 4.2 GB of memory.
+- Other AI models need a big NVIDIA graphics card or a login, or have licences that limit company use. Not tried.
+
+**4. Scanning by photo-matching: tested, weak.**
+- Found points on only 3 to 10% of the frame, because frames have no texture.
+- The full method needs an NVIDIA graphics card. Not tried.
+
+**5. Photos against a lit background behind the frame (new; what Fittingbox's patent describes).**
+- Measured, computer-made pictures only: it kept the thin metal rims that normal light lost; its outline is the best of all methods (95–98% overlap). But the front came out 2.4 mm too thick, the surface is lumpy, and on dark lenses the lens width was 39 mm wrong.
+- It needs a turntable and a light panel. A laptop screen as the light is an idea, not tried.
+- The research's best guess, not built or tested: this way plus a simple model of the frame's parts fitted to the outlines.
+
+## My recommendation for version 1
+
+**1. First step: a real-frame test** (closes the biggest gap: no real frame was tested).
+- Photograph a pair you own from the front, side and top, on a plain background, with this laptop's camera or a phone.
+- Build it with the way 2 code.
+- Check its size against the numbers printed inside the arm and a ruler.
+- Compare the virtual copy with the real one on your camera.
+- Nothing is bought.
+
+**2. Shape:**
+- Way 2 with 3 photos: 2 to 3 simple full-rim frames only.
+- A standard nose-pad shape placed by a rule, because no method rebuilt nose pads.
+- Every frame's size checked automatically against its printed numbers.
+- Each file shrunk to under 3 MB. Not tried yet.
+
+**3. Look, on by default and not a paid extra:**
+- Materials (plastic or metal shine, clear or tinted lenses) chosen per part by hand, and judged by your eye against the real frame.
+- Clear lenses with a soft reflection, the eyes visible through them.
+- A soft shadow of the frame on the face.
+- Simple room light read from the camera picture; small lighting files only.
+- Quality levels per device, chosen by a speed check on the device.
+
+**4. Testing only:** the Khronos sunglasses, with their credit line.
+
+**Left for later:**
+- way 5 for thin metal and rimless frames;
+- sports wrap and clear plastic frames;
+- logos and patterns;
+- tools for shops to make their own frames.
+
+**Dropped:** the AI photo-to-3D model.
+
+**How we judge it:** your eye on your own camera (D5), real frame against virtual copy, plus the numbers: size against the printed size and the ruler. Later, a blind test against real photos.
+
+**Not known yet:**
+- how much drawing time the shadow and the lenses add; not measured;
+- whether way 2 works on real photos at all; the real-frame test answers that.
+
+**Like your size answer (my judgement):** making frames happens before the try-on, not live. The try-on only needs a finished 3D file in one agreed form (glTF, real size in metres), so the frame builder can be its own separate piece, or its own project if you choose.
+
+## Question 3 for you
+
+Do you agree with this for version 1:
+- the real-frame test with your own glasses first;
+- then way 2 with 3 photos, full-rim frames only;
+- hand-set materials;
+- files under 3 MB;
+- the AI model dropped;
+- way 5 later?
+
+Or do you choose another way?
+
+
+
+-----------------------------------------------------------------------------
+
+
+ANS3: 
+
+I saved your answer 3 in [docs/11-STEP1-VERSION1-DECISIONS.md](docs/11-STEP1-VERSION1-DECISIONS.md) as **D10**:
+
+1. **First, a real-frame test.** Photograph your own glasses from the front, side and top, build the 3D copy, check its size against the numbers printed inside the arm and a ruler, and compare it with the real frame on your camera.
+2. **Shape:** build the frames ourselves from 3 photos plus the printed size. Only 2 to 3 simple full-rim frames, with a standard nose pad. The size is checked automatically.
+3. **Files:** each frame under 3 MB.
+4. **Look:**
+   - materials (plastic, metal, lenses) set by hand and judged by your eye;
+   - clear lenses with a soft reflection;
+   - a shadow on the face;
+   - room light.
+5. **Khronos sunglasses:** used for testing only.
+6. **Later:** photos against a lit background behind the frame, for thin metal and rimless frames.
+7. **Dropped:** the AI photo-to-3D model.
+
+All of this is based on computer-made pictures only. The real-frame test will show whether it works on real glasses.
+
+
+
+--------------------------------------------------------------------------------
+
+
+
+step 1 question 4:
+
+
+# Step 1, question 4 (updated after question 3): what must version 1 do, in numbers?
+
+## The problem
+
+We need a finish line for version 1, written as numbers before we build. Without it, "better than Fittingbox" is only words, and we could call it done whenever we like. Each of your words maps to targets we can check:
+- **Real:** targets 6 (arms behind the ears), 9 (the look) and 10 (geometry correct)
+- **Live:** target 2 (every picture shown, no delay)
+- **Speed:** target 1 (start time)
+- **Low latency:** target 2 (delay and lag)
+- **Reliable:** target 3 (the glasses are never lost)
+- **Robust:** target 4 (turns and nods), and the light part of target 3
+- **Scalable:** target 1 (small download) and target 8 (runs on the shopper's own device, nothing sent to a server)
+- **Geometry correct:** target 10, with target 5 (size)
+
+Each target below gives Fittingbox's number (measured on our test rig, report section 8), our prototype's number today, and my proposed target.
+
+## Where each target is measured (new: your rule that computer-made results do not prove a real camera)
+
+**On the test head:** the rendered head through Chrome's fake camera. There the true position of the face is known, so errors can be measured exactly. All numeric targets are measured here.
+
+**On your real camera, with your own face on your laptop (D5):** every target that needs no known truth must also pass here:
+- start time and download (1);
+- pictures per second (2);
+- same size every visit (5);
+- shop-page stop, camera only after consent, failure messages (7);
+- privacy (8);
+- the look (9) and the arms behind the ears (6), judged by your eye.
+
+**By your eye on the real camera:** targets that need the exact true position also get an eye check here: no loss on a fast shake (3), steady on turns and nods (4), geometry correct (10).
+
+**Version 1 is finished only when both pass:** the test head and your real camera. How to measure some of these on the real camera is not built yet, for example the size between visits. That is my judgement, not tested.
+
+## The 10 targets
+
+**1. Fast start (speed, scalable)**
+- **Fittingbox:** 3.4 to 4.9 s after "I agree", over the internet; 14.9 MB downloaded by the first glasses, its frame included (8.24).
+- **Ours today:** 0.43 to 0.54 s with the files on the laptop's own disk (8.59); about 13.7 MB compressed, with no real frame yet (8.58).
+- **Target:**
+  - first glasses within 1.5 s of "Try on";
+  - under 5 MB downloaded by the first glasses, the first frame's file included (a frame file can be up to 3 MB, D10);
+  - usable within about 15 s on a simulated slow mobile network ("Slow 4G"). Fittingbox took about 95 s there (8.31).
+- **Honest status:** the download size fails today, and adding a real frame makes it harder. Leaving the hand tracker out (question 5) would make it smaller, but by how much is not measured. The slow-network test comes after Step 1.
+
+**2. Smooth and no delay (live, low latency)**
+- **Fittingbox:** 15 pictures a second; it holds the picture back 2.2 to 2.4 frames (8.25).
+- **Ours today:** 24 to 30 pictures a second on the processor path (8.62). The picture was 1 frame behind in r18 on the graphics chip path; not measured on the processor path.
+- **Target:** 30 pictures a second; at most 1 frame behind; the glasses trail the face by 0.25 frame or less.
+- **Honest status:** 30 a second is not reached every time on the processor path yet.
+
+**3. Never lose the glasses (reliable)**
+- **Fittingbox:** on a fast head shake, glasses missing in 67 to 83% of pictures, gone about 3 s each time (8.28); in side light, lost for 2.9 s when the head turned to the dark side (8.29).
+- **Ours:** not measured.
+- **Target:**
+  - 0% missing in the fast shake, and less than 5 px error during it;
+  - if the face is ever lost, glasses back within 0.3 s;
+  - no loss in side, dim or back light on the test head;
+  - plus your eye check on the real camera.
+
+**4. Steady on turns and nods (robust)**
+- **Fittingbox:** error 1.3 to 2.2 px on turns, 0.8 to 1.4 px on nods (8.26).
+- **Ours:** not measured.
+- **Target:** error under 1.5 px on turns and nods on the test head, plus your eye check on the real camera.
+
+**5. Same size every visit**
+- **Fittingbox:** the size swung about 10% between three visits of the same head (8.27).
+- **Ours:** not measured; depends on the iris way (D8).
+- **Target:** the same head gets the same frame size within 2% in every session, on the test head and on your face.
+
+**6. Arms behind the ears (real)**
+- **Others:** arms stop short of the ear or lie over it (8.22).
+- **Target:** the arms go behind the ears and rest on them, judged by eye on the test head and on your camera.
+- **Honest status:** no number for this yet.
+
+**7. Shop page and camera**
+- **Target:**
+  - no stop of the shop page over 200 ms (Google's "good" limit);
+  - camera only after the shopper agrees;
+  - every failure (no camera, permission refused) says what went wrong and what to do.
+- **Ours:** the first two pass on the processor path (8.59, 8.57). The failure messages are not built.
+
+**8. The face never leaves the device (scalable, privacy)**
+- **Target:** no face picture or face data is sent anywhere, shown by a network log of each test. Everything runs on the shopper's device, so no server cost grows with users.
+
+**9. The look (real) (updated by D10)**
+- **Target:**
+  - materials set by hand per part: plastic or metal shine, clear or tinted lenses;
+  - clear lenses with a soft reflection, the eyes visible through them;
+  - a soft shadow of the frame on the face;
+  - simple room light read from the camera picture.
+- **How judged:** by your eye, side by side with your own real glasses, on your camera.
+- **Honest status:** not built; drawing time of the shadow and lenses not measured.
+
+**10. Geometry correct (real) (updated by D10)**
+- **Why:** a frame in the wrong place never looks real, however well it is drawn (D1). Others failed exactly here (report 15.3):
+  - Warby Parker pulled its first website try-on; fit "required a bunch of revisions";
+  - Amazon's patent names glasses "floating off the user's face or sinking into the user's face";
+  - Fittingbox's lenses sat 9 to 13 px from the eye centres, mostly below and outside (8.27); ShopAR's sat 17.3 px above the eyes (8.34).
+- **Target A: the frame itself is right.** Every 3D frame is checked against the numbers printed inside its arm before use:
+  - lens width and bridge within ±0.5 mm;
+  - arm length within ±2 mm;
+  - the ISO limits used in the research;
+  - nose pads are the standard shape placed by a rule (D10).
+- **Target B: it sits right on the face.** Checked picture by picture on the test head, whose 3D shape and true head angle are known:
+  - nose pads on the nose, arms on the ears; no part floats off or cuts into the face at any angle;
+  - the frame follows the head's true angle on turns and nods, within a limit in degrees set before the test;
+  - the eyes sit behind the lenses where this frame would really put them, compared with the same 3D frame placed by contact on the 3D head;
+  - plus your eye check on the real camera.
+- **Honest status:**
+  - Not measured. Today the prototype draws a simple frame made in code.
+  - In the research (computer-made pictures only), our frame builder met the ±0.5 mm lens-width limit in only 4 of 7 runs.
+  - Limits on the face in millimetres cannot be set yet: the test head's real size in mm is not fixed, and its eyes are closed (10.6). Until then the limits are in pixels and degrees.
+
+**Not in version 1's targets:** phones, cheap PCs and other browsers. They come later (D2, and your rule that device tests are not part of this stage).
+
+## How the tests run (as agreed, like LeetCode)
+
+- Each test compares a measured number with a limit written before building.
+- Each runs several times, and every run must pass, not the average.
+- The test cases and limits are never changed after a result is seen, and the app is never tuned on the exact cases that judge it.
+- The whole set runs again after every change.
+
+## Where we stand today
+
+- **Failing:** two targets, the download size (1, harder now with a real frame) and 30 pictures a second on the processor path (2).
+- **Not measured:** the shake and the light (3), the turn and nod error (4), the size between visits (5), geometry (10).
+- **No number yet:** targets 6 and 9.
+- **Not built:** nothing is measured on your real camera yet.
+- These targets have not been checked by a separate checker.
+
+## Question 4 for you
+
+Do you agree to update D9 like this?
+- 10 targets.
+- The frame's file counted in the 5 MB.
+- The frame's own size check (±0.5 mm).
+- The look as decided in D10.
+- Version 1 finished only when the targets pass both on the test head and on your real camera, with your eye check.
+
+Or do you want to change anything?
+
+
+___________________________________________________________________________
+
+
+
+step 1 ans4:
+
+I saved your answer 4 in [docs/11-STEP1-VERSION1-DECISIONS.md](docs/11-STEP1-VERSION1-DECISIONS.md) as **D9**, with today's update. Version 1 is finished only when all 10 targets pass:
+
+1. **Fast start:** glasses within 1.5 s of "Try on". Under 5 MB downloaded, including the first frame. Usable within about 15 s on a slow mobile network.
+2. **Smooth:** 30 pictures a second, at most 1 frame of delay, and the glasses do not trail the face.
+3. **Never lose the glasses:** not on a fast head shake, and not in side, dim or back light.
+4. **Steady on turns and nods:** error under 1.5 px.
+5. **Same size every visit:** within 2%.
+6. **Arms behind the ears:** judged by your eye.
+7. **Shop page and camera:** the page never stops over 200 ms, the camera opens only after the shopper agrees, and every failure gives a clear message.
+8. **Privacy:** the face never leaves the device.
+9. **Real look:** materials set by hand, clear lenses with a reflection, a shadow on the face. You judge it against your own glasses.
+10. **Geometry correct:**
+    - Every 3D frame matches the size printed on the frame: lens width and bridge within ±0.5 mm, arm length within ±2 mm.
+    - On the face, the frame sits right: nose pads on the nose, arms on the ears, no floating, and it follows the head's angle.
+
+**Where it must pass:** on both the test head and your real camera, with your eye check.
+
+**How the tests run:** every run must pass, not only the average. The limits are fixed before building and never changed after a result. All tests run again after every change.
+
+**Today:** 2 targets fail (download size and 30 pictures a second), 4 are not measured, and 2 have no number yet.
+
+
+___________________________________________________________________________
+
+
+
+step 1 question 5:
+
+
+# Step 1, question 5: what must version 1 NOT have yet?
+
+## The problem
+
+Question 4 set the finish line: 10 targets, passed on the test head and on your real camera. Question 5 sets the edge of the work: what we leave out on purpose until those 10 pass.
+
+This matters because, by our own measurement:
+- the time budget is 33 ms per picture, and the page's work already takes 27 to 44 ms on the processor (8.62);
+- the download is about 13.7 MB against a 5 MB target, and that target now includes the first frame's file, up to 3 MB (8.58, D9).
+
+Every extra feature adds time per picture, more to download, and new things that can break. Leaving something out does not drop it. It comes after the core passes, with its own test.
+
+## Already in version 1 (decided)
+
+- the live try-on, with the AI on the processor, prepared when the shop page opens (D3, D7);
+- the iris size, kept on the device (D8);
+- the 10 targets, on the test head and your real camera (D9);
+- the real-frame test with your glasses, then 2 to 3 full-rim frames built from 3 photos (D10).
+
+## What I recommend leaving out, and why
+
+1. **Taking the glasses off and on by hand (your hand idea, part B).**
+   - The hand tracker is 7.8 MB and takes 23 to 32 ms per picture on the processor, nearly the whole budget.
+   - Our prototype still failed two of its limits, and it knew only one pinch, not natural handling (14.15b, 14.16).
+   - When: research right after the core passes. It stays on the list.
+2. **Removing the shopper's own real glasses from the picture.**
+   - It is the hardest feature to keep working: Fittingbox logged 13 changes in 27 months, 12 of them fixes (15.9).
+   - In version 1: no removal. What a glasses wearer is told gets decided in the design (options in 10.7).
+3. **A personal 3D face shape kept over visits (4D).** Not tested. The research method that shows it working ran on a top desktop graphics card (13.11).
+4. **Fit while smiling or talking (4D).** What it needs cannot be measured from a webcam today (15.3).
+5. **Hard frame types:** rimless, thin metal, sports wrap, clear plastic. Decided in D10: later.
+6. **Switching the AI to the graphics chip after start.**
+   - On the graphics chip the warm-up froze the shop page for about 2 s.
+   - A tracker started late froze the live picture for about 2 s (8.58, 8.63).
+   - In version 1: AI on the processor only. Drawing uses the graphics chip as usual.
+7. **Phones, phone apps and other browsers.** Later (D2).
+8. **Everything for shops:** tools to make their own frames, a seller dashboard, sales-effect reports, hosting on the shop's own address. There is no seller yet; this is the building stage.
+9. **Anything on a server:** no accounts, no saving or sharing of photos, no face data sent anywhere. This keeps target 8 simple, and no server cost grows with users.
+10. **More than one face in the picture.** In version 1, glasses on one face only, the largest (my judgement; not tested).
+11. **Your team mate's size application.** Joined in when it is ready (D8).
+
+## The one hard choice: a hand passing in front of the glasses (part A)
+
+When a shopper touches their face, real glasses are hidden behind the fingers.
+
+What we know:
+- **We tested six products (14.13; test head and computer-made hand only).** None draws the frame behind the fingers; all six draw it over the hand. Three keep the glasses in place under the hand: Fittingbox, Auglio and Warby Parker.
+- **Doing it right needs the hand tracker:** 7.8 MB, 23 to 32 ms per picture, and a second short stop of the shop page when it warms up, 75 to 97 ms (D7).
+- **Nobody has shown it cheaply.** We found no one drawing fingers correctly around a 2 mm frame arm at low cost (14.5).
+- **Targets 1 and 2 already fail without the hand tracker.** Target 1 got harder now that the frame file counts in the 5 MB.
+
+In section 14.11, before the start-up tests, I judged that part A belongs in the core product. The later tests measured the hand tracker's cost, so I changed my recommendation.
+
+**My recommendation:**
+- **Version 1 has no hand tracker.** That also leaves only one of the two short page stops (D7 idea b).
+- **The glasses must not vanish or jump when a hand covers the face.** This becomes part of target 3, with the limits written earlier: back within 0.3 s after the hand leaves, never in a wrong place (14.12). It is checked on the test head and by your eye on your real camera.
+- **In that moment the frame is drawn over the hand,** as all six products do. That moment does not look real; that is the price.
+- **Part A comes right after version 1 passes,** as the first addition, and it is the base for your hand idea.
+- **If you want part A inside version 1 instead,** we add a hand test to the 10 targets and accept a bigger download and less time per picture.
+
+## Question 5 for you
+
+Do you agree with both of these?
+- Leave items 1 to 11 out of version 1.
+- Version 1 has no hand tracker: the glasses only stay in place when a hand covers the face, and drawing the fingers in front of the frame (part A) comes right after version 1 passes.
+
+Or do you want part A, or anything else, inside version 1?
+
+
+
+
+___________________________________________________________________________
+
+
+
+step 1 question 5 answer:
+
+
+I saved your answer 5 in [docs/11-STEP1-VERSION1-DECISIONS.md](docs/11-STEP1-VERSION1-DECISIONS.md) as **D11**:
+
+- **No hand tracker in version 1.** When a hand covers the face, the glasses stay in place but are drawn over the fingers.
+- **First job after version 1:** draw the fingers in front of the frame.
+- **Postponed, not removed:** these 11 points stay out of version 1 for now. We complete all of them after version 1:
+  1. Taking the glasses off and on by hand.
+  2. Removing the shopper's own glasses from the picture.
+  3. 4D: a personal face shape kept over visits.
+  4. 4D: fit while smiling or talking.
+  5. Hard frames: rimless, thin metal, sports, clear plastic.
+  6. Switching the AI to the graphics chip.
+  7. Phones and other browsers.
+  8. Tools for shops.
+  9. Server parts.
+  10. More than one face in the picture.
+  11. Your team mate's size app.
+- **Launch:** only after version 1 and all 11 points are complete. Until then the product is in the development stage.
+
+
+
+
+___________________________________________________________________________
+
+
+
+open question after still step 1 q5
+
+
+Yes, for **what** version 1 must do: the scope, the 10 targets and what is left out (D1 to D11). No, for **how** we build it. We have not discussed the technical way to reach most targets, and several are failing or not measured.
+
+**Not yet discussed (technical "how"):**
+1. **Download under 5 MB, frame included (target 1).** We are at about 13.7 MB today. How to cut it (smaller models, loading in parts, compression) is not discussed.
+2. **30 pictures a second on the processor (target 2).** We reach 24 to 30 today. The way (on the page, in a separate thread, a pipelined loop) waits for the 0.1 s stop test.
+3. **Never lose the glasses, steady on turns (targets 3, 4).** How to smooth the movement, and how to recover within 0.3 s, including when a hand covers the face without a hand tracker. Not discussed.
+4. **Real size from the iris (target 5).** It needs the camera's focal length, which a web page does not get directly. How to get it is open (docs/10 D1).
+5. **Arms behind the ears (target 6).** Google's face tracker has no ear points. How we find the ears is open (docs/10 D3).
+6. **The look (target 9).** How to draw the shadow and the lenses, and what that costs in time per picture. Not discussed or measured.
+7. **Geometry correct (target 10).** How to place the frame by contact with the nose. Not discussed.
+8. **Frames (D10).** Does way 2 work on real photos, how do we shrink files under 3 MB, and what is the nose-pad rule? This needs the real-frame test.
+9. **Measuring on your real camera (D9).** How to measure pictures a second and size between visits on a real camera. Not built.
+10. **The software design.** How the pieces fit: the tracker, the size part (swappable for your team mate's app), the frame builder as a separate piece, the drawing, and the tests. Not discussed.
+
+**My recommendation:**
+1. **First, the 3 technical jobs, because their results decide several of the points above:**
+   - the 0.1 s stop test (decides point 2);
+   - the slow-network test (point 1);
+   - the real-frame test (point 8).
+   The first two need nothing from you. The third needs photos of your glasses: front, side and top, on a plain background, plus the numbers printed inside one arm.
+2. **Then Step 2, technical design:** one question at a time like Step 1, each explained with evidence and a recommendation. The failing targets come first (download size, 30 pictures a second), then size, ears, look and geometry, and last the overall software design. Your answers go in a new file, `docs/12-STEP2-TECHNICAL-DESIGN.md`.
+
+Say go, and I start the two laptop tests now, with the monitors watching them.
+
+
+
+
+LIVE 3D GLASSES TRY-ON (better than Fittingbox)
+│
+├── 1. R&D ................................................ DONE
+│      report: docs/07 (problem, market, tests, 8a to 8f)
+│
+├── 2. STEP 1: WHAT version 1 does ......................... DONE (D1 to D11)
+│      ├── D7  Start-up: AI ready when the page opens, on the processor
+│      ├── D8  Size: iris now ── later: team mate's size app
+│      ├── D9  Finish line: 10 targets (test head + your real camera)
+│      ├── D10 Frames: real-frame test first, then 3 photos + printed size
+│      └── D11 Left out for now: 11 points (postponed, NOT removed)
+│
+├── 3. NEXT: 3 technical jobs ......................... WAITING FOR "GO"
+│      ├── 0.1 s page-stop test ......... decides how we reach 30 pictures/s
+│      ├── slow-network test ............ decides how we reach 5 MB
+│      └── real-frame test .............. decides the frame builder
+│             (needs: photos of your glasses + numbers inside the arm)
+│
+├── 4. STEP 2: HOW to build (technical design) ............. NOT STARTED
+│      ├── Download under 5 MB ............ FAILS today (13.7 MB)
+│      ├── 30 pictures a second ........... FAILS today (24 to 30)
+│      ├── Never lose / steady on turns ... not measured
+│      ├── Iris size (camera focal length)  open
+│      ├── Ears, so arms go behind them ... open
+│      ├── Look: shadow and lenses ........ open
+│      ├── Frame sits right on the nose ... open
+│      ├── Frame files under 3 MB ......... needs the real-frame test
+│      ├── Measuring on your real camera .. not built
+│      └── Software design (how the pieces connect)
+│
+├── 5. BUILD VERSION 1 ── pass all 10 targets (test head + your camera)
+│
+├── 6. AFTER VERSION 1
+│      ├── first: fingers drawn in front of the frame
+│      └── then all 11 points: hand idea, 4D, glasses removal,
+│          hard frames, graphics chip, phones, shop tools, server,
+│          many faces, team mate's size app
+│
+└── 7. LAUNCH ── only when version 1 + all 11 points are done
+
+   (Business plan: separate step, later; not discussed yet)
+
+
+
+
+
+
+   ___________________________________________________________________________
+
+
+
+
+
+   NOW ──► 1. Three technical jobs (facts the design needs)
+        │   ├── 0.1 s page-stop test ... on the page or a separate thread?
+        │   ├── slow-network test ...... how to load under 5 MB
+        │   └── real-frame test ........ does the frame builder work on real photos?
+        │
+        ▼
+        2. HIGH-LEVEL DESIGN (HLD): one document, the whole application
+        │   - the parts, what each does, and how they connect
+        │   - which of the 10 targets each part is responsible for
+        │   - the time budget per part (the 33 ms split between parts)
+        │   - the folder layout for the code
+        │   I write it; you review it question by question, like Step 1
+        │
+        ▼
+        3. LOW-LEVEL DESIGN (LLD): one document per part
+        │   - exact inputs and outputs, file formats, error cases
+        │   - its own tests and pass limits, written before coding
+        │
+        ▼
+        4. CODING, part by part. Each part passes its own tests
+           before it is connected to the others.
+
+
+
+
+
+
+
+
+
+ OFFLINE (before the try-on)            LIVE (in the shopper's browser)
+ ───────────────────────────            ───────────────────────────────
+ [G] Frame builder                      [A] Start-up loader (D7)
+     3 photos + printed size               downloads + warms up the AI
+     → 3D frame file (real size)               │
+     → size check ±0.5 mm                      ▼
+          │                             [B] Camera + consent (target 7)
+          ▼                                    │
+ [F] Frame files (glTF, metres) ──────┐       ▼
+                                      │ [C] Face tracker + smoothing
+ [D] Size part (iris now;             │     (targets 2, 3, 4)
+     team mate's app later) ────────┐ │        │
+                                    ▼ ▼        ▼
+                                [E] Placement: nose, ears, angle
+                                    (targets 5, 6, 10)
+                                         │
+                                         ▼
+                                [H] Drawing: frame, lenses, shadow,
+                                    light, arms hidden behind head
+                                    (target 9)
+                                         │
+                                         ▼
+                                [I] Shown inside the shop page
+                                    (no freeze, target 7)
+
+ [J] Test rig: test head + your real camera; runs all 10 targets after every change
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ************************************************************************
+
+
+this is seprate part of the project - sub project 
+
+ now buddy this is important to build 3d live frame what 
+ actuall output needed is this thing .
+
+ The real output, before any 3D, is **one list of numbers and labels per frame**. Once that list exists, building the 3D frame from it is the easy part.
+
+**What the list holds for each frame**
+
+1. **Lens:** lens width, lens height, and the lens shape (round, square, cat-eye, as an outline curve).
+2. **Bridge:** bridge width, bridge height and bridge shape.
+3. **Front:** total front width; rim thickness at top, bottom and sides; rim depth (front-to-back); front curve (wrap); front tilt.
+4. **Nose pads:** present or not; if present, their position and size.
+5. **Hinge:** position and size.
+6. **Temple (arm):** total length, length before the bend, bend angle, thickness and width, and how wide it opens.
+7. **Look:** material (plastic or metal), colour, see-through or not, matte or shiny.
+8. **For every value:** where it came from (listed by the seller / read from the photo shape / my guess) and how sure it is.
+
+**What I assumed before, and where I was wrong**
+
+1. That millimetres can come from photos. Wrong, the root mistake (mistake 37).
+2. That the final ±0.5 mm limit is the target for every test. Wrong: your target was less error.
+3. That I needed exact camera and lens details. Wrong: I was changing the problem instead of solving it.
+4. That the photos would include a ruler or board. Wrong: same mistake as 3.
+5. That the sellers' numbers are all true. Wrong: 4 of the 19 frames have a front width that can't be right next to their lens and bridge sizes.
+6. That 3 or 4 photos with no top view are enough to read depth and curve. Wrong: depth and curve can't be seen without a top or side view, so those values need a labelled guess.
+7. That the 3D model is the output. Wrong: the number list above is the output, and the 3D is only drawn from it.
+
+Nothing is running. Tell me what is wrong or missing in this list.
+
+
+
+
+*********************************************************************

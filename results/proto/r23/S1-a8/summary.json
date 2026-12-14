@@ -1,0 +1,315 @@
+{
+ "run": "S1-a8",
+ "page": "r23",
+ "mode": "B",
+ "extra": "fdel=CPU;nohand=1;warmlate=1",
+ "clickAtMs": 8000,
+ "clickFrom": "load",
+ "net": "none",
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 13.4,
+ "machine_busy_median_pct": 28.8,
+ "machine_busy_max_pct": 65.9,
+ "page_status": "saved",
+ "probes_sent": 11,
+ "probes_answered": 11,
+ "load_event_ms": 97.4,
+ "click_page_ms": 8109.1,
+ "click_after_load_ms": 8011.7,
+ "click_handler_delay_ms": 2.8,
+ "preload_state_at_click": "done",
+ "click_to_first_glasses_ms": 577.0,
+ "page_open_to_first_glasses_ms": 8686.1,
+ "split": {
+  "handler_ms": 2.8,
+  "import_done_ms": null,
+  "models_ready_ms": 3.6,
+  "camera_asked_ms": 4.0,
+  "late_warm_start_ms": 4.7,
+  "late_warm_done_ms": 114.8,
+  "camera_stream_ms": 134.3,
+  "camera_playing_ms": 176.7,
+  "drawing_ready_ms": 300.2,
+  "first_picture_ms": 359.0,
+  "first_face_ms": 403.9,
+  "first_glasses_ms": 577.0
+ },
+ "prepare_times_page_ms": {
+  "startAt": 410.4,
+  "faceModelAt": 561.2,
+  "faceWarmDeferred": 1,
+  "endAt": 561.9,
+  "faceWarmAt": 8223.9
+ },
+ "frame_load": null,
+ "preload": {
+  "startAt": 108.5,
+  "filesAt": 351.9,
+  "importAt": 410.2,
+  "doneAt": 561.9,
+  "clickedBeforeDone": false,
+  "error": null
+ },
+ "preload_done_before_click": true,
+ "preload_done_page_ms": 561.9,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 1,
+ "webgl_contexts_total": 2,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "chrome_mem_before_click": {
+  "count": 14,
+  "workingSetMB": 884.8,
+  "privateMB": 481.9
+ },
+ "before_click": {
+  "from_ms": 0,
+  "to_ms": 8109.1,
+  "longtasks": [
+   [
+    5401.2,
+    111
+   ]
+  ],
+  "longtask_count": 1,
+  "longest_task_ms": 111,
+  "anim_frames": 476,
+  "anim_longest_gap_ms": 83.2,
+  "probes": 11,
+  "probe_sent_to_frame_median_ms": 6.9,
+  "probe_sent_to_frame_max_ms": 17.4
+ },
+ "probe_window": {
+  "from_ms": 97.4,
+  "to_ms": 3109.1,
+  "longtasks": [],
+  "longtask_count": 0,
+  "longest_task_ms": 0,
+  "anim_frames": 180,
+  "anim_longest_gap_ms": 33.2,
+  "probes": 11,
+  "probe_sent_to_frame_median_ms": 6.9,
+  "probe_sent_to_frame_max_ms": 17.4
+ },
+ "click_to_glasses": {
+  "from_ms": 8109.1,
+  "to_ms": 8686.1,
+  "longtasks": [
+   [
+    8111.3,
+    114
+   ],
+   [
+    8285.8,
+    123
+   ],
+   [
+    8467,
+    221
+   ]
+  ],
+  "longtask_count": 3,
+  "longest_task_ms": 221,
+  "anim_frames": 13,
+  "anim_longest_gap_ms": 216.9,
+  "probes": 0,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "after_glasses_8s": {
+  "from_ms": 8686.1,
+  "to_ms": 16686.1,
+  "longtasks": [
+   [
+    9862.2,
+    50
+   ],
+   [
+    9912.7,
+    66
+   ]
+  ],
+  "longtask_count": 2,
+  "longest_task_ms": 66,
+  "anim_frames": 393,
+  "anim_longest_gap_ms": 66.7,
+  "probes": 0,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "tryon_8s": {
+  "pictures": 234,
+  "pictures_per_s": 29.25,
+  "total_ms_median": 23.6,
+  "face_ms_median": 22.8,
+  "total_ms_p90": 32.7,
+  "longest_gap_ms": 64.1,
+  "face_found_share": 1.0
+ },
+ "longtasks_all": [
+  [
+   5401.2,
+   111
+  ],
+  [
+   8111.3,
+   114
+  ],
+  [
+   8285.8,
+   123
+  ],
+  [
+   8467,
+   221
+  ],
+  [
+   9862.2,
+   50
+  ],
+  [
+   9912.7,
+   66
+  ]
+ ],
+ "longest_task_whole_run_ms": 221,
+ "bytes_before_click": {
+  "tryon_wire": 19940569,
+  "tryon_body_wire": 19937569,
+  "tryon_unpacked": 19937569,
+  "shop_wire": 819488,
+  "shop_unpacked": 817688,
+  "files": 16
+ },
+ "bytes_by_first_glasses": {
+  "tryon_wire": 19940569,
+  "tryon_body_wire": 19937569,
+  "tryon_unpacked": 19937569,
+  "shop_wire": 819488,
+  "shop_unpacked": 817688,
+  "files": 16
+ },
+ "bytes_whole_run": {
+  "tryon_wire": 19940569,
+  "tryon_body_wire": 19937569,
+  "tryon_unpacked": 19937569,
+  "shop_wire": 819488,
+  "shop_unpacked": 817688,
+  "files": 16
+ },
+ "worker_resources_seen": 0,
+ "tryon_files": [
+  {
+   "name": "/favicon.ico",
+   "wire": 309,
+   "body": 9,
+   "unpacked": 9,
+   "start": 99.4,
+   "end": 112.9,
+   "where": "page"
+  },
+  {
+   "name": "/gl/vendor/three.module.min.js",
+   "wire": 670981,
+   "body": 670681,
+   "unpacked": 670681,
+   "start": 109.9,
+   "end": 134.8,
+   "where": "page"
+  },
+  {
+   "name": "/mp/vision_bundle.mjs",
+   "wire": 156108,
+   "body": 155808,
+   "unpacked": 155808,
+   "start": 148.8,
+   "end": 156.1,
+   "where": "page"
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.js",
+   "wire": 337257,
+   "body": 336957,
+   "unpacked": 336957,
+   "start": 169.6,
+   "end": 183.1,
+   "where": "page"
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.wasm",
+   "wire": 14936833,
+   "body": 14936533,
+   "unpacked": 14936533,
+   "start": 186.5,
+   "end": 296.4,
+   "where": "page"
+  },
+  {
+   "name": "/models/face_landmarker.task",
+   "wire": 3758896,
+   "body": 3758596,
+   "unpacked": 3758596,
+   "start": 318.8,
+   "end": 339,
+   "where": "page"
+  },
+  {
+   "name": "/r23/app.js",
+   "wire": 48524,
+   "body": 48224,
+   "unpacked": 48224,
+   "start": 368.9,
+   "end": 374,
+   "where": "page"
+  },
+  {
+   "name": "/r23/gesture.js",
+   "wire": 18332,
+   "body": 18032,
+   "unpacked": 18032,
+   "start": 376.4,
+   "end": 380.2,
+   "where": "page"
+  },
+  {
+   "name": "/r23/pinch.js",
+   "wire": 4173,
+   "body": 3873,
+   "unpacked": 3873,
+   "start": 376.4,
+   "end": 383.2,
+   "where": "page"
+  },
+  {
+   "name": "/r23/glasses.js",
+   "wire": 9156,
+   "body": 8856,
+   "unpacked": 8856,
+   "start": 376.5,
+   "end": 391.6,
+   "where": "page"
+  }
+ ],
+ "server": {
+  "compress": false,
+  "files": 15,
+  "tryon_sent": 19937560,
+  "tryon_unpacked": 19937560,
+  "shop_sent": 817688,
+  "encodings": [
+   "None"
+  ],
+  "accept_encoding": [
+   "gzip, deflate, br, zstd"
+  ]
+ }
+}

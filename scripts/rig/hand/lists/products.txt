@@ -1,0 +1,12 @@
+# r15 product runs (limits in docs/research/r15-test-hand-over-eyes.md section 4, written 12:06)
+# (H-front-1 at 12:30 FAILED: the driver scrolled the page; re-run as H-front-1r after the fix of 12:38)
+# 80 s each: the hand video loops every 35 s, so up to six hand events per run. Fresh profile.
+fittingbox-base.json run=H-front-1r video=head-v2-hand-front recordS=80
+fittingbox-base.json run=H-front-2 video=head-v2-hand-front recordS=80
+fittingbox-base.json run=H-front-3 video=head-v2-hand-front recordS=80
+fittingbox-base.json run=H-turn-1 video=head-v2-hand-turn recordS=80
+products\auglio.json run=H-front-1 video=head-v2-hand-front recordS=80
+products\shopar.json run=H-front-1 video=head-v2-hand-front recordS=80
+products\jeeliz.json run=H-front-1 video=head-v2-hand-front recordS=80
+products\warbyparker.json run=H-front-1 video=head-v2-hand-front recordS=90
+products\trylive.json run=H-front-1 video=head-v2-hand-front recordS=110

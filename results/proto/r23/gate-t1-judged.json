@@ -1,0 +1,23 @@
+﻿{
+    "label":  "t1-judged",
+    "time":  "2026-12-13 02:09:04",
+    "committedMB":  24366,
+    "commitLimitMB":  31264,
+    "freeRamMB":  4162,
+    "cFreeMB":  1363,
+    "eFreeMB":  10837,
+    "gateOpen":  true,
+    "ownerChrome":  {
+                        "pid":  34632,
+                        "running":  true,
+                        "processes":  9,
+                        "cpuSecondsIn3s":  0
+                    },
+    "projectProcesses":  [
+                             "40152 powershell.exe \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -ExecutionPolicy Bypass -File \"E:\\hare ",
+                             "12216 node.exe \"C:\\Program Files\\nodejs\\node.exe\" \"E:\\hare krishna\\stratup\\try-ON\\scripts\\proto\\r23\\serve-r23.js\" ",
+                             "9128 bash.exe \"C:\\Program Files\\Git\\bin\\bash.exe\" -c \"source /d/claude-config/shell-snapshots/snapshot-bash-1796926095198-of",
+                             "4816 bash.exe \"C:\\Program Files\\Git\\bin\\..\\usr\\bin\\bash.exe\" -c \"source /d/claude-config/shell-snapshots/snapshot-bash-17969",
+                             "23264 powershell.exe \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -ExecutionPolicy Bypass -File \"E:\\hare "
+                         ]
+}

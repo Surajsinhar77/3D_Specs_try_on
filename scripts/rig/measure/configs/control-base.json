@@ -1,0 +1,17 @@
+{
+  "product": "control",
+  "run": "unnamed",
+  "url": "http://127.0.0.1:8791/rig/measure/control.html?video=head-v1-front",
+  "video": "head-v1-front",
+  "port": 9334,
+  "profile": "measure-a",
+  "window": [1280, 860],
+  "start": { "texts": ["I agree"], "timeoutS": 30 },
+  "waitAfterLoadMs": 2000,
+  "cpu": 1,
+  "network": null,
+  "recordS": 40,
+  "reference": true,
+  "referenceAfterGumMs": 3000,
+  "screencast": { "quality": 80, "maxWidth": 1280, "maxHeight": 1280 }
+}

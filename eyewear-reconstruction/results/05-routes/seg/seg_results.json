@@ -1,0 +1,203 @@
+{
+ "model": "EfficientSAM-Ti ONNX (encoder 24,799,761 + decoder 16,565,728 bytes)",
+ "threads": "onnxruntime default",
+ "seconds_load": 0.6764612197875977,
+ "images": [
+  {
+   "name": "lerobot_t3",
+   "size": [
+    640,
+    480
+   ],
+   "eye_box": [
+    125,
+    368,
+    325,
+    450
+   ],
+   "seconds_encoder": 1.546743392944336,
+   "prompts": {
+    "auto": {
+     "seconds_decoder": 0.2026357650756836,
+     "pred_iou": 0.9567344784736633,
+     "mask_pixels": 203447,
+     "share_of_image": 0.6622623697916666,
+     "share_of_eye_box": 0.5160365853658536,
+     "share_of_mask_inside_eye_box": 0.04159805747934352
+    },
+    "eye": {
+     "seconds_decoder": 0.20798182487487793,
+     "pred_iou": 0.9249398112297058,
+     "mask_pixels": 6614,
+     "share_of_image": 0.021529947916666667,
+     "share_of_eye_box": 0.4032926829268293,
+     "share_of_mask_inside_eye_box": 1.0
+    }
+   }
+  },
+  {
+   "name": "lerobot_t10",
+   "size": [
+    640,
+    480
+   ],
+   "eye_box": [
+    165,
+    220,
+    380,
+    412
+   ],
+   "seconds_encoder": 1.5999457836151123,
+   "prompts": {
+    "auto": {
+     "seconds_decoder": 0.03298592567443848,
+     "pred_iou": 0.7846689224243164,
+     "mask_pixels": 162643,
+     "share_of_image": 0.5294368489583333,
+     "share_of_eye_box": 0.4119186046511628,
+     "share_of_mask_inside_eye_box": 0.10454799776196946
+    },
+    "eye": {
+     "seconds_decoder": 0.10832643508911133,
+     "pred_iou": 0.8155155181884766,
+     "mask_pixels": 8690,
+     "share_of_image": 0.028287760416666665,
+     "share_of_eye_box": 0.21022286821705427,
+     "share_of_mask_inside_eye_box": 0.9986191024165708
+    }
+   }
+  },
+  {
+   "name": "lerobot_t20",
+   "size": [
+    640,
+    480
+   ],
+   "eye_box": [
+    238,
+    200,
+    460,
+    452
+   ],
+   "seconds_encoder": 1.7094666957855225,
+   "prompts": {
+    "auto": {
+     "seconds_decoder": 0.10645771026611328,
+     "pred_iou": 0.7116369605064392,
+     "mask_pixels": 172410,
+     "share_of_image": 0.56123046875,
+     "share_of_eye_box": 0.5351601601601602,
+     "share_of_mask_inside_eye_box": 0.1736500203004466
+    },
+    "eye": {
+     "seconds_decoder": 0.3137960433959961,
+     "pred_iou": 0.7411444783210754,
+     "mask_pixels": 6531,
+     "share_of_image": 0.021259765625,
+     "share_of_eye_box": 0.11674174174174175,
+     "share_of_mask_inside_eye_box": 1.0
+    }
+   }
+  },
+  {
+   "name": "owner_002_front",
+   "size": [
+    1280,
+    720
+   ],
+   "eye_box": [
+    360,
+    180,
+    750,
+    455
+   ],
+   "seconds_encoder": 2.444923162460327,
+   "prompts": {
+    "auto": {
+     "seconds_decoder": 0.19815874099731445,
+     "pred_iou": 0.6402958631515503,
+     "mask_pixels": 171921,
+     "share_of_image": 0.18654622395833334,
+     "share_of_eye_box": 0.056354312354312354,
+     "share_of_mask_inside_eye_box": 0.03515568197020725
+    },
+    "eye": {
+     "seconds_decoder": 0.24563384056091309,
+     "pred_iou": 0.7011926770210266,
+     "mask_pixels": 12415,
+     "share_of_image": 0.013471137152777778,
+     "share_of_eye_box": 0.11575757575757575,
+     "share_of_mask_inside_eye_box": 1.0
+    }
+   }
+  },
+  {
+   "name": "owner_005_threequarter",
+   "size": [
+    1280,
+    720
+   ],
+   "eye_box": [
+    375,
+    140,
+    930,
+    460
+   ],
+   "seconds_encoder": 1.8686974048614502,
+   "prompts": {
+    "auto": {
+     "seconds_decoder": 0.22992992401123047,
+     "pred_iou": 0.6569896340370178,
+     "mask_pixels": 388218,
+     "share_of_image": 0.42124348958333335,
+     "share_of_eye_box": 0.6409177927927928,
+     "share_of_mask_inside_eye_box": 0.29320381847312593
+    },
+    "eye": {
+     "seconds_decoder": 0.12581348419189453,
+     "pred_iou": 0.6309171915054321,
+     "mask_pixels": 25720,
+     "share_of_image": 0.027907986111111113,
+     "share_of_eye_box": 0.14202702702702702,
+     "share_of_mask_inside_eye_box": 0.9807153965785381
+    }
+   }
+  },
+  {
+   "name": "owner_011_back",
+   "size": [
+    1280,
+    720
+   ],
+   "eye_box": [
+    340,
+    215,
+    1040,
+    690
+   ],
+   "seconds_encoder": 2.136037588119507,
+   "prompts": {
+    "auto": {
+     "seconds_decoder": 0.18187403678894043,
+     "pred_iou": 0.7407156229019165,
+     "mask_pixels": 336281,
+     "share_of_image": 0.36488823784722224,
+     "share_of_eye_box": 0.3558015037593985,
+     "share_of_mask_inside_eye_box": 0.3518010235487583
+    },
+    "eye": {
+     "seconds_decoder": 0.0843973159790039,
+     "pred_iou": 0.44036245346069336,
+     "mask_pixels": 10030,
+     "share_of_image": 0.010883246527777777,
+     "share_of_eye_box": 0.030165413533834586,
+     "share_of_mask_inside_eye_box": 1.0
+    }
+   }
+  }
+ ],
+ "peak_memory": {
+  "peak_working_set_mb": 1142.71875,
+  "peak_commit_mb": 1813.5234375
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "run": "T1-a-2-1",
+ "page": "r23",
+ "mode": "B",
+ "extra": "fdel=CPU;nohand=1;warmlate=1",
+ "clickAtMs": 2000,
+ "clickFrom": "load",
+ "net": "none",
+ "validity": "VALID",
+ "notes": [],
+ "machine_busy_before_pct": 13.4,
+ "machine_busy_median_pct": 16.5,
+ "machine_busy_max_pct": 52.5,
+ "page_status": "saved",
+ "probes_sent": 0,
+ "probes_answered": 0,
+ "load_event_ms": 46.8,
+ "click_page_ms": 2053,
+ "click_after_load_ms": 2006.2,
+ "click_handler_delay_ms": 4,
+ "preload_state_at_click": "done",
+ "click_to_first_glasses_ms": 473.8,
+ "page_open_to_first_glasses_ms": 2526.8,
+ "split": {
+  "handler_ms": 4,
+  "import_done_ms": null,
+  "models_ready_ms": 4.3,
+  "camera_asked_ms": 4.5,
+  "late_warm_start_ms": 4.7,
+  "late_warm_done_ms": 102.9,
+  "camera_stream_ms": 126.8,
+  "camera_playing_ms": 161,
+  "drawing_ready_ms": 265,
+  "first_picture_ms": 286.2,
+  "first_face_ms": 332.8,
+  "first_glasses_ms": 473.8
+ },
+ "prepare_times_page_ms": {
+  "startAt": 279.2,
+  "faceModelAt": 426.5,
+  "faceWarmDeferred": 1,
+  "endAt": 427.2,
+  "faceWarmAt": 2155.9
+ },
+ "frame_load": null,
+ "preload": {
+  "startAt": 58.2,
+  "filesAt": 238.5,
+  "importAt": 279.1,
+  "doneAt": 427.2,
+  "clickedBeforeDone": false,
+  "error": null
+ },
+ "preload_done_before_click": true,
+ "preload_done_page_ms": 427.2,
+ "camera_requests_before_click": 0,
+ "camera_requests_total": 1,
+ "device_lists_before_click": 0,
+ "webgl_contexts_before_click": 1,
+ "webgl_contexts_total": 2,
+ "webgl_lost": 0,
+ "page_errors": [],
+ "loop_errors": 0,
+ "tryon_status": "running",
+ "tryon_error": null,
+ "camera_tracks_at_end": [
+  "live"
+ ],
+ "chrome_mem_before_click": null,
+ "before_click": {
+  "from_ms": 0,
+  "to_ms": 2053,
+  "longtasks": [
+   [
+    376,
+    50
+   ]
+  ],
+  "longtask_count": 1,
+  "longest_task_ms": 50,
+  "anim_frames": 119,
+  "anim_longest_gap_ms": 33.4,
+  "probes": 0,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "click_to_glasses": {
+  "from_ms": 2053,
+  "to_ms": 2526.8,
+  "longtasks": [
+   [
+    2056.1,
+    102
+   ],
+   [
+    2213.9,
+    104
+   ],
+   [
+    2337.8,
+    191
+   ]
+  ],
+  "longtask_count": 3,
+  "longest_task_ms": 191,
+  "anim_frames": 11,
+  "anim_longest_gap_ms": 183.3,
+  "probes": 0,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "after_glasses_8s": {
+  "from_ms": 2526.8,
+  "to_ms": 10526.8,
+  "longtasks": [],
+  "longtask_count": 0,
+  "longest_task_ms": 0,
+  "anim_frames": 476,
+  "anim_longest_gap_ms": 33.3,
+  "probes": 0,
+  "probe_sent_to_frame_median_ms": null,
+  "probe_sent_to_frame_max_ms": null
+ },
+ "tryon_8s": {
+  "pictures": 240,
+  "pictures_per_s": 30.0,
+  "total_ms_median": 15.6,
+  "face_ms_median": 14.9,
+  "total_ms_p90": 20.7,
+  "longest_gap_ms": 59.3,
+  "face_found_share": 1.0
+ },
+ "longtasks_all": [
+  [
+   376,
+   50
+  ],
+  [
+   2056.1,
+   102
+  ],
+  [
+   2213.9,
+   104
+  ],
+  [
+   2337.8,
+   191
+  ]
+ ],
+ "longest_task_whole_run_ms": 191,
+ "bytes_before_click": {
+  "tryon_wire": 19940260,
+  "tryon_body_wire": 19937560,
+  "tryon_unpacked": 19937560,
+  "shop_wire": 819488,
+  "shop_unpacked": 817688,
+  "files": 15
+ },
+ "bytes_by_first_glasses": {
+  "tryon_wire": 19940260,
+  "tryon_body_wire": 19937560,
+  "tryon_unpacked": 19937560,
+  "shop_wire": 819488,
+  "shop_unpacked": 817688,
+  "files": 15
+ },
+ "bytes_whole_run": {
+  "tryon_wire": 19940260,
+  "tryon_body_wire": 19937560,
+  "tryon_unpacked": 19937560,
+  "shop_wire": 819488,
+  "shop_unpacked": 817688,
+  "files": 15
+ },
+ "worker_resources_seen": 0,
+ "tryon_files": [
+  {
+   "name": "/gl/vendor/three.module.min.js",
+   "wire": 670981,
+   "body": 670681,
+   "unpacked": 670681,
+   "start": 58.8,
+   "end": 76.1,
+   "where": "page"
+  },
+  {
+   "name": "/mp/vision_bundle.mjs",
+   "wire": 156108,
+   "body": 155808,
+   "unpacked": 155808,
+   "start": 89.2,
+   "end": 92.6,
+   "where": "page"
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.js",
+   "wire": 337257,
+   "body": 336957,
+   "unpacked": 336957,
+   "start": 105.6,
+   "end": 110.3,
+   "where": "page"
+  },
+  {
+   "name": "/mp/wasm/vision_wasm_internal.wasm",
+   "wire": 14936833,
+   "body": 14936533,
+   "unpacked": 14936533,
+   "start": 122,
+   "end": 194.8,
+   "where": "page"
+  },
+  {
+   "name": "/models/face_landmarker.task",
+   "wire": 3758896,
+   "body": 3758596,
+   "unpacked": 3758596,
+   "start": 205.4,
+   "end": 219.6,
+   "where": "page"
+  },
+  {
+   "name": "/r23/app.js",
+   "wire": 48524,
+   "body": 48224,
+   "unpacked": 48224,
+   "start": 255.6,
+   "end": 258.9,
+   "where": "page"
+  },
+  {
+   "name": "/r23/gesture.js",
+   "wire": 18332,
+   "body": 18032,
+   "unpacked": 18032,
+   "start": 260.7,
+   "end": 262.4,
+   "where": "page"
+  },
+  {
+   "name": "/r23/pinch.js",
+   "wire": 4173,
+   "body": 3873,
+   "unpacked": 3873,
+   "start": 260.7,
+   "end": 264.1,
+   "where": "page"
+  },
+  {
+   "name": "/r23/glasses.js",
+   "wire": 9156,
+   "body": 8856,
+   "unpacked": 8856,
+   "start": 260.8,
+   "end": 265.3,
+   "where": "page"
+  }
+ ],
+ "server": {
+  "compress": false,
+  "files": 15,
+  "tryon_sent": 19937560,
+  "tryon_unpacked": 19937560,
+  "shop_sent": 817688,
+  "encodings": [
+   "None"
+  ],
+  "accept_encoding": [
+   "gzip, deflate, br, zstd"
+  ]
+ }
+}

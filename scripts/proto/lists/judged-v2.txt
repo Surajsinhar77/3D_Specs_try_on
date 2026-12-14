@@ -1,0 +1,12 @@
+# r17 version 2 rig runs (limits: docs/research/r17-prototype-hand-gesture-glasses.md section 7, written before these runs)
+# change A only (B switched off with hold=0), no screenshots: what A does to speed
+run=V2a-N1-speed video=head-v3-pinch shotEveryMs=0 extra=hold=0
+# changes A and B (the page's defaults now)
+run=V2-N1 video=head-v3-pinch shotEveryMs=0
+run=V2-P1 video=head-v3-pinch
+run=V2-T1 video=head-v3-touch
+# R1's video: B was designed from it, so this run does not judge B
+run=V2-R1 video=head-v3-pinch-turn
+# fresh video, made after B was written: judges B
+run=V2-R2 video=head-v3-pinch-turn-r
+run=V2-S4 video=head-v3-pinch cpu=4

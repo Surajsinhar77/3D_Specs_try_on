@@ -1,0 +1,4 @@
+# r20 smoke list 2 (design check, NOT judged), written just before 22:54:23 (clock at its start), after smoke 1 showed that W (worker, GPU)
+# has 0 long tasks but the strip still stops 333 to 567 ms during the worker's warm-ups: try the
+# CPU path in the worker
+run=WS4-Wcpu15 mode=W clickAtMs=15000 probe=1 approach=1 rdir=warmup extra=fdel=CPU;hdel=CPU

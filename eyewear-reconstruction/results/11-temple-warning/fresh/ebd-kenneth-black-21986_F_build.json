@@ -1,0 +1,179 @@
+{
+ "id": "ebd-kenneth-black-21986",
+ "variant": "F",
+ "scale_input": {
+  "W": 134.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7676_0.jpg",
+  "side": "pl7676_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7676_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 111.0
+  },
+  "front_px_box": [
+   143,
+   208,
+   2257,
+   993
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2115.0,
+  "c_px": 1065.5018770513734,
+  "mm_per_px_front": 0.06335697399527186,
+  "u0": 1206.25,
+  "v_nose": 443.0,
+  "boxes_px": {
+   "L": [
+    1364,
+    266,
+    2114,
+    951
+   ],
+   "R": [
+    295,
+    264,
+    1052,
+    949
+   ]
+  },
+  "bridge_cols": [
+   1052,
+   1364
+  ],
+  "H_front_px": 784.0,
+  "H_front_mm": 49.67186761229314,
+  "v_top_front": 209.0,
+  "Y_top_mm": 14.888888888888888
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 107.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 630.0,
+  "mm_per_px_side": 0.0788442343052272,
+  "v_top_side": 260.0,
+  "u_front": 273,
+  "u_tip": 2120,
+  "tip_start_px": [
+   1971,
+   971.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1295,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 59.0,
+  "trace_px": 1482.9784318027578,
+  "straight_px": 404.0,
+  "temple_height_mm": 6.386382978723404,
+  "temple_from_front_surface_mm": 148.77736960596684,
+  "temple_iso_mm": 113.85387854017657,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1263 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.6015286423449688,
+   "tip_mismatch_mm": 2.7074254138503306,
+   "side": 1,
+   "params": [
+    -0.20675844098686458,
+    0.0899850764532572,
+    -0.00012467741726074512,
+    6.478994884158563,
+    9.076577466016445,
+    521.9953463214729,
+    480.4311286681732,
+    8.373357760908607e-05
+   ],
+   "yaw_deg": -11.846386047252036,
+   "pitch_deg": 5.155765099933681,
+   "roll_deg": -0.007143489809632217,
+   "D_mm": 651.315969163993,
+   "f_px": 8747.974492791882,
+   "fit_cost_px": 0.6286028964834721,
+   "wrap_deg": 0.004797580600531762,
+   "n_outline_points": 2208,
+   "xT_mm": 65.5,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 113.85387854017657,
+   "temple_far_iso_mm": 116.4294423243848,
+   "near_minus_far_mm": -2.575563784208228,
+   "boot_near": [
+    114.77863460311485,
+    113.34301277502928,
+    115.27449019297785,
+    114.79767511115617,
+    114.20097390351191,
+    113.87204485540238,
+    115.49861693938614,
+    114.30089917861989,
+    114.68429163386128,
+    116.50697592775933,
+    114.02480390534036,
+    110.2338682608931
+   ],
+   "temple_U95_mm": 2.989992189165188,
+   "ortho_temple_iso_mm_item10": 142.77736960596684,
+   "seconds": 29.21017050743103
+  }
+ },
+ "temple_iso_model_mm": 113.85387854017657,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-kenneth-black-21986_F.glb",
+ "glb_bytes": 2253676,
+ "triangles": 93052,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 37.3892035484314,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 134.0
+ }
+}

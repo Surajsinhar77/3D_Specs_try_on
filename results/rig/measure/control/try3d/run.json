@@ -1,0 +1,375 @@
+{
+ "config": {
+  "product": "control",
+  "run": "try3d",
+  "url": "http://127.0.0.1:8791/rig/measure/control.html?video=head-v1-front&page=sim3d",
+  "video": "head-v1-front",
+  "port": 9336,
+  "profile": "measure-b",
+  "window": [
+   1280,
+   860
+  ],
+  "start": {
+   "texts": [
+    "I agree"
+   ],
+   "timeoutS": 30
+  },
+  "waitAfterLoadMs": 2000,
+  "cpu": 1,
+  "network": null,
+  "recordS": 8,
+  "reference": false,
+  "referenceAfterGumMs": 3000,
+  "screencast": {
+   "quality": 80,
+   "maxWidth": 1280,
+   "maxHeight": 1280
+  }
+ },
+ "startedAt": 1796938820995,
+ "events": [
+  {
+   "what": "free memory ok",
+   "at": 1796938820995,
+   "freeMb": 1747
+  },
+  {
+   "what": "chrome started",
+   "at": 1796938825308,
+   "pid": 28240,
+   "port": 9336
+  },
+  {
+   "what": "attached",
+   "at": 1796938825999,
+   "type": "page",
+   "url": "about:blank",
+   "steps": []
+  },
+  {
+   "what": "navigate",
+   "at": 1796938826039,
+   "url": "http://127.0.0.1:8791/rig/measure/control.html?video=head-v1-front&page=sim3d"
+  },
+  {
+   "what": "attached",
+   "at": 1796938826197,
+   "type": "iframe",
+   "url": "",
+   "steps": []
+  },
+  {
+   "what": "load event",
+   "at": 1796938826899,
+   "ms": 860
+  },
+  {
+   "what": "screencast started",
+   "at": 1796938826904
+  },
+  {
+   "what": "start clicked",
+   "at": 1796938829011,
+   "x": 467,
+   "y": 382,
+   "target": "iframe",
+   "fallback": false
+  },
+  {
+   "what": "screencast stopped",
+   "at": 1796938837202,
+   "frames": 194
+  }
+ ],
+ "errors": [],
+ "freeMemMbAtStart": 1747,
+ "othersAtStart": {
+  "r5Chrome9335": true,
+  "r7Chrome9337": false,
+  "r7Heavy": true
+ },
+ "otherAgentChromeAtStart": true,
+ "browserVersion": "Chrome/159.0.8154.58",
+ "navAt": 1796938826039,
+ "loadAt": 1796938826899,
+ "clickAt": 1796938829003,
+ "clickWhere": {
+  "x": 467.4921875,
+  "y": 381.5,
+  "frame": "21297543B55B91CDBB620E6CD4D820AE",
+  "target": "iframe"
+ },
+ "gum": [
+  {
+   "calledAt": 1796938829097.0999,
+   "constraints": "{\"video\":{\"width\":{\"ideal\":1280},\"height\":{\"ideal\":720}},\"audio\":false}",
+   "url": "http://localhost:8791",
+   "resolvedAt": 1796938829423.2,
+   "settings": {
+    "aspectRatio": 1.3333333333333333,
+    "deviceId": "082ecacb7b77d3e523f18c7962d1d519db32aa79c3d02572196ed9e1e3ade397",
+    "frameRate": 30,
+    "groupId": "451db1184e8d73788a03d31fe59a6f6e6f21c99897c092eddbd56d920da34270",
+    "height": 480,
+    "resizeMode": "none",
+    "width": 640
+   },
+   "target": "iframe"
+  }
+ ],
+ "pageLogs": [
+  {
+   "target": "iframe",
+   "url": "http://localhost:8791/rig/measure/sim3d.html?video=head-v1-front&page=sim3d",
+   "simLog": {
+    "cfg": {
+     "video": "head-v1-front",
+     "lag": 0,
+     "mirror": true
+    },
+    "offset": [
+     0,
+     -0.06,
+     0.3
+    ],
+    "framesIn": 205,
+    "framesUndecoded": 0,
+    "draws": 205,
+    "bench": [],
+    "workerBench": [],
+    "clickAt": 1796938829008.4,
+    "gumCalledAt": 1796938829097.0999,
+    "gumResolvedAt": 1796938829423.2,
+    "firstFrameAt": 1796938829558.7998,
+    "firstGlassesAt": 1796938829678.2998
+   },
+   "rigRef": null
+  }
+ ],
+ "cpuSamples": [
+  [
+   1796938827051,
+   71.1
+  ],
+  [
+   1796938828062,
+   54
+  ],
+  [
+   1796938829071,
+   59.7
+  ],
+  [
+   1796938830077,
+   75.1
+  ],
+  [
+   1796938831085,
+   89.4
+  ],
+  [
+   1796938832124,
+   96.2
+  ],
+  [
+   1796938833108,
+   92.2
+  ],
+  [
+   1796938834115,
+   97.1
+  ],
+  [
+   1796938835114,
+   99.5
+  ],
+  [
+   1796938836115,
+   99.7
+  ],
+  [
+   1796938837193,
+   98.5
+  ]
+ ],
+ "othersAtEnd": {
+  "r5Chrome9335": true,
+  "r7Chrome9337": false,
+  "r7Heavy": true
+ },
+ "otherAgentChromeAtEnd": true,
+ "wallOffset": 1794747993.152315,
+ "requests": [
+  {
+   "url": "http://127.0.0.1:8791/rig/measure/control.html?video=head-v1-front&page=sim3d",
+   "type": "Document",
+   "start": 2190832.907838,
+   "bytes": 1391,
+   "chunks": 0,
+   "end": 2190832.927391,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "lastData": 2190832.938263,
+   "startEpochMs": 1796938826060,
+   "endEpochMs": 1796938826080
+  },
+  {
+   "url": "http://localhost:8791/rig/measure/sim3d.html?video=head-v1-front&page=sim3d",
+   "type": "Document",
+   "start": 2190832.978931,
+   "bytes": 0,
+   "chunks": 0,
+   "end": null,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796938826131,
+   "endEpochMs": null
+  },
+  {
+   "url": "http://localhost:8791/gl/vendor/three.module.min.js",
+   "type": "Script",
+   "start": 2190833.277319,
+   "bytes": 670897,
+   "chunks": 670695,
+   "end": 2190833.67437,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2190833.702151,
+   "startEpochMs": 1796938826430,
+   "endEpochMs": 1796938826827
+  },
+  {
+   "url": "http://localhost:8791/gl/vendor/GLTFLoader.js",
+   "type": "Script",
+   "start": 2190833.278167,
+   "bytes": 108738,
+   "chunks": 108536,
+   "end": 2190833.48341,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2190833.49127,
+   "startEpochMs": 1796938826430,
+   "endEpochMs": 1796938826636
+  },
+  {
+   "url": "http://localhost:8791/gl/utils/BufferGeometryUtils.js",
+   "type": "Script",
+   "start": 2190833.492159,
+   "bytes": 32121,
+   "chunks": 31919,
+   "end": 2190833.509481,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2190833.51266,
+   "startEpochMs": 1796938826644,
+   "endEpochMs": 1796938826662
+  },
+  {
+   "url": "http://127.0.0.1:8791/favicon.ico",
+   "type": "Other",
+   "start": 2190833.748703,
+   "bytes": 157,
+   "chunks": 0,
+   "end": 2190833.753376,
+   "status": 404,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "lastData": 2190833.754534,
+   "startEpochMs": 1796938826901,
+   "endEpochMs": 1796938826906
+  },
+  {
+   "url": "http://localhost:8791/results/videos/head-v1-front/head-v1-front-truth.csv",
+   "type": "Fetch",
+   "start": 2190835.857577,
+   "bytes": 199342,
+   "chunks": 199162,
+   "end": 2190835.864544,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/csv",
+   "lastData": 2190835.866011,
+   "startEpochMs": 1796938829010,
+   "endEpochMs": 1796938829017
+  },
+  {
+   "url": "http://localhost:8791/results/landmarks/landmarks.json",
+   "type": "Fetch",
+   "start": 2190835.871702,
+   "bytes": 1613,
+   "chunks": 1425,
+   "end": 2190835.875424,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2190835.876626,
+   "startEpochMs": 1796938829024,
+   "endEpochMs": 1796938829028
+  },
+  {
+   "url": "http://localhost:8791/model/LeePerrySmith.glb",
+   "type": "Fetch",
+   "start": 2190835.879472,
+   "bytes": 405179,
+   "chunks": 404990,
+   "end": 2190835.931962,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "model/gltf-binary",
+   "lastData": 2190835.933926,
+   "startEpochMs": 1796938829032,
+   "endEpochMs": 1796938829084
+  }
+ ],
+ "wsFrames": {
+  "count": 0,
+  "bytes": 0
+ },
+ "sessions": [
+  {
+   "type": "page",
+   "url": "about:blank",
+   "setup": [
+    "Page.enable ok",
+    "Page.addScriptToEvaluateOnNewDocument ok",
+    "Runtime.enable ok",
+    "DOM.enable ok",
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  },
+  {
+   "type": "iframe",
+   "url": "",
+   "setup": [
+    "Page.enable ok",
+    "Page.addScriptToEvaluateOnNewDocument ok",
+    "Runtime.enable ok",
+    "DOM.enable ok",
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  }
+ ],
+ "screencastFrames": 195,
+ "frameDir": "work\\measure\\control\\try3d\\frames",
+ "endedAt": 1796938837957
+}

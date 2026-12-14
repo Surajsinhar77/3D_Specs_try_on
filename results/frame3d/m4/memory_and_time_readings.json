@@ -1,0 +1,15 @@
+{
+ "what": "Memory and time readings around the TripoSR (M4) runs on this laptop. These were READ LIVE in the r21 session (PowerShell Win32_OperatingSystem / Get-PSDrive output, psutil lines printed by m4_triposr.py, and the 'seconds' dict printed by each run) and copied by hand into this file at about 19:19 (clock read 19:18:36 just before; first written as 19:20 without reading the clock, corrected). They are not from a script that saved them at the time.",
+ "readings": [
+  {"when": "between 18:47:36 and 18:53 (before the first M4 try)", "free_ram_gb": 3.757},
+  {"when": "after the third failed try (state_dict key names)", "free_ram_gb": 3.85},
+  {"when": "just after the first good T1 run", "free_ram_gb": 4.28, "run_seconds": {"load_model": 16.75, "forward": 18.61, "density_grid": 40.09, "total": 77.21}},
+  {"when": "18:58:44, tuning run 'printed' T1 in progress (process later stopped)", "free_ram_gb": 0.167, "python_working_set_gb": 4.26, "python_private_gb": 6.12},
+  {"when": "18:59:13, after stopping that process", "free_ram_gb": 4.26},
+  {"when": "19:00 to 19:01, T1 run with memory report, before releasing the mapped checkpoint", "psutil": {"model_loaded": [3.63, 5.29], "forward_done": [3.60, 5.53], "density_grid_done": [3.80, 5.79]}, "units": "[rss GB, private GB]", "run_seconds_total": 71.52},
+  {"when": "19:01 to 19:02, T1 run after releasing the mapped checkpoint (output deleted, a memory test only)", "free_ram_before_gb": 4.33, "free_ram_after_gb": 4.37, "psutil": {"model_loaded": [2.07, 3.72], "forward_done": [2.20, 3.97], "density_grid_done": [2.46, 4.22]}, "run_seconds_total": 62.74},
+  {"when": "19:07:30, tuning run 'printed' T2 in progress", "committed_gb": 29.54, "commit_limit_gb": 32.39, "free_ram_gb": 2.42, "c_free_gb": 1.89, "e_free_gb": 8.81},
+  {"when": "19:07:57, after stopping the tuning run", "committed_gb": 25.62, "free_ram_gb": 4.94, "c_free_gb": 2.04},
+  {"when": "19:08 to 19:10, camera-scale T1 run with the 'meta' device load (not measured afterwards)", "committed_before_gb": 25.74, "c_free_before_gb": 2.16, "committed_after_gb": 25.76, "psutil": {"model_loaded": [2.07, 3.72], "forward_done": [2.20, 3.97], "density_grid_done": [2.46, 4.22]}, "run_seconds": {"load_model": 14.05, "forward": 29.31, "density_grid": 77.79, "total": 122.82}}
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "true": "E:\\hare krishna\\stratup\\try-ON\\results\\frame3d\\gt\\T3\\T3.glb",
+ "recon": "E:\\hare krishna\\stratup\\try-ON\\results\\frame3d\\m1\\tuning\\base\\degraded\\T3.glb",
+ "geometry_after_rigid_fit": {
+  "chamfer_mm": 0.2777493041252825,
+  "acc_mean_mm": 0.21729223412791093,
+  "comp_mean_mm": 0.33820637412265403,
+  "h95_mm": 0.8459652738031498,
+  "hausdorff_mm": 8.586569586452821,
+  "precision_0.5": 0.918385,
+  "recall_0.5": 0.930135,
+  "fscore_0.5": 0.9242226559355592,
+  "precision_1.0": 0.95989,
+  "recall_1.0": 0.952045,
+  "fscore_1.0": 0.9559514053040505
+ },
+ "geometry_as_delivered": {
+  "chamfer_mm": 0.2875951817205326,
+  "acc_mean_mm": 0.2270909715133447,
+  "comp_mean_mm": 0.34809939192772055,
+  "h95_mm": 0.8545576058622611,
+  "hausdorff_mm": 8.62291034380376,
+  "precision_0.5": 0.915885,
+  "recall_0.5": 0.93063,
+  "fscore_0.5": 0.9231986282808425,
+  "precision_1.0": 0.95927,
+  "recall_1.0": 0.95233,
+  "fscore_1.0": 0.9557874022808119
+ },
+ "rigid_fit": {
+  "R": [
+   [
+    0.9999999516663637,
+    -9.447437278658031e-05,
+    0.00029621252991677817
+   ],
+   [
+    9.494301114599175e-05,
+    0.9999987433595023,
+    -0.0015824870437825404
+   ],
+   [
+    -0.0002960626532132204,
+    0.0015825150906044296,
+    0.9999987039956049
+   ]
+  ],
+  "t_mm": [
+   0.006444020613546265,
+   0.11943729645588862,
+   -0.027831353563882322
+  ],
+  "rotation_deg": 0.09240406205036761
+ },
+ "dims_true": {
+  "overall_depth": 154.0991518413648,
+  "front_width": 132.30000436306,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.050000458955765,
+     -17.500000074505806,
+     62.35000118613243,
+     17.500000074505806
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -62.35000118613243,
+     -17.500000074505806,
+     -9.050000458955765,
+     17.500000074505806
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 53.300000727176666,
+  "B": 35.00000014901161,
+  "DBL": 18.10000091791153,
+  "A_L": 53.300000727176666,
+  "A_R": 53.300000727176666,
+  "rim_thickness": null,
+  "halfw": 66.15000218153,
+  "zmax": -0.11700356844812632,
+  "temple_L15_L": 144.27594410000003,
+  "temple_L15_R": 144.27594410000003,
+  "temple_L15": 144.27594410000003,
+  "front_depth": null
+ },
+ "dims_recon": {
+  "overall_depth": 153.61927876074333,
+  "front_width": 132.61669129133224,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.959472179412842,
+     -17.731212079524994,
+     62.209390103816986,
+     17.5187885761261
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -61.59953400492668,
+     -17.731212079524994,
+     -9.099533781409264,
+     17.5187885761261
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 52.87495907396078,
+  "B": 35.25000065565109,
+  "DBL": 18.059005960822105,
+  "A_L": 53.249917924404144,
+  "A_R": 52.50000022351742,
+  "rim_thickness": null,
+  "halfw": 66.34937226772308,
+  "zmax": -0.14484992425423115,
+  "temple_L15_L": 145.01736545,
+  "temple_L15_R": 145.01736545,
+  "temple_L15": 145.01736545,
+  "front_depth": null
+ },
+ "dim_errors_mm": {
+  "A": -0.42504165321588516,
+  "B": 0.2500005066394806,
+  "DBL": -0.04099495708942413,
+  "front_width": 0.3166869282722473,
+  "temple_L15": 0.7414213499999676,
+  "rim_thickness": null,
+  "front_depth": null,
+  "overall_depth": -0.4798730806214735
+ },
+ "components": {
+  "lens_L": {
+   "coverage_1mm": 1.0,
+   "points": 75881,
+   "state": "present"
+  },
+  "nose_pads": {
+   "coverage_1mm": 0.04684953829440521,
+   "points": 7364,
+   "state": "missing"
+  },
+  "lens_R": {
+   "coverage_1mm": 0.9686227262607876,
+   "points": 76361,
+   "state": "present"
+  },
+  "bridge": {
+   "coverage_1mm": 1.0,
+   "points": 2114,
+   "state": "present"
+  },
+  "hinge_L": {
+   "coverage_1mm": 0.9849108367626886,
+   "points": 2187,
+   "state": "present"
+  },
+  "hinge_R": {
+   "coverage_1mm": 0.9866131191432396,
+   "points": 2241,
+   "state": "present"
+  },
+  "arm_L": {
+   "coverage_1mm": 0.9959934008955927,
+   "points": 16972,
+   "state": "present"
+  },
+  "arm_R": {
+   "coverage_1mm": 0.9973341232227488,
+   "points": 16880,
+   "state": "present"
+  },
+  "lens_opening_L": {
+   "iou": 0.9763934350385732,
+   "state": "present",
+   "true_from": "lens_part",
+   "recon_from": "lens_part"
+  },
+  "lens_opening_R": {
+   "iou": 0.9338693141337905,
+   "state": "present",
+   "true_from": "lens_part",
+   "recon_from": "lens_part"
+  }
+ },
+ "recon_faults": {
+  "frame_front": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 6,
+   "watertight": true
+  },
+  "lens_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "lens_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "arm_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "hinge_L": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "arm_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  },
+  "hinge_R": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "pieces": 1,
+   "watertight": true
+  }
+ },
+ "recon_triangles": 264300,
+ "recon_glb_bytes": 6349352,
+ "true_area_mm2": 9889.80667270596,
+ "recon_area_mm2": 10032.626733506955,
+ "measure_seconds": 10.007967948913574
+}

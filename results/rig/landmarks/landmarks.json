@@ -1,0 +1,67 @@
+{
+  "units": "scan units (as in the .glb); the source states no real size",
+  "axes": "face toward +z, +y up, +x = subject's left",
+  "eye_r": [
+    -0.66848,
+    1.65359,
+    1.93437
+  ],
+  "eye_l": [
+    0.49266,
+    1.66629,
+    1.94925
+  ],
+  "bridge": [
+    -0.11781,
+    1.85747,
+    2.13034
+  ],
+  "ear_r": [
+    -1.57926,
+    1.68018,
+    0.34404
+  ],
+  "ear_l": [
+    1.35823,
+    1.6665,
+    0.42334
+  ],
+  "nose_tip": [
+    -0.08781,
+    1.09747,
+    2.59036
+  ],
+  "eye_corners": {
+    "eye_r_outer": [
+      -0.91848,
+      1.60184,
+      1.79615
+    ],
+    "eye_r_inner": [
+      -0.41848,
+      1.70535,
+      1.83739
+    ],
+    "eye_l_inner": [
+      0.20066,
+      1.68973,
+      1.83503
+    ],
+    "eye_l_outer": [
+      0.78465,
+      1.64285,
+      1.72071
+    ]
+  },
+  "how": "eye corners and ear points picked by eye (jobs/eye-picks.json, jobs/ear-picks.json); eye centre = mid-point of its corners; bridge = deepest point of the nose ridge",
+  "measures_in_units": {
+    "eye_centre_distance": 1.1613,
+    "inner_eye_corner_distance": 0.6193,
+    "outer_eye_corner_distance": 1.7053,
+    "ear_rest_distance": 2.9386,
+    "skull_breadth_above_brows (x range of points with y > 1.8)": 3.4808,
+    "skull_length_above_brows (z range of points with y > 1.8)": 4.193,
+    "eye_midline_x": -0.0879,
+    "nose_tip_x": -0.0878
+  }
+}

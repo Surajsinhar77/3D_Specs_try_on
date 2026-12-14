@@ -1,0 +1,107 @@
+{
+ "id": "ebd-november-matte-black-19161",
+ "variant": "C",
+ "warning": {
+  "status": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  },
+  "reasons": {
+   "W": [
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 1.14 mm above the item 1 limit 0.5 mm"
+    }
+   ],
+   "B_boxed": [],
+   "temple_iso": [
+    {
+     "rule": "v",
+     "level": "LOW CONFIDENCE",
+     "reason": "U95 13.52 mm above the item 1 limit 2.0 mm"
+    }
+   ]
+  },
+  "frame_reasons": [],
+  "frame_class": "LOW CONFIDENCE",
+  "u95": {
+   "A_boxed": 0.45873841560139506,
+   "DBL_boxed": 0.2323996144742915,
+   "B_boxed": 0.3681533876110733,
+   "W": 1.1427004974740191,
+   "temple_iso": 13.521645719540816
+  },
+  "status_photo_only": {
+   "W": "LOW CONFIDENCE",
+   "B_boxed": "RELIABLE",
+   "temple_iso": "LOW CONFIDENCE"
+  }
+ },
+ "model": {
+  "A_boxed": 49.19883791804314,
+  "B_boxed": 37.573837356269365,
+  "DBL_boxed": 17.716224759817116,
+  "A_visible": 48.19883791804314,
+  "B_visible": 36.573837356269365,
+  "DBL_visible": 18.716224759817116,
+  "W": 131.0391053557396,
+  "temple_iso": 107.64710349257368,
+  "temple_iso_lower_bound_or_raw": 107.64710349257368,
+  "temple_L15_measure_py": 101.99432054999994
+ },
+ "error_mm": {
+  "A_boxed": -0.8011620819568606,
+  "B_boxed": -0.4261626437306347,
+  "DBL_boxed": 0.7162247598171163,
+  "A_visible": -1.8011620819568606,
+  "B_visible": -1.4261626437306347,
+  "DBL_visible": 1.7162247598171163,
+  "W": 1.0391053557395935,
+  "temple_iso": -32.35289650742632
+ },
+ "listed": {
+  "A": 50.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 38.0,
+  "W": 130.0
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_near": 107.64710349257369,
+ "temple_far": 109.66000652414303,
+ "temple_ortho_item10": 141.167865800017,
+ "camera": {
+  "yaw_deg": -4.081021250293591,
+  "pitch_deg": 4.971990886799685,
+  "roll_deg": 0.005850881885635667,
+  "D_mm": 1723.65653464099,
+  "f_px": 27782.152886244898,
+  "wrap_deg": 15.842018043876324,
+  "fit_one_minus_iou": 0.5994626063591582,
+  "tip_mismatch_mm": 1.3477627903833849,
+  "status": "fitted",
+  "far_trace": "found (1351 columns; stop: lost the temple (gap))"
+ },
+ "seconds_build": 11.189513444900513,
+ "glb_bytes": 1921856,
+ "triangles": 79208,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ]
+}

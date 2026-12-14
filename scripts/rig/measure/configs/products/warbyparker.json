@@ -1,0 +1,57 @@
+{
+ "product": "warbyparker",
+ "run": "unnamed",
+ "video": "head-v1-front",
+ "port": 9334,
+ "profile": "measure-a",
+ "window": [
+  1280,
+  860
+ ],
+ "waitAfterLoadMs": 4000,
+ "cpu": 1,
+ "network": null,
+ "recordS": 45,
+ "reference": true,
+ "referenceAfterGumMs": 3000,
+ "screencast": {
+  "quality": 80,
+  "maxWidth": 1280,
+  "maxHeight": 1280
+ },
+ "url": "https://www.warbyparker.com/eyeglasses",
+ "preClicks": [
+  {
+   "texts": [
+    "Accept",
+    "Accept All",
+    "Accept all cookies",
+    "Got it"
+   ],
+   "timeoutS": 12,
+   "waitMs": 1500,
+   "optional": true
+  },
+  {
+   "texts": [
+    "Try on",
+    "Try On"
+   ],
+   "timeoutS": 40,
+   "waitMs": 2500
+  },
+  {
+   "selector": "input[type=checkbox], label:has(input[type=checkbox])",
+   "timeoutS": 30,
+   "waitMs": 800
+  }
+ ],
+ "start": {
+  "texts": [
+   "I'm ready",
+   "I’m ready",
+   "I'M READY"
+  ],
+  "timeoutS": 30
+ }
+}

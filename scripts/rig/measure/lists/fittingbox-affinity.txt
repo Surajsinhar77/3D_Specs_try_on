@@ -1,0 +1,3 @@
+# Fittingbox with every process of the test Chrome held to two logical CPUs (10 and 11)
+fittingbox-base.json run=aff2-1 affinity=0xC00 recordS=60
+fittingbox-base.json run=start-still-aff2 video=head-still-front recordS=40 reference=false affinity=0xC00

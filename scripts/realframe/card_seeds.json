@@ -1,0 +1,18 @@
+{
+ "note": "Inputs set by eye by agent r22 (2026-12-13, about 01:00) from enlarged crops: one point inside the card (seed) and a box around it (roi), in pixels of the 1280 x 720 photo. Everything after the seed is automatic (card_detect.py).",
+ "session_dir": "E:/hare krishna/stratup/try-ON/results/frame-capture/20261213-003555",
+ "photos": {
+  "002": {"seed": [640, 120], "roi": [420, 0, 740, 240], "tol": 14},
+  "003": {"seed": [650, 50], "roi": [440, 0, 760, 200], "tol": 14},
+  "006": {"seed": [600, 40], "roi": [480, 0, 740, 160], "tol": 14},
+  "007": {"seed": [650, 140], "roi": [480, 0, 860, 200], "tol": 14},
+  "008": {"seed": [640, 100], "roi": [560, 0, 780, 240], "tol": 14},
+  "009": {"seed": [590, 223], "roi": [480, 40, 900, 290], "tol": 14},
+  "010": {"seed": [760, 180], "roi": [590, 30, 950, 280], "tol": 14},
+  "012": {"seed": [600, 165], "roi": [500, 10, 1000, 220], "tol": 14},
+  "013": {"seed": [600, 60], "roi": [540, 0, 720, 220], "tol": 14},
+  "014": {"seed": [585, 60], "roi": [500, 0, 700, 180], "tol": 14},
+  "015": {"seed": [680, 100], "roi": [600, 0, 860, 220], "tol": 14},
+  "016": {"seed": [740, 60], "roi": [640, 0, 860, 170], "tol": 14}
+ }
+}

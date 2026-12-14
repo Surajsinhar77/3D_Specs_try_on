@@ -1,0 +1,83 @@
+{
+  "run": "smk3-A2",
+  "mode": "A",
+  "clickAtMs": 2000,
+  "video": "head-still-front",
+  "probe": false,
+  "afterS": 8,
+  "started": "2026-12-11T12:09:00.950Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9339",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-pre-smk3-A2\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "windowStates": [
+    {
+      "ms": 6,
+      "win": "normal"
+    },
+    {
+      "ms": 1014,
+      "win": "normal"
+    },
+    {
+      "ms": 2027,
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "machineBusyBeforePct": 9.7,
+  "machineBusy": [
+    {
+      "ms": 6,
+      "pct": 92.1
+    },
+    {
+      "ms": 1014,
+      "pct": 42.8
+    },
+    {
+      "ms": 2026,
+      "pct": 34.3
+    }
+  ],
+  "probesSent": [],
+  "mem": null,
+  "url": "http://127.0.0.1:8792/app/shop.html?mode=A&test=1&run=smk3-A2&afterS=8&delegate=GPU",
+  "loadEventMsAfterNavigate": 139,
+  "boxes": {
+    "tryBtn": [
+      818,
+      334
+    ],
+    "wishBtn": [
+      818,
+      389
+    ],
+    "timeOrigin": 1796990941009.4
+  },
+  "pageTimeOrigin": 1796990941009.4,
+  "tryClick": {
+    "ms": 2011,
+    "pageMs": 2136.6,
+    "ackMs": 5
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "mediaTracksAtEnd": [],
+  "ended": "2026-12-11T12:09:04.550Z",
+  "machineBusyMedianPct": 42.8,
+  "machineBusyMaxPct": 42.8
+}

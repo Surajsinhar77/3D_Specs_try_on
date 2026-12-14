@@ -1,0 +1,51 @@
+{
+ "product": "perfectcorp",
+ "run": "unnamed",
+ "video": "head-v1-front",
+ "port": 9334,
+ "profile": "measure-a",
+ "window": [
+  1280,
+  860
+ ],
+ "waitAfterLoadMs": 4000,
+ "cpu": 1,
+ "network": null,
+ "recordS": 45,
+ "reference": true,
+ "referenceAfterGumMs": 3000,
+ "screencast": {
+  "quality": 80,
+  "maxWidth": 1280,
+  "maxHeight": 1280
+ },
+ "url": "https://www.makeupar.com/business/showcase/online-service/eye-wear",
+ "preClicks": [
+  {
+   "texts": [
+    "Accept All Cookies"
+   ],
+   "timeoutS": 12,
+   "waitMs": 1500,
+   "optional": true
+  }
+ ],
+ "start": {
+  "texts": [
+   "TRY-ON",
+   "Try-On",
+   "TRY ON",
+   "Try On"
+  ],
+  "timeoutS": 30
+ },
+ "postClicks": [
+  {
+   "texts": [
+    "Howell"
+   ],
+   "timeoutS": 40,
+   "waitMs": 3000
+  }
+ ]
+}

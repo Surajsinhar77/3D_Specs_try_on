@@ -1,0 +1,128 @@
+{
+ "id": "ebd-hubris-matte-black-19037",
+ "variant": "F",
+ "scale_input": {
+  "W": 124.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl6449_0.jpg",
+  "side": "pl6449_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl6449_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 100.0
+  },
+  "front_px_box": [
+   140,
+   277,
+   2255,
+   954
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2116.0,
+  "c_px": 1090.5092846922487,
+  "mm_per_px_front": 0.05860113421550094,
+  "u0": 1193.75,
+  "v_nose": 480.0,
+  "boxes_px": {
+   "L": [
+    1366,
+    308,
+    2112,
+    926
+   ],
+   "R": [
+    279,
+    305,
+    1018,
+    920
+   ]
+  },
+  "bridge_cols": [
+   1018,
+   1366
+  ],
+  "H_front_px": 678.0,
+  "H_front_mm": 39.73156899810964,
+  "v_top_front": 277.0,
+  "Y_top_mm": 11.896030245746692
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 101.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 609.0,
+  "mm_per_px_side": 0.06524067158967099,
+  "v_top_side": 340.0,
+  "u_front": 147,
+  "u_tip": 2251,
+  "tip_start_px": [
+   2185,
+   986.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1562,
+  "trace_stop": "lost the temple (gap)",
+  "tip_extension_px": 70.0,
+  "trace_px": 1746.7698224590015,
+  "straight_px": 477.0,
+  "temple_height_mm": 3.4577555942525624,
+  "temple_from_front_surface_mm": 145.08023667806867,
+  "temple_iso_mm": 139.08023667806867,
+  "temple_status": "measured"
+ },
+ "temple_iso_model_mm": 134.41952135902307,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-hubris-matte-black-19037_F.glb",
+ "glb_bytes": 1686088,
+ "triangles": 69424,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 3.3894872665405273
+}

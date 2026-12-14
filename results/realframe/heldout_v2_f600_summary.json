@@ -1,0 +1,768 @@
+{
+ "run": "E:\\hare krishna\\stratup\\try-ON\\results\\realframe\\heldout_v2_f600",
+ "photos": 28,
+ "verdicts": {
+  "fails": 19,
+  "fails (pose not found)": 9
+ },
+ "posed": 19,
+ "share_fits": 0.0,
+ "pass_limit_share_fits": 0.75,
+ "shape_passes": false,
+ "iou": {
+  "median": 0.02093870119360712,
+  "min": 0.0,
+  "max": 0.26686615886833515,
+  "n": 19
+ },
+ "iou_tol2px": {
+  "median": 0.037055583375062595,
+  "min": 0.0,
+  "max": 0.36199069663173233,
+  "n": 19
+ },
+ "mean_edge_dist_px": {
+  "median": 98.64275169372559,
+  "min": 42.21588087081909,
+  "max": 255.1592617034912,
+  "n": 19
+ },
+ "mean_edge_dist_mm": {
+  "median": 29.328357737258557,
+  "min": 7.968905851674616,
+  "max": 73.75599534171342,
+  "n": 19
+ },
+ "components": {
+  "rim_L": {
+   "views_in_region": 14,
+   "views_matching": 5,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "003",
+     92.87
+    ],
+    [
+     "004",
+     4.2
+    ],
+    [
+     "010",
+     0.0
+    ],
+    [
+     "011",
+     1.0
+    ],
+    [
+     "014",
+     5.0
+    ],
+    [
+     "018",
+     12.98
+    ],
+    [
+     "019",
+     1.0
+    ],
+    [
+     "020",
+     87.92
+    ],
+    [
+     "021",
+     50.76
+    ],
+    [
+     "024",
+     71.0
+    ],
+    [
+     "026",
+     2.2
+    ],
+    [
+     "027",
+     0.0
+    ],
+    [
+     "029",
+     10.39
+    ],
+    [
+     "031",
+     68.39
+    ]
+   ]
+  },
+  "rim_R": {
+   "views_in_region": 14,
+   "views_matching": 5,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "003",
+     62.14
+    ],
+    [
+     "004",
+     128.54
+    ],
+    [
+     "010",
+     1.0
+    ],
+    [
+     "011",
+     0.0
+    ],
+    [
+     "014",
+     59.14
+    ],
+    [
+     "015",
+     55.76
+    ],
+    [
+     "018",
+     53.74
+    ],
+    [
+     "019",
+     2.2
+    ],
+    [
+     "021",
+     6.59
+    ],
+    [
+     "024",
+     36.67
+    ],
+    [
+     "026",
+     69.2
+    ],
+    [
+     "027",
+     1.4
+    ],
+    [
+     "029",
+     2.0
+    ],
+    [
+     "031",
+     3.6
+    ]
+   ]
+  },
+  "bridge": {
+   "views_in_region": 7,
+   "views_matching": 1,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "003",
+     79.8
+    ],
+    [
+     "010",
+     4.0
+    ],
+    [
+     "018",
+     28.0
+    ],
+    [
+     "019",
+     5.0
+    ],
+    [
+     "021",
+     14.0
+    ],
+    [
+     "027",
+     5.0
+    ],
+    [
+     "029",
+     0.0
+    ]
+   ]
+  },
+  "pad_arms (nose-pad arms)": {
+   "views_in_region": 7,
+   "views_matching": 4,
+   "status": "present",
+   "per_view_median_px": [
+    [
+     "003",
+     62.26
+    ],
+    [
+     "010",
+     0.85
+    ],
+    [
+     "018",
+     26.36
+    ],
+    [
+     "019",
+     2.1
+    ],
+    [
+     "021",
+     72.5
+    ],
+    [
+     "027",
+     0.0
+    ],
+    [
+     "029",
+     0.0
+    ]
+   ]
+  },
+  "hinge_L": {
+   "views_in_region": 6,
+   "views_matching": 2,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "011",
+     3.0
+    ],
+    [
+     "014",
+     6.2
+    ],
+    [
+     "018",
+     16.39
+    ],
+    [
+     "020",
+     29.99
+    ],
+    [
+     "026",
+     4.2
+    ],
+    [
+     "027",
+     1.4
+    ]
+   ]
+  },
+  "hinge_R": {
+   "views_in_region": 9,
+   "views_matching": 3,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "010",
+     1.4
+    ],
+    [
+     "011",
+     5.79
+    ],
+    [
+     "014",
+     24.39
+    ],
+    [
+     "015",
+     4.2
+    ],
+    [
+     "019",
+     2.8
+    ],
+    [
+     "024",
+     1.0
+    ],
+    [
+     "026",
+     45.67
+    ],
+    [
+     "027",
+     9.1
+    ],
+    [
+     "031",
+     4.2
+    ]
+   ]
+  },
+  "arm_L (with tip)": {
+   "views_in_region": 16,
+   "views_matching": 0,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "003",
+     130.42
+    ],
+    [
+     "006",
+     59.93
+    ],
+    [
+     "010",
+     33.46
+    ],
+    [
+     "011",
+     88.39
+    ],
+    [
+     "013",
+     111.48
+    ],
+    [
+     "014",
+     115.6
+    ],
+    [
+     "015",
+     55.94
+    ],
+    [
+     "018",
+     382.01
+    ],
+    [
+     "020",
+     16.2
+    ],
+    [
+     "024",
+     36.69
+    ],
+    [
+     "026",
+     12.59
+    ],
+    [
+     "027",
+     65.48
+    ],
+    [
+     "029",
+     185.6
+    ],
+    [
+     "030",
+     97.58
+    ],
+    [
+     "031",
+     64.9
+    ],
+    [
+     "032",
+     19.67
+    ]
+   ]
+  },
+  "arm_R (with tip)": {
+   "views_in_region": 18,
+   "views_matching": 1,
+   "status": "distorted",
+   "per_view_median_px": [
+    [
+     "003",
+     72.38
+    ],
+    [
+     "004",
+     39.83
+    ],
+    [
+     "010",
+     46.14
+    ],
+    [
+     "011",
+     15.98
+    ],
+    [
+     "013",
+     75.69
+    ],
+    [
+     "014",
+     13.4
+    ],
+    [
+     "015",
+     23.37
+    ],
+    [
+     "018",
+     61.55
+    ],
+    [
+     "019",
+     80.69
+    ],
+    [
+     "020",
+     2.0
+    ],
+    [
+     "021",
+     188.93
+    ],
+    [
+     "024",
+     19.68
+    ],
+    [
+     "026",
+     31.6
+    ],
+    [
+     "027",
+     20.99
+    ],
+    [
+     "029",
+     33.76
+    ],
+    [
+     "030",
+     150.42
+    ],
+    [
+     "031",
+     129.03
+    ],
+    [
+     "032",
+     174.5
+    ]
+   ]
+  }
+ },
+ "per_photo": [
+  {
+   "photo": "003_front.jpg",
+   "verdict": "fails",
+   "iou": 0.0,
+   "iou_tol2px": 0.0,
+   "edge_mm": 17.201773556623518,
+   "rim_within_2px": 120,
+   "rim_points": 272,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "004_front.jpg",
+   "verdict": "fails",
+   "iou": 0.002554450121000269,
+   "iou_tol2px": 0.011331841074426413,
+   "edge_mm": 66.86597093362484,
+   "rim_within_2px": 95,
+   "rim_points": 265,
+   "symmetric_choice": "both",
+   "note": null
+  },
+  {
+   "photo": "005_side-left.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "006_side-left.jpg",
+   "verdict": "fails",
+   "iou": 0.007839489768801488,
+   "iou_tol2px": 0.011230660488494464,
+   "edge_mm": 18.916334393530374,
+   "rim_within_2px": 107,
+   "rim_points": 330,
+   "symmetric_choice": "both",
+   "note": null
+  },
+  {
+   "photo": "007_side-right.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "008_side-right.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "010_top.jpg",
+   "verdict": "fails",
+   "iou": 0.26686615886833515,
+   "iou_tol2px": 0.36199069663173233,
+   "edge_mm": 13.87297713471531,
+   "rim_within_2px": 412,
+   "rim_points": 629,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "011_back.jpg",
+   "verdict": "fails",
+   "iou": 0.03557312252964427,
+   "iou_tol2px": 0.04712359210061114,
+   "edge_mm": 29.328357737258557,
+   "rim_within_2px": 77,
+   "rim_points": 294,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "012_back.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "013_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.0036620455139942452,
+   "iou_tol2px": 0.009319664492078284,
+   "edge_mm": 39.46879803774091,
+   "rim_within_2px": 185,
+   "rim_points": 303,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "014_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.017114914425427872,
+   "iou_tol2px": 0.037055583375062595,
+   "edge_mm": 47.85217110593494,
+   "rim_within_2px": 91,
+   "rim_points": 285,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "015_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.004963503649635037,
+   "iou_tol2px": 0.011425135297654841,
+   "edge_mm": 49.37443410126671,
+   "rim_within_2px": 126,
+   "rim_points": 274,
+   "symmetric_choice": "upside down (Z 180)",
+   "note": null
+  },
+  {
+   "photo": "016_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "017_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "018_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.07920792079207921,
+   "iou_tol2px": 0.11506809759853698,
+   "edge_mm": 7.968905851674616,
+   "rim_within_2px": 104,
+   "rim_points": 355,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "019_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.0877580559152891,
+   "iou_tol2px": 0.16345480845504176,
+   "edge_mm": 34.41041140350532,
+   "rim_within_2px": 258,
+   "rim_points": 554,
+   "symmetric_choice": "turned (Y 180)",
+   "note": null
+  },
+  {
+   "photo": "020_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.026785714285714284,
+   "iou_tol2px": 0.042759407069555305,
+   "edge_mm": 25.492454574659924,
+   "rim_within_2px": 160,
+   "rim_points": 332,
+   "symmetric_choice": "turned (Y 180)",
+   "note": null
+  },
+  {
+   "photo": "021_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.07237557052814605,
+   "iou_tol2px": 0.1026637353647937,
+   "edge_mm": 12.370247106702521,
+   "rim_within_2px": 240,
+   "rim_points": 408,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "022_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "024_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.007175472928897586,
+   "iou_tol2px": 0.01379779730231407,
+   "edge_mm": 16.576039839088843,
+   "rim_within_2px": 92,
+   "rim_points": 290,
+   "symmetric_choice": "both",
+   "note": null
+  },
+  {
+   "photo": "025_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: two lens openings not found with closing 31, 45 or 61 px"
+  },
+  {
+   "photo": "026_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.05721153846153846,
+   "iou_tol2px": 0.08232198474922135,
+   "edge_mm": 19.255315915317716,
+   "rim_within_2px": 142,
+   "rim_points": 420,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "027_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.10525695426685526,
+   "iou_tol2px": 0.15367553865652725,
+   "edge_mm": 43.40634729549782,
+   "rim_within_2px": 403,
+   "rim_points": 659,
+   "symmetric_choice": "as found",
+   "note": null
+  },
+  {
+   "photo": "028_rotate.jpg",
+   "verdict": "fails (pose not found)",
+   "iou": null,
+   "iou_tol2px": null,
+   "edge_mm": null,
+   "rim_within_2px": null,
+   "rim_points": null,
+   "symmetric_choice": null,
+   "note": "two lens openings not found: operands could not be broadcast together with shapes (0,) (2,) "
+  },
+  {
+   "photo": "029_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.030079565301765962,
+   "iou_tol2px": 0.040537530625881654,
+   "edge_mm": 19.179040099102274,
+   "rim_within_2px": 85,
+   "rim_points": 300,
+   "symmetric_choice": "both",
+   "note": null
+  },
+  {
+   "photo": "030_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.0,
+   "iou_tol2px": 0.0,
+   "edge_mm": 46.39964504644059,
+   "rim_within_2px": 173,
+   "rim_points": 318,
+   "symmetric_choice": "upside down (Z 180)",
+   "note": null
+  },
+  {
+   "photo": "031_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.007320004370151863,
+   "iou_tol2px": 0.01770692393670216,
+   "edge_mm": 73.75599534171342,
+   "rim_within_2px": 101,
+   "rim_points": 327,
+   "symmetric_choice": "turned (Y 180)",
+   "note": null
+  },
+  {
+   "photo": "032_rotate.jpg",
+   "verdict": "fails",
+   "iou": 0.02093870119360712,
+   "iou_tol2px": 0.03158736505397841,
+   "edge_mm": 40.84698960255978,
+   "rim_within_2px": 155,
+   "rim_points": 239,
+   "symmetric_choice": "both",
+   "note": null
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+﻿# r23 test 1 SMOKE list (driver checks only, NOT judged): one run of each new case, click 8 s after
+# the load event with wishlist clicks, plus the reference at 2 s. Shows whether each option works.
+run=S1-b8 page=r23 mode=B clickAtMs=8000 probe=1 mem=1 approach=1 shot=1 extra=fdel=CPU;nohand=1
+run=S1-a8 page=r23 mode=B clickAtMs=8000 probe=1 mem=1 approach=1 shot=1 extra=fdel=CPU;nohand=1;warmlate=1
+run=S1-c1-8 page=r23 mode=W clickAtMs=8000 probe=1 mem=1 approach=1 extra=fdel=CPU;nohand=1;catchup=1
+run=S1-c2-8 page=r23 mode=W clickAtMs=8000 probe=1 mem=1 approach=1 shot=1 extra=fdel=CPU;nohand=1;catchup=1;pipe=1
+run=S1-ref2 page=app mode=B clickAtMs=2000 approach=1 extra=fdel=CPU;hdel=CPU

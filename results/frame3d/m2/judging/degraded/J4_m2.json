@@ -1,0 +1,44 @@
+{
+ "id": "J4",
+ "condition": "degraded",
+ "params": {
+  "T_SIL": 14.0,
+  "LEVELS": [
+   1.2,
+   0.6,
+   0.3
+  ],
+  "BOX_MM": [
+   [
+    -85,
+    85
+   ],
+   [
+    -40,
+    70
+   ],
+   [
+    -170,
+    15
+   ]
+  ],
+  "SMOOTH": 1.2,
+  "CLOSE": 3,
+  "MISS_K": 3
+ },
+ "voxels_per_level": [
+  37378,
+  237494,
+  1560753
+ ],
+ "seconds_silhouettes": 4.002761602401733,
+ "seconds_carving": 30.194822311401367,
+ "seconds_total": 40.219268560409546,
+ "triangles": 600220,
+ "glb_bytes": 14406644,
+ "colour_srgb_bgr": [
+  35.0,
+  22.0,
+  7.0
+ ]
+}

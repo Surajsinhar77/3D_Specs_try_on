@@ -1,0 +1,170 @@
+{
+  "video": "head-v4-pinch-p2",
+  "variant": "front",
+  "motion": "pinch-p2",
+  "frames": 1050,
+  "fps": 30,
+  "width": 640,
+  "height": 480,
+  "made_by": "scripts/rig/web/render-pinch.html (r17)",
+  "picture": "as a camera delivers it: NOT mirrored (the subject's right eye is on the image left)",
+  "camera": {
+    "vertical_fov_deg": 50,
+    "focal_px": 514.6816609222941,
+    "principal_point_px": [
+      320,
+      240
+    ]
+  },
+  "rest": {
+    "eye_mid_px": [
+      320,
+      200
+    ],
+    "eye_dist_px": 70,
+    "distance_units": 8.538603937932672
+  },
+  "hand": {
+    "model": "WebXR Input Profiles generic-hand right.glb, MIT, Copyright (c) 2019 Amazon",
+    "scale": 1,
+    "pinch_search": {
+      "cost": 0.004025964040748085,
+      "d": 0.011974035959251915,
+      "angles": {
+        "a": 45,
+        "tx": 30,
+        "ty": 15,
+        "t1": 10
+      }
+    },
+    "palm_toward_head_frame": [
+      1,
+      0,
+      0.35
+    ],
+    "fingers_toward_head_frame": [
+      -0.1,
+      0.6,
+      0.8
+    ],
+    "hinge_head_units": [
+      -1.3045150130087433,
+      1.7889738650160787,
+      2.1672068185760223
+    ],
+    "away_m": 0.18,
+    "away_dir_head_frame": [
+      -0.35,
+      -0.6,
+      0.72
+    ],
+    "away_roll_deg": 10,
+    "approach_from_units": [
+      -1.4,
+      -5.6,
+      0.9
+    ],
+    "motion_set": {
+      "yaw": 0,
+      "away": [
+        -0.35,
+        -0.6,
+        0.72
+      ],
+      "awayM": 0.18,
+      "roll": 10
+    },
+    "events_s": [
+      3,
+      9,
+      15,
+      21,
+      27
+    ],
+    "units_note": "eye-centre distance 1.1613 head units taken as 63 mm (assumed adult average)"
+  },
+  "truth_columns": "pinch_px/py: the point between thumb tip and index tip joints, projected; pinch_c: 0 open .. 1 pinched (script); closed = pinch_c >= 0.5; tip_dist_mm: thumb tip to index tip joint distance; tip_ratio = tip distance / (wrist to middle knuckle); hinge_r: where the prototype would put the right hinge on the true head; hand_shown: pinch point inside the picture",
+  "code": {
+    "layout": {
+      "cells": 28,
+      "cell": 8,
+      "top": {
+        "x": 208,
+        "y": 4,
+        "horizontal": true
+      },
+      "left": {
+        "x": 4,
+        "y": 128,
+        "horizontal": false
+      },
+      "right": {
+        "x": 628,
+        "y": 128,
+        "horizontal": false
+      },
+      "border": 2,
+      "borderGrey": 128
+    }
+  },
+  "noise_sigma_grey_levels": 2,
+  "head_scan": "Infinite, 3D Head Scan by Lee Perry-Smith, CC BY 3.0, Infinite Realities / www.triplegangers.com, via three.js examples",
+  "events": [
+    {
+      "event": 1,
+      "start_frame": 90,
+      "end_frame": 239,
+      "arrive_frame": 108,
+      "first_shown_frame": 96,
+      "grab_frame": 121,
+      "release_frame": 210,
+      "closed_on_arrival": false
+    },
+    {
+      "event": 2,
+      "start_frame": 270,
+      "end_frame": 419,
+      "arrive_frame": 288,
+      "first_shown_frame": 276,
+      "grab_frame": 301,
+      "release_frame": 390,
+      "closed_on_arrival": false
+    },
+    {
+      "event": 3,
+      "start_frame": 450,
+      "end_frame": 599,
+      "arrive_frame": 468,
+      "first_shown_frame": 456,
+      "grab_frame": 481,
+      "release_frame": 570,
+      "closed_on_arrival": false
+    },
+    {
+      "event": 4,
+      "start_frame": 630,
+      "end_frame": 779,
+      "arrive_frame": 648,
+      "first_shown_frame": 636,
+      "grab_frame": 661,
+      "release_frame": 750,
+      "closed_on_arrival": false
+    },
+    {
+      "event": 5,
+      "start_frame": 810,
+      "end_frame": 959,
+      "arrive_frame": 828,
+      "first_shown_frame": 816,
+      "grab_frame": 841,
+      "release_frame": 930,
+      "closed_on_arrival": false
+    }
+  ],
+  "render_seconds": 66.4,
+  "ffmpeg": {
+    "frames": 1050,
+    "exitCode": 0,
+    "bytes": 483846358
+  }
+}

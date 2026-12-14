@@ -1,0 +1,93 @@
+{
+ "id": "ebd-francisco-black-23466",
+ "variant": "F",
+ "listed": {
+  "A": 55.0,
+  "DBL": 18.0,
+  "temple": 145.0,
+  "B": 43.0,
+  "W": 131.0
+ },
+ "measure_py": {
+  "overall_depth": 130.06108277477324,
+  "front_width": 131.3999965786934,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.750002050399786,
+     -29.925765120983122,
+     57.250002050399786,
+     9.02423487901688
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -58.24018642306328,
+     -29.489360749721527,
+     -9.642510674893856,
+     8.908222429454327
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 48.54883787408471,
+  "B": 38.67379158958793,
+  "DBL": 18.392512725293642,
+  "A_L": 48.5,
+  "A_R": 48.59767574816942,
+  "rim_thickness": 2.45,
+  "halfw": 65.89999794960022,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 125.48914659999986,
+  "temple_L15_R": 125.48914659999986,
+  "temple_L15": 125.48914659999986
+ },
+ "model": {
+  "A_boxed": 49.54883787408471,
+  "B_boxed": 39.67379158958793,
+  "DBL_boxed": 17.392512725293642,
+  "A_visible": 48.54883787408471,
+  "B_visible": 38.67379158958793,
+  "DBL_visible": 18.392512725293642,
+  "W": 131.3999965786934,
+  "temple_iso": 132.21459896264594,
+  "temple_iso_lower_bound_or_raw": 132.21459896264594,
+  "temple_L15_measure_py": 125.48914659999986
+ },
+ "error_mm": {
+  "A_boxed": -5.451162125915289,
+  "B_boxed": -3.3262084104120717,
+  "DBL_boxed": -0.607487274706358,
+  "A_visible": -6.451162125915289,
+  "B_visible": -4.326208410412072,
+  "DBL_visible": 0.392512725293642,
+  "W": 0.3999965786933899,
+  "temple_iso": -12.785401037354063
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 39.996745347976685,
+ "glb_bytes": 2000868,
+ "triangles": 82536,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-francisco-black-23466_F_overlay.png"
+}

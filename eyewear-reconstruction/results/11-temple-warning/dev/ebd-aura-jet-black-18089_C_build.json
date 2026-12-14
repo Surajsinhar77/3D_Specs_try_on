@@ -1,0 +1,179 @@
+{
+ "id": "ebd-aura-jet-black-18089",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 69.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl6304_0.jpg",
+  "side": "pl6304_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl6304_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 94.0
+  },
+  "front_px_box": [
+   143,
+   250,
+   2264,
+   971
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2122.0,
+  "c_px": 1086.000115101283,
+  "mm_per_px_front": 0.06353590486826505,
+  "u0": 1206.5,
+  "v_nose": 435.0,
+  "boxes_px": {
+   "L": [
+    1370,
+    293,
+    2129,
+    933
+   ],
+   "R": [
+    279,
+    289,
+    1048,
+    938
+   ]
+  },
+  "bridge_cols": [
+   1048,
+   1370
+  ],
+  "H_front_px": 715.0,
+  "H_front_mm": 45.42817198080951,
+  "v_top_front": 254.0,
+  "Y_top_mm": 11.754142400629034
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 99.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 636.0,
+  "mm_per_px_side": 0.07142794336605268,
+  "v_top_side": 309.0,
+  "u_front": 144,
+  "u_tip": 2265,
+  "tip_start_px": [
+   2230,
+   963.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1699,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 38.0,
+  "trace_px": 1847.2269162263883,
+  "straight_px": 388.0,
+  "temple_height_mm": 4.642816318793424,
+  "temple_from_front_surface_mm": 159.65766158249505,
+  "temple_iso_mm": 149.40234038566592,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (50 columns; stop: lost the temple (gap))",
+   "fit_one_minus_iou": 0.60602701068333,
+   "tip_mismatch_mm": 0.6369153003866472,
+   "side": 1,
+   "params": [
+    0.000550636972861736,
+    0.10020790280846761,
+    -0.00016310896806549563,
+    7.93110844230479,
+    10.544656208861827,
+    201.6542175425302,
+    559.9381591781316,
+    0.24827171045183472
+   ],
+   "yaw_deg": 0.031549174588837124,
+   "pitch_deg": 5.741489904782343,
+   "roll_deg": -0.009345455470887023,
+   "D_mm": 2782.5093468647374,
+   "f_px": 37973.970185047125,
+   "fit_cost_px": 0.6123961636871964,
+   "wrap_deg": 14.224921181384138,
+   "n_outline_points": 1660,
+   "xT_mm": 65.91159506522922,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 149.40234038566592,
+   "temple_far_iso_mm": 145.32766079076148,
+   "near_minus_far_mm": 4.074679594904438,
+   "boot_near": [
+    153.72977341696077,
+    143.03672201189792,
+    149.05982641972187,
+    148.1718950796299,
+    149.09051303225849,
+    143.55075534507174,
+    152.71884237810497,
+    150.97547590468358,
+    150.92184207903995,
+    150.61955866127192,
+    149.38200559544657,
+    146.6338307044186
+   ],
+   "temple_U95_mm": 6.422638768866232,
+   "ortho_temple_iso_mm_item10": 153.65766158249505,
+   "seconds": 29.27749800682068
+  }
+ },
+ "temple_iso_model_mm": 149.40234038566592,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-aura-jet-black-18089_C.glb",
+ "glb_bytes": 2056648,
+ "triangles": 84844,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 37.477097272872925,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 69.0
+ }
+}

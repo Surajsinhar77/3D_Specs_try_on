@@ -1,0 +1,92 @@
+{
+ "id": "ebd-botanist-black-19655",
+ "variant": "F",
+ "listed": {
+  "A": 52.0,
+  "DBL": 18.0,
+  "temple": 145.0,
+  "B": 38.0,
+  "W": 127.0
+ },
+ "measure_py": {
+  "overall_depth": 149.7074442449957,
+  "front_width": 127.71480530500412,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.460582233965397,
+     -24.32376705110073,
+     54.6574741601944,
+     8.673908188939095
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -55.99881336092949,
+     -24.143880233168602,
+     -9.135335683822632,
+     9.453794918954372
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 46.53018480166793,
+  "B": 33.2976751960814,
+  "DBL": 17.59591791778803,
+  "A_L": 46.196891926229,
+  "A_R": 46.86347767710686,
+  "rim_thickness": null,
+  "halfw": 64.2148032784462,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 145.00802854999995,
+  "temple_L15_R": 145.00802854999995,
+  "temple_L15": 145.00802854999995
+ },
+ "model": {
+  "A_boxed": 47.53018480166793,
+  "B_boxed": 34.2976751960814,
+  "DBL_boxed": 16.59591791778803,
+  "A_visible": 46.53018480166793,
+  "B_visible": 33.2976751960814,
+  "DBL_visible": 17.59591791778803,
+  "W": 127.71480530500412,
+  "temple_iso": 148.95770930526726,
+  "temple_iso_lower_bound_or_raw": 148.95770930526726,
+  "temple_L15_measure_py": 145.00802854999995
+ },
+ "error_mm": {
+  "A_boxed": -4.469815198332071,
+  "B_boxed": -3.7023248039186,
+  "DBL_boxed": -1.4040820822119713,
+  "A_visible": -5.469815198332071,
+  "B_visible": -4.7023248039186,
+  "DBL_visible": -0.4040820822119713,
+  "W": 0.7148053050041199,
+  "temple_iso": 3.957709305267258
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 37.89265179634094,
+ "glb_bytes": 1751368,
+ "triangles": 72144,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-botanist-black-19655_F_overlay.png"
+}

@@ -1,0 +1,395 @@
+{
+ "run": "RP-v2-D-turnr",
+ "video": "head-v3-pinch-turn-r",
+ "cpu": 1,
+ "delegate": "GPU",
+ "recordS": 36,
+ "shotEveryMs": 0,
+ "smooth": true,
+ "started": "2026-12-11T09:06:35.391Z",
+ "chromeArgs": [
+  "--remote-debugging-port=9337",
+  "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-D-turnr\\profile",
+  "--no-first-run",
+  "--no-default-browser-check",
+  "--window-size=1280,860",
+  "--window-position=40,40",
+  "--disable-background-timer-throttling",
+  "--disable-renderer-backgrounding",
+  "--disable-backgrounding-occluded-windows",
+  "--use-fake-device-for-media-stream",
+  "--use-fake-ui-for-media-stream",
+  "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-v3-pinch-turn-r\\head-v3-pinch-turn-r.y4m",
+  "--force-device-scale-factor=1",
+  "about:blank"
+ ],
+ "shots": [],
+ "visibility": [
+  {
+   "ms": 2,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 1049,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 2012,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 3004,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 4045,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 5020,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 6043,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 7022,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 8074,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 9018,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 10024,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 11049,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 12028,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 13059,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 14035,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 15030,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 16025,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 17026,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 18023,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 19037,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 20034,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 21049,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 22060,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 23083,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 24026,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 25014,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 26001,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 27014,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 28037,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 29013,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 30002,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 31026,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 32031,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 33029,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 34040,
+   "vis": "visible",
+   "win": "normal"
+  },
+  {
+   "ms": 35036,
+   "vis": "visible",
+   "win": "normal"
+  }
+ ],
+ "validity": "VALID",
+ "notes": [
+  "REPLAY of D-turnr in Node (design tool, not a judged run)"
+ ],
+ "machineBusyBeforePct": 14.4,
+ "machineBusy": [
+  {
+   "ms": 2,
+   "pct": 31.7
+  },
+  {
+   "ms": 1049,
+   "pct": 56.8
+  },
+  {
+   "ms": 2012,
+   "pct": 42.1
+  },
+  {
+   "ms": 3004,
+   "pct": 44.8
+  },
+  {
+   "ms": 4045,
+   "pct": 41.1
+  },
+  {
+   "ms": 5020,
+   "pct": 14.7
+  },
+  {
+   "ms": 6043,
+   "pct": 17.2
+  },
+  {
+   "ms": 7022,
+   "pct": 20.7
+  },
+  {
+   "ms": 8074,
+   "pct": 23
+  },
+  {
+   "ms": 9018,
+   "pct": 22.8
+  },
+  {
+   "ms": 10024,
+   "pct": 21
+  },
+  {
+   "ms": 11049,
+   "pct": 22.7
+  },
+  {
+   "ms": 12028,
+   "pct": 30.2
+  },
+  {
+   "ms": 13059,
+   "pct": 21.6
+  },
+  {
+   "ms": 14035,
+   "pct": 22
+  },
+  {
+   "ms": 15030,
+   "pct": 17.2
+  },
+  {
+   "ms": 16025,
+   "pct": 12.8
+  },
+  {
+   "ms": 17026,
+   "pct": 14.7
+  },
+  {
+   "ms": 18023,
+   "pct": 18.7
+  },
+  {
+   "ms": 19037,
+   "pct": 24.2
+  },
+  {
+   "ms": 20034,
+   "pct": 23.7
+  },
+  {
+   "ms": 21049,
+   "pct": 29.2
+  },
+  {
+   "ms": 22060,
+   "pct": 22.4
+  },
+  {
+   "ms": 23083,
+   "pct": 23.9
+  },
+  {
+   "ms": 24026,
+   "pct": 18.3
+  },
+  {
+   "ms": 25014,
+   "pct": 18.9
+  },
+  {
+   "ms": 26001,
+   "pct": 24.4
+  },
+  {
+   "ms": 27014,
+   "pct": 29.3
+  },
+  {
+   "ms": 28037,
+   "pct": 39.2
+  },
+  {
+   "ms": 29013,
+   "pct": 39.2
+  },
+  {
+   "ms": 30002,
+   "pct": 36
+  },
+  {
+   "ms": 31026,
+   "pct": 33.9
+  },
+  {
+   "ms": 32031,
+   "pct": 12
+  },
+  {
+   "ms": 33029,
+   "pct": 12.9
+  },
+  {
+   "ms": 34040,
+   "pct": 13.6
+  },
+  {
+   "ms": 35036,
+   "pct": 12.8
+  }
+ ],
+ "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=D-turnr&recordS=36&delegate=GPU&lmlog=1",
+ "startup": {
+  "face_model_ms": 282,
+  "face_warm_and_hand_ms": 3916,
+  "lazy_hand": false,
+  "camera_ms": 121,
+  "size": [
+   640,
+   480
+  ],
+  "camera_open_at_ms": 4427,
+  "track": {
+   "aspectRatio": 1.3333333333333333,
+   "deviceId": "7009d7a6360913204c1e416a03a4d3f6f318d0053e7c4e5b30b86ca8a4350a86",
+   "frameRate": 30,
+   "groupId": "337a1df455bb7be460fc523478536eea5a6ee9a7eeb3744f4c9e4b60f5acb535",
+   "height": 480,
+   "resizeMode": "none",
+   "width": 640
+  }
+ },
+ "viewport": {
+  "w": 1264,
+  "h": 709,
+  "dpr": 1
+ },
+ "pageStatus": "saved",
+ "pageError": null,
+ "ended": "2026-12-11T09:07:17.272Z",
+ "machineBusyMedianPct": 22.7,
+ "machineBusyMaxPct": 56.8,
+ "replayOf": "D-turnr",
+ "replayOptions": {
+  "v3": false
+ }
+}

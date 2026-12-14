@@ -1,0 +1,94 @@
+{
+ "id": "ebd-romy-black-21070",
+ "variant": "F",
+ "listed": {
+  "A": 49.0,
+  "DBL": 22.0,
+  "temple": 150.0,
+  "B": 41.0,
+  "W": 133.0
+ },
+ "measure_py": {
+  "overall_depth": 149.17256985791028,
+  "front_width": 134.36158746480942,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     10.538412511348724,
+     -26.957091602683068,
+     53.638412511348726,
+     10.592908397316936
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -55.01158748865127,
+     -26.75709160268307,
+     -11.111587488651267,
+     10.792908397316936
+    ],
+    "from": "opening",
+    "k": 3
+   }
+  },
+  "A": 43.5,
+  "B": 37.550000000000004,
+  "DBL": 21.64999999999999,
+  "A_L": 43.1,
+  "A_R": 43.900000000000006,
+  "rim_thickness": 4.7,
+  "halfw": 67.46158748865128,
+  "zmax": 2.6923075783997774,
+  "temple_L15_L": 153.64671424999938,
+  "temple_L15_R": 153.64671424999938,
+  "temple_L15": 153.64671424999938
+ },
+ "model": {
+  "A_boxed": 44.5,
+  "B_boxed": 38.550000000000004,
+  "DBL_boxed": 20.64999999999999,
+  "A_visible": 43.5,
+  "B_visible": 37.550000000000004,
+  "DBL_visible": 21.64999999999999,
+  "W": 134.36158746480942,
+  "temple_iso": 162.91836141835898,
+  "temple_iso_lower_bound_or_raw": 162.91836141835898,
+  "temple_L15_measure_py": 153.64671424999938
+ },
+ "error_mm": {
+  "A_boxed": -4.5,
+  "B_boxed": -2.4499999999999957,
+  "DBL_boxed": -1.3500000000000085,
+  "A_visible": -5.5,
+  "B_visible": -3.4499999999999957,
+  "DBL_visible": -0.3500000000000085,
+  "W": 1.3615874648094177,
+  "temple_iso": 12.918361418358984
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 1.8195230960845947,
+ "glb_bytes": 4349272,
+ "triangles": 180404,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune1\\ebd-romy-black-21070_F_overlay.png"
+}

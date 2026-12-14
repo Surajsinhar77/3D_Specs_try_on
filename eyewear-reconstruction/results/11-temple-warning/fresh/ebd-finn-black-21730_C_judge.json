@@ -1,0 +1,91 @@
+{
+ "id": "ebd-finn-black-21730",
+ "variant": "C",
+ "listed": {
+  "A": 55.0,
+  "DBL": 18.0,
+  "temple": 148.0,
+  "B": 45.0,
+  "W": 135.0
+ },
+ "measure_py": {
+  "overall_depth": 146.32230275310576,
+  "front_width": 144.18350905179977,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.416202083230019,
+     -35.29675677418709,
+     62.81387805938721,
+     9.70091950148344
+    ],
+    "from": "lens_part"
+   },
+   "R": {
+    "box": [
+     -63.51499259471893,
+     -35.433076322078705,
+     -10.717319324612617,
+     9.035483933985233
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 53.09767462313175,
+  "B": 44.73311826586723,
+  "DBL": 20.133521407842636,
+  "A_L": 53.39767597615719,
+  "A_R": 52.797673270106316,
+  "rim_thickness": null,
+  "halfw": 72.24063575267792,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 144.35899494999975,
+  "temple_L15_R": 144.35899494999975,
+  "temple_L15": 144.35899494999975
+ },
+ "model": {
+  "A_boxed": 54.09767462313175,
+  "B_boxed": 45.73311826586723,
+  "DBL_boxed": 19.133521407842636,
+  "A_visible": 53.09767462313175,
+  "B_visible": 44.73311826586723,
+  "DBL_visible": 20.133521407842636,
+  "W": 144.18350905179977,
+  "temple_iso": 147.41475925616814,
+  "temple_iso_lower_bound_or_raw": 147.41475925616814,
+  "temple_L15_measure_py": 144.35899494999975
+ },
+ "error_mm": {
+  "A_boxed": -0.902325376868248,
+  "B_boxed": 0.7331182658672333,
+  "DBL_boxed": 1.133521407842636,
+  "A_visible": -1.902325376868248,
+  "B_visible": -0.2668817341327667,
+  "DBL_visible": 2.133521407842636,
+  "W": 9.183509051799774,
+  "temple_iso": -0.5852407438318608
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 32.20906615257263,
+ "glb_bytes": 2336700,
+ "triangles": 96492,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-finn-black-21730_C_overlay.png"
+}

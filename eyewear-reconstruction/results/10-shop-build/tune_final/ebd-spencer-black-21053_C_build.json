@@ -1,0 +1,128 @@
+{
+ "id": "ebd-spencer-black-21053",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 75.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7185_0.jpg",
+  "side": "pl7185_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7185_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 88.0
+  },
+  "front_px_box": [
+   141,
+   249,
+   2259,
+   956
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2119.0,
+  "c_px": 1082.0041589568868,
+  "mm_per_px_front": 0.06931581489696328,
+  "u0": 1198.0,
+  "v_nose": 425.0,
+  "boxes_px": {
+   "L": [
+    1334,
+    285,
+    2144,
+    923
+   ],
+   "R": [
+    252,
+    282,
+    1062,
+    920
+   ]
+  },
+  "bridge_cols": [
+   1062,
+   1334
+  ],
+  "H_front_px": 704.0,
+  "H_front_mm": 48.798333687462154,
+  "v_top_front": 249.0,
+  "Y_top_mm": 12.199583421865539
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 75.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 577.0,
+  "mm_per_px_side": 0.08457250205799334,
+  "v_top_side": 327.0,
+  "u_front": 277,
+  "u_tip": 2126,
+  "tip_start_px": [
+   2024,
+   689.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1359,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 70.0,
+  "trace_px": 1473.2654564494383,
+  "straight_px": 389.0,
+  "temple_height_mm": 4.736060115247627,
+  "temple_from_front_surface_mm": 157.49644914810003,
+  "temple_iso_mm": 151.49644914810003,
+  "temple_status": "measured"
+ },
+ "temple_iso_model_mm": 145.12254651805014,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune_final\\ebd-spencer-black-21053_C.glb",
+ "glb_bytes": 2397048,
+ "triangles": 99028,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 1.9783406257629395
+}

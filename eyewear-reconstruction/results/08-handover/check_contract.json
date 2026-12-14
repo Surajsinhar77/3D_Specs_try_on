@@ -1,0 +1,34 @@
+// run 2026-12-13 20:07:15, node 22, three.js r160 GLTFLoader (copy of try-ON/scripts/frame3d/web)
+{
+ "three_revision": "160",
+ "rim_found": true,
+ "rim_is_mesh": true,
+ "rim_userData": {
+  "name": "rim_L",
+  "label": "MEASURED"
+ },
+ "rim_width_m": 0.03,
+ "anchor_found": true,
+ "anchor_type": "Object3D",
+ "anchor_position": [
+  0.004,
+  -0.006,
+  -0.008
+ ],
+ "anchor_quaternion": [
+  0,
+  0.707107,
+  0,
+  0.707107
+ ],
+ "anchor_userData": {
+  "name": "anchor_nose_L",
+  "label": "INFERRED",
+  "rule": "symmetry"
+ },
+ "asset_extras": {
+  "scale_source": "ID-1 card",
+  "confidence": "RELIABLE"
+ },
+ "scene_userData": {}
+}

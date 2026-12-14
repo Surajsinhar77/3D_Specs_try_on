@@ -1,0 +1,72 @@
+{
+ "card009_scale_source": {
+  "mapping": "homography (4 sides)",
+  "px_per_mm_at_card_centre": [
+   2.850624582824212,
+   2.8644339683016398
+  ],
+  "mm_per_px": 0.34995267014473636,
+  "card_lines_sd_rel": [
+   0.00754040016847364,
+   0.011555465660798694
+  ],
+  "Z_mm_range": [
+   210.48018866292082,
+   526.200471657302
+  ],
+  "depth_term": {
+   "max_rel": 0.019004163885494745,
+   "sd_rel": 0.005486029567507078,
+   "one_sided": "true size smaller than measured by 0..max_rel"
+  },
+  "tilt_sd_rel": 0.0,
+  "total_sd_rel": 0.012791610807613703,
+  "U95_rel": 0.025583221615227407
+ },
+ "card012_check": {
+  "mapping": "similarity (top, bottom, left; card assumed facing the camera)",
+  "px_per_mm_at_card_centre": [
+   2.5608975276856807,
+   2.560897527685688
+  ],
+  "mm_per_px": 0.390488096141712,
+  "card_lines_sd_rel": [
+   0.010543533688892251,
+   0.01054353368889194
+  ],
+  "Z_mm_range": [
+   234.29285768502754,
+   585.7321442125688
+  ],
+  "depth_term": {
+   "max_rel": 0.017072650184571204,
+   "sd_rel": 0.0049284495899212495,
+   "one_sided": "true size smaller than measured by 0..max_rel"
+  },
+  "tilt_sd_rel": 0.0043856239439984904,
+  "total_sd_rel": 0.012437419965064044,
+  "U95_rel": 0.02487483993012809
+ },
+ "combined_for_copy_vs_card012": {
+  "sd_rel": 0.01784137669690412,
+  "U95_rel": 0.03568275339380824,
+  "U95_mm_at": {
+   "20 mm": 0.7136550678761648,
+   "40 mm": 1.4273101357523297,
+   "45 mm": 1.6057239027213708,
+   "50 mm": 1.784137669690412,
+   "70 mm": 2.4977927375665767,
+   "130 mm": 4.638757941195071
+  }
+ },
+ "D9_10A_judgeable": {
+  "rule": "reference U95 at most 0.25 mm for A and DBL",
+  "card012_U95_mm_at_45mm": 1.119367796855764,
+  "card012_U95_mm_at_20mm": 0.4974967986025618
+ },
+ "not_included": [
+  "card size assumed ID-1 85.60 x 53.98 mm (not measured)",
+  "webcam lens distortion assumed zero",
+  "frame-edge position error on the frame itself (comes from each fit's own bootstrap)"
+ ]
+}

@@ -1,0 +1,662 @@
+{
+ "run": "A-front-1",
+ "product": "shopar",
+ "video": "head-v1-front",
+ "cpu": 1,
+ "network": null,
+ "affinity": null,
+ "other_agent_chrome_running": [
+  false,
+  false
+ ],
+ "browser": "Chrome/159.0.8154.58",
+ "mapping": {
+  "M": [
+   [
+    -1.97498,
+    -4e-05,
+    1264.0035
+   ],
+   [
+    4e-05,
+    1.97644,
+    -119.8067
+   ]
+  ],
+  "scale": 1.9757,
+  "mirrored": true
+ },
+ "mapping_info": {
+  "inliers": 37,
+  "matches": 55,
+  "mirrored": true,
+  "residual_px_median": 0.4040684048867463,
+  "ecc": 0.9988925489345494,
+  "frame_file": "f_00025.jpg",
+  "shown_frame": 54,
+  "copies": {
+   "top": "outside the picture",
+   "left": "ok",
+   "right": "ok"
+  }
+ },
+ "machine_cpu_percent": {
+  "median": 52.3,
+  "max": 95.1
+ },
+ "screencast_frames": 1679,
+ "startup": {
+  "click_to_camera_shown_s": 6.122,
+  "click_to_glasses_s": 6.122,
+  "uncertainty_s": 0.016,
+  "load_event_ms": 1667,
+  "page_open_to_click_s": 0.0,
+  "camera_requests": [
+   {
+    "called_s": 2.749,
+    "answered_s": 2.913,
+    "frame": "page",
+    "origin": "https://www.shopar.ai",
+    "constraints": "{\"video\":{\"facingMode\":\"user\",\"width\":640,\"height\":360}}",
+    "got": {
+     "width": 640,
+     "height": 360,
+     "frameRate": 30
+    }
+   },
+   {
+    "called_s": 6.631,
+    "answered_s": 6.734,
+    "frame": "page",
+    "origin": "https://www.shopar.ai",
+    "constraints": "{\"video\":{\"width\":640,\"height\":480},\"audio\":false}",
+    "got": {
+     "width": 640,
+     "height": 480,
+     "frameRate": 30
+    }
+   }
+  ]
+ },
+ "bytes": {
+  "until_glasses": {
+   "bytes": 6597027,
+   "requests": 95
+  },
+  "until_click": {
+   "bytes": 0,
+   "requests": 0
+  },
+  "whole_run": {
+   "bytes": 6597047,
+   "requests": 100
+  },
+  "failed_requests": 1,
+  "websocket_frames": {
+   "count": 0,
+   "bytes": 0
+  },
+  "largest": [
+   {
+    "bytes": 655404,
+    "url": "https://dj5e08oeu5ym4.cloudfront.net/ar/d28817c6-5475-4076-971e-d497ac06e21f.deepar",
+    "type": "XHR",
+    "done_s_after_click": 4.54
+   },
+   {
+    "bytes": 627604,
+    "url": "https://d3jgs8uysn2mr7.cloudfront.net/v5.7.3-shopar-minimal/models/face-cnn/face-det.bin",
+    "type": "XHR",
+    "done_s_after_click": 3.21
+   },
+   {
+    "bytes": 568956,
+    "url": "https://d3jgs8uysn2mr7.cloudfront.net/v5.7.3-shopar-minimal/models/face-cnn/face-track-19-v2.bin",
+    "type": "XHR",
+    "done_s_after_click": 3.21
+   },
+   {
+    "bytes": 495417,
+    "url": "https://dj5e08oeu5ym4.cloudfront.net/thumb/26e67791-0adf-4703-839f-1f8abb3b119f.jpg",
+    "type": "Image",
+    "done_s_after_click": 2.88
+   },
+   {
+    "bytes": 321482,
+    "url": "https://dj5e08oeu5ym4.cloudfront.net/env/glasses_env_V4.hdr",
+    "type": "XHR",
+    "done_s_after_click": 4.41
+   },
+   {
+    "bytes": 304491,
+    "url": "https://dj5e08oeu5ym4.cloudfront.net/thumb/b34bcd07-9091-4670-b7b0-10d280cdec89.webp",
+    "type": "Image",
+    "done_s_after_click": 2.86
+   },
+   {
+    "bytes": 286030,
+    "url": "https://dj5e08oeu5ym4.cloudfront.net/thumb/6b6704ff-2cf4-440a-92a1-2b5d3274c7c5.png",
+    "type": "Image",
+    "done_s_after_click": 2.86
+   },
+   {
+    "bytes": 237950,
+    "url": "https://www.shopar.ai/_next/static/chunks/a3194a89.33cd44d148f7074f.js",
+    "type": "Script",
+    "done_s_after_click": 1.63
+   },
+   {
+    "bytes": 232370,
+    "url": "https://dj5e08oeu5ym4.cloudfront.net/thumb/3d59974b-5fa2-461c-947f-5a0aa19b46a3.png",
+    "type": "Image",
+    "done_s_after_click": 2.84
+   },
+   {
+    "bytes": 202848,
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-4VG7NP1ZD6",
+    "type": "Script",
+    "done_s_after_click": 0.93
+   }
+  ]
+ },
+ "rates_interval": {
+  "median_ms": 33.0,
+  "rate_from_median": 30.3,
+  "p90_ms": 50.0,
+  "max_ms": 150.0
+ },
+ "rates": {
+  "seconds": 36.96,
+  "screencast_frames_per_s": 42.69,
+  "reference_changes_per_s": 28.84,
+  "product_picture_changes_per_s": 29.17,
+  "product_frame_read_share": 1.0,
+  "reference_read_share": 1.0,
+  "glasses_moved_when_picture_changed_share": 0.905
+ },
+ "picture_delay_frames": {
+  "n": 1579,
+  "mean": 1.219,
+  "median": 1.0,
+  "p10": 1.0,
+  "p90": 2.0,
+  "mean_ms": 40.6
+ },
+ "reference_capture_to_expected_display_ms": {
+  "n": 1156,
+  "median": 30.0
+ },
+ "fake_camera_wrapped": true,
+ "glasses_lag_frames": 0.12,
+ "glasses_lag_ms": 4.2,
+ "fit_rms_px": 6.289,
+ "lens_points_vs_eyes_in_eye_distances": {
+  "right": [
+   -0.083,
+   -0.081,
+   0.227
+  ],
+  "left": [
+   0.035,
+   -0.068,
+   0.214
+  ]
+ },
+ "lag_curve": [
+  [
+   -4.0,
+   7.25
+  ],
+  [
+   -3.5,
+   7.027
+  ],
+  [
+   -3.0,
+   6.834
+  ],
+  [
+   -2.5,
+   6.66
+  ],
+  [
+   -2.0,
+   6.52
+  ],
+  [
+   -1.5,
+   6.413
+  ],
+  [
+   -1.0,
+   6.341
+  ],
+  [
+   -0.5,
+   6.302
+  ],
+  [
+   -0.375,
+   6.296
+  ],
+  [
+   -0.25,
+   6.293
+  ],
+  [
+   -0.125,
+   6.29
+  ],
+  [
+   0.0,
+   6.289
+  ],
+  [
+   0.125,
+   6.289
+  ],
+  [
+   0.25,
+   6.291
+  ],
+  [
+   0.375,
+   6.295
+  ],
+  [
+   0.5,
+   6.3
+  ],
+  [
+   1.0,
+   6.34
+  ],
+  [
+   1.5,
+   6.413
+  ],
+  [
+   2.0,
+   6.533
+  ],
+  [
+   2.5,
+   6.682
+  ],
+  [
+   3.0,
+   6.873
+  ],
+  [
+   3.5,
+   7.07
+  ],
+  [
+   4.0,
+   7.309
+  ],
+  [
+   4.5,
+   7.526
+  ],
+  [
+   5.0,
+   7.775
+  ],
+  [
+   5.5,
+   7.987
+  ],
+  [
+   6.0,
+   8.236
+  ],
+  [
+   6.5,
+   8.444
+  ],
+  [
+   7.0,
+   8.69
+  ],
+  [
+   7.5,
+   8.909
+  ],
+  [
+   8.0,
+   9.186
+  ],
+  [
+   8.5,
+   9.444
+  ],
+  [
+   9.0,
+   9.754
+  ],
+  [
+   9.5,
+   10.034
+  ],
+  [
+   10.0,
+   10.358
+  ],
+  [
+   10.5,
+   10.643
+  ],
+  [
+   11.0,
+   10.971
+  ],
+  [
+   11.5,
+   11.254
+  ],
+  [
+   12.0,
+   11.581
+  ],
+  [
+   12.5,
+   11.855
+  ],
+  [
+   13.0,
+   12.165
+  ],
+  [
+   13.5,
+   12.424
+  ],
+  [
+   14.0,
+   12.724
+  ],
+  [
+   14.5,
+   12.979
+  ],
+  [
+   15.0,
+   13.275
+  ],
+  [
+   15.5,
+   13.529
+  ],
+  [
+   16.0,
+   13.826
+  ]
+ ],
+ "per_segment": {
+  "still": {
+   "frames": 138,
+   "tracking_error_px": {
+    "rms": 0.65,
+    "p95": 0.96
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 0.92,
+    "p95": 1.37
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 6.82,
+    "p95": 7.05
+   },
+   "lens_to_eye_centre_pct_of_S": 9.75,
+   "lens_mid_minus_eye_mid_px": [
+    -2.03,
+    4.04
+   ],
+   "lag_frames_this_segment": null
+  },
+  "turn": {
+   "frames": 480,
+   "tracking_error_px": {
+    "rms": 2.77,
+    "p95": 5.15
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 4.4,
+    "p95": 8.12
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 8.18,
+    "p95": 13.76
+   },
+   "lens_to_eye_centre_pct_of_S": 13.15,
+   "lens_mid_minus_eye_mid_px": [
+    -1.17,
+    4.38
+   ],
+   "lag_frames_this_segment": 0.5
+  },
+  "nod": {
+   "frames": 207,
+   "tracking_error_px": {
+    "rms": 17.3,
+    "p95": 33.49
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 25.9,
+    "p95": 50.51
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 16.03,
+    "p95": 33.41
+   },
+   "lens_to_eye_centre_pct_of_S": 23.34,
+   "lens_mid_minus_eye_mid_px": [
+    3.94,
+    1.33
+   ],
+   "lag_frames_this_segment": -0.5
+  },
+  "tilt": {
+   "frames": 263,
+   "tracking_error_px": {
+    "rms": 0.92,
+    "p95": 1.6
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 1.32,
+    "p95": 2.28
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 6.66,
+    "p95": 7.19
+   },
+   "lens_to_eye_centre_pct_of_S": 9.52,
+   "lens_mid_minus_eye_mid_px": [
+    -1.54,
+    4.19
+   ],
+   "lag_frames_this_segment": 0.0
+  },
+  "nearfar": {
+   "frames": 255,
+   "tracking_error_px": {
+    "rms": 1.4,
+    "p95": 3.06
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 1.6,
+    "p95": 3.06
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 7.01,
+    "p95": 10.84
+   },
+   "lens_to_eye_centre_pct_of_S": 9.65,
+   "lens_mid_minus_eye_mid_px": [
+    -2.01,
+    3.78
+   ],
+   "lag_frames_this_segment": 0.0
+  },
+  "shake": {
+   "frames": 172,
+   "tracking_error_px": {
+    "rms": 3.91,
+    "p95": 7.37
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 5.95,
+    "p95": 11.42
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 6.68,
+    "p95": 9.0
+   },
+   "lens_to_eye_centre_pct_of_S": 9.9,
+   "lens_mid_minus_eye_mid_px": [
+    -1.38,
+    3.77
+   ],
+   "lag_frames_this_segment": 0.12
+  },
+  "still2": {
+   "frames": 87,
+   "tracking_error_px": {
+    "rms": 0.47,
+    "p95": 0.89
+   },
+   "tracking_error_pct_of_S": {
+    "rms": 0.67,
+    "p95": 1.27
+   },
+   "lens_to_eye_centre_px": {
+    "mean": 6.97,
+    "p95": 7.15
+   },
+   "lens_to_eye_centre_pct_of_S": 9.96,
+   "lens_mid_minus_eye_mid_px": [
+    -1.8,
+    4.1
+   ],
+   "lag_frames_this_segment": null
+  }
+ },
+ "off_share_of_frames_with_two_lenses": 0.0337,
+ "near_far_by_yaw": {
+  "0-10": {
+   "near_rms_px": 13.11,
+   "far_rms_px": 3.94,
+   "near_n": 1026,
+   "far_n": 1042
+  },
+  "10-20": {
+   "near_rms_px": 2.69,
+   "far_rms_px": 2.05,
+   "near_n": 109,
+   "far_n": 109
+  },
+  "20-30": {
+   "near_rms_px": 4.53,
+   "far_rms_px": 2.32,
+   "near_n": 178,
+   "far_n": 178
+  },
+  "30-46": {
+   "near_rms_px": 2.6,
+   "far_rms_px": 4.79,
+   "near_n": 268,
+   "far_n": 268
+  }
+ },
+ "missing_per_segment": {
+  "still": {
+   "frames": 138,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "turn": {
+   "frames": 480,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "nod": {
+   "frames": 250,
+   "glasses_missing": 0.172,
+   "two_lenses_found": 0.784
+  },
+  "tilt": {
+   "frames": 263,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "nearfar": {
+   "frames": 264,
+   "glasses_missing": 0.0341,
+   "two_lenses_found": 0.9091
+  },
+  "shake": {
+   "frames": 172,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  },
+  "still2": {
+   "frames": 87,
+   "glasses_missing": 0.0,
+   "two_lenses_found": 1.0
+  }
+ },
+ "missing_per_angle": {
+  "yaw": {
+   "0-10": {
+    "frames": 1099,
+    "glasses_missing": 0.0473,
+    "two_lenses_found": 0.929
+   },
+   "10-25": {
+    "frames": 174,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "25-35": {
+    "frames": 172,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   },
+   "35-46": {
+    "frames": 209,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   }
+  },
+  "pitch": {
+   "0-10": {
+    "frames": 1470,
+    "glasses_missing": 0.0136,
+    "two_lenses_found": 0.9748
+   },
+   "10-20": {
+    "frames": 87,
+    "glasses_missing": 0.3678,
+    "two_lenses_found": 0.5632
+   },
+   "20-26": {
+    "frames": 97,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 0.9691
+   }
+  },
+  "roll": {
+   "0-10": {
+    "frames": 1477,
+    "glasses_missing": 0.0352,
+    "two_lenses_found": 0.9472
+   },
+   "10-21": {
+    "frames": 177,
+    "glasses_missing": 0.0,
+    "two_lenses_found": 1.0
+   }
+  }
+ },
+ "resummarised_from_csv": true
+}

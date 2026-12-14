@@ -1,0 +1,93 @@
+{
+ "id": "ebd-aura-jet-black-18089",
+ "variant": "F",
+ "listed": {
+  "A": 50.0,
+  "DBL": 19.0,
+  "temple": 140.0,
+  "B": 41.0,
+  "W": 128.0
+ },
+ "measure_py": {
+  "overall_depth": 142.62300007976592,
+  "front_width": 128.55080515146255,
+  "lens_boxes": {
+   "R": {
+    "box": [
+     -56.70080211162567,
+     -30.881764018535613,
+     -9.95080211162567,
+     8.06823598146439
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "L": {
+    "box": [
+     9.463557042181492,
+     -30.378101393580437,
+     55.061232298612595,
+     8.019572123885155
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 46.17383762821555,
+  "B": 38.6738367587328,
+  "DBL": 19.414359153807162,
+  "A_L": 45.5976752564311,
+  "A_R": 46.75,
+  "rim_thickness": 3.0,
+  "halfw": 64.55080211162567,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 139.32346119999977,
+  "temple_L15_R": 139.32346119999977,
+  "temple_L15": 139.32346119999977
+ },
+ "model": {
+  "A_boxed": 47.17383762821555,
+  "B_boxed": 39.6738367587328,
+  "DBL_boxed": 18.414359153807162,
+  "A_visible": 46.17383762821555,
+  "B_visible": 38.6738367587328,
+  "DBL_visible": 19.414359153807162,
+  "W": 128.55080515146255,
+  "temple_iso": 142.70241344188983,
+  "temple_iso_lower_bound_or_raw": 142.70241344188983,
+  "temple_L15_measure_py": 139.32346119999977
+ },
+ "error_mm": {
+  "A_boxed": -2.8261623717844486,
+  "B_boxed": -1.3261632412672029,
+  "DBL_boxed": -0.5856408461928382,
+  "A_visible": -3.8261623717844486,
+  "B_visible": -2.326163241267203,
+  "DBL_visible": 0.4143591538071618,
+  "W": 0.5508051514625549,
+  "temple_iso": 2.7024134418898313
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 3.0981695652008057,
+ "glb_bytes": 1916504,
+ "triangles": 79020,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-aura-jet-black-18089_F_overlay.png"
+}

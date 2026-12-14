@@ -1,0 +1,387 @@
+{
+  "run": "smoke2-cpu",
+  "video": "head-still-front",
+  "cpu": 1,
+  "delegate": "CPU",
+  "recordS": 15,
+  "shotEveryMs": 333,
+  "smooth": true,
+  "started": "2026-12-11T08:02:55.745Z",
+  "chromeArgs": [
+    "--remote-debugging-port=9337",
+    "--user-data-dir=E:\\hare krishna\\stratup\\try-ON\\work\\chrome-rig\\proto-smoke2-cpu\\profile",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--window-size=1280,860",
+    "--window-position=40,40",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows",
+    "--use-fake-device-for-media-stream",
+    "--use-fake-ui-for-media-stream",
+    "--use-file-for-fake-video-capture=E:\\hare krishna\\stratup\\try-ON\\results\\rig\\videos\\head-still-front\\head-still-front.y4m",
+    "--force-device-scale-factor=1",
+    "about:blank"
+  ],
+  "shots": [
+    {
+      "n": 0,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0000.png",
+      "ms": 1,
+      "took_ms": 199
+    },
+    {
+      "n": 1,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0001.png",
+      "ms": 356,
+      "took_ms": 193
+    },
+    {
+      "n": 2,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0002.png",
+      "ms": 667,
+      "took_ms": 241
+    },
+    {
+      "n": 3,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0003.png",
+      "ms": 1024,
+      "took_ms": 404
+    },
+    {
+      "n": 4,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0004.png",
+      "ms": 1543,
+      "took_ms": 201
+    },
+    {
+      "n": 5,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0005.png",
+      "ms": 1825,
+      "took_ms": 209
+    },
+    {
+      "n": 6,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0006.png",
+      "ms": 2151,
+      "took_ms": 254
+    },
+    {
+      "n": 7,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0007.png",
+      "ms": 2585,
+      "took_ms": 236
+    },
+    {
+      "n": 8,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0008.png",
+      "ms": 2896,
+      "took_ms": 240
+    },
+    {
+      "n": 9,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0009.png",
+      "ms": 3271,
+      "took_ms": 233
+    },
+    {
+      "n": 10,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0010.png",
+      "ms": 3598,
+      "took_ms": 219
+    },
+    {
+      "n": 11,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0011.png",
+      "ms": 3892,
+      "took_ms": 352
+    },
+    {
+      "n": 12,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0012.png",
+      "ms": 4328,
+      "took_ms": 234
+    },
+    {
+      "n": 13,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0013.png",
+      "ms": 4673,
+      "took_ms": 219
+    },
+    {
+      "n": 14,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0014.png",
+      "ms": 4984,
+      "took_ms": 415
+    },
+    {
+      "n": 15,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0015.png",
+      "ms": 5467,
+      "took_ms": 202
+    },
+    {
+      "n": 16,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0016.png",
+      "ms": 5778,
+      "took_ms": 234
+    },
+    {
+      "n": 17,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0017.png",
+      "ms": 6073,
+      "took_ms": 168
+    },
+    {
+      "n": 18,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0018.png",
+      "ms": 6384,
+      "took_ms": 198
+    },
+    {
+      "n": 19,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0019.png",
+      "ms": 6649,
+      "took_ms": 232
+    },
+    {
+      "n": 20,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0020.png",
+      "ms": 6957,
+      "took_ms": 295
+    },
+    {
+      "n": 21,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0021.png",
+      "ms": 7333,
+      "took_ms": 219
+    },
+    {
+      "n": 22,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0022.png",
+      "ms": 7646,
+      "took_ms": 220
+    },
+    {
+      "n": 23,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0023.png",
+      "ms": 7944,
+      "took_ms": 204
+    },
+    {
+      "n": 24,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0024.png",
+      "ms": 8227,
+      "took_ms": 201
+    },
+    {
+      "n": 25,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0025.png",
+      "ms": 8475,
+      "took_ms": 167
+    },
+    {
+      "n": 26,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0026.png",
+      "ms": 8710,
+      "took_ms": 174
+    },
+    {
+      "n": 27,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0027.png",
+      "ms": 9040,
+      "took_ms": 395
+    },
+    {
+      "n": 28,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0028.png",
+      "ms": 9672,
+      "took_ms": 279
+    },
+    {
+      "n": 29,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0029.png",
+      "ms": 10045,
+      "took_ms": 367
+    },
+    {
+      "n": 30,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0030.png",
+      "ms": 10523,
+      "took_ms": 278
+    },
+    {
+      "n": 31,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0031.png",
+      "ms": 10929,
+      "took_ms": 223
+    },
+    {
+      "n": 32,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0032.png",
+      "ms": 11255,
+      "took_ms": 308
+    },
+    {
+      "n": 33,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0033.png",
+      "ms": 11642,
+      "took_ms": 263
+    },
+    {
+      "n": 34,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0034.png",
+      "ms": 11972,
+      "took_ms": 262
+    },
+    {
+      "n": 35,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0035.png",
+      "ms": 12313,
+      "took_ms": 279
+    },
+    {
+      "n": 36,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0036.png",
+      "ms": 12687,
+      "took_ms": 242
+    },
+    {
+      "n": 37,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0037.png",
+      "ms": 13030,
+      "took_ms": 312
+    },
+    {
+      "n": 38,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0038.png",
+      "ms": 13433,
+      "took_ms": 228
+    },
+    {
+      "n": 39,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0039.png",
+      "ms": 13746,
+      "took_ms": 255
+    },
+    {
+      "n": 40,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0040.png",
+      "ms": 14087,
+      "took_ms": 241
+    },
+    {
+      "n": 41,
+      "file": "work\\proto\\smoke2-cpu\\shots\\shot_0041.png",
+      "ms": 14475,
+      "took_ms": 374
+    }
+  ],
+  "visibility": [
+    {
+      "ms": 1,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 1024,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 2151,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 3271,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 4328,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 5467,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 6073,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 7333,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 8227,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 9040,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 10045,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 11255,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 12313,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 13030,
+      "vis": "visible",
+      "win": "normal"
+    },
+    {
+      "ms": 14087,
+      "vis": "visible",
+      "win": "normal"
+    }
+  ],
+  "validity": "VALID",
+  "notes": [],
+  "url": "http://127.0.0.1:8792/app/index.html?test=1&ref=1&run=smoke2-cpu&recordS=15&delegate=CPU",
+  "startup": {
+    "face_model_ms": 303,
+    "hand_model_ms": 173,
+    "warmup_ms": 196,
+    "camera_ms": 110,
+    "size": [
+      640,
+      480
+    ],
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "45711dcefa52f9b8db89dc5df80b6653b4b24acb8cfc46363b343fbff186861d",
+      "frameRate": 30,
+      "groupId": "12483f0288b113b0e1165bc0c772e6971d9fd2087dcea686b57d175fd08b396e",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "viewport": {
+    "w": 1264,
+    "h": 709,
+    "dpr": 1
+  },
+  "pageStatus": "saved",
+  "pageError": null,
+  "ended": "2026-12-11T08:03:12.632Z"
+}

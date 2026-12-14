@@ -1,0 +1,101 @@
+{
+ "id": "T1",
+ "condition": "degraded",
+ "params": {
+  "T_OBJ": 14.0,
+  "R_OPEN": 9,
+  "T_COL": 40.0,
+  "GRID": 0.25,
+  "SMOOTH": 0.8,
+  "LENS_T": 2.0,
+  "MIN_HOLE_PX": 15000,
+  "ARM_SMOOTH": 3.0,
+  "T_FRONT_acetate": 40
+ },
+ "c_px": 400.0,
+ "mm_per_px_front": 0.175,
+ "front_plane_distance_mm": 1171.8604286936165,
+ "z_front_plane_mm": 3.139571306383459,
+ "top_mm_per_px": 0.18477401320408726,
+ "wrap_coef": [
+  0.14158348149946984,
+  -0.0015381114152435242,
+  -3.717396804877454e-09
+ ],
+ "front_depth_mm": 4.691425929043952,
+ "halfwidth_mm": 63.787499999999994,
+ "arms": {
+  "L": {
+   "path_length_mm": 144.71231081429684,
+   "printed_temple_mm": 140,
+   "width_mm": 3.3745838425115244,
+   "height_mm": 4.254859958278794
+  },
+  "R": {
+   "path_length_mm": 144.71381039984539,
+   "printed_temple_mm": 140,
+   "width_mm": 3.379158904303814,
+   "height_mm": 4.254859958278794
+  }
+ },
+ "rim_width_px_estimate": 22.787595748901367,
+ "front_pixels_removed_as_arm": 43,
+ "materials": {
+  "frame_median_srgb": [
+   128.0,
+   84.0,
+   55.0
+  ],
+  "lens_transmission_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "frame_material": {
+   "name": "m1_acetate",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.21586050011389926,
+     0.08865558628577294,
+     0.0382043715953465,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.25
+   },
+   "extensions": {
+    "KHR_materials_clearcoat": {
+     "clearcoatFactor": 1.0,
+     "clearcoatRoughnessFactor": 0.05
+    }
+   }
+  },
+  "lens_material": {
+   "name": "m1_lens",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.03
+   },
+   "extensions": {
+    "KHR_materials_transmission": {
+     "transmissionFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    },
+    "KHR_materials_volume": {
+     "thicknessFactor": 0.002
+    }
+   }
+  }
+ },
+ "glb_bytes": 11125456,
+ "triangles": 463336,
+ "seconds": 0.8547492027282715
+}

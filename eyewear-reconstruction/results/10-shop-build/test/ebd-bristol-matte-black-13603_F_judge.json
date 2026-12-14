@@ -1,0 +1,93 @@
+{
+ "id": "ebd-bristol-matte-black-13603",
+ "variant": "F",
+ "listed": {
+  "A": 54.0,
+  "DBL": 19.0,
+  "temple": 140.0,
+  "B": 39.0,
+  "W": 134.0
+ },
+ "measure_py": {
+  "overall_depth": 132.17639201320708,
+  "front_width": 134.4793513417244,
+  "lens_boxes": {
+   "R": {
+    "box": [
+     -59.02934967279434,
+     -26.895523566007615,
+     -9.829349672794336,
+     9.65447643399239
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "L": {
+    "box": [
+     9.202063083648682,
+     -26.74180269241333,
+     57.79973790049553,
+     9.25587210804224
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 48.898837408423425,
+  "B": 36.27383740022779,
+  "DBL": 19.031412756443018,
+  "A_L": 48.59767481684685,
+  "A_R": 49.2,
+  "rim_thickness": 3.0,
+  "halfw": 67.47934967279434,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 126.49675884999984,
+  "temple_L15_R": 126.49675884999984,
+  "temple_L15": 126.49675884999984
+ },
+ "model": {
+  "A_boxed": 49.898837408423425,
+  "B_boxed": 37.27383740022779,
+  "DBL_boxed": 18.031412756443018,
+  "A_visible": 48.898837408423425,
+  "B_visible": 36.27383740022779,
+  "DBL_visible": 19.031412756443018,
+  "W": 134.4793513417244,
+  "temple_iso": 130.5502506790669,
+  "temple_iso_lower_bound_or_raw": 130.5502506790669,
+  "temple_L15_measure_py": 126.49675884999984
+ },
+ "error_mm": {
+  "A_boxed": -4.101162591576575,
+  "B_boxed": -1.7261625997722092,
+  "DBL_boxed": -0.968587243556982,
+  "A_visible": -5.101162591576575,
+  "B_visible": -2.726162599772209,
+  "DBL_visible": 0.031412756443018,
+  "W": 0.47935134172439575,
+  "temple_iso": -9.449749320933108
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.0740251541137695,
+ "glb_bytes": 1926168,
+ "triangles": 79420,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-bristol-matte-black-13603_F_overlay.png"
+}

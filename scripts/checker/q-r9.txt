@@ -1,0 +1,99 @@
+Camera to glasses on screen: about 0.10 to 0.11 s
+super-realtime inference speed on mobile GPUs
+CPU 2.94ms
+(max 1 frame per second)
+unsuitable for use cases that require analyzing fast-changing video
+Wait 1 second (1 FPS)
+Output: text (transcription) and audio (streaming)
+only support `AUDIO
+Video: Not supported
+Image: Input only
+Build a speech-to-speech voice agent
+Full-duplex voice model for multilingual conversations
+Complex prompts may take up to 2 minutes to process
+can take several minutes. Configure a client timeout of 300 seconds or higher
+By targeting a sub-2 second latency
+Sub-2 second end-to-end latency
+generating continuous 720p worlds at 24fps
+Using real-time keyboard controls alongside live text prompts
+all at 30fps with near-zero latency
+lucy-vton-latest model takes a live camera feed and a garment reference image
+takes 10–15 camera frames to produce one result on an RTX 4080
+runs for 370–490 ms
+Generation latency sets the age of the garment on screen, not the frame rate
+Claude is an image understanding model only
+Claude doesn't generate photos or illustrations the way image-generation tools do
+These are generated using HTML and SVG
+March 16, 2026
+Animations are unsupported, and only the first frame is used
+The image edits endpoint lets you
+Nano Banana is the name for Gemini's native image generation capabilities
+Up to 10 images of objects with high-fidelity to include in the final image
+Up to 4 images of characters to maintain character consistency
+Virtual Try-On lets you generate images of people to virtually try-on clothing products
+Release date: January 20, 2026
+Discontinuation date: January 20, 2027
+Regional online prediction requests per base model per minute per base model
+may occasionally struggle to maintain visual consistency for recurring characters or brand elements
+may have difficulty placing elements precisely in structured or layout-sensitive compositions
+Masking with GPT Image is entirely prompt-based
+may not follow its exact shape with complete precision
+processes every image input at high fidelity automatically
+the fidelity of up to 10 objects in a single workflow
+maintain brand consistency, and render high-fidelity text
+often fail to preserve fine-grained garment details such as logos and print
+much more difficult to guarantee identity and appearance consistency under large pose and scale variances
+No existing method could keep appearance and structure consistent
+bags, belts, hats, glasses, sunglasses and ties
+could also fail to transfer the object consistency
+4 NVIDIA H800 GPUs
+text blotchy, florals mushy
+legible text, defined florals
+control of the eyeglasses shape and style based on a binary mask and text
+where the standard real-time model may struggle
+0.211
+gpt-image-2.6
+$0.0336 per 1K image, $0.0504 per 2K image
+$0.134 per image
+approximately $0.10 per second
+$0.02 per seconds
+occupies about 70% of the card's 16 GB
+$0.025 per GB
+without egress fees
+may be uploaded as inputs to /v1/responses
+retained for up to 30 days, unless longer retention is required by law
+subject to prior approval by OpenAI
+are scanned for CSAM content upon submission
+human reviewers may read, annotate, and process your API input and output
+Google doesn't use your prompts
+facial recognition databases without data subject consent
+biometric or neural data (including facial recognition)
+Judge Easterbrook characterized Gunnar's virtual try-on tool
+Your photos are stored only on your device
+Lingerie, bathing suits, and accessories aren't supported
+powered by Seedream 5.0 Lite and GPT Image 2
+natural-looking results in seconds
+digitally remove a user's current glasses from a live camera image
+It supports real-time camera applications and uploaded photographs
+maintaining inference speed of 27.68 FPS
+residual shadows cast by the frames
+You only need to upload 1-2 pictures of a pair of glasses/sunglasses
+restricted to the topology of the template
+cannot recover the structure of the bridge well
+running under 20 ms on a NVidia 1080Ti
+85 eyeglasses frames
+planar proxies almost disappear
+enabling high-fidelity real-time streaming VVT
+26× lower latency
+real time for eyeglasses
+Free Virtual Glasses AI Try On
+1-2 pictures of glasses are enough for a complete 3D model
+roughly constant at 11.7±0.5 mm
+mean relative error of 4.3%
+over 200 participants
+monocular metric depth
+accepts any resolution in the size parameter
+on your face to scale
+True Size is only supported on Apple devices that support Face ID
+Gemini 4 Live
+92.8

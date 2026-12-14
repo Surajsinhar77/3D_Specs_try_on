@@ -1,0 +1,93 @@
+{
+ "id": "ebd-effect-black-22005",
+ "variant": "F",
+ "listed": {
+  "A": 54.0,
+  "DBL": 17.0,
+  "temple": 145.0,
+  "B": 44.0,
+  "W": 132.0
+ },
+ "measure_py": {
+  "overall_depth": 150.8220958057791,
+  "front_width": 132.6027438044548,
+  "lens_boxes": {
+   "R": {
+    "box": [
+     -58.75274416208267,
+     -29.951889562606812,
+     -8.952744162082666,
+     10.798110437393188
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "L": {
+    "box": [
+     8.630936034023762,
+     -29.780689626932144,
+     57.228609919548035,
+     10.416984558105469
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 49.19883694276214,
+  "B": 40.47383709251881,
+  "DBL": 17.583680196106428,
+  "A_L": 48.59767388552427,
+  "A_R": 49.800000000000004,
+  "rim_thickness": 3.0500000000000003,
+  "halfw": 66.60274416208267,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 143.1653880499999,
+  "temple_L15_R": 143.1653880499999,
+  "temple_L15": 143.1653880499999
+ },
+ "model": {
+  "A_boxed": 50.19883694276214,
+  "B_boxed": 41.47383709251881,
+  "DBL_boxed": 16.583680196106428,
+  "A_visible": 49.19883694276214,
+  "B_visible": 40.47383709251881,
+  "DBL_visible": 17.583680196106428,
+  "W": 132.6027438044548,
+  "temple_iso": 152.19424064154776,
+  "temple_iso_lower_bound_or_raw": 152.19424064154776,
+  "temple_L15_measure_py": 143.1653880499999
+ },
+ "error_mm": {
+  "A_boxed": -3.801163057237858,
+  "B_boxed": -2.5261629074811935,
+  "DBL_boxed": -0.4163198038935718,
+  "A_visible": -4.801163057237858,
+  "B_visible": -3.5261629074811935,
+  "DBL_visible": 0.5836801961064282,
+  "W": 0.6027438044548035,
+  "temple_iso": 7.194240641547765
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 2.5823347568511963,
+ "glb_bytes": 2111712,
+ "triangles": 87152,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\test\\ebd-effect-black-22005_F_overlay.png"
+}

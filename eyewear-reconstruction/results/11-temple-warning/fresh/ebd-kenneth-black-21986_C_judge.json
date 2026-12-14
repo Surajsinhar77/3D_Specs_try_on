@@ -1,0 +1,92 @@
+{
+ "id": "ebd-kenneth-black-21986",
+ "variant": "C",
+ "listed": {
+  "A": 54.0,
+  "DBL": 20.0,
+  "temple": 148.0,
+  "B": 47.0,
+  "W": 134.0
+ },
+ "measure_py": {
+  "overall_depth": 150.11794143356383,
+  "front_width": 147.6878672838211,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     10.556394863128673,
+     -35.5479600250721,
+     62.156394863128675,
+     11.8020399749279
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -63.68591636419296,
+     -35.471510142087936,
+     -11.488240212202072,
+     11.926162987947464
+    ],
+    "from": "lens_part"
+   }
+  },
+  "A": 51.89883807599544,
+  "B": 47.3738365650177,
+  "DBL": 22.044635075330746,
+  "A_L": 51.6,
+  "A_R": 52.19767615199089,
+  "rim_thickness": 4.25,
+  "halfw": 74.24360513687134,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 144.62762414999975,
+  "temple_L15_R": 144.62762414999975,
+  "temple_L15": 144.62762414999975
+ },
+ "model": {
+  "A_boxed": 52.89883807599544,
+  "B_boxed": 48.3738365650177,
+  "DBL_boxed": 21.044635075330746,
+  "A_visible": 51.89883807599544,
+  "B_visible": 47.3738365650177,
+  "DBL_visible": 22.044635075330746,
+  "W": 147.6878672838211,
+  "temple_iso": 151.10293717640678,
+  "temple_iso_lower_bound_or_raw": 151.10293717640678,
+  "temple_L15_measure_py": 144.62762414999975
+ },
+ "error_mm": {
+  "A_boxed": -1.1011619240045576,
+  "B_boxed": 1.3738365650176974,
+  "DBL_boxed": 1.0446350753307456,
+  "A_visible": -2.1011619240045576,
+  "B_visible": 0.37383656501769735,
+  "DBL_visible": 2.0446350753307456,
+  "W": 13.687867283821106,
+  "temple_iso": 3.1029371764067832
+ },
+ "judged": [
+  "W",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 34.05857753753662,
+ "glb_bytes": 2588160,
+ "triangles": 106964,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-kenneth-black-21986_C_overlay.png"
+}

@@ -1,0 +1,52 @@
+{
+ "product": "auglio",
+ "run": "unnamed",
+ "video": "head-v1-front",
+ "port": 9334,
+ "profile": "measure-a",
+ "window": [
+  1280,
+  860
+ ],
+ "waitAfterLoadMs": 4000,
+ "cpu": 1,
+ "network": null,
+ "recordS": 45,
+ "reference": true,
+ "referenceAfterGumMs": 3000,
+ "screencast": {
+  "quality": 80,
+  "maxWidth": 1280,
+  "maxHeight": 1280
+ },
+ "url": "https://auglio.com/en/demo-store/eyewear",
+ "preClicks": [
+  {
+   "texts": [
+    "Allow all",
+    "Allow All"
+   ],
+   "timeoutS": 12,
+   "waitMs": 1500,
+   "optional": true
+  },
+  {
+   "texts": [
+    "Virtual Try On",
+    "Virtual Try-On",
+    "Virtual try on",
+    "Try On",
+    "Try on"
+   ],
+   "timeoutS": 30,
+   "waitMs": 2000
+  }
+ ],
+ "start": {
+  "texts": [
+   "I Agree",
+   "I agree"
+  ],
+  "timeoutS": 90
+ }
+}

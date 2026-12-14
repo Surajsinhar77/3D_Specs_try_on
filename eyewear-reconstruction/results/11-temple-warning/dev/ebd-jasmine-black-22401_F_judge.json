@@ -1,0 +1,94 @@
+{
+ "id": "ebd-jasmine-black-22401",
+ "variant": "F",
+ "listed": {
+  "A": 47.0,
+  "DBL": 15.0,
+  "temple": 135.0,
+  "B": 37.0,
+  "W": 123.0
+ },
+ "measure_py": {
+  "overall_depth": 131.5613614860922,
+  "front_width": 123.00000339746475,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     7.89999830126763,
+     -23.050824674963952,
+     50.84999830126763,
+     12.29917532503605
+    ],
+    "from": "opening",
+    "k": 3
+   },
+   "R": {
+    "box": [
+     -52.10000169873238,
+     -23.45082467496395,
+     -8.300001698732373,
+     12.499175325036052
+    ],
+    "from": "opening",
+    "k": 2
+   }
+  },
+  "A": 43.375,
+  "B": 35.650000000000006,
+  "DBL": 16.200000000000003,
+  "A_L": 42.95,
+  "A_R": 43.800000000000004,
+  "rim_thickness": 3.9000000000000004,
+  "halfw": 61.500001698732376,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 129.69625334999972,
+  "temple_L15_R": 129.69625334999972,
+  "temple_L15": 129.69625334999972
+ },
+ "model": {
+  "A_boxed": 44.375,
+  "B_boxed": 36.650000000000006,
+  "DBL_boxed": 15.200000000000003,
+  "A_visible": 43.375,
+  "B_visible": 35.650000000000006,
+  "DBL_visible": 16.200000000000003,
+  "W": 123.00000339746475,
+  "temple_iso": 133.27132102321872,
+  "temple_iso_lower_bound_or_raw": 133.27132102321872,
+  "temple_L15_measure_py": 129.69625334999972
+ },
+ "error_mm": {
+  "A_boxed": -2.625,
+  "B_boxed": -0.3499999999999943,
+  "DBL_boxed": 0.20000000000000284,
+  "A_visible": -3.625,
+  "B_visible": -1.3499999999999943,
+  "DBL_visible": 1.2000000000000028,
+  "W": 3.3974647521972656e-06,
+  "temple_iso": -1.728678976781282
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 10.915755033493042,
+ "glb_bytes": 1772468,
+ "triangles": 73040,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\dev\\ebd-jasmine-black-22401_F_overlay.png"
+}

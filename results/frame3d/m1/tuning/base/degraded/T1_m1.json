@@ -1,0 +1,97 @@
+{
+ "id": "T1",
+ "condition": "degraded",
+ "params": {
+  "T_OBJ": 14.0,
+  "R_OPEN": 9,
+  "T_COL": 40.0,
+  "GRID": 0.25,
+  "SMOOTH": 0.8,
+  "LENS_T": 2.0,
+  "MIN_HOLE_PX": 15000
+ },
+ "c_px": 395.5003160554995,
+ "mm_per_px_front": 0.17699100900383877,
+ "front_plane_distance_mm": 1185.19291249231,
+ "z_front_plane_mm": -10.192912492309915,
+ "top_mm_per_px": 0.18469959497325342,
+ "wrap_coef": [
+  0.10549224896249115,
+  -0.0015523380947340033,
+  -2.597012772583354e-09
+ ],
+ "front_depth_mm": 4.631760849939582,
+ "halfwidth_mm": 64.86720479990692,
+ "materials": {
+  "frame_median_srgb": [
+   139.0,
+   95.0,
+   67.0
+  ],
+  "lens_transmission_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "frame_material": {
+   "name": "m1_acetate",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.2581828529215958,
+     0.11443537382697373,
+     0.05612849004960009,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.25
+   },
+   "extensions": {
+    "KHR_materials_clearcoat": {
+     "clearcoatFactor": 1.0,
+     "clearcoatRoughnessFactor": 0.05
+    }
+   }
+  },
+  "lens_material": {
+   "name": "m1_lens",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.03
+   },
+   "extensions": {
+    "KHR_materials_transmission": {
+     "transmissionFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    },
+    "KHR_materials_volume": {
+     "thicknessFactor": 0.002
+    }
+   }
+  }
+ },
+ "arms": {
+  "L": {
+   "path_length_mm": 148.54028307925668,
+   "printed_temple_mm": 140,
+   "width_mm": 3.4343047840423675,
+   "height_mm": 4.254985368809523
+  },
+  "R": {
+   "path_length_mm": 148.54118984392784,
+   "printed_temple_mm": 140,
+   "width_mm": 3.380797088766631,
+   "height_mm": 4.254985368809523
+  }
+ },
+ "glb_bytes": 11763096,
+ "triangles": 489892,
+ "seconds": 0.6395049095153809
+}

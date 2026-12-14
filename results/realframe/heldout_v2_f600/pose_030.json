@@ -1,0 +1,91 @@
+{
+ "photo": "030_rotate.jpg",
+ "f_px": 600.0,
+ "opening_close_px": 31,
+ "rim_points": 318,
+ "rim_within_2px": 173,
+ "rim_median_px": 1.7049867759856123,
+ "symmetric_choice": "upside down (Z 180)",
+ "symmetric_photo_to_copy_px": {
+  "upside down (Z 180)": 19.981630477899024,
+  "as found": 20.0,
+  "turned (Y 180)": 20.0,
+  "both": 20.0
+ },
+ "symmetric_full_cost_with_penalty": {
+  "upside down (Z 180)": 45.651630477899026,
+  "as found": 46.141999999999996,
+  "turned (Y 180)": 46.816,
+  "both": 46.692
+ },
+ "pose_rotvec": [
+  1.2218347243790992,
+  -1.9552176450746244,
+  -1.9037243176773062
+ ],
+ "pose_t_mm": [
+  -68.87553863039007,
+  16.6106489814038,
+  153.02985280415848
+ ],
+ "measures": {
+  "iou": 0.0,
+  "iou_tol2px": 0.0,
+  "dist_model_to_photo_px": 146.26963806152344,
+  "dist_photo_to_model_px": 205.97715759277344,
+  "mean_edge_dist_px": 176.12339782714844,
+  "mm_per_px": 0.26344963598748117,
+  "mean_edge_dist_mm": 46.39964504644059,
+  "depth_mm": 158.0697815924887,
+  "model_px_in_region": 1454,
+  "photo_frame_px_in_region": 5275,
+  "components": {
+   "rim_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "rim_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "bridge": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "padarm_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "hinge_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_L": {
+    "px_in_region": 81,
+    "median_dist_px": 97.5751953125
+   },
+   "tip_L": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "hinge_R": {
+    "px_in_region": 0,
+    "median_dist_px": null
+   },
+   "arm_R": {
+    "px_in_region": 920,
+    "median_dist_px": 148.31312561035156
+   },
+   "tip_R": {
+    "px_in_region": 462,
+    "median_dist_px": 152.53482055664062
+   }
+  }
+ },
+ "verdict": "fails",
+ "seconds": 9.876747608184814
+}

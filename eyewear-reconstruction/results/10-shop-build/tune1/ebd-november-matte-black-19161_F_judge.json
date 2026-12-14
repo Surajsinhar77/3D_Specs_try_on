@@ -1,0 +1,94 @@
+{
+ "id": "ebd-november-matte-black-19161",
+ "variant": "F",
+ "listed": {
+  "A": 50.0,
+  "DBL": 17.0,
+  "temple": 140.0,
+  "B": 38.0,
+  "W": 130.0
+ },
+ "measure_py": {
+  "overall_depth": 140.85107599385083,
+  "front_width": 130.79999387264252,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.850003063678741,
+     -27.111698269844055,
+     57.00000306367875,
+     9.638301730155945
+    ],
+    "from": "opening",
+    "k": 3
+   },
+   "R": {
+    "box": [
+     -57.49999693632126,
+     -27.111698269844055,
+     -9.99999693632126,
+     9.638301730155945
+    ],
+    "from": "opening",
+    "k": 2
+   }
+  },
+  "A": 47.825,
+  "B": 36.75,
+  "DBL": 18.85,
+  "A_L": 48.150000000000006,
+  "A_R": 47.5,
+  "rim_thickness": 2.4000000000000004,
+  "halfw": 65.39999693632126,
+  "zmax": 2.6923075783997774,
+  "temple_L15_L": 136.94061849999986,
+  "temple_L15_R": 136.94061849999986,
+  "temple_L15": 136.94061849999986
+ },
+ "model": {
+  "A_boxed": 48.825,
+  "B_boxed": 37.75,
+  "DBL_boxed": 17.85,
+  "A_visible": 47.825,
+  "B_visible": 36.75,
+  "DBL_visible": 18.85,
+  "W": 130.79999387264252,
+  "temple_iso": 147.53695543491818,
+  "temple_iso_lower_bound_or_raw": 147.53695543491818,
+  "temple_L15_measure_py": 136.94061849999986
+ },
+ "error_mm": {
+  "A_boxed": -1.1749999999999972,
+  "B_boxed": -0.25,
+  "DBL_boxed": 0.8500000000000014,
+  "A_visible": -2.174999999999997,
+  "B_visible": -1.25,
+  "DBL_visible": 1.8500000000000014,
+  "W": 0.7999938726425171,
+  "temple_iso": 7.536955434918184
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 1.8346037864685059,
+ "glb_bytes": 4020184,
+ "triangles": 166672,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune1\\ebd-november-matte-black-19161_F_overlay.png"
+}

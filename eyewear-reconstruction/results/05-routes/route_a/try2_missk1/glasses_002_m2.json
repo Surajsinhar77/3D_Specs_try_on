@@ -1,0 +1,44 @@
+{
+ "id": "glasses_002",
+ "condition": "alpha",
+ "params": {
+  "T_SIL": 14.0,
+  "LEVELS": [
+   1.2,
+   0.6,
+   0.3
+  ],
+  "BOX_MM": [
+   [
+    -80,
+    80
+   ],
+   [
+    -80,
+    80
+   ],
+   [
+    -80,
+    80
+   ]
+  ],
+  "SMOOTH": 1.2,
+  "CLOSE": 3,
+  "MISS_K": 1
+ },
+ "voxels_per_level": [
+  20974,
+  125361,
+  807989
+ ],
+ "seconds_silhouettes": 0.12069034576416016,
+ "seconds_carving": 2.9058244228363037,
+ "seconds_total": 4.340399980545044,
+ "triangles": 462584,
+ "glb_bytes": 11103040,
+ "colour_srgb_bgr": [
+  132.0,
+  114.0,
+  121.0
+ ]
+}

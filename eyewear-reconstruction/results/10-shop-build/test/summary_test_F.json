@@ -1,0 +1,241 @@
+{
+ "set": "test",
+ "variant": "F",
+ "all": {
+  "A_boxed": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 3.9511628244072163,
+   "worst_abs": 5.674999999999997,
+   "within_0.5": 0,
+   "within_1.0": 0,
+   "within_2.0": 0
+  },
+  "DBL_boxed": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 0.9527582272887258,
+   "worst_abs": 1.6808278620243158,
+   "within_0.5": 2,
+   "within_1.0": 6,
+   "within_2.0": 10
+  },
+  "B_boxed": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 2.1007437039166703,
+   "worst_abs": 4.550517763197419,
+   "within_0.5": 1,
+   "within_1.0": 1,
+   "within_2.0": 5
+  },
+  "temple_iso": {
+   "n_set": 13,
+   "n_measured": 8,
+   "median_abs": 6.008862134460628,
+   "worst_abs": 9.449749320933108,
+   "within_0.5": 0,
+   "within_1.0": 0,
+   "within_2.0": 0
+  },
+  "A_visible": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 4.951162824407216,
+   "worst_abs": 6.674999999999997,
+   "within_0.5": 0,
+   "within_1.0": 0,
+   "within_2.0": 0
+  },
+  "DBL_visible": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 0.42937645316123607,
+   "worst_abs": 1.6788933917880087,
+   "within_0.5": 6,
+   "within_1.0": 8,
+   "within_2.0": 10
+  },
+  "B_visible": {
+   "n_set": 13,
+   "n_measured": 10,
+   "median_abs": 3.1007437039166703,
+   "worst_abs": 5.550517763197419,
+   "within_0.5": 0,
+   "within_1.0": 0,
+   "within_2.0": 1
+  }
+ },
+ "by_shop": {
+  "eyebuydirect": {
+   "A_boxed": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 3.9511628244072163,
+    "worst_abs": 5.674999999999997,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "DBL_boxed": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 0.9527582272887258,
+    "worst_abs": 1.6808278620243158,
+    "within_0.5": 2,
+    "within_1.0": 5,
+    "within_2.0": 8
+   },
+   "B_boxed": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 1.8261630084365592,
+    "worst_abs": 3.4749999999999943,
+    "within_0.5": 1,
+    "within_1.0": 1,
+    "within_2.0": 5
+   },
+   "temple_iso": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 6.008862134460628,
+    "worst_abs": 9.449749320933108,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "A_visible": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 4.951162824407216,
+    "worst_abs": 6.674999999999997,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "DBL_visible": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 0.42937645316123607,
+    "worst_abs": 1.2000000000000028,
+    "within_0.5": 5,
+    "within_1.0": 7,
+    "within_2.0": 8
+   },
+   "B_visible": {
+    "n_set": 8,
+    "n_measured": 8,
+    "median_abs": 2.826163008436559,
+    "worst_abs": 4.474999999999994,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 1
+   }
+  },
+  "zenni": {
+   "A_boxed": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 4.27537269014865,
+    "worst_abs": 5.6003727715462475,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "DBL_boxed": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 0.8963461946696079,
+    "worst_abs": 1.113798997551207,
+    "within_0.5": 0,
+    "within_1.0": 1,
+    "within_2.0": 2
+   },
+   "B_boxed": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 3.4254452869296053,
+    "worst_abs": 4.550517763197419,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "temple_iso": {
+    "n_set": 5,
+    "n_measured": 0,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "A_visible": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 5.27537269014865,
+    "worst_abs": 6.6003727715462475,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   },
+   "DBL_visible": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 0.8963461946696079,
+    "worst_abs": 1.6788933917880087,
+    "within_0.5": 1,
+    "within_1.0": 1,
+    "within_2.0": 2
+   },
+   "B_visible": {
+    "n_set": 5,
+    "n_measured": 2,
+    "median_abs": 4.425445286929605,
+    "worst_abs": 5.550517763197419,
+    "within_0.5": 0,
+    "within_1.0": 0,
+    "within_2.0": 0
+   }
+  }
+ },
+ "built": 10,
+ "failed": [
+  {
+   "id": "zenni-2018921",
+   "reason": "RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)"
+  },
+  {
+   "id": "zenni-220421",
+   "reason": "RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)"
+  },
+  {
+   "id": "zenni-2025621",
+   "reason": "RuntimeError: front cut by the photo's side edge: total width not measurable (variant F)"
+  }
+ ],
+ "seconds_build": {
+  "median": 2.3217849731445312,
+  "max": 3.3894872665405273
+ },
+ "seconds_total_with_judging": {
+  "max": 3.9495389461517334
+ },
+ "glb_bytes": {
+  "min": 1686088,
+  "max": 2172852
+ },
+ "triangles": {
+  "min": 69424,
+  "max": 89676
+ },
+ "temple_status": {
+  "ebd-morla-black-21868": "measured",
+  "ebd-jasmine-black-22401": "measured",
+  "ebd-bristol-matte-black-13603": "measured",
+  "zenni-2030321": "not measured (front cut by the photo edge; value is a lower bound)",
+  "ebd-hubris-matte-black-19037": "measured",
+  "ebd-aura-jet-black-18089": "measured",
+  "zenni-4444921": "not measured (front cut by the photo edge; value is a lower bound)",
+  "ebd-tower-black-20717": "measured",
+  "ebd-surrey-burgundy-23893": "measured",
+  "ebd-effect-black-22005": "measured"
+ }
+}

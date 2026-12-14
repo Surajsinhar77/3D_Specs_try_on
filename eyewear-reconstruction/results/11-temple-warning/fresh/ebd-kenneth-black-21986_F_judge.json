@@ -1,0 +1,94 @@
+{
+ "id": "ebd-kenneth-black-21986",
+ "variant": "F",
+ "listed": {
+  "A": 54.0,
+  "DBL": 20.0,
+  "temple": 148.0,
+  "B": 47.0,
+  "W": 134.0
+ },
+ "measure_py": {
+  "overall_depth": 114.16216217912734,
+  "front_width": 134.76430624723434,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     9.685695421695712,
+     -32.7963349699974,
+     56.985695421695716,
+     10.553665030002598
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -58.11430457830429,
+     -32.746334969997406,
+     -10.16430457830429,
+     11.003665030002594
+    ],
+    "from": "opening",
+    "k": 3
+   }
+  },
+  "A": 47.625,
+  "B": 43.55,
+  "DBL": 19.85,
+  "A_L": 47.300000000000004,
+  "A_R": 47.95,
+  "rim_thickness": 3.5250000000000004,
+  "halfw": 67.76430457830429,
+  "zmax": 2.7777778450399637,
+  "temple_L15_L": 110.60924769999968,
+  "temple_L15_R": 110.60924769999968,
+  "temple_L15": 110.60924769999968
+ },
+ "model": {
+  "A_boxed": 48.625,
+  "B_boxed": 44.55,
+  "DBL_boxed": 18.85,
+  "A_visible": 47.625,
+  "B_visible": 43.55,
+  "DBL_visible": 19.85,
+  "W": 134.76430624723434,
+  "temple_iso": 113.85387854017657,
+  "temple_iso_lower_bound_or_raw": 113.85387854017657,
+  "temple_L15_measure_py": 110.60924769999968
+ },
+ "error_mm": {
+  "A_boxed": -5.375,
+  "B_boxed": -2.450000000000003,
+  "DBL_boxed": -1.1499999999999986,
+  "A_visible": -6.375,
+  "B_visible": -3.450000000000003,
+  "DBL_visible": -0.14999999999999858,
+  "W": 0.7643062472343445,
+  "temple_iso": -34.14612145982343
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 37.3892035484314,
+ "glb_bytes": 2253676,
+ "triangles": 93052,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-kenneth-black-21986_F_overlay.png"
+}

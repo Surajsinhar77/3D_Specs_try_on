@@ -1,0 +1,36 @@
+{
+ "run": "SF-noblend-gpu-2",
+ "which": "noblend",
+ "delegate": "GPU",
+ "set": "head-v1-front:0,75,150,225,300,375,450,525,600,675,750,825,900,975;head-v1-side:0,75,150,225,300,375,450,525,600,675,750,825,900,975",
+ "started": "2026-12-11T18:02:52.497Z",
+ "validity": "VALID",
+ "windowStates": [
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal"
+ ],
+ "notes": [],
+ "result": {
+  "saved": true,
+  "vis": "visible",
+  "times": {
+   "setup_ms": 182.7,
+   "warm1_ms": 1682.6,
+   "warm2_ms": 7.4,
+   "page_start_to_ready_ms": 1908.9,
+   "detect_median_ms": 23.3
+  }
+ },
+ "ended": "2026-12-11T18:03:06.689Z"
+}

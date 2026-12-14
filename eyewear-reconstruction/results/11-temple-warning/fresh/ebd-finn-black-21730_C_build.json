@@ -1,0 +1,179 @@
+{
+ "id": "ebd-finn-black-21730",
+ "variant": "C",
+ "scale_input": {
+  "A_plus_DBL": 73.0
+ },
+ "params": {
+  "T_MIN": 40.0,
+  "SMALL_HOLE_FRAC": 0.05,
+  "OPEN_MIN_FRAC": 0.03,
+  "CLOSE_MM": 4.0,
+  "DEPTH": 5.0,
+  "LENS_T": 2.0,
+  "GRID": 0.6,
+  "SMOOTH": 0.6,
+  "H0": 6.0,
+  "BAND": 0.06,
+  "END_BAND": 0.08,
+  "TEMPLE_W": 3.0,
+  "MIN_TRACE": 30
+ },
+ "shop": "eyebuydirect",
+ "photos_used": {
+  "front": "pl7613_0.jpg",
+  "side": "pl7613_2.jpg"
+ },
+ "photos_not_used": {
+  "three-quarter": "pl7613_1.jpg"
+ },
+ "front": {
+  "seg_front": {
+   "bg": 245.0,
+   "thr": 99.0
+  },
+  "front_px_box": [
+   145,
+   238,
+   2255,
+   965
+  ],
+  "front_touches_side_edge": false,
+  "front_touches_top_bottom": false,
+  "W_px": 2111.0,
+  "c_px": 1071.0094537397883,
+  "mm_per_px_front": 0.06815999592262799,
+  "u0": 1199.0,
+  "v_nose": 416.0,
+  "boxes_px": {
+   "L": [
+    1343,
+    265,
+    2126,
+    929
+   ],
+   "R": [
+    273,
+    272,
+    1054,
+    931
+   ]
+  },
+  "bridge_cols": [
+   1054,
+   1343
+  ],
+  "H_front_px": 725.0,
+  "H_front_mm": 49.41599704390529,
+  "v_top_front": 239.0,
+  "Y_top_mm": 12.132479274227782
+ },
+ "side": {
+  "seg_side": {
+   "bg": 245.0,
+   "thr": 105.0
+  },
+  "front_end": "left",
+  "front_cut_side_edge": false,
+  "front_cut_top_bottom": false,
+  "H_side_px": 581.0,
+  "mm_per_px_side": 0.08505335119432925,
+  "v_top_side": 248.0,
+  "u_front": 268,
+  "u_tip": 2120,
+  "tip_start_px": [
+   2048,
+   885.0
+  ],
+  "trace_back_columns": 0,
+  "trace_columns": 1404,
+  "trace_stop": "run merged (front or other temple)",
+  "tip_extension_px": 46.0,
+  "trace_px": 1566.117457135684,
+  "straight_px": 377.0,
+  "temple_height_mm": 4.50782761329945,
+  "temple_from_front_surface_mm": 165.26865149359332,
+  "temple_iso_mm": 147.41475925616814,
+  "temple_status": "measured",
+  "persp": {
+   "status": "fitted",
+   "far_trace": "found (1349 columns; stop: run merged (front))",
+   "fit_one_minus_iou": 0.5903559127439724,
+   "tip_mismatch_mm": 0.17563839132540693,
+   "side": 1,
+   "params": [
+    -0.2167429824842169,
+    0.08623255857537462,
+    0.00011922072345423842,
+    6.568804241189168,
+    8.949757178063805,
+    493.79215879474077,
+    430.66572576315644,
+    0.00015546386676111644
+   ],
+   "yaw_deg": -12.418458135423554,
+   "pitch_deg": 4.940761662983621,
+   "roll_deg": 0.006830844284424207,
+   "D_mm": 712.5173346564004,
+   "f_px": 7706.020443102692,
+   "fit_cost_px": 0.5921122966572264,
+   "wrap_deg": 0.008907423432196136,
+   "n_outline_points": 1719,
+   "xT_mm": 70.44287569633384,
+   "z_hinge_mm": -3.5,
+   "temple_near_iso_mm": 147.41475925616814,
+   "temple_far_iso_mm": 152.50285232852534,
+   "near_minus_far_mm": -5.088093072357196,
+   "boot_near": [
+    147.40840583543712,
+    141.00644538137342,
+    147.3459118116795,
+    147.38306779999917,
+    146.57872459371984,
+    147.42651270393446,
+    143.48386288495533,
+    147.17878753681293,
+    147.5822442284737,
+    147.41697544486203,
+    147.58155833307723,
+    148.54661992423178
+   ],
+   "temple_U95_mm": 4.187883854688516,
+   "ortho_temple_iso_mm_item10": 159.26865149359332,
+   "seconds": 24.396445274353027
+  }
+ },
+ "temple_iso_model_mm": 147.41475925616814,
+ "glb": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\11-temple-warning\\fresh\\ebd-finn-black-21730_C.glb",
+ "glb_bytes": 2336700,
+ "triangles": 96492,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "anchors": [
+  "anchor_hinge_L",
+  "anchor_ear_L",
+  "anchor_hinge_R",
+  "anchor_ear_R",
+  "anchor_nose_L",
+  "anchor_optical_centre_L",
+  "anchor_nose_R",
+  "anchor_optical_centre_R",
+  "anchor_front_plane"
+ ],
+ "seconds": 32.20906615257263,
+ "item11": {
+  "camera_model": "pinhole fitted to the front outline (P.2)",
+  "scale_number": 73.0
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "run": "E:\\hare krishna\\stratup\\try-ON\\results\\realframe\\heldout_v2_f600",
+ "subset_label": "SEEN by r22 on the v2 sheets at about 01:47: the copy's front lies on both of the photo's rims",
+ "photos": [
+  "010",
+  "019",
+  "027"
+ ],
+ "n_with_pose": 3,
+ "iou": {
+  "median": 0.10525695426685526,
+  "min": 0.0877580559152891,
+  "max": 0.26686615886833515
+ },
+ "iou_tol2px": {
+  "median": 0.16345480845504176,
+  "min": 0.15367553865652725,
+  "max": 0.36199069663173233
+ },
+ "mean_edge_dist_px": {
+  "median": 88.40706634521484,
+  "min": 42.21588087081909,
+  "max": 89.83323526382446
+ },
+ "mean_edge_dist_mm": {
+  "median": 34.41041140350532,
+  "min": 13.87297713471531,
+  "max": 43.40634729549782
+ },
+ "dist_model_to_photo_px": {
+  "median": 15.141430854797363,
+  "min": 11.622817039489746,
+  "max": 58.53764343261719
+ },
+ "dist_photo_to_model_px": {
+  "median": 118.2764892578125,
+  "min": 72.80894470214844,
+  "max": 164.52503967285156
+ },
+ "parts": {
+  "rim_L": {
+   "views": 3,
+   "median_of_medians_px": 0.0,
+   "views_within_3px": 3
+  },
+  "rim_R": {
+   "views": 3,
+   "median_of_medians_px": 1.399999976158142,
+   "views_within_3px": 3
+  },
+  "bridge": {
+   "views": 3,
+   "median_of_medians_px": 4.996899604797363,
+   "views_within_3px": 0
+  },
+  "padarm_L": {
+   "views": 3,
+   "median_of_medians_px": 1.7000000476837158,
+   "views_within_3px": 3
+  },
+  "padarm_R": {
+   "views": 2,
+   "median_of_medians_px": 1.098449945449829,
+   "views_within_3px": 2
+  },
+  "hinge_L": {
+   "views": 1,
+   "median_of_medians_px": 1.399999976158142,
+   "views_within_3px": 1
+  },
+  "hinge_R": {
+   "views": 3,
+   "median_of_medians_px": 2.799999952316284,
+   "views_within_3px": 2
+  },
+  "arm_L": {
+   "views": 2,
+   "median_of_medians_px": 16.982172966003418,
+   "views_within_3px": 0
+  },
+  "arm_R": {
+   "views": 3,
+   "median_of_medians_px": 18.781396865844727,
+   "views_within_3px": 0
+  },
+  "tip_L": {
+   "views": 2,
+   "median_of_medians_px": 81.95736694335938,
+   "views_within_3px": 0
+  },
+  "tip_R": {
+   "views": 2,
+   "median_of_medians_px": 115.24380493164062,
+   "views_within_3px": 0
+  }
+ },
+ "verdicts": {
+  "010": "fails",
+  "019": "fails",
+  "027": "fails"
+ }
+}

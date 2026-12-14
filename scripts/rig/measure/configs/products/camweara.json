@@ -1,0 +1,41 @@
+{
+ "product": "camweara",
+ "run": "unnamed",
+ "video": "head-v1-front",
+ "port": 9334,
+ "profile": "measure-a",
+ "window": [
+  1280,
+  860
+ ],
+ "waitAfterLoadMs": 4000,
+ "cpu": 1,
+ "network": null,
+ "recordS": 45,
+ "reference": true,
+ "referenceAfterGumMs": 3000,
+ "screencast": {
+  "quality": 80,
+  "maxWidth": 1280,
+  "maxHeight": 1280
+ },
+ "url": "https://camweara.com/camweara-demos/",
+ "preClicks": [
+  {
+   "texts": [
+    "Reject",
+    "Reject All"
+   ],
+   "timeoutS": 12,
+   "waitMs": 1500,
+   "optional": true
+  }
+ ],
+ "start": {
+  "texts": [
+   "Try Live"
+  ],
+  "index": 2,
+  "timeoutS": 30
+ }
+}

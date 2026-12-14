@@ -1,0 +1,8 @@
+# Fittingbox: repeats, lighting, CPU slowdown (motion video, reference strip on)
+fittingbox-base.json run=front-2
+fittingbox-base.json run=front-3
+fittingbox-base.json run=dim-1 video=head-v1-dim
+fittingbox-base.json run=side-1 video=head-v1-side
+fittingbox-base.json run=back-1 video=head-v1-back
+fittingbox-base.json run=cpu4-1 cpu=4 recordS=60
+fittingbox-base.json run=cpu6-1 cpu=6 recordS=60

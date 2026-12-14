@@ -1,0 +1,94 @@
+{
+ "id": "ebd-spencer-black-21053",
+ "variant": "F",
+ "listed": {
+  "A": 58.0,
+  "DBL": 17.0,
+  "temple": 148.0,
+  "B": 44.0,
+  "W": 137.0
+ },
+ "measure_py": {
+  "overall_depth": 137.10143719799817,
+  "front_width": 137.83836364746094,
+  "lens_boxes": {
+   "L": {
+    "box": [
+     8.261632931232455,
+     -32.48081778287887,
+     60.61163293123246,
+     8.669182217121133
+    ],
+    "from": "opening",
+    "k": 2
+   },
+   "R": {
+    "box": [
+     -61.68836706876755,
+     -32.23081778287887,
+     -9.388367068767543,
+     8.919182217121133
+    ],
+    "from": "opening",
+    "k": 3
+   }
+  },
+  "A": 52.325,
+  "B": 41.150000000000006,
+  "DBL": 17.65,
+  "A_L": 52.35,
+  "A_R": 52.300000000000004,
+  "rim_thickness": 2.575,
+  "halfw": 68.93836706876755,
+  "zmax": 2.6923075783997774,
+  "temple_L15_L": 133.2050847499996,
+  "temple_L15_R": 133.2050847499996,
+  "temple_L15": 133.2050847499996
+ },
+ "model": {
+  "A_boxed": 53.325,
+  "B_boxed": 42.150000000000006,
+  "DBL_boxed": 16.65,
+  "A_visible": 52.325,
+  "B_visible": 41.150000000000006,
+  "DBL_visible": 17.65,
+  "W": 137.83836364746094,
+  "temple_iso": 151.03922031167136,
+  "temple_iso_lower_bound_or_raw": 151.03922031167136,
+  "temple_L15_measure_py": 133.2050847499996
+ },
+ "error_mm": {
+  "A_boxed": -4.674999999999997,
+  "B_boxed": -1.8499999999999943,
+  "DBL_boxed": -0.3500000000000014,
+  "A_visible": -5.674999999999997,
+  "B_visible": -2.8499999999999943,
+  "DBL_visible": 0.6499999999999986,
+  "W": 0.8383636474609375,
+  "temple_iso": 3.0392203116713574
+ },
+ "judged": [
+  "A_boxed",
+  "DBL_boxed",
+  "B_boxed",
+  "temple_iso"
+ ],
+ "temple_status": "measured",
+ "seconds_build": 1.7515406608581543,
+ "glb_bytes": 4597268,
+ "triangles": 190732,
+ "parts": [
+  "rim_R",
+  "bridge",
+  "rim_L",
+  "lens_L",
+  "lens_R",
+  "temple_L",
+  "hinge_L",
+  "temple_R",
+  "hinge_R",
+  "pad_L",
+  "pad_R"
+ ],
+ "overlay": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\10-shop-build\\tune1\\ebd-spencer-black-21053_F_overlay.png"
+}

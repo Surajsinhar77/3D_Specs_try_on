@@ -1,0 +1,44 @@
+{
+ "id": "T2",
+ "condition": "clean",
+ "params": {
+  "T_SIL": 14.0,
+  "LEVELS": [
+   1.2,
+   0.6,
+   0.3
+  ],
+  "BOX_MM": [
+   [
+    -85,
+    85
+   ],
+   [
+    -40,
+    70
+   ],
+   [
+    -170,
+    15
+   ]
+  ],
+  "SMOOTH": 1.2,
+  "CLOSE": 3,
+  "MISS_K": 3
+ },
+ "voxels_per_level": [
+  3536,
+  13354,
+  53982
+ ],
+ "seconds_silhouettes": 4.749068260192871,
+ "seconds_carving": 10.750871181488037,
+ "seconds_total": 17.106932401657104,
+ "triangles": 79548,
+ "glb_bytes": 1910312,
+ "colour_srgb_bgr": [
+  167.0,
+  194.0,
+  206.0
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "run": "SF-land-gpu-3",
+ "which": "landmarker",
+ "delegate": "GPU",
+ "set": "head-v1-front:0,75,150,225,300,375,450,525,600,675,750,825,900,975;head-v1-side:0,75,150,225,300,375,450,525,600,675,750,825,900,975",
+ "started": "2026-12-11T18:03:58.958Z",
+ "validity": "VALID",
+ "windowStates": [
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal",
+  "normal"
+ ],
+ "notes": [],
+ "result": {
+  "saved": true,
+  "vis": "visible",
+  "times": {
+   "setup_ms": 208.6,
+   "warm1_ms": 1670.9,
+   "warm2_ms": 6.5,
+   "page_start_to_ready_ms": 1922.2,
+   "detect_median_ms": 25.7
+  }
+ },
+ "ended": "2026-12-11T18:04:13.829Z"
+}

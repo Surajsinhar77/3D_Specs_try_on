@@ -1,0 +1,95 @@
+{
+ "id": "T2",
+ "condition": "degraded",
+ "params": {
+  "T_OBJ": 14.0,
+  "R_OPEN": 9,
+  "T_COL": 40.0,
+  "GRID": 0.25,
+  "SMOOTH": 0.8,
+  "LENS_T": 2.0,
+  "MIN_HOLE_PX": 15000,
+  "ARM_SMOOTH": 3.0,
+  "T_FRONT_acetate": 40
+ },
+ "c_px": 394.5,
+ "mm_per_px_front": 0.17743979721166034,
+ "front_plane_distance_mm": 1188.1981533015125,
+ "z_front_plane_mm": -13.198153301512548,
+ "top_mm_per_px": 0.1851980641041895,
+ "wrap_coef": [
+  -0.3826082842930531,
+  -0.0012593284490562452,
+  7.881750190008585e-09
+ ],
+ "front_depth_mm": 1.270062946290281,
+ "halfwidth_mm": 65.38656527249684,
+ "arms": {
+  "L": {
+   "path_length_mm": 143.42943705802963,
+   "printed_temple_mm": 140,
+   "width_mm": 1.86761153104244,
+   "height_mm": 2.301941581433775
+  },
+  "R": {
+   "path_length_mm": 143.46733903273463,
+   "printed_temple_mm": 140,
+   "width_mm": 1.8676113864888753,
+   "height_mm": 2.301941581433775
+  }
+ },
+ "rim_width_px_estimate": 7.796899795532227,
+ "front_pixels_removed_as_arm": 2652,
+ "materials": {
+  "frame_median_srgb": [
+   186.0,
+   170.0,
+   141.0
+  ],
+  "lens_transmission_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "frame_material": {
+   "name": "m1_metal",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.9,
+     0.7367915272051883,
+     0.48820746491083633,
+     1
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.25
+   }
+  },
+  "lens_material": {
+   "name": "m1_lens",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.03
+   },
+   "extensions": {
+    "KHR_materials_transmission": {
+     "transmissionFactor": 1.0
+    },
+    "KHR_materials_ior": {
+     "ior": 1.5
+    },
+    "KHR_materials_volume": {
+     "thicknessFactor": 0.002
+    }
+   }
+  }
+ },
+ "glb_bytes": 7348756,
+ "triangles": 305964,
+ "seconds": 0.5899395942687988
+}

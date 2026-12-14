@@ -1,0 +1,13 @@
+# r18 version 3, speed: each line adds ONE change to the line before; the block is run twice so
+# that each pair is measured close in time (the machine's speed drifts, section 3.2 of the r18
+# write-up). The pinch video, no screenshots, version 2 gesture rules (speed only).
+run=SP-a1-base video=head-v3-pinch shotEveryMs=0
+run=SP-a2-worker video=head-v3-pinch shotEveryMs=0 extra=handworker=1
+run=SP-a3-worker-gate video=head-v3-pinch shotEveryMs=0 extra=handworker=1;gate=1
+run=SP-a4-worker-gate-in320 video=head-v3-pinch shotEveryMs=0 extra=handworker=1;gate=1;handin=320
+run=SP-a5-worker-gate-cpu video=head-v3-pinch shotEveryMs=0 delegate=CPU extra=handworker=1;gate=1
+run=SP-b1-base video=head-v3-pinch shotEveryMs=0
+run=SP-b2-worker video=head-v3-pinch shotEveryMs=0 extra=handworker=1
+run=SP-b3-worker-gate video=head-v3-pinch shotEveryMs=0 extra=handworker=1;gate=1
+run=SP-b4-worker-gate-in320 video=head-v3-pinch shotEveryMs=0 extra=handworker=1;gate=1;handin=320
+run=SP-b5-worker-gate-cpu video=head-v3-pinch shotEveryMs=0 delegate=CPU extra=handworker=1;gate=1

@@ -1,0 +1,289 @@
+{
+  "run": "P1-pinch",
+  "video": "head-v3-pinch",
+  "motion": "pinch",
+  "cpu": 1,
+  "delegate": "GPU",
+  "validity": "VALID",
+  "page_status": "saved",
+  "startup": {
+    "face_model_ms": 410,
+    "hand_model_ms": 128,
+    "warmup_ms": 3944,
+    "camera_ms": 112,
+    "size": [
+      640,
+      480
+    ],
+    "track": {
+      "aspectRatio": 1.3333333333333333,
+      "deviceId": "a3d62d6c309ee99f66d7d3df160322527b66f556b79777f415b9c55e6aa9a39f",
+      "frameRate": 30,
+      "groupId": "52ca295c4b0d125d1658744f360c5b0a163d5d5604244ab08971a1edc1668103",
+      "height": 480,
+      "resizeMode": "none",
+      "width": 640
+    }
+  },
+  "screenshots": 108,
+  "speed": {
+    "pictures": 763,
+    "seconds": 35.95,
+    "pictures_per_s": 21.2,
+    "pictures_per_s_min_full_second": 15,
+    "total_ms_median": 32.0,
+    "total_ms_p90": 48.66,
+    "total_ms_max": 246,
+    "face_ms_median": 16.1,
+    "hand_ms_median": 13.5,
+    "face_ms_p90": 23.98,
+    "hand_ms_p90": 25.3,
+    "draw_ms_median": 0.5,
+    "snap_ms_median": 0.0,
+    "code_ms_median": 0.1,
+    "camera_frames_worked_share": 0.707,
+    "capture_to_drawn_ms_median": 45.8,
+    "capture_to_drawn_ms_p90": 68.9,
+    "frame_code_unread": 0
+  },
+  "events": [
+    {
+      "event": 1,
+      "frames": [
+        90,
+        239
+      ],
+      "worked_pictures": 106,
+      "states_seen": [
+        "ARMED",
+        "CLOSING",
+        "HELD",
+        "ON_FACE",
+        "RETURNING"
+      ],
+      "hand_found_share": 0.858,
+      "grab_logged_frame": 122,
+      "grab_delay_frames": 1,
+      "held_share": 1.0,
+      "grab_ok": true,
+      "release_logged_frame": 214,
+      "release_delay_frames": 4,
+      "on_face_frame": 217,
+      "put_back_ok": true,
+      "went_free": false
+    },
+    {
+      "event": 2,
+      "frames": [
+        270,
+        419
+      ],
+      "worked_pictures": 105,
+      "states_seen": [
+        "ARMED",
+        "CLOSING",
+        "HELD",
+        "ON_FACE",
+        "RETURNING"
+      ],
+      "hand_found_share": 0.848,
+      "grab_logged_frame": 302,
+      "grab_delay_frames": 1,
+      "held_share": 1.0,
+      "grab_ok": true,
+      "release_logged_frame": 393,
+      "release_delay_frames": 3,
+      "on_face_frame": 397,
+      "put_back_ok": true,
+      "went_free": false
+    },
+    {
+      "event": 3,
+      "frames": [
+        450,
+        599
+      ],
+      "worked_pictures": 114,
+      "states_seen": [
+        "ARMED",
+        "CLOSING",
+        "HELD",
+        "ON_FACE",
+        "RETURNING"
+      ],
+      "hand_found_share": 0.851,
+      "grab_logged_frame": 482,
+      "grab_delay_frames": 1,
+      "held_share": 1.0,
+      "grab_ok": true,
+      "release_logged_frame": 574,
+      "release_delay_frames": 4,
+      "on_face_frame": 578,
+      "put_back_ok": true,
+      "went_free": false
+    },
+    {
+      "event": 4,
+      "frames": [
+        630,
+        779
+      ],
+      "worked_pictures": 101,
+      "states_seen": [
+        "ARMED",
+        "CLOSING",
+        "HELD",
+        "ON_FACE",
+        "RETURNING"
+      ],
+      "hand_found_share": 0.871,
+      "grab_logged_frame": 662,
+      "grab_delay_frames": 1,
+      "held_share": 1.0,
+      "grab_ok": true,
+      "release_logged_frame": 754,
+      "release_delay_frames": 4,
+      "on_face_frame": 759,
+      "put_back_ok": true,
+      "went_free": false
+    },
+    {
+      "event": 5,
+      "frames": [
+        810,
+        959
+      ],
+      "worked_pictures": 106,
+      "states_seen": [
+        "ARMED",
+        "CLOSING",
+        "HELD",
+        "ON_FACE",
+        "RETURNING"
+      ],
+      "hand_found_share": 0.84,
+      "grab_logged_frame": 843,
+      "grab_delay_frames": 2,
+      "held_share": 1.0,
+      "grab_ok": true,
+      "release_logged_frame": 940,
+      "release_delay_frames": 10,
+      "on_face_frame": 944,
+      "put_back_ok": true,
+      "went_free": false
+    }
+  ],
+  "false_grabs": 0,
+  "grabs_ok": 5,
+  "put_back_ok": 5,
+  "sync": {
+    "held_pictures": 297,
+    "grab_point_to_true_pinch_px": {
+      "median": 5.07,
+      "p90": 8.38,
+      "max": 45.95
+    },
+    "as_share_of_eye_distance": {
+      "median": 0.073,
+      "p90": 0.12
+    },
+    "detected_pinch_to_true_pinch_px": {
+      "median": 5.05,
+      "p90": 8.29
+    },
+    "grab_point_to_detected_pinch_px": {
+      "median": 0.0,
+      "p90": 0.0
+    },
+    "lag_fit": {
+      "k": 0.0,
+      "rms_px": 5.65,
+      "offset_px": [
+        2.57,
+        -3.39
+      ],
+      "curve": [
+        [
+          -5.0,
+          28.78
+        ],
+        [
+          -4.0,
+          23.38
+        ],
+        [
+          -3.0,
+          17.95
+        ],
+        [
+          -2.0,
+          12.64
+        ],
+        [
+          -1.0,
+          7.89
+        ],
+        [
+          0.0,
+          5.65
+        ],
+        [
+          1.0,
+          8.37
+        ],
+        [
+          2.0,
+          13.3
+        ],
+        [
+          3.0,
+          18.76
+        ],
+        [
+          4.0,
+          24.35
+        ],
+        [
+          5.0,
+          29.96
+        ],
+        [
+          6.0,
+          35.53
+        ],
+        [
+          7.0,
+          41.04
+        ],
+        [
+          8.0,
+          46.47
+        ],
+        [
+          9.0,
+          51.81
+        ],
+        [
+          10.0,
+          57.05
+        ]
+      ]
+    }
+  },
+  "picture_delay_frames": {
+    "screenshots_read": 108,
+    "median": 1.0,
+    "p90": 2.0,
+    "min": 0,
+    "max": 5
+  },
+  "sheet_tiles": 20,
+  "verdicts": {
+    "L1 grabs 5/5 and put back 5/5": "PASS",
+    "L3 false grabs = 0": "PASS",
+    "L4 sync median <= 12 px and p90 <= 25 px": "PASS",
+    "L5 delay of glasses behind hand within +-0.5 frame": "PASS",
+    "L6 picture delay median <= 2 frames": "PASS",
+    "L7 >= 25 pictures/s and whole picture median <= 33 ms": "FAIL"
+  }
+}

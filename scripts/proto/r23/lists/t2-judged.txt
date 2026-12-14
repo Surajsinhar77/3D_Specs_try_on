@@ -1,0 +1,39 @@
+﻿# r23 test 2 JUDGED list (limits N1 to N4 in section 1.5 of the write-up, written 01:58). Way 'c1' (chosen
+# from test 1 by the rule of 1.4) and A1 (mode A, same options). Click 5, 15, 30 s after the page was opened;
+# Chrome's Slow 4G and Fast 4G presets; 3 rounds, the 12 configurations take turns in each round.
+run=T2-c1-slow4g-5-1 net=slow4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-5-1 net=slow4g clickAtMs=5000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-15-1 net=slow4g clickAtMs=15000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-15-1 net=slow4g clickAtMs=15000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-30-1 net=slow4g clickAtMs=30000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-30-1 net=slow4g clickAtMs=30000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-5-1 net=fast4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-5-1 net=fast4g clickAtMs=5000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-15-1 net=fast4g clickAtMs=15000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-15-1 net=fast4g clickAtMs=15000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-30-1 net=fast4g clickAtMs=30000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-30-1 net=fast4g clickAtMs=30000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-5-2 net=slow4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-5-2 net=slow4g clickAtMs=5000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-15-2 net=slow4g clickAtMs=15000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-15-2 net=slow4g clickAtMs=15000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-30-2 net=slow4g clickAtMs=30000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-30-2 net=slow4g clickAtMs=30000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-5-2 net=fast4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-5-2 net=fast4g clickAtMs=5000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-15-2 net=fast4g clickAtMs=15000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-15-2 net=fast4g clickAtMs=15000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-30-2 net=fast4g clickAtMs=30000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-30-2 net=fast4g clickAtMs=30000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-5-3 net=slow4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-5-3 net=slow4g clickAtMs=5000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-15-3 net=slow4g clickAtMs=15000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-15-3 net=slow4g clickAtMs=15000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-slow4g-30-3 net=slow4g clickAtMs=30000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-slow4g-30-3 net=slow4g clickAtMs=30000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-5-3 net=fast4g clickAtMs=5000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-5-3 net=fast4g clickAtMs=5000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-15-3 net=fast4g clickAtMs=15000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-15-3 net=fast4g clickAtMs=15000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-c1-fast4g-30-3 net=fast4g clickAtMs=30000 page=r23 mode=W clickFrom=nav approach=1 extra=fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1
+run=T2-A1-fast4g-30-3 net=fast4g clickAtMs=30000 page=r23 mode=A clickFrom=nav approach=1 extra=trackworker=1;fdel=CPU;nohand=1;catchup=1;afetch=1;pagefetch=1;frame=1

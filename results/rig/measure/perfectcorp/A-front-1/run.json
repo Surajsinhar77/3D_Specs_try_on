@@ -1,0 +1,1798 @@
+{
+ "config": {
+  "product": "perfectcorp",
+  "run": "A-front-1",
+  "video": "head-v1-front",
+  "port": 9334,
+  "profile": "measure-a",
+  "window": [
+   1280,
+   860
+  ],
+  "waitAfterLoadMs": 4000,
+  "cpu": 1,
+  "network": null,
+  "recordS": 45,
+  "reference": true,
+  "referenceAfterGumMs": 3000,
+  "screencast": {
+   "quality": 80,
+   "maxWidth": 1280,
+   "maxHeight": 1280
+  },
+  "url": "https://www.makeupar.com/business/showcase/online-service/eye-wear",
+  "preClicks": [
+   {
+    "texts": [
+     "Accept All Cookies"
+    ],
+    "timeoutS": 12,
+    "waitMs": 1500,
+    "optional": true
+   }
+  ],
+  "start": {
+   "texts": [
+    "TRY-ON",
+    "Try-On",
+    "TRY ON",
+    "Try On"
+   ],
+   "timeoutS": 30
+  },
+  "postClicks": [
+   {
+    "texts": [
+     "Howell"
+    ],
+    "timeoutS": 40,
+    "waitMs": 3000
+   }
+  ]
+ },
+ "startedAt": 1796945991840,
+ "events": [
+  {
+   "what": "free memory ok",
+   "at": 1796945991840,
+   "freeMb": 4026
+  },
+  {
+   "what": "chrome started",
+   "at": 1796945992792,
+   "pid": 40168,
+   "port": 9334
+  },
+  {
+   "what": "attached",
+   "at": 1796945992924,
+   "type": "page",
+   "url": "about:blank",
+   "steps": []
+  },
+  {
+   "what": "navigate",
+   "at": 1796945992933,
+   "url": "https://www.makeupar.com/business/showcase/online-service/eye-wear"
+  },
+  {
+   "what": "load event",
+   "at": 1796945995599,
+   "ms": 2666
+  },
+  {
+   "what": "screencast started",
+   "at": 1796945995601
+  },
+  {
+   "what": "pre-click clicked",
+   "at": 1796945999648,
+   "x": 952,
+   "y": 665,
+   "target": "page",
+   "fallback": false
+  },
+  {
+   "what": "start clicked",
+   "at": 1796946001291,
+   "x": 205,
+   "y": 1015,
+   "target": "page",
+   "fallback": false
+  },
+  {
+   "what": "post-click clicked",
+   "at": 1796946004341,
+   "x": 490,
+   "y": 946,
+   "target": "page",
+   "fallback": false
+  },
+  {
+   "what": "screencast stopped",
+   "at": 1796946046666,
+   "frames": 75
+  }
+ ],
+ "errors": [],
+ "freeMemMbAtStart": 4026,
+ "othersAtStart": {
+  "r5Chrome9335": false,
+  "r7Chrome9337": false,
+  "r7Heavy": false
+ },
+ "otherAgentChromeAtStart": false,
+ "browserVersion": "Chrome/159.0.8154.58",
+ "navAt": 1796945992933,
+ "loadAt": 1796945995599,
+ "clickAt": 1796946001287,
+ "clickWhere": {
+  "x": 205.390625,
+  "y": 1015.078125,
+  "frame": "A3F6E63BAB770CEB025F700BBEA2A059",
+  "target": "page"
+ },
+ "gum": [],
+ "pageLogs": [],
+ "cpuSamples": [
+  [
+   1796945993932,
+   38.1
+  ],
+  [
+   1796945994946,
+   26
+  ],
+  [
+   1796945995958,
+   13.8
+  ],
+  [
+   1796945996967,
+   8
+  ],
+  [
+   1796945997969,
+   1.3
+  ],
+  [
+   1796945998970,
+   1.7
+  ],
+  [
+   1796945999971,
+   4.4
+  ],
+  [
+   1796946000974,
+   14
+  ],
+  [
+   1796946001977,
+   47.9
+  ],
+  [
+   1796946002976,
+   75.5
+  ],
+  [
+   1796946003984,
+   6.1
+  ],
+  [
+   1796946004998,
+   8.3
+  ],
+  [
+   1796946006011,
+   23.8
+  ],
+  [
+   1796946007024,
+   12.7
+  ],
+  [
+   1796946008034,
+   13.3
+  ],
+  [
+   1796946009040,
+   26.2
+  ],
+  [
+   1796946010049,
+   16.5
+  ],
+  [
+   1796946011057,
+   18.6
+  ],
+  [
+   1796946012068,
+   16.4
+  ],
+  [
+   1796946013070,
+   9.6
+  ],
+  [
+   1796946014083,
+   3.2
+  ],
+  [
+   1796946015085,
+   5.1
+  ],
+  [
+   1796946016100,
+   2.9
+  ],
+  [
+   1796946017103,
+   3.7
+  ],
+  [
+   1796946018107,
+   12.9
+  ],
+  [
+   1796946019112,
+   12.4
+  ],
+  [
+   1796946020120,
+   11.8
+  ],
+  [
+   1796946021124,
+   2.6
+  ],
+  [
+   1796946022127,
+   5.2
+  ],
+  [
+   1796946023133,
+   10.8
+  ],
+  [
+   1796946024148,
+   5.2
+  ],
+  [
+   1796946025147,
+   3.9
+  ],
+  [
+   1796946026155,
+   14
+  ],
+  [
+   1796946027163,
+   15.3
+  ],
+  [
+   1796946028164,
+   18.1
+  ],
+  [
+   1796946029168,
+   5.3
+  ],
+  [
+   1796946030181,
+   5.7
+  ],
+  [
+   1796946031187,
+   1.3
+  ],
+  [
+   1796946032194,
+   1
+  ],
+  [
+   1796946033195,
+   10.5
+  ],
+  [
+   1796946034200,
+   10.1
+  ],
+  [
+   1796946035208,
+   9.9
+  ],
+  [
+   1796946036217,
+   12.8
+  ],
+  [
+   1796946037221,
+   8.6
+  ],
+  [
+   1796946038230,
+   3.6
+  ],
+  [
+   1796946039234,
+   8.4
+  ],
+  [
+   1796946040235,
+   2
+  ],
+  [
+   1796946041238,
+   1.5
+  ],
+  [
+   1796946042239,
+   3.1
+  ],
+  [
+   1796946043242,
+   16.4
+  ],
+  [
+   1796946044245,
+   13
+  ],
+  [
+   1796946045250,
+   16.8
+  ],
+  [
+   1796946046254,
+   2.9
+  ]
+ ],
+ "othersAtEnd": {
+  "r5Chrome9335": false,
+  "r7Chrome9337": false,
+  "r7Heavy": false
+ },
+ "otherAgentChromeAtEnd": false,
+ "wallOffset": 1794747993.152265,
+ "requests": [
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/eye-wear",
+   "type": "Document",
+   "start": 2197999.799511,
+   "bytes": 1066,
+   "chunks": 0,
+   "end": 2198000.778743,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "lastData": 2198000.785992,
+   "startEpochMs": 1796945992952,
+   "endEpochMs": 1796945993931
+  },
+  {
+   "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap",
+   "type": "Stylesheet",
+   "start": 2198000.78645,
+   "bytes": 212549,
+   "chunks": 212497,
+   "end": 2198002.020229,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2198002.02047,
+   "startEpochMs": 1796945993939,
+   "endEpochMs": 1796945995172
+  },
+  {
+   "url": "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800;900&display=swap",
+   "type": "Stylesheet",
+   "start": 2198000.786676,
+   "bytes": 2481,
+   "chunks": 0,
+   "end": 2198001.356107,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2198001.356992,
+   "startEpochMs": 1796945993939,
+   "endEpochMs": 1796945994508
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/js/main.f117fd31.js",
+   "type": "Script",
+   "start": 2198000.786732,
+   "bytes": 129211,
+   "chunks": 104128,
+   "end": 2198002.431226,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198002.434159,
+   "startEpochMs": 1796945993939,
+   "endEpochMs": 1796945995583
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/css/main.3af04e7e.css",
+   "type": "Stylesheet",
+   "start": 2198000.78677,
+   "bytes": 26567,
+   "chunks": 0,
+   "end": 2198001.979085,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2198001.979746,
+   "startEpochMs": 1796945993939,
+   "endEpochMs": 1796945995131
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/js/translation-en-json.e82ff407.chunk.js",
+   "type": "Script",
+   "start": 2198002.449605,
+   "bytes": 2083,
+   "chunks": 0,
+   "end": 2198002.698799,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198002.700412,
+   "startEpochMs": 1796945995602,
+   "endEpochMs": 1796945995851
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/js/seo-en-json.4e0fbae4.chunk.js",
+   "type": "Script",
+   "start": 2198002.450315,
+   "bytes": 895,
+   "chunks": 0,
+   "end": 2198002.698687,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198002.700326,
+   "startEpochMs": 1796945995603,
+   "endEpochMs": 1796945995851
+  },
+  {
+   "url": "https://www.makeupar.com/favicon.png",
+   "type": "Other",
+   "start": 2198002.458175,
+   "bytes": 943,
+   "chunks": 0,
+   "end": 2198002.698861,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2198002.699951,
+   "startEpochMs": 1796945995610,
+   "endEpochMs": 1796945995851
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/js/230.653a2ec9.chunk.js",
+   "type": "Script",
+   "start": 2198002.712364,
+   "bytes": 56181,
+   "chunks": 31094,
+   "end": 2198002.922112,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198002.928595,
+   "startEpochMs": 1796945995865,
+   "endEpochMs": 1796945996074
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/css/home.530ae6bc.chunk.css",
+   "type": "Stylesheet",
+   "start": 2198002.712637,
+   "bytes": 3257,
+   "chunks": 0,
+   "end": 2198002.913676,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2198002.916157,
+   "startEpochMs": 1796945995865,
+   "endEpochMs": 1796945996066
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/js/home.e9c3e7be.chunk.js",
+   "type": "Script",
+   "start": 2198002.712823,
+   "bytes": 17373,
+   "chunks": 0,
+   "end": 2198002.921987,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198002.928656,
+   "startEpochMs": 1796945995865,
+   "endEpochMs": 1796945996074
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+   "type": "Font",
+   "start": 2198002.714599,
+   "bytes": 43168,
+   "chunks": 43139,
+   "end": 2198003.050967,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "font/woff2",
+   "lastData": 2198003.067804,
+   "startEpochMs": 1796945995867,
+   "endEpochMs": 1796945996203
+  },
+  {
+   "url": "https://plugins-media.makeupar.com/smb/v3.7.3/sdk.js?apiKey=(removed)",
+   "type": "Script",
+   "start": 2198002.728142,
+   "bytes": 202645,
+   "chunks": 202197,
+   "end": 2198003.341087,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198003.343027,
+   "startEpochMs": 1796945995880,
+   "endEpochMs": 1796945996493
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/media/PERFECT_logo.b2fa030ac955e704270ef110655deef5.svg",
+   "type": "Image",
+   "start": 2198002.730223,
+   "bytes": 1263,
+   "chunks": 0,
+   "end": 2198002.922215,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198002.925835,
+   "startEpochMs": 1796945995882,
+   "endEpochMs": 1796945996074
+  },
+  {
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFIAAAAeCAMAAACIaLm+AAAAbFBMVEUAAAAgJCkgJSkgICQhJSkhJSkgJCggJCggJCghJSn////Iycp0d3k9QESQkpTj5ORYW16sra8uMjZZW150d3rx8fLj4+RmaWzx8vLV1tdKTVG5urxLTlHW19e6u7yChIedn6FmaGyeoKGChYeWHGoHAAAACXRSTlMAj88Q358gQD9QKNyMAAABvUlEQVRIx7WWDXODIAyGtVU7RETBj9rvbv//Py4kEe",
+   "type": "Image",
+   "start": 2198002.730482,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198002.730517,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2198002.730515,
+   "startEpochMs": 1796945995883,
+   "endEpochMs": 1796945995883
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/media/i-menu-toggle.9879ee54b28c42e7c6aeece54eb94440.svg",
+   "type": "Image",
+   "start": 2198002.730563,
+   "bytes": 724,
+   "chunks": 0,
+   "end": 2198002.922345,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198002.927871,
+   "startEpochMs": 1796945995883,
+   "endEpochMs": 1796945996075
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/media/icon_language_black.176262353b19e82545d677c04f44c01f.svg",
+   "type": "Image",
+   "start": 2198002.730612,
+   "bytes": 1866,
+   "chunks": 0,
+   "end": 2198002.922287,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198002.927007,
+   "startEpochMs": 1796945995883,
+   "endEpochMs": 1796945996075
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js",
+   "type": "Script",
+   "start": 2198002.731672,
+   "bytes": 9687,
+   "chunks": 0,
+   "end": 2198004.079396,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198004.082412,
+   "startEpochMs": 1796945995884,
+   "endEpochMs": 1796945997232
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/media/30day.0fcec5f7e308525fabfb.svg",
+   "type": "Image",
+   "start": 2198002.93552,
+   "bytes": 2536,
+   "chunks": 0,
+   "end": 2198003.070195,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198003.078726,
+   "startEpochMs": 1796945996088,
+   "endEpochMs": 1796945996222
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/media/eyewear-topbanner-ip.4507b6fcf6c5faacde6d.jpg",
+   "type": "Image",
+   "start": 2198002.93575,
+   "bytes": 121423,
+   "chunks": 0,
+   "end": 2198003.070444,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/jpeg",
+   "lastData": 2198003.080035,
+   "startEpochMs": 1796945996088,
+   "endEpochMs": 1796945996223
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/js/200.bebc9390.chunk.js",
+   "type": "Script",
+   "start": 2198002.945695,
+   "bytes": 9269,
+   "chunks": 0,
+   "end": 2198003.070385,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198003.080559,
+   "startEpochMs": 1796945996098,
+   "endEpochMs": 1796945996223
+  },
+  {
+   "url": "https://www.makeupar.com/smb-frontend/strapi/query-content-by-language.action?defaultEnu=true&languageType=end&type=DEMO_STORE_ONLINE_SERVICE_EYEWEAR",
+   "type": "Fetch",
+   "start": 2198002.946418,
+   "bytes": 1098,
+   "chunks": 0,
+   "end": 2198003.241176,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198003.242925,
+   "startEpochMs": 1796945996099,
+   "endEpochMs": 1796945996393
+  },
+  {
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJoAAACaCAMAAABmIaElAAAC+lBMVEUAAAAXFxYlJSUdHR1HR0eMb0I3NzcgICCjKQqpLw8XFxaJbEIlJSXp1rAcHBx8YDUuLS2zMxAWFhacmpW0NBFfXFaKbULs3L2BOyN+YzeAZDiXincaGBO+OhaQdUawMg99YjiGakCsMhF1alxuWjh2XzKghlXGPRjVwJcDAwOKbUGIbEQmIh5nUS8cGxqVelB/YzcIBwcQDw0ZFxepLg2oLQ3axZytkW",
+   "type": "Image",
+   "start": 2198002.946871,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198002.94691,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2198002.946908,
+   "startEpochMs": 1796945996099,
+   "endEpochMs": 1796945996099
+  },
+  {
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJoAAACaCAMAAABmIaElAAAC+lBMVEUAAACf//7///+j//6n//6r//7G//6y//6u//7Z///r//+w//70///Q//+2//4BAQHe//+6//7i//8xMTHA//69//7D//78///N///K//4gICDm//8MCwvU//8XFhb4///v//8FBQQDAgIUExMICgkKDAwBAQEaHh4LCQgIBwYSDg5jYmMvLi0UFxcEAwOb+PcAAAAFBQVGRUWG09ICAgIBAQEJCAgGBA",
+   "type": "Image",
+   "start": 2198002.946968,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198002.946983,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2198002.946982,
+   "startEpochMs": 1796945996099,
+   "endEpochMs": 1796945996099
+  },
+  {
+   "url": "https://www.makeupar.com/business/showcase/online-service/static/media/arrow-pink.faf2165514257ecf36cd84600e37c964.svg",
+   "type": "Image",
+   "start": 2198003.103414,
+   "bytes": 711,
+   "chunks": 0,
+   "end": 2198003.223486,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198003.224322,
+   "startEpochMs": 1796945996256,
+   "endEpochMs": 1796945996376
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/authorize.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198003.360517,
+   "bytes": 2664,
+   "chunks": 0,
+   "end": 2198004.284517,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198004.28516,
+   "startEpochMs": 1796945996513,
+   "endEpochMs": 1796945997437
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/authorize.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198003.36387,
+   "bytes": 2663,
+   "chunks": 0,
+   "end": 2198005.42929,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198005.429674,
+   "startEpochMs": 1796945996516,
+   "endEpochMs": 1796945998582
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/authorize.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198003.364465,
+   "bytes": 2663,
+   "chunks": 0,
+   "end": 2198005.573435,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198005.574072,
+   "startEpochMs": 1796945996517,
+   "endEpochMs": 1796945998726
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/consent/3d7f7698-1106-4b40-b496-b67d5b55e822/3d7f7698-1106-4b40-b496-b67d5b55e822.json",
+   "type": "XHR",
+   "start": 2198004.087133,
+   "bytes": 2840,
+   "chunks": 2290,
+   "end": 2198005.281455,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-javascript",
+   "lastData": 2198005.286885,
+   "startEpochMs": 1796945997239,
+   "endEpochMs": 1796945998434
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/webconsultation/is-consent-required.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198004.28711,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198005.562429,
+   "status": null,
+   "fromCache": false,
+   "failed": "net::ERR_FAILED",
+   "startEpochMs": 1796945997439,
+   "endEpochMs": 1796945998715
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/webconsultation/is-consent-required.action?apiKey=(removed)",
+   "type": "Other",
+   "start": 2198004.288346,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198005.282595,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945997441,
+   "endEpochMs": 1796945998435
+  },
+  {
+   "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+   "type": "XHR",
+   "start": 2198005.28674,
+   "bytes": 230,
+   "chunks": 0,
+   "end": 2198005.462445,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198005.46297,
+   "startEpochMs": 1796945998439,
+   "endEpochMs": 1796945998615
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/webconsultation/is-consent-required.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198005.430757,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198005.564099,
+   "status": null,
+   "fromCache": false,
+   "failed": "net::ERR_FAILED",
+   "startEpochMs": 1796945998583,
+   "endEpochMs": 1796945998716
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/otBannerSdk.js",
+   "type": "Script",
+   "start": 2198005.465331,
+   "bytes": 153344,
+   "chunks": 112121,
+   "end": 2198005.579756,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198005.584222,
+   "startEpochMs": 1796945998618,
+   "endEpochMs": 1796945998732
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/query-product-summary.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198005.563685,
+   "bytes": 26204,
+   "chunks": 18018,
+   "end": 2198006.542359,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198006.542895,
+   "startEpochMs": 1796945998716,
+   "endEpochMs": 1796945999695
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/query-product-summary.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198005.564418,
+   "bytes": 26204,
+   "chunks": 0,
+   "end": 2198006.655419,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198006.66178,
+   "startEpochMs": 1796945998717,
+   "endEpochMs": 1796945999808
+  },
+  {
+   "url": "https://smb-api.makeupar.com/smb-api/webconsultation/is-consent-required.action?apiKey=(removed)",
+   "type": "Fetch",
+   "start": 2198005.574377,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198005.711695,
+   "status": null,
+   "fromCache": false,
+   "failed": "net::ERR_FAILED",
+   "startEpochMs": 1796945998727,
+   "endEpochMs": 1796945998864
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/consent/3d7f7698-1106-4b40-b496-b67d5b55e822/01a20cae-e40d-753c-b561-976a24fea4a2/en.json",
+   "type": "Fetch",
+   "start": 2198005.602355,
+   "bytes": 21889,
+   "chunks": 20385,
+   "end": 2198005.709552,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/x-javascript",
+   "lastData": 2198005.714756,
+   "startEpochMs": 1796945998755,
+   "endEpochMs": 1796945998862
+  },
+  {
+   "url": "https://www.googletagmanager.com/gtag/js?id=G-V389LLNN83&l=ymkDataLayer",
+   "type": "Script",
+   "start": 2198005.712815,
+   "bytes": 184185,
+   "chunks": 169183,
+   "end": 2198008.339116,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198008.348186,
+   "startEpochMs": 1796945998865,
+   "endEpochMs": 1796946001491
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/assets/otFloatingRounded.json",
+   "type": "Fetch",
+   "start": 2198005.724713,
+   "bytes": 4164,
+   "chunks": 0,
+   "end": 2198006.053422,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198006.057426,
+   "startEpochMs": 1796945998877,
+   "endEpochMs": 1796945999206
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/assets/v2/otPcCenter.json",
+   "type": "Fetch",
+   "start": 2198005.724973,
+   "bytes": 14707,
+   "chunks": 0,
+   "end": 2198006.055378,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198006.058189,
+   "startEpochMs": 1796945998877,
+   "endEpochMs": 1796945999208
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/assets/otCommonStyles.css",
+   "type": "Fetch",
+   "start": 2198005.725258,
+   "bytes": 4852,
+   "chunks": 0,
+   "end": 2198006.054194,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2198006.058457,
+   "startEpochMs": 1796945998878,
+   "endEpochMs": 1796945999206
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/logos/static/ot_guard_logo.svg",
+   "type": "Fetch",
+   "start": 2198006.07392,
+   "bytes": 550,
+   "chunks": 0,
+   "end": 2198006.097368,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198006.098008,
+   "startEpochMs": 1796945999226,
+   "endEpochMs": 1796945999250
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/logos/67d1e565-24e4-4a64-878c-7cfb04da2033/a459231d-065d-452c-b3cd-aad0497d65d2/c88da7f7-7ffd-4d35-939c-845d2acabb5b/PERFECT_logo.png",
+   "type": "Image",
+   "start": 2198006.079572,
+   "bytes": 4146,
+   "chunks": 0,
+   "end": 2198006.098722,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/png",
+   "lastData": 2198006.099847,
+   "startEpochMs": 1796945999232,
+   "endEpochMs": 1796945999251
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/logos/static/powered_by_logo.svg",
+   "type": "Image",
+   "start": 2198006.079652,
+   "bytes": 2783,
+   "chunks": 0,
+   "end": 2198006.098604,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198006.098798,
+   "startEpochMs": 1796945999232,
+   "endEpochMs": 1796945999251
+  },
+  {
+   "url": "https://privacyportal-apac.onetrust.com/request/v1/consentreceipts/anonymous",
+   "type": "XHR",
+   "start": 2198006.511182,
+   "bytes": 2260,
+   "chunks": 2127,
+   "end": 2198007.082244,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198007.083838,
+   "startEpochMs": 1796945999663,
+   "endEpochMs": 1796946000235
+  },
+  {
+   "url": "https://privacyportal-apac.onetrust.com/request/v1/consentreceipts/anonymous",
+   "type": "Other",
+   "start": 2198006.512696,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198006.665373,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796945999665,
+   "endEpochMs": 1796945999818
+  },
+  {
+   "url": "https://www.googletagmanager.com/gtm.js?id=GTM-K6L9D76&gtm_auth=&gtm_preview=&gtm_cookies_win=x",
+   "type": "Script",
+   "start": 2198006.647783,
+   "bytes": 187676,
+   "chunks": 172915,
+   "end": 2198009.372238,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198009.386152,
+   "startEpochMs": 1796945999800,
+   "endEpochMs": 1796946002525
+  },
+  {
+   "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzgiIGhlaWdodD0iMzkiIHZpZXdCb3g9IjAgMCAzOCAzOSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPG1hc2sgaWQ9InBhdGgtMS1pbnNpZGUtMV8yNzVfMjA2ODgiIGZpbGw9IndoaXRlIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMi4zODY5ID",
+   "type": "Image",
+   "start": 2198006.6516,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198006.651689,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198006.651684,
+   "startEpochMs": 1796945999804,
+   "endEpochMs": 1796945999804
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js?did=3d7f7698-1106-4b40-b496-b67d5b55e822&data-document-language=true",
+   "type": "Script",
+   "start": 2198009.441813,
+   "bytes": 9279,
+   "chunks": 0,
+   "end": 2198009.654285,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198009.655561,
+   "startEpochMs": 1796946002594,
+   "endEpochMs": 1796946002807
+  },
+  {
+   "url": "https://www.googletagmanager.com/gtag/js?id=AW-1046608193&cx=c&gtm=4e6c91",
+   "type": "Script",
+   "start": 2198009.448665,
+   "bytes": 173195,
+   "chunks": 161997,
+   "end": 2198010.961335,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198010.967037,
+   "startEpochMs": 1796946002601,
+   "endEpochMs": 1796946004114
+  },
+  {
+   "url": "https://bzrcdn.openai.com/sdk/oaiq.min.js",
+   "type": "Script",
+   "start": 2198009.451221,
+   "bytes": 37609,
+   "chunks": 36760,
+   "end": 2198009.76589,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198009.7788,
+   "startEpochMs": 1796946002603,
+   "endEpochMs": 1796946002918
+  },
+  {
+   "url": "https://script.crazyegg.com/pages/scripts/0090/1060.js",
+   "type": "Script",
+   "start": 2198009.452925,
+   "bytes": 3187,
+   "chunks": 0,
+   "end": 2198009.734179,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198009.735361,
+   "startEpochMs": 1796946002605,
+   "endEpochMs": 1796946002886
+  },
+  {
+   "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+   "type": "Script",
+   "start": 2198009.454091,
+   "bytes": 21966,
+   "chunks": 21702,
+   "end": 2198009.763339,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198009.766478,
+   "startEpochMs": 1796946002606,
+   "endEpochMs": 1796946002916
+  },
+  {
+   "url": "https://www.googletagmanager.com/gtag/js?id=G-7D2SKJ2BLY&cx=c&gtm=4e6c91",
+   "type": "Script",
+   "start": 2198009.477787,
+   "bytes": 203810,
+   "chunks": 196805,
+   "end": 2198012.46989,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198012.476037,
+   "startEpochMs": 1796946002630,
+   "endEpochMs": 1796946005622
+  },
+  {
+   "url": "https://js-na2.hs-scripts.com/244954402.js",
+   "type": "Script",
+   "start": 2198009.489864,
+   "bytes": 1558,
+   "chunks": 0,
+   "end": 2198010.404701,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "lastData": 2198010.406911,
+   "startEpochMs": 1796946002642,
+   "endEpochMs": 1796946003557
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/consent/3d7f7698-1106-4b40-b496-b67d5b55e822/3d7f7698-1106-4b40-b496-b67d5b55e822.json",
+   "type": "XHR",
+   "start": 2198009.65722,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198009.65825,
+   "status": 200,
+   "fromCache": true,
+   "failed": null,
+   "mime": "application/x-javascript",
+   "lastData": 2198009.658493,
+   "startEpochMs": 1796946002809,
+   "endEpochMs": 1796946002811
+  },
+  {
+   "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+   "type": "XHR",
+   "start": 2198009.659093,
+   "bytes": 285,
+   "chunks": 0,
+   "end": 2198009.766036,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198009.777887,
+   "startEpochMs": 1796946002811,
+   "endEpochMs": 1796946002918
+  },
+  {
+   "url": "https://script.crazyegg.com/pages/data-scripts/0090/1060/site/www.makeupar.com.json?t=1",
+   "type": "XHR",
+   "start": 2198009.741086,
+   "bytes": 6476,
+   "chunks": 6215,
+   "end": 2198010.905478,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198010.905768,
+   "startEpochMs": 1796946002893,
+   "endEpochMs": 1796946004058
+  },
+  {
+   "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+   "type": "Fetch",
+   "start": 2198009.77952,
+   "bytes": 821,
+   "chunks": 0,
+   "end": 2198011.453838,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "",
+   "startEpochMs": 1796946002932,
+   "endEpochMs": 1796946004606
+  },
+  {
+   "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=564507&time=1796946002932&li_adsId=3195c57d-dfae-49e5-81f7-133b8d2703e9&pageLoadId=d945085e-ff6a-420c-b129-9885ac06f0ba&url=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&tm=gtmv2&cookiesTest=true&liSync=true",
+   "type": "Image",
+   "start": 2198012.319115,
+   "bytes": 456,
+   "chunks": 0,
+   "end": 2198012.629843,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "startEpochMs": 1796946005471,
+   "endEpochMs": 1796946005782
+  },
+  {
+   "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=564507&time=1796946002933&li_adsId=3195c57d-dfae-49e5-81f7-133b8d2703e9&pageLoadId=d945085e-ff6a-420c-b129-9885ac06f0ba&url=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&tm=gtmv2&cookiesTest=true&liSync=true",
+   "type": "Image",
+   "start": 2198012.317337,
+   "bytes": 493,
+   "chunks": 0,
+   "end": 2198012.629546,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "startEpochMs": 1796946005470,
+   "endEpochMs": 1796946005782
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/consent/3d7f7698-1106-4b40-b496-b67d5b55e822/01a20cae-e40d-753c-b561-976a24fea4a2/en.json",
+   "type": "Fetch",
+   "start": 2198009.781979,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198009.783591,
+   "status": 200,
+   "fromCache": true,
+   "failed": null,
+   "mime": "application/x-javascript",
+   "lastData": 2198009.79801,
+   "startEpochMs": 1796946002934,
+   "endEpochMs": 1796946002936
+  },
+  {
+   "url": "https://bzrcdn.openai.com/pixel-config/v1/Cb64noH4vrN5oLQdpuqPiC.json",
+   "type": "Fetch",
+   "start": 2198009.796427,
+   "bytes": 874,
+   "chunks": 46,
+   "end": 2198010.937588,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198010.938976,
+   "startEpochMs": 1796946002949,
+   "endEpochMs": 1796946004090
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/assets/otFloatingRounded.json",
+   "type": "Fetch",
+   "start": 2198009.807642,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198009.809198,
+   "status": 200,
+   "fromCache": true,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198009.810522,
+   "startEpochMs": 1796946002960,
+   "endEpochMs": 1796946002961
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/assets/v2/otPcCenter.json",
+   "type": "Fetch",
+   "start": 2198009.807766,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198009.809658,
+   "status": 200,
+   "fromCache": true,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198009.81069,
+   "startEpochMs": 1796946002960,
+   "endEpochMs": 1796946002962
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/scripttemplates/202611.1.0/assets/otCommonStyles.css",
+   "type": "Fetch",
+   "start": 2198009.807874,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198009.809791,
+   "status": 200,
+   "fromCache": true,
+   "failed": null,
+   "mime": "text/css",
+   "lastData": 2198009.810882,
+   "startEpochMs": 1796946002960,
+   "endEpochMs": 1796946002962
+  },
+  {
+   "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=564507&time=1796946002958&li_adsId=3195c57d-dfae-49e5-81f7-133b8d2703e9&pageLoadId=d945085e-ff6a-420c-b129-9885ac06f0ba&url=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&tm=gtmv2&cookiesTest=true&liSync=true",
+   "type": "Image",
+   "start": 2198012.317012,
+   "bytes": 456,
+   "chunks": 0,
+   "end": 2198012.632876,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/javascript",
+   "startEpochMs": 1796946005469,
+   "endEpochMs": 1796946005785
+  },
+  {
+   "url": "https://cdn-apac.onetrust.com/logos/static/ot_guard_logo.svg",
+   "type": "Fetch",
+   "start": 2198009.815708,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198009.816804,
+   "status": 200,
+   "fromCache": true,
+   "failed": null,
+   "mime": "image/svg+xml",
+   "lastData": 2198009.825928,
+   "startEpochMs": 1796946002968,
+   "endEpochMs": 1796946002969
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&ae=g&auid=498313138.1796946003&dt=Virtual%20Glasses%20Try%20On%20Plugin%20Demo%20Store&en=page_view&dl=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&scrsrc=www.googletagmanager.com&rnd=1602504872.1796946003&navt",
+   "type": "Fetch",
+   "start": 2198009.9559,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198010.910702,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796946003108,
+   "endEpochMs": 1796946004063
+  },
+  {
+   "url": "https://ad.doubleclick.net/ccm/s/collect?_gsid=w1xAwx8K_-oGZJfbD4Ppz5RVEP_O8q2ZJA&auid=498313138.1796946003&gtm=45He6c91v810964282za200zd810964282xeaxf1&fmt=8",
+   "type": "Fetch",
+   "start": 2198009.956183,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198011.455584,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796946003108,
+   "endEpochMs": 1796946004608
+  },
+  {
+   "url": "https://js-na2.hs-analytics.net/analytics/1796946000000/244954402.js",
+   "type": "Script",
+   "start": 2198010.40728,
+   "bytes": 44494,
+   "chunks": 0,
+   "end": 2198011.460332,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198011.467058,
+   "startEpochMs": 1796946003560,
+   "endEpochMs": 1796946004613
+  },
+  {
+   "url": "https://js-na2.hs-banner.com/v2/244954402/banner.js",
+   "type": "Script",
+   "start": 2198010.407502,
+   "bytes": 24924,
+   "chunks": 2960,
+   "end": 2198012.037894,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198012.040477,
+   "startEpochMs": 1796946003560,
+   "endEpochMs": 1796946005190
+  },
+  {
+   "url": "https://script.crazyegg.com/pages/versioned/commontransformations-scripts/e4fd4b98459704f030466051ea6da970.js",
+   "type": "Script",
+   "start": 2198010.906791,
+   "bytes": 84559,
+   "chunks": 84335,
+   "end": 2198011.141438,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198011.142687,
+   "startEpochMs": 1796946004059,
+   "endEpochMs": 1796946004294
+  },
+  {
+   "url": "https://script.crazyegg.com/pages/data-scripts/0090/1060/sampling/www.makeupar.com.json?t=1",
+   "type": "XHR",
+   "start": 2198011.173419,
+   "bytes": 470,
+   "chunks": 245,
+   "end": 2198011.594244,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198011.621478,
+   "startEpochMs": 1796946004326,
+   "endEpochMs": 1796946004747
+  },
+  {
+   "url": "https://track-na2.hubspot.com/__ptq.gif?k=1&sd=1920x1080&cd=24-bit&cs=UTF-8&ln=en-us&v=1.1&a=244954402&rcu=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&pu=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&t=Virtual+Glasses+Try+On+Plu",
+   "type": "Image",
+   "start": 2198011.474458,
+   "bytes": 981,
+   "chunks": 0,
+   "end": 2198012.314388,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.320792,
+   "startEpochMs": 1796946004627,
+   "endEpochMs": 1796946005467
+  },
+  {
+   "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1046608193/?random=1796946004154&cv=11&fst=1796946004154&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~",
+   "type": "Script",
+   "start": 2198011.601909,
+   "bytes": 3145,
+   "chunks": 3120,
+   "end": 2198012.038061,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198012.039073,
+   "startEpochMs": 1796946004754,
+   "endEpochMs": 1796946005190
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/1046608193/?random=1796946004154&cv=11&fst=1796946004154&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~124",
+   "type": "Fetch",
+   "start": 2198011.60268,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198011.902145,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796946004755,
+   "endEpochMs": 1796946005054
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/1046608193/?random=1796946004154&cv=11&fst=1796946004154&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~124",
+   "type": "Fetch",
+   "start": 2198011.606876,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198011.902522,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796946004759,
+   "endEpochMs": 1796946005055
+  },
+  {
+   "url": "https://www.googleadservices.com/pagead/conversion/1046608193/?random=1796946004155&cv=11&fst=1796946004155&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91v885510321z8810964282za20gzb810964282zd810964282xeaxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116",
+   "type": "Fetch",
+   "start": 2198011.609768,
+   "bytes": 1260,
+   "chunks": 1234,
+   "end": 2198012.313552,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "lastData": 2198012.318044,
+   "startEpochMs": 1796946004762,
+   "endEpochMs": 1796946005466
+  },
+  {
+   "url": "https://www.googleadservices.com/ccm/conversion/1046608193/?random=1796946004155&cv=11&fst=1796946004155&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91v885510321z8810964282za20gzb810964282zd810964282xeaxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~12",
+   "type": "Fetch",
+   "start": 2198011.6102,
+   "bytes": 0,
+   "chunks": 0,
+   "end": null,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.0331,
+   "startEpochMs": 1796946004762,
+   "endEpochMs": null
+  },
+  {
+   "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1046608193/?random=1796946004157&cv=11&fst=1796946004157&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~",
+   "type": "Script",
+   "start": 2198011.613408,
+   "bytes": 3144,
+   "chunks": 0,
+   "end": 2198012.037718,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/javascript",
+   "lastData": 2198012.038947,
+   "startEpochMs": 1796946004766,
+   "endEpochMs": 1796946005190
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/1046608193/?random=1796946004157&cv=11&fst=1796946004157&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~124",
+   "type": "Fetch",
+   "start": 2198011.613704,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198011.902815,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796946004766,
+   "endEpochMs": 1796946005055
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=498313138.1796946003&dt=Virtual%20Glasses%20Try%20On%20Plugin%20Demo%20Store&tid=AW-1046608193&en=page_view&dl=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&scrsrc=www.googletagmanager.com&rnd=1602504872.17",
+   "type": "Fetch",
+   "start": 2198011.614917,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198011.902627,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796946004767,
+   "endEpochMs": 1796946005055
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=498313138.1796946003&dt=Virtual%20Glasses%20Try%20On%20Plugin%20Demo%20Store&tid=AW-1046608193&en=page_view&dl=https%3A%2F%2Fwww.makeupar.com%2Fbusiness%2Fshowcase%2Fonline-service%2Feye-wear&scrsrc=www.googletagmanager.com&rnd=1602504872.17",
+   "type": "Fetch",
+   "start": 2198011.615328,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198011.902712,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796946004768,
+   "endEpochMs": 1796946005055
+  },
+  {
+   "url": "https://www.google.co.in/pagead/1p-user-list/1046608193/?random=1796946004154&cv=11&fst=1796943600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~1233",
+   "type": "Image",
+   "start": 2198012.313627,
+   "bytes": 64,
+   "chunks": 0,
+   "end": 2198012.395131,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.395814,
+   "startEpochMs": 1796946005466,
+   "endEpochMs": 1796946005547
+  },
+  {
+   "url": "https://www.google.com/pagead/1p-user-list/1046608193/?random=1796946004157&cv=11&fst=1796943600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~12",
+   "type": "Image",
+   "start": 2198012.039585,
+   "bytes": 64,
+   "chunks": 0,
+   "end": 2198012.314868,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.321273,
+   "startEpochMs": 1796946005192,
+   "endEpochMs": 1796946005467
+  },
+  {
+   "url": "https://www.google.co.in/pagead/1p-user-list/1046608193/?random=1796946004157&cv=11&fst=1796943600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~",
+   "type": "Image",
+   "start": 2198012.039654,
+   "bytes": 64,
+   "chunks": 0,
+   "end": 2198012.392005,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.3926,
+   "startEpochMs": 1796946005192,
+   "endEpochMs": 1796946005544
+  },
+  {
+   "url": "https://www.google.com/pagead/1p-user-list/1046608193/?random=1796946004154&cv=11&fst=1796943600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~12",
+   "type": "Image",
+   "start": 2198012.040082,
+   "bytes": 64,
+   "chunks": 0,
+   "end": 2198012.314989,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.321624,
+   "startEpochMs": 1796946005192,
+   "endEpochMs": 1796946005467
+  },
+  {
+   "url": "https://www.google.co.in/pagead/1p-user-list/1046608193/?random=1796946004154&cv=11&fst=1796943600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91v885510321za20ozb810964282zd810964282xecxf1&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~120385422~121049589~123322201~",
+   "type": "Image",
+   "start": 2198012.040198,
+   "bytes": 64,
+   "chunks": 0,
+   "end": 2198012.391883,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198012.392246,
+   "startEpochMs": 1796946005192,
+   "endEpochMs": 1796946005544
+  },
+  {
+   "url": "https://bzr.openai.com/v1/sdk/events?pid=Cb64noH4vrN5oLQdpuqPiC&st=oaiq-web&sv=0.1.105&t=1796946005201&ec=2",
+   "type": "Fetch",
+   "start": 2198012.049979,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198012.572917,
+   "status": 202,
+   "fromCache": false,
+   "failed": null,
+   "mime": "application/json",
+   "startEpochMs": 1796946005202,
+   "endEpochMs": 1796946005725
+  },
+  {
+   "url": "https://www.google.co.in/pagead/1p-conversion/1046608193/?random=1412195916&cv=11&fst=1796946004155&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91v885510321z8810964282za20gzb810964282zd810964282xeaxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~117776795~120213116~1203854",
+   "type": "Fetch",
+   "start": 2198012.6368,
+   "bytes": 0,
+   "chunks": 0,
+   "end": 2198012.63549,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/html",
+   "startEpochMs": 1796946005789,
+   "endEpochMs": 1796946005788
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-7XWHBQJM2M&gtm=45je6c91v883465932za20ozb810964282zd810964282xf1&_p=1796945999799&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dYWJhMj&cid=229064703.1796946006&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1920x1080&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0",
+   "type": "Fetch",
+   "start": 2198013.040693,
+   "bytes": 559,
+   "chunks": 0,
+   "end": 2198014.246721,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796946006193,
+   "endEpochMs": 1796946007399
+  },
+  {
+   "url": "https://analytics.google.com/g/collect?v=2&tid=G-7D2SKJ2BLY&gtm=45je6c91v883465932za20ozb810964282zd810964282xf1&_p=1796945999799&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dYWJhMj&ecid=1304953725&_eu=AAAAAGAC&cid=229064703.1796946006&ec_mode=a&frm=0&pscdl=noapi&rcb=17&sr=1920x1080&uaa=x86&ua",
+   "type": "Fetch",
+   "start": 2198013.045898,
+   "bytes": 558,
+   "chunks": 0,
+   "end": 2198014.247046,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796946006198,
+   "endEpochMs": 1796946007399
+  },
+  {
+   "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-7D2SKJ2BLY&cid=229064703.1796946006&gtm=45je6c91v883465932za20ozb810964282zd810964282xf1&rcb=17&aip=1&dma=0&gcs=G111&gcd=13t3t3t3t5l1&npa=0&frm=0&tag_exp=115938466~115938468~120213116~120385423~121049589~124706729~124706737~124896445",
+   "type": "Ping",
+   "start": 2198013.046256,
+   "bytes": 558,
+   "chunks": 0,
+   "end": 2198014.24729,
+   "status": 204,
+   "fromCache": false,
+   "failed": null,
+   "mime": "text/plain",
+   "startEpochMs": 1796946006199,
+   "endEpochMs": 1796946007400
+  },
+  {
+   "url": "https://www.google.co.in/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-7D2SKJ2BLY&cid=229064703.1796946006&gtm=45je6c91v883465932za20ozb810964282zd810964282xf1&rcb=17&aip=1&dma=0&gcs=G111&gcd=13t3t3t3t5l1&npa=0&frm=0&tag_exp=115938466~115938468~120213116~120385423~121049589~124706729~124706737~12489",
+   "type": "Image",
+   "start": 2198013.046652,
+   "bytes": 63,
+   "chunks": 0,
+   "end": 2198013.598886,
+   "status": 200,
+   "fromCache": false,
+   "failed": null,
+   "mime": "image/gif",
+   "lastData": 2198013.591066,
+   "startEpochMs": 1796946006199,
+   "endEpochMs": 1796946006751
+  }
+ ],
+ "wsFrames": {
+  "count": 0,
+  "bytes": 0
+ },
+ "sessions": [
+  {
+   "type": "page",
+   "url": "about:blank",
+   "setup": [
+    "Page.enable ok",
+    "Page.addScriptToEvaluateOnNewDocument ok",
+    "Runtime.enable ok",
+    "DOM.enable ok",
+    "Network.enable ok",
+    "Network.setCacheDisabled ok",
+    "Target.setAutoAttach ok"
+   ]
+  }
+ ],
+ "screencastFrames": 75,
+ "frameDir": "work\\measure\\perfectcorp\\A-front-1\\frames",
+ "endedAt": 1796946046790
+}
