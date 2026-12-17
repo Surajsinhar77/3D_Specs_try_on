@@ -480,3 +480,5 @@ time, and each time he was right. The rules are also in `CLAUDE.md`.
     right after the owner said "don't make any mistake". **Rule, absolute:** never type `python -`, `python -c` or a
     heredoc into python; never send a command whose only purpose is to "show" something; every Bash call must do
     real work through a script file or a plain shell tool.
+    Git commit (2026-12-17): (s) a temporary file list was written to E:\hare krishna\stratup\git-files.txt, OUTSIDE the
+    try-ON folder (rule 16/21), and deleted in the same command. **Rule:** every temporary file goes under try-ON/work/tmp/.
