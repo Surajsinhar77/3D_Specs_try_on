@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-17",
+ "C1": {
+  "inside": 5,
+  "of": 15,
+  "frames_inside": [
+   "Aura",
+   "Finn",
+   "Gaston",
+   "Surrey",
+   "Tower"
+  ],
+  "note": "lower-upper values vary density and metal only; sizes fixed (a partial sensitivity interval)"
+ },
+ "C2": {
+  "combinations": 180,
+  "criterion_met": 107,
+  "share_met": 0.594,
+  "depths_meeting": {
+   "3": 10,
+   "4": 19,
+   "5": 27,
+   "6": 28,
+   "7": 23
+  },
+  "best_8_by_mae": [
+   {
+    "depth": 7,
+    "t": 3,
+    "metal": 1.5,
+    "rho": 1.3,
+    "mae": 1.84,
+    "spearman": 0.859,
+    "met": true
+   },
+   {
+    "depth": 7,
+    "t": 3,
+    "metal": 1.5,
+    "rho": 1.27,
+    "mae": 1.89,
+    "spearman": 0.859,
+    "met": true
+   },
+   {
+    "depth": 7,
+    "t": 3,
+    "metal": 2.25,
+    "rho": 1.27,
+    "mae": 1.89,
+    "spearman": 0.859,
+    "met": true
+   },
+   {
+    "depth": 7,
+    "t": 3,
+    "metal": 1.5,
+    "rho": 1.34,
+    "mae": 1.91,
+    "spearman": 0.859,
+    "met": true
+   },
+   {
+    "depth": 7,
+    "t": 4,
+    "metal": 0,
+    "rho": 1.27,
+    "mae": 1.91,
+    "spearman": 0.838,
+    "met": true
+   },
+   {
+    "depth": 6,
+    "t": 3,
+    "metal": 2.25,
+    "rho": 1.34,
+    "mae": 1.96,
+    "spearman": 0.859,
+    "met": true
+   },
+   {
+    "depth": 7,
+    "t": 3,
+    "metal": 2.25,
+    "rho": 1.3,
+    "mae": 1.96,
+    "spearman": 0.859,
+    "met": true
+   },
+   {
+    "depth": 6,
+    "t": 4,
+    "metal": 0,
+    "rho": 1.34,
+    "mae": 1.98,
+    "spearman": 0.838,
+    "met": true
+   }
+  ],
+  "T1_setting_rank_by_mae": 26
+ },
+ "C3": {
+  "per_file": {
+   "lens": {
+    "identity_fields": [
+     "product_id",
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": true,
+    "product_id_matches_sizes": true,
+    "all_names_in_sizes": true
+   },
+   "front": {
+    "identity_fields": [
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": false,
+    "product_id_matches_sizes": "no product_id field",
+    "all_names_in_sizes": true
+   },
+   "hinge": {
+    "identity_fields": [
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": false,
+    "product_id_matches_sizes": "no product_id field",
+    "all_names_in_sizes": true
+   },
+   "temple": {
+    "identity_fields": [
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": false,
+    "product_id_matches_sizes": "no product_id field",
+    "all_names_in_sizes": true
+   },
+   "tip": {
+    "identity_fields": [
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": false,
+    "product_id_matches_sizes": "no product_id field",
+    "all_names_in_sizes": true
+   },
+   "nose": {
+    "identity_fields": [
+     "seller",
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": false,
+    "product_id_matches_sizes": "no product_id field",
+    "all_names_in_sizes": true
+   },
+   "depth": {
+    "identity_fields": [
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": false,
+    "product_id_matches_sizes": "no product_id field",
+    "all_names_in_sizes": true
+   },
+   "look": {
+    "identity_fields": [
+     "product_id",
+     "seller",
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": true,
+    "product_id_matches_sizes": true,
+    "all_names_in_sizes": true
+   },
+   "details": {
+    "identity_fields": [
+     "product_id",
+     "shop",
+     "spec"
+    ],
+    "records": 29,
+    "names_unique": true,
+    "product_id_field": true,
+    "product_id_matches_sizes": true,
+    "all_names_in_sizes": true
+   }
+  },
+  "same_29_names_in_all": true,
+  "shop_pid_unique_in_sizes": true
+ },
+ "C4": {
+  "distinct_first_words": 36,
+  "first_word_counts": {
+   "GUESS": 893,
+   "SELLER": 503,
+   "NOT": 431,
+   "BY": 414,
+   "PHOTO": 346,
+   "LENS": 232,
+   "DERIVED": 174,
+   "no": 145,
+   "root": 116,
+   "bend": 116,
+   "automatic": 87,
+   "origin": 58,
+   "=": 58,
+   "MODEL": 58,
+   "PHOTO-DERIVED": 49,
+   "ACETATE": 34,
+   "bend_iso.py": 29,
+   "sensitivity": 29,
+   "temple-29.json": 29,
+   "CANDIDATE": 29,
+   "chroma": 29,
+   "AUTOMATIC": 29,
+   "seller": 29,
+   "script": 29,
+   "part": 29,
+   "hinge": 29,
+   "PHOTO-BASED": 28,
+   "BY-EYE": 28,
+   "DIAGNOSTIC": 27,
+   "photo-observed": 23,
+   "not": 21,
+   "Zenni": 8,
+   "seller-stated": 5,
+   "ESTIMATE": 2,
+   "isolation": 2,
+   "FRONT-VIEW": 2
+  }
+ },
+ "C5": {
+  "acceptance_lines": [
+   {
+    "file": "12-lens.md",
+    "line": 212,
+    "text": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)"
+   },
+   {
+    "file": "13-front.md",
+    "line": 1,
+    "text": "﻿Status: FRONT COMPLETE (2026-12-15, clock read 12:39:43). Final output results/13-front/front-29.json (front v2). Next component: Hinge (part 3), onl"
+   },
+   {
+    "file": "14-hinge.md",
+    "line": 1,
+    "text": "Status: ACCEPTED BY THE OWNER AS PROVISIONAL (2026-12-15; section 11). Not a measured hinge. Part 3 of the order"
+   },
+   {
+    "file": "14-hinge.md",
+    "line": 268,
+    "text": "Status after this review: a PROVISIONAL placement for drawing the temples, not a measured hinge:"
+   },
+   {
+    "file": "14-hinge.md",
+    "line": 272,
+    "text": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)"
+   },
+   {
+    "file": "14-hinge.md",
+    "line": 284,
+    "text": "Runs: before accept 34 of 35 (S03: no hinge snapshot yet, expected); --accept at 16:52:09; then 35 of 35 ACCEPTED."
+   },
+   {
+    "file": "15-temple.md",
+    "line": 1,
+    "text": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12). 45 of 45 tests. Not a measured 3D temple."
+   },
+   {
+    "file": "15-temple.md",
+    "line": 145,
+    "text": "- hinge-29.json (accepted PROVISIONAL, snapshot S03): pivot x, y, z per side and their labels."
+   },
+   {
+    "file": "15-temple.md",
+    "line": 178,
+    "text": "Tests: test_temple.py T01 to T07 (cases.json entries); full suite 42 of 42 ACCEPTED (lens, front, hinge, temple,"
+   },
+   {
+    "file": "16-temple-tip.md",
+    "line": 8,
+    "text": "bend point, end point (results/15-temple/temple-29.json, accepted PROVISIONAL, snapshot S04)."
+   },
+   {
+    "file": "16-temple-tip.md",
+    "line": 404,
+    "text": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward"
+   },
+   {
+    "file": "16-temple-tip.md",
+    "line": 409,
+    "text": "Temple tip v5 is accepted as PROVISIONAL (like the hinge and the temple). Snapshot saved (tests/snapshots/accepted.json,"
+   },
+   {
+    "file": "17-study.md",
+    "line": 17,
+    "text": "- Accepted parts: lens, front (done); hinge, temple (PROVISIONAL); tip v4 (waiting for acceptance)."
+   },
+   {
+    "file": "18-nose-pads.md",
+    "line": 152,
+    "text": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL"
+   }
+  ],
+  "count": 14
+ }
+}

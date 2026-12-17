@@ -1,0 +1,21 @@
+{
+ "what": "Part 10: the status of each of the 9 parts, copied from the parts' own research notes (quoted heading or status line, file and line number as read on 2026-12-17 with grep), so the assembled record never calls a part more than its note says (22-final-check.md 7 point 5).",
+ "date": "2026-12-17",
+ "parts": {
+  "lens":    {"status": "DONE, RE-LOCKED", "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)", "where": "research/12-lens.md:212"},
+  "front":   {"status": "COMPLETE", "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)", "where": "research/13-front.md:303"},
+  "hinge":   {"status": "ACCEPTED AS PROVISIONAL", "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)", "where": "research/14-hinge.md:272"},
+  "temple":  {"status": "ACCEPTED AS A PROVISIONAL PROTOTYPE", "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).", "where": "research/15-temple.md:1"},
+  "tip":     {"status": "ACCEPTED AS PROVISIONAL", "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward", "where": "research/16-temple-tip.md:404",
+              "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"},
+  "nose":    {"status": "ACCEPTED AS PROVISIONAL", "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL", "where": "research/18-nose-pads.md:152"},
+  "depth":   {"status": "SAVED (owner's word)", "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)", "where": "research/19-depth-curve.md:163"},
+  "look":    {"status": "SAVED (owner's word)", "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)", "where": "research/20-look.md:191"},
+  "details": {"status": "SAVED (owner's word)", "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)", "where": "research/21-small-details.md:234"}
+ },
+ "pending_pointers": {
+  "hinge": "research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+  "temple": "research/15-temple.md section 12: the temple file has no pending field",
+  "tip": "research/16-temple-tip.md section 19: the tip file has no pending field"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "what": "accepted snapshot sections before vs after the part 10 save",
+ "before": {
+  "file": "accepted-before-part10.json",
+  "accepted": "2026-12-17 12:29:56",
+  "sha256": "5e9e1b1174e5507163c5d06e6a3f7b28f08e6f13b853c17403f4fa90d9ad4f49"
+ },
+ "after": {
+  "file": "accepted.json",
+  "accepted": "2026-12-17 14:00:27",
+  "sha256": "4cd3a7ff783795997416c13a2e5062079c16221e904e1533fe8b30bc48b71ebb"
+ },
+ "sections": {
+  "depth": "EQUAL",
+  "details": "EQUAL",
+  "final": "NEW (29 specs)",
+  "front": "EQUAL",
+  "hinge": "EQUAL",
+  "lens": "EQUAL",
+  "look": "EQUAL",
+  "nose": "EQUAL",
+  "temple": "EQUAL",
+  "tip": "EQUAL"
+ }
+}

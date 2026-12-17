@@ -173,7 +173,14 @@ written 12:19): details-29.json (schema details-v1), all views inspected full si
 planted). Render waits for his word. Final check (part 10) started at his "yes continue" (2026-12-17): PLAN + data check + test
 in eyewear-reconstruction/research/22-final-check.md (12:43): weight test T1 PASS on 15 EyeBuyDirect acetate frames (MAE 2.17 g vs
 3.40 g constant, Spearman 0.84; counter test: the per-frame front area carries it; Morla -27.6 %); Zenni / Plastic / Jasmine
-not checkable; no GLB in this part; waits for his review. Order restored 2026-12-15 at his "yes" (old order: lens, front, hinge, temple (arm), ...); 5 blind order changes before that = mistake 39.
+not checkable; no GLB in this part. His review 1 checked 13:03 (22-final-check.md 7-8: all points correct; assumption sweep:
+107 of 180 combinations also meet the criterion, so the weight validates no size, now a review-only diagnostic; Morla cause
+undetermined; 4 parts PROVISIONAL; join by (shop, product_id); explicit label map; pending pointers for hinge / temple /
+tip); corrected output = R&D evidence ledger. BUILT v1 at his "yes continue" (22-final-check.md 9, written 13:56):
+final-29.json (schema final-v1), label-map.json (0 unmapped of 4150), part-status.json (quotes checked), tests Q01-Q09,
+96 of 96, 8 of 8 planted, check_deps R1-R4 pass, repeatable. SAVED at his "yes": register FC-F1..FC-F20 written first
+(22-final-check.md 10, 13:59), snapshot 14:00:27 (9 earlier sections EQUAL, final NEW, test S10, 97 of 97, 9 of 9 planted).
+ALL 10 PARTS BUILT AND SAVED. Next on his word: the GLB prototype from final-29.json (guesses still marked). Order restored 2026-12-15 at his "yes" (old order: lens, front, hinge, temple (arm), ...); 5 blind order changes before that = mistake 39.
 2026-12-16 (10:32 to 13:36, clock reads): study 17 on a large frame set, at his word ("collect 200 frames and run the study but not fix"): `eyewear-reconstruction/research/17-study.md` (design, rules fixed before the data, results 5c to 5f); code `scripts/17-study/`, data `data/study-200/` (outside the `shop-frames*` glob on purpose), results `results/17-study/`. 175 collected, 73 kept by R2 (EyeBuyDirect 45, Zenni 28). Existing results unchanged (410 of 410 SHA-256, tests 52 of 52). Key: lens height from photo ratio holds out at median 0.47 mm; three-quarter taper ratio rejected for tip height (shop-dependent, corr 0.23 with the side route); side-view direct tip height median 4.6 mm (photo-derived, 2 assumptions) vs current GUESS 6.24: a PROPOSAL for his decision, nothing applied. Nothing running at 13:36.
 
 

@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-17",
+ "rules": "scripts/22-final-check/check_deps.py docstring",
+ "R1": {
+  "data_check.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "weight_definition.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "label_inventory.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "map_check.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "exp_weight.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "exp_weight_counter.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "review1_checks.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  },
+  "build_final.py": {
+   "exit": 0,
+   "all_same": true,
+   "changed": []
+  }
+ },
+ "R2": {
+  "results/12-lens/lens-29.json": "1637b7f468c655da5885c6fedafd568eac1d93da71186de583ae2d4b25c52185",
+  "results/13-front/front-29.json": "c7e3f05774e6c89b32f9b1baff78fb23f52b031a5a44213daf327090e7b75ed2",
+  "results/14-hinge/hinge-29.json": "5e4001fc34505dfe18c15f2873db4f9d4828a78c61413ce8a99d8389b7650aa9",
+  "results/15-temple/temple-29.json": "9bba0450bfa3e54efe7147d60b6b574f7187230939501dccafafba9133be518c",
+  "results/16-temple-tip/tip-29.json": "ffa606e211f61dcdefa501315fa081717d7607f552a184444de199b087f6227c",
+  "results/18-nose-pads/nose-29.json": "4dd0a2c8d275a5e0bc9dcc4858eb352b247678480ce22f071b2cc63f6b99c834",
+  "results/19-depth-curve/depth-29.json": "3ce0bfd233f8a8440a65296eed4b82fe0921367cbd2ed5ccfe50c6f9e79c883a",
+  "results/20-look/look-29.json": "0c0f7aeae3c45f625c46e4af2d2dffd118b683cddbc5bbd9ba22cbf20a73d211",
+  "results/21-small-details/details-29.json": "aebe8237ed45fcde6c78c579875793842038fd51d06fafa86ee198d5332917a0",
+  "results/22-final-check/part-status.json": "78280b9809661d2e7dcbce7dfb7ff0cebadc7123eefe4a6f6e75f9d56331db50",
+  "results/22-final-check/label-map.json": "eb0516322ab5726ae049c11a423c905cbbe4deea1a1870aa76dbcf5b0d2bde53",
+  "shop sizes.json files (count)": 29
+ },
+ "R3": {
+  "changed": "front depth of record 0: 5.0 -> 6.0",
+  "failed_tests": [
+   "D03",
+   "Q02",
+   "Q07"
+  ],
+  "Q02_caught": true
+ },
+ "R4": {
+  "summary": "96 of 96 passed -> ACCEPTED",
+  "failed": []
+ },
+ "all_pass": true
+}

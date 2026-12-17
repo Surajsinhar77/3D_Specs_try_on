@@ -482,3 +482,13 @@ time, and each time he was right. The rules are also in `CLAUDE.md`.
     real work through a script file or a plain shell tool.
     Git commit (2026-12-17): (s) a temporary file list was written to E:\hare krishna\stratup\git-files.txt, OUTSIDE the
     try-ON folder (rule 16/21), and deleted in the same command. **Rule:** every temporary file goes under try-ON/work/tmp/.
+    Part 10 review 1 (13:03): (t) "PASS" / "CAN" written for the weight test without an assumption sweep: 107 of 180
+    combinations of the guessed inputs meet the same criterion, so it validates no size; (u) "likely cause" for Morla
+    (mistake 42 again); (v) "the 9 accepted part files" while 4 are PROVISIONAL; (w) first-word label counting (36
+    strings); (x) the 6 part files joined by display name only. **Rule:** a check built on guesses is run across the
+    plausible range of every guess before any verdict word; statuses and joins are copied from data, never assumed.
+    Part 10 build (13:56): (y) the build first read "the newest ACCEPTED test report", which changes on every test run
+    (not repeatable); (z) Q02/Q03 first read fixed part paths (the D03/G05 lesson a third time); (aa) one mixed reason
+    sentence for plastic and metal frames; (ab) a console print crash left a script exiting 1. All fixed before any
+    save. **Rule:** an output must not depend on files that every run rewrites; every new cross test follows the part
+    tests' path options from its first version.

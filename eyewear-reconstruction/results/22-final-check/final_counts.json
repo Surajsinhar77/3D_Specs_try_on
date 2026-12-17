@@ -1,0 +1,99 @@
+{
+ "records": 29,
+ "identity_pass": 29,
+ "cross_pass": 29,
+ "weight_status": {
+  "checked": 15,
+  "not checkable": 14
+ },
+ "not_checkable_reasons": {
+  "seller material 'Plastic': the kind of plastic is not stated, so no sourced density": 5,
+  "seller material 'Acetate, Metal': metal part, its mass is unknown": 1,
+  "the seller does not state whether its weight includes lenses + seller material 'Plastic': the kind of plastic is not stated, so no sourced density": 6,
+  "the seller does not state whether its weight includes lenses": 2
+ },
+ "not_checkable_by_shop": {
+  "EyeBuyDirect": 6,
+  "Zenni Optical": 8
+ },
+ "review_flags": [
+  "Morla"
+ ],
+ "inside_partial_interval": [
+  "Aura",
+  "Finn",
+  "Gaston",
+  "Surrey",
+  "Tower"
+ ],
+ "residual_pct_range": [
+  -27.6,
+  18.0
+ ],
+ "label_totals_all_frames": {
+  "GUESS OR PRIOR": 927,
+  "DERIVED OR COPIED": 725,
+  "NOT MEASURABLE": 549,
+  "BY EYE": 523,
+  "SELLER": 508,
+  "PHOTO ESTIMATE": 309,
+  "SELLER-ANCHORED": 292,
+  "AUTOMATIC RULE": 201,
+  "ABSENCE NOTE": 87,
+  "CANDIDATE": 29
+ },
+ "fields_per_frame": {
+  "143": 28,
+  "146": 1
+ },
+ "guess_or_prior_per_frame": {
+  "Aura": 36,
+  "Botanist": 36,
+  "Bristol": 36,
+  "Effect": 36,
+  "Emory": 36,
+  "Finn": 36,
+  "Firefly": 34,
+  "Francisco": 36,
+  "Gaston": 36,
+  "Hubris": 34,
+  "Jasmine": 34,
+  "Kenneth": 36,
+  "Mandi": 36,
+  "Morla": 36,
+  "November": 34,
+  "Pacific": 36,
+  "Romy": 36,
+  "Spencer": 34,
+  "Surrey": 36,
+  "Suze": 34,
+  "Tower": 36,
+  "Black Cat-Eye Glasses #2025621": 21,
+  "Black Rectangle Glasses #2010621": 21,
+  "Black Rectangle Glasses #2018921": 21,
+  "Black Rectangle Glasses #220421": 32,
+  "Black Round Glasses #4444921": 23,
+  "Black Square Eyeglasses #125221": 21,
+  "Black Square Glasses #2030321": 21,
+  "Black Square Glasses #4417721": 23
+ },
+ "seller_per_frame_range": [
+  17,
+  19
+ ],
+ "part_status": {
+  "lens": "DONE, RE-LOCKED",
+  "front": "COMPLETE",
+  "hinge": "ACCEPTED AS PROVISIONAL",
+  "temple": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+  "tip": "ACCEPTED AS PROVISIONAL",
+  "nose": "ACCEPTED AS PROVISIONAL",
+  "depth": "SAVED (owner's word)",
+  "look": "SAVED (owner's word)",
+  "details": "SAVED (owner's word)"
+ },
+ "guess_or_prior_range": [
+  21,
+  36
+ ]
+}

@@ -4355,5 +4355,3773 @@
    "render": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
   }
  },
- "accepted": "2026-12-17 12:29:56"
+ "final": {
+  "Aura": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "18089",
+    "name": "Aura"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "SELLER": 17,
+     "BY EYE": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 4,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 17.0,
+    "prediction_g": 18.1,
+    "residual_g": 1.1,
+    "residual_pct": 6.5,
+    "partial_interval_g": [
+     17.0,
+     19.4
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": true,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Botanist": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "19655",
+    "name": "Botanist"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 15.0,
+    "prediction_g": 17.7,
+    "residual_g": 2.7,
+    "residual_pct": 18.0,
+    "partial_interval_g": [
+     16.6,
+     18.9
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Bristol": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "13603",
+    "name": "Bristol"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "SELLER": 18,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 20.0,
+    "prediction_g": 18.7,
+    "residual_g": -1.3,
+    "residual_pct": -6.5,
+    "partial_interval_g": [
+     17.5,
+     19.9
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Effect": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "22005",
+    "name": "Effect"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 18.0,
+    "prediction_g": 19.9,
+    "residual_g": 1.9,
+    "residual_pct": 10.6,
+    "partial_interval_g": [
+     18.7,
+     21.2
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Emory": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "12579",
+    "name": "Emory"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 22.0,
+    "prediction_g": 19.8,
+    "residual_g": -2.2,
+    "residual_pct": -10.0,
+    "partial_interval_g": [
+     18.6,
+     21.1
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Finn": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "21730",
+    "name": "Finn"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 18.0,
+    "prediction_g": 18.6,
+    "residual_g": 0.6,
+    "residual_pct": 3.3,
+    "partial_interval_g": [
+     17.5,
+     19.8
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": true,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Firefly": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "16015",
+    "name": "Firefly"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 34,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 20,
+     "SELLER": 18,
+     "BY EYE": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "10"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Francisco": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "23466",
+    "name": "Francisco"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 17.0,
+    "prediction_g": 18.3,
+    "residual_g": 1.3,
+    "residual_pct": 7.6,
+    "partial_interval_g": [
+     17.2,
+     19.5
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Gaston": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "21992",
+    "name": "Gaston"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 22.0,
+    "prediction_g": 22.0,
+    "residual_g": 0.0,
+    "residual_pct": 0.0,
+    "partial_interval_g": [
+     20.8,
+     23.4
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": true,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Hubris": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "19037",
+    "name": "Hubris"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 34,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 21,
+     "SELLER": 18,
+     "BY EYE": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 6,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "10"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Jasmine": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "22401",
+    "name": "Jasmine"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 34,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 20,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "seller material 'Acetate, Metal': metal part, its mass is unknown"
+    ],
+    "seller_weight_as_listed": "16"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Kenneth": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "21986",
+    "name": "Kenneth"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 25.0,
+    "prediction_g": 23.3,
+    "residual_g": -1.7,
+    "residual_pct": -6.8,
+    "partial_interval_g": [
+     22.1,
+     24.7
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Mandi": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "12743",
+    "name": "Mandi"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 19.0,
+    "prediction_g": 17.4,
+    "residual_g": -1.6,
+    "residual_pct": -8.4,
+    "partial_interval_g": [
+     16.3,
+     18.6
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Morla": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "21868",
+    "name": "Morla"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "SELLER": 18,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 2,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 33.0,
+    "prediction_g": 23.9,
+    "residual_g": -9.1,
+    "residual_pct": -27.6,
+    "partial_interval_g": [
+     22.6,
+     25.3
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "review",
+    "cause": "undetermined",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "November": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "19161",
+    "name": "November"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 34,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 20,
+     "SELLER": 18,
+     "BY EYE": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "11"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Pacific": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "17061",
+    "name": "Pacific"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 22.0,
+    "prediction_g": 19.1,
+    "residual_g": -2.9,
+    "residual_pct": -13.2,
+    "partial_interval_g": [
+     18.0,
+     20.4
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Romy": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "21070",
+    "name": "Romy"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 29.0,
+    "prediction_g": 24.5,
+    "residual_g": -4.5,
+    "residual_pct": -15.5,
+    "partial_interval_g": [
+     23.2,
+     25.9
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": false,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "right lens: the far temple arm showed on the NOSE side and was kept by the lens rule; repaired 2026-12-15 (owner's word) in the lower nose-side quarter only; old outline kept",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "Romy: right lens nose-side arm dent kept (locked lens); candidate in results/12-lens/romy_candidate.json"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Spencer": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "21053",
+    "name": "Spencer"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 34,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 20,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "12"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Surrey": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "23893",
+    "name": "Surrey"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 18.0,
+    "prediction_g": 18.4,
+    "residual_g": 0.4,
+    "residual_pct": 2.2,
+    "partial_interval_g": [
+     17.3,
+     19.7
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": true,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "left lens (image right): arm reached the bottom rim, outer edge was cut straight (SEEN). Replaced by the clean right lens mirrored (owner's decision 2026-12-14); the old outline is kept in raw_left_lens_contour_uv. Symmetry-based estimate.",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Suze": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "24858",
+    "name": "Suze"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 34,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 20,
+     "SELLER": 18,
+     "BY EYE": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "14"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Tower": {
+   "identity": {
+    "shop": "EyeBuyDirect",
+    "product_id": "20717",
+    "name": "Tower"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 36,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 18,
+     "BY EYE": 18,
+     "SELLER": 17,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "checked (review only; never used to change a size)",
+    "seller_g": 20.0,
+    "prediction_g": 21.2,
+    "residual_g": 1.2,
+    "residual_pct": 6.0,
+    "partial_interval_g": [
+     20.0,
+     22.5
+    ],
+    "partial_interval_note": "density 1.27-1.34 and metal 1.5-3.0 g only; sizes fixed (not an uncertainty range)",
+    "seller_inside_partial_interval": true,
+    "flag": "none",
+    "cause": "not applicable",
+    "assumptions": "front depth 5.0 mm GUESS; temple 4.0 mm ACETATE SHEET PRIOR; single-arm height 6.24 mm GUESS; density 1.30 g/cm3; metal 2.25 g ASSUMED"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Cat-Eye Glasses #2025621": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "2025621",
+    "name": "Black Cat-Eye Glasses #2025621"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 21,
+     "NOT MEASURABLE": 20,
+     "PHOTO ESTIMATE": 19,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "SELLER-ANCHORED": 10,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses",
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "Lightweight(13 grams / 0.5 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Rectangle Glasses #2010621": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "2010621",
+    "name": "Black Rectangle Glasses #2010621"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 21,
+     "NOT MEASURABLE": 20,
+     "PHOTO ESTIMATE": 19,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "SELLER-ANCHORED": 10,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses",
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "Lightweight(12 grams / 0.4 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Rectangle Glasses #2018921": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "2018921",
+    "name": "Black Rectangle Glasses #2018921"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 21,
+     "NOT MEASURABLE": 20,
+     "PHOTO ESTIMATE": 19,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "SELLER-ANCHORED": 10,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses",
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "Lightweight(11 grams / 0.4 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Rectangle Glasses #220421": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "220421",
+    "name": "Black Rectangle Glasses #220421"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "GUESS OR PRIOR": 32,
+     "DERIVED OR COPIED": 25,
+     "NOT MEASURABLE": 20,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "SELLER-ANCHORED": 10,
+     "PHOTO ESTIMATE": 8,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses",
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "Lightweight(18 grams / 0.6 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Round Glasses #4444921": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "4444921",
+    "name": "Black Round Glasses #4444921"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 23,
+     "SELLER": 19,
+     "PHOTO ESTIMATE": 19,
+     "NOT MEASURABLE": 19,
+     "BY EYE": 18,
+     "SELLER-ANCHORED": 12,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 146
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses"
+    ],
+    "seller_weight_as_listed": "Lightweight(18 grams / 0.6 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Square Eyeglasses #125221": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "125221",
+    "name": "Black Square Eyeglasses #125221"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 21,
+     "NOT MEASURABLE": 20,
+     "PHOTO ESTIMATE": 19,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "SELLER-ANCHORED": 10,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses",
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "(23 grams / 0.8 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Square Glasses #2030321": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "2030321",
+    "name": "Black Square Glasses #2030321"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 21,
+     "NOT MEASURABLE": 21,
+     "PHOTO ESTIMATE": 19,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "SELLER-ANCHORED": 10,
+     "AUTOMATIC RULE": 6,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses",
+     "seller material 'Plastic': the kind of plastic is not stated, so no sourced density"
+    ],
+    "seller_weight_as_listed": "Lightweight(14 grams / 0.5 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  },
+  "Black Square Glasses #4417721": {
+   "identity": {
+    "shop": "Zenni Optical",
+    "product_id": "4417721",
+    "name": "Black Square Glasses #4417721"
+   },
+   "part_status": {
+    "lens": {
+     "status": "DONE, RE-LOCKED",
+     "quote": "## 10. Romy repair merged, re-locked (2026-12-15, owner's word)",
+     "where": "research/12-lens.md:212"
+    },
+    "front": {
+     "status": "COMPLETE",
+     "quote": "## 11. Final rebuild and completion (2026-12-15, finished 12:38:59)",
+     "where": "research/13-front.md:303"
+    },
+    "hinge": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 11. Accepted as PROVISIONAL (owner's word 2026-12-15; snapshot saved 16:52:09; written 16:52:19)",
+     "where": "research/14-hinge.md:272"
+    },
+    "temple": {
+     "status": "ACCEPTED AS A PROVISIONAL PROTOTYPE",
+     "quote": "Status: ACCEPTED BY THE OWNER AS A PROVISIONAL PROTOTYPE (2026-12-15; snapshot saved 22:52:18; section 12).",
+     "where": "research/15-temple.md:1"
+    },
+    "tip": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 19. Owner's decision (2026-12-16; snapshot saved 14:36:03): PROVISIONAL, pending items, move forward",
+     "where": "research/16-temple-tip.md:404",
+     "finding": "the note's first line still reads 'Status: BUILT v4 ... Waiting for the owner's acceptance' (stale header, older than section 19); not edited here"
+    },
+    "nose": {
+     "status": "ACCEPTED AS PROVISIONAL",
+     "quote": "## 9. Owner's decision (2026-12-16): nose pads v2 ACCEPTED as PROVISIONAL",
+     "where": "research/18-nose-pads.md:152"
+    },
+    "depth": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 9. Saved, and the evidence register (written after the clock read 21:34:11)",
+     "where": "research/19-depth-curve.md:163"
+    },
+    "look": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Saved, and the evidence register (written after the clock read 2026-12-17 11:23:26)",
+     "where": "research/20-look.md:191"
+    },
+    "details": {
+     "status": "SAVED (owner's word)",
+     "quote": "## 10. Evidence register and save (register written BEFORE the save, after the clock read 12:28:27)",
+     "where": "research/21-small-details.md:234"
+    }
+   },
+   "consistency": {
+    "identity_one_to_one": {
+     "result": "pass",
+     "records_per_file": {
+      "lens": 1,
+      "front": 1,
+      "hinge": 1,
+      "temple": 1,
+      "tip": 1,
+      "nose": 1,
+      "depth": 1,
+      "look": 1,
+      "details": 1
+     }
+    },
+    "cross_part_tests": {
+     "result": "pass",
+     "tests": {
+      "X01": true,
+      "X02": true,
+      "X03": true,
+      "T02": true,
+      "P02": true,
+      "N02": true,
+      "D03": true,
+      "G05": true
+     },
+     "how": "test functions called from tests/framework.py REGISTRY at build time"
+    }
+   },
+   "label_summary": {
+    "unit": "one value/unit/source field",
+    "counts": {
+     "DERIVED OR COPIED": 25,
+     "GUESS OR PRIOR": 23,
+     "PHOTO ESTIMATE": 19,
+     "BY EYE": 19,
+     "SELLER": 18,
+     "NOT MEASURABLE": 18,
+     "SELLER-ANCHORED": 10,
+     "AUTOMATIC RULE": 7,
+     "ABSENCE NOTE": 3,
+     "CANDIDATE": 1
+    },
+    "total": 143
+   },
+   "weight_diagnostic": {
+    "status": "not checkable",
+    "reasons": [
+     "the seller does not state whether its weight includes lenses"
+    ],
+    "seller_weight_as_listed": "(22 grams / 0.8 ounces)"
+   },
+   "pending": {
+    "lens": "none recorded",
+    "front": [
+     "visible opening is smaller than the lens in the groove (check 12 inset)",
+     "seller B and the photo disagree up-down by check 12b",
+     "seller numbers whole mm",
+     "depth and curve guessed",
+     "-"
+    ],
+    "nose": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)",
+    "depth": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+    "look": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+    "details": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+    "hinge": "see research/14-hinge.md section 11 (and 10): the hinge file has no pending field",
+    "temple": "see research/15-temple.md section 12: the temple file has no pending field",
+    "tip": "see research/16-temple-tip.md section 19: the tip file has no pending field"
+   }
+  }
+ },
+ "accepted": "2026-12-17 14:00:27"
 }

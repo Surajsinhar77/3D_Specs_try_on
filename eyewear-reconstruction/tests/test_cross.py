@@ -37,9 +37,15 @@ def _snap(name):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
-def snapshot_values(parts=("lens", "front", "hinge", "temple", "tip", "nose", "depth", "look", "details")):
+def snapshot_values(parts=("lens", "front", "hinge", "temple", "tip", "nose", "depth", "look", "details", "final")):
     """Key numbers per spec that later runs are compared against."""
-    out = {"lens": {}, "front": {}, "hinge": {}, "temple": {}, "tip": {}, "nose": {}, "depth": {}, "look": {}, "details": {}}
+    out = {"lens": {}, "front": {}, "hinge": {}, "temple": {}, "tip": {}, "nose": {}, "depth": {}, "look": {}, "details": {}, "final": {}}
+    if "final" in parts:   # added 2026-12-17 at the owner's word to save part 10 (22-final-check.md 10); the copied parts are
+        import test_final  # guarded by S01-S09 and Q02, so only the ledger's own fields are kept here (exact equality)
+        for x in test_final.recs():
+            out["final"][x["identity"]["name"]] = {"identity": x["identity"], "part_status": x["part_status"],
+                                                   "consistency": x["consistency"], "label_summary": x["label_summary"],
+                                                   "weight_diagnostic": x["weight_diagnostic"], "pending": x["pending"]}
     if "details" in parts:   # added 2026-12-17 at the owner's word to save part 9 (21-small-details.md 10); no mm values: exact equality
         import test_details
         keys = ("temple_print", "temple_print_vs_seller", "brand_logo", "compliance_marking", "origin_marking", "temple_tip_print",
@@ -216,6 +222,23 @@ def _():
         for q in v:
             if v[q] != n.get(q):
                 f.append(f"{k}: {q} {v[q]} -> {n.get(q)}")
+    return f
+
+
+@test("S10", "cross", "SNAPSHOT", "2026-12-17", "final check ledger: identity, part status, consistency results, label summary, weight diagnostic and pending unchanged vs accepted",
+      "saved at the owner's word 2026-12-17 (22-final-check.md 10)")
+def _():
+    s = _snap("accepted.json")
+    if s is None or "final" not in s:
+        return ["no accepted final snapshot (run with --accept after the owner accepts)"]
+    now = snapshot_values()["final"]; f = []
+    for k, v in s["final"].items():
+        n = now.get(k)
+        if n is None:
+            f.append(f"{k}: missing"); continue
+        for q in v:
+            if v[q] != n.get(q):
+                f.append(f"{k}: {q} changed")
     return f
 
 
