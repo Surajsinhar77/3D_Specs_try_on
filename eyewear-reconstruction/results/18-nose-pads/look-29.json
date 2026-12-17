@@ -1,0 +1,27 @@
+{
+ "what": "Nose pads, BY-EYE observation of the 29 (not automatic; no automatic detector passed: v1 found nothing, v2 fired on frame highlights and coloured frames, research/18-nose-pads.md 7). Views looked at 2026-12-16: EyeBuyDirect inside view (from behind), Zenni front view (bridge crop) and #4444921's close-up. At 3M+ specs a by-eye look does not scale: an automatic detector is a pending item.",
+ "date": "2026-12-16",
+ "by_product_id": {
+  "18089": "moulded nose rest, no pad arms", "19655": "moulded nose rest, no pad arms", "13603": "moulded nose rest, no pad arms",
+  "22005": "moulded nose rest, no pad arms", "12579": "moulded nose rest, no pad arms", "21730": "moulded nose rest, no pad arms",
+  "16015": "moulded nose rest, no pad arms", "23466": "moulded nose rest, no pad arms", "21992": "moulded nose rest, no pad arms",
+  "23893": "moulded nose rest, no pad arms", "22401": "moulded nose rest, no pad arms", "21986": "moulded nose rest, no pad arms",
+  "12743": "moulded nose rest, no pad arms", "21868": "moulded nose rest, no pad arms", "19161": "moulded nose rest, no pad arms",
+  "17061": "moulded nose rest, no pad arms", "21070": "moulded nose rest, no pad arms", "21053": "moulded nose rest, no pad arms",
+  "19037": "moulded nose rest, no pad arms", "24858": "moulded nose rest, no pad arms", "20717": "moulded nose rest, no pad arms",
+  "2025621": "moulded nose rest, no pad arms", "2010621": "moulded nose rest, no pad arms", "2018921": "moulded nose rest, no pad arms",
+  "220421": "moulded nose rest, no pad arms", "4444921": "pad arms with pads (gold)", "125221": "moulded nose rest, no pad arms",
+  "2030321": "moulded nose rest, no pad arms", "4417721": "moulded nose rest, no pad arms"
+ },
+ "views_looked_by_shop": {
+  "EyeBuyDirect": {"views": "inside view (from behind, slightly above): the back of the bridge is seen", "rear_of_bridge_seen": true},
+  "Zenni Optical": {"views": "front view only (bridge crop); this frame has no inside or rear photo, so the back of the bridge is NOT seen and NOT confirmed", "rear_of_bridge_seen": false}
+ },
+ "views_looked_by_product": {
+  "4444921": {"views": "front view (bridge crop) + close-up from behind (4444921d.jpg): metal pad arms with oval gold pads seen from behind", "rear_of_bridge_seen": true}
+ },
+ "views_by_product_note": "added 2026-12-16 (fix 2): v2 wrongly gave #4444921 the Zenni shop default 'no rear photo'; its sizes.json lists 4444921d.jpg as 'close-up from behind, nose pads and hinge', which was looked at (18-nose-pads.md 6 point 5). Of the 8 Zenni frames only #4444921 has such a photo (view labels checked 2026-12-16). Evidence picture: results/18-nose-pads/evidence/sheet-zenni.jpg",
+ "observations_unscaled": {"4444921": "close-up from behind: oval gold pads on metal pad arms; oblique and unscaled, so no mm; kept here as an observation only, not in nose-29.json (no measured value)"},
+ "views_note": "added 2026-12-16 after the owner's edge-case check: the views named are the ones this file's 'what' line records as looked at; nothing new was looked at for the 28 moulded frames except Jasmine's inside view, re-looked at 2026-12-16 (one-piece black acetate bridge with moulded flares, no pad arms; metal only at the gold hinge rivets and temple cores)",
+ "pad_position_checked_by_eye": {"4444921": "the two detector-v2 pieces sit on the two gold pads in the front photo (work/17-study/det-18.jpg, looked at 2026-12-16)"}
+}

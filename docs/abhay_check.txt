@@ -858,3 +858,950 @@ Nothing is running. Tell me what is wrong or missing in this list.
 
 
 *********************************************************************
+
+
+1. Lens input 
+
+so for lens what input we can except from the user we will Get
+using that we need to gererat the output and making sure
+that only this inuput as the constraint
+
+The minimum input for the lens is **one front photo plus 2 seller numbers**:
+
+1. **One front photo** of the spec, with the whole spec in the picture and not cut at the edges. It gives the lens shape.
+2. **Lens width** in mm, from the seller.
+3. **Bridge width** in mm, from the seller. It gives the gap between the two lenses.
+
+**Not needed, but used if we have it:**
+- **Lens height** from the seller. If it's missing, the height comes from the photo's height-to-width ratio applied to the lens width. That ratio has no units, so it is not pixels turned into mm. If the seller lists it, it checks that ratio.
+- **Side or three-quarter photo**, for the lens glass (tint, see-through).
+
+**What the minimum can't give:** lens thickness (that stays a labelled guess) and lens curve (that needs a top view).
+
+**What we have now:** all 29 specs have a front photo, lens width and bridge width. But 3 Zenni front photos are cut at the photo edge, so those 3 fail the "whole spec in the picture" rule.
+
+Nothing is running.
+
+
+********************************************************************
+
+
+
+1. Lens expected ouptut how it look
+
+now for each list the feature what individual output we need to expect 
+
+**What the lens step should output, for each spec:**
+
+1. **Lens width** in mm, from the seller.
+2. **Lens height** in mm, from the seller.
+3. **Lens shape:** the outline as a curve, from the front photo (shape only, stretched to the width and height above).
+4. **Lens position:** the distance between the two lenses, which is the bridge width from the seller.
+5. **Lens glass:** clear, tinted or none (from the photo), with thickness as a labelled guess (about 2 mm).
+6. **Source label on every value:** seller, photo shape, or guess.
+7. **Conflict flag:** whether the seller's numbers disagree (for example, the total width is too small for lens + bridge + lens).
+
+**How we judge it:**
+- **Lens width and height:** the seller numbers go in directly, so there is nothing to test there.
+- **The real test is the shape.** When the outline is drawn back over the front photo, does it sit on the real lens edge? That is what we measure.
+
+Nothing is running.
+
+
+************************************************************************
+
+
+
+Lens output after testing and experiment 
+
+Here is the lens output for the same spec, **Aura**, followed by the updated formulas and learnings.
+
+## Lens output for Aura (input → output)
+
+**INPUT**
+1. **From the seller:** lens width 50 mm, lens height 41 mm, bridge 19 mm, total width 128 mm.
+2. **Front photo:** shape only.
+
+**OUTPUT**
+
+**1. Sizes**, copied from the seller:
+- Lens width **50 mm**
+- Lens height **41 mm**
+
+**2. Shape**, from the photo, with no units:
+- Right lens: **26 points**. Left lens: **25 points**. Each point is a value from 0 to 1 inside the lens box.
+- To get mm: u × 50 and v × 41. For example, the right lens's first point (0.1213, 0.0698) becomes **(6.07, 2.86) mm**.
+- The arm has been removed from the outline.
+
+**3. Position**
+- Bridge **19 mm** (seller)
+- Lens centre distance **69 mm** (50 + 19)
+- Total width **128 mm** (seller)
+
+**4. Glass**
+- Colour difference from the background: **0.1** on both sides (limit 5), so it reads as **"clear or no lens"**.
+- Thickness **2 mm**: a guess.
+
+**5. Checks**
+- Left and right lenses differ by **1.61%**
+- Seller numbers: 128 − (2×50 + 19) = **9 mm**, which is at least 4, so **no conflict**
+- Lens height check: **+1.08 mm** (for information only)
+- Known problem: **none**
+
+Every value carries its unit and its source: SELLER, PHOTO SHAPE or GUESS.
+
+**Files:** [lens-29.json](eyewear-reconstruction/results/12-lens/lens-29.json) · picture: [Aura_overlay.jpg](eyewear-reconstruction/results/12-lens/Aura_overlay.jpg)
+
+## What changed since I last gave you the formulas
+
+I added these to section 9 of [12-lens.md](eyewear-reconstruction/research/12-lens.md).
+
+**Formula changes**
+- **Romy's right lens** now uses a repair rule for that one spec: the left lens is mirrored into the lower nose-side quarter. The old outline is kept.
+- **Surrey's left lens** is a mirror of its right lens. This is an estimate.
+- **Lens width + bridge (69 for Aura) is now the scale for the front.** It is safe to use because a groove on both sides doesn't move the lens centres.
+- **Pixels give only the shape and the centre positions.** Every mm comes from the seller.
+
+**New learnings**
+1. **The arm can also show on the nose side, not only the outer side.** On Romy the rim came out at 0.11 mm.
+2. **The lens checks did not catch Romy; the front step did.** So each part must be checked again by the next part and by the tests.
+3. **2 of 29 specs (7%) needed a fix written for that one spec.** That is too many at 3M+ specs. A general rule for an arm anywhere in the lens opening is still open.
+4. **The visible opening is 0.43 to 1.55 mm narrower than the seller's lens width,** because of the groove the lens sits in. So we keep the photo's shape but take the size from the seller.
+5. **Every change must pass `tests/run_all.py` for all parts.**
+
+Nothing is running now.
+
+
+#########################################################################
+
+
+
+
+so this is the order of category we are going 
+
+
+
+The order, one part at a time:
+
+1. **Lens:** done.
+2. **Front:** next. It covers the rims, the bridge shape and the outer outline, and it is built on the lens.
+3. **Hinge:** it sits at the outer edge of the front.
+4. **Temple (arm):** it starts at the hinge; its length comes from the seller.
+5. **Temple tip:** the part behind the ear, at the end of the temple.
+6. **Nose pads:** under the bridge, on the inner side of the lens.
+7. **Depth and curve:** front-to-back thickness, front curve and tilt. These are mostly guesses, because there's no top view.
+8. **Look:** material, colour, shiny or matte.
+9. **Small details:** logos, screws, hinge type (plain or spring).
+10. **Final check:** put all parts together into one spec and check the weight against the seller's weight.
+
+Each part uses what the parts before it give. We do one part, finish it, and then I wait for your word before the next.
+
+
+
+#########################################################################
+
+
+
+
+now we enter 2nd catergory of list that is :
+
+Front
+
+so this is the minimum input required 
+
+**Front: inputs**
+
+I've rewritten the front input to follow the new anchor rule. It's in [13-front.md](eyewear-reconstruction/research/13-front.md), section 5, and replaces section 2.
+
+**A. Minimum input (both needed)**
+
+1. **Lens result** ([lens-29.json](eyewear-reconstruction/results/12-lens/lens-29.json))
+   - It is the anchor: the seller's lens width sets sizes across, the seller's lens height sets sizes up and down.
+   - It also gives the bridge and both lens outlines.
+2. **Front photo**, the same one the lens outlines came from, so lens and front share one frame. It gives shape only, no mm:
+   - the outer outline (temple arms removed);
+   - rim thickness all around;
+   - the bridge outline and height;
+   - the hinge and endpiece positions.
+
+**B. Check input (compared, never used for sizing)**
+
+3. **Seller total width**, with how the seller measures it:
+   - Zenni: hinge screw to hinge screw.
+   - EyeBuyDirect: unknown.
+
+**C. Optional input**
+
+4. Side or three-quarter photo: a rough hint of depth, labelled as a guess.
+5. Seller material: kept for the look step.
+
+**D. What we have**
+
+All 29 specs have inputs 1, 2 and 3.
+
+**E. Known problems** (the data check before any run will recount them)
+
+1. **Total width conflict on 6 specs:** now only a check result. It no longer breaks the front.
+2. **4 Zenni photos cut at the edge:** the outline on the cut side gets mirrored from the other side, labelled as an estimate.
+3. **Visible opening vs. lens in the groove:** the front comes out about 2% too big.
+4. **No top view:** depth and curve stay guesses.
+
+The big change: the seller's total width is **no longer an input for size**. The front now needs only the lens result and the front photo.
+
+Nothing is running.
+
+
+
+###################################################################
+
+
+Front expected output:
+
+now this is output we can expect from th front category
+
+I've rewritten the front output in [13-front.md](eyewear-reconstruction/research/13-front.md), section 6. It replaces section 3.
+
+Everything sits in one frame, in mm. The starting point (0, 0) is the nose-rest point; x goes across and y goes up. Every value carries its unit and its source.
+
+**A. Sizes** (all calculated from the lens anchor, none from the seller's total width)
+1. **Front width**, outer edge to outer edge.
+2. **Front height.**
+3. **Rim + endpiece width**, left and right, measured at lens mid-height.
+
+**B. Shape**
+4. **Outer outline** of the front, with arms removed, as points in mm. It's placed by the lens anchor, never stretched on its own.
+5. **Rim thickness all around each lens**, every 10° (36 values per lens), in mm.
+6. **Bridge outline** (a keyhole bridge is kept), plus the bridge height in mm.
+7. **Lens positions:** both lens centres and lens boxes in the same frame.
+
+**C. Anchor points** (for the next parts)
+8. **Hinge anchor**, left and right, in mm.
+9. **Nose-rest point:** the starting point (0, 0).
+
+**D. Guesses**
+10. **Depth** 5 mm; the front is flat with no tilt. These are guesses, because there's no top view.
+
+**E. Checks** (each one passes or gets flagged)
+11. Rim > 0 all around both lenses.
+12. Bridge gap measured in the photo vs. the seller's bridge: within 1 mm.
+13. Front width is at least 2 × lens width + bridge + 2 × the thinnest side rim.
+14. Front width vs. the seller's total width. If the difference is about the size of the endpieces, the seller measured hinge to hinge. That's labelled as such, not as "wrong".
+15. Front height is greater than lens height.
+16. Left and right halves mirror each other.
+17. Hinge points are at the outer edge, at the same height on both sides.
+18. Bridge centre sits halfway between the two lens centres.
+19. Up-down scale mismatch is about 3% or less, otherwise flagged.
+20. Flags: cut photo (mirrored, labelled as an estimate) and arms found in the outline (removed).
+
+The limits for checks 16, 17 and 19 will be fixed and written down before any run.
+
+**F. Known limits, written in every record**
+- About 2% too big if the seller's sizes are for the lens inside the groove.
+- Up to about 2.5% squeeze or stretch up and down.
+- Seller numbers are whole mm; depth and curve are guesses.
+
+**G. How we judge it**
+1. The outer outline drawn back on the photo must sit on the real edge. I'll look at all 29.
+2. For checks 11 to 19, count the passes and report every fail with its number.
+3. Target: less error than before, step by step.
+
+Nothing is running. I'll start the front only when you say go.
+
+
+
+#################################################################################
+
+
+
+
+Front output after experiment and testing
+
+Here is the front output for one spec, **Aura**, showing what goes in and what comes out.
+
+**INPUT**
+1. **From the lens file:** lens width 50 mm, lens height 41 mm, bridge 19 mm, and both lens outlines.
+2. **Front photo:** shape only.
+3. **Seller total width:** 128 mm, used only to compare, never to size anything.
+
+**Scale:** (50 + 19) ÷ the distance between the lens centres in the photo = **0.0635 mm per pixel.** This one number sizes everything below.
+
+**OUTPUT** (mm; (0, 0) is the nose-rest point; x goes across, y goes up)
+
+**1. Sizes**
+- Front width: **134.82 mm**
+- Front height: **46.0 mm**
+- Rim + endpiece at lens mid-height: right **3.11 mm**, left **2.92 mm**
+
+**2. Positions**
+- Lens centres: right **(−34.63, −11.34)**, left **(34.37, −11.34)**. They are 69.0 mm apart, which equals 50 + 19.
+- Hinge points: right **(−67.42, 4.48)**, left **(66.86, 4.80)**
+- Bridge: its lowest point (the nose-rest point) is **31.9 mm** above the bottom of the lenses
+- Visible gap between the two lenses: **20.46 mm**
+
+**3. Shapes**
+- Outer outline of the front: **162 points** in mm
+- Bridge outline: **39 points** in mm
+- Rim all around each lens: **36 values**, one every 10°. Example, right lens:
+  - **2.4 to 3.7 mm** around most of the lens (thinnest **1.84 mm**, at the bottom);
+  - **11.4 mm** at 20° and **11.1 mm** at 150°: one ray stopped at the bridge centre (so it includes half the bridge), the other reached the wide outer corner where the hinge sits.
+
+**4. Guesses**
+- Depth **5 mm**; front flat, no tilt.
+
+**5. Checks**
+- Groove inset across: **0.73 mm per side** (pass)
+- Groove inset up-down: **0.07 mm** (OK, not negative)
+- Left and right halves differ by **2.52%** (pass, limit 5%)
+- Hinge points differ in height by **0.32 mm** (pass, limit 2 mm)
+- Bridge centre is **0.13 mm** off the middle (pass, limit 1 mm)
+- Scale mismatch **−2.57%** (under the 3% warning)
+- Front width minus seller total width: **+6.82 mm**. Not a fail: it is roughly the endpieces, because the seller seems to measure narrower than the full outer width.
+
+Each value in the file also has its unit and its source.
+
+**Picture:** [Aura_front.jpg](eyewear-reconstruction/results/13-front/Aura_front.jpg) (blue = outer front, green = lenses, orange = bridge, red dot = nose-rest point, pink = hinges).
+
+
+
+
+########################################################################
+
+
+
+
+Now we are moving to next category of list that is:
+
+Hinge
+
+this is the input we expect for the hinge
+
+These are the hinge inputs for each spec, grouped by where they come from.
+
+**1. From the front step** (front-29.json)
+- Front outer edge points, left and right: 25 of 29. The 4 Zenni with cut sides don't have them.
+- Front height in mm: 21 of 29. All 8 Zenni have the top cut off.
+- The front's frame: the nose-rest point at (0, 0), with x across and y up.
+
+**2. From the seller** (sizes.json and the saved product pages)
+- **Total width:** used only on the 8 Zenni, because Zenni measures it hinge screw to hinge screw. EyeBuyDirect's width is not used.
+- **Spring tag:** 8 EyeBuyDirect and 1 Zenni.
+- **Temple length:** 29 of 29. Kept for the temple step.
+
+**3. From the photos** (shape only, never mm on their own)
+- **Side photo:** 29 of 29. It shows the hinge on 19 EyeBuyDirect and 1 Zenni.
+- **Folded "inside" photo:** 21 EyeBuyDirect, 0 Zenni. The hinge plate shows on 13.
+- **Front photo:** for the rivet-like marks, which show on 9.
+
+**4. Fixed before the build (labelled GUESS)**
+- **z:** how far the hinge sits back from the front face.
+- **Pin direction:** vertical.
+- **Opening angle:** about 90°.
+- **y on specs where it can't be measured:** used only if the temple needs a point to attach to.
+
+**Not used:**
+- EyeBuyDirect's total width;
+- the front outer edge point as the hinge itself;
+- lens height as a scale in the Zenni side photos;
+- material, because it doesn't decide how the hinge is fixed (marks on 6 of 18 acetate and 3 of 11 plastic).
+
+########################################################################
+
+
+this is the expected output for the 
+hinge :
+
+
+Here is what we expect the hinge step to give for each spec, left and right side. Positions are in mm; (0, 0) is the nose-rest point; x goes across, y goes up, z goes back.
+
+**1. Pivot point (x, y, z): where the temple attaches**
+- **x (across):**
+  - Zenni (8): seller width ÷ 2. **SELLER.**
+  - EyeBuyDirect (21): front outer edge minus an inset. **ESTIMATE**, with a range of about 2–7 mm.
+- **y (height):**
+  - From the side photo, where both the hinge and the front's top and bottom show. Up to 19 EyeBuyDirect. **ESTIMATE.**
+  - Everything else: **NOT MEASURABLE.** A labelled **GUESS** only if the temple needs a point.
+- **z (back from the front):** **GUESS.**
+
+**2. Hinge size:** only where the photo shows the hinge clearly (**ESTIMATE**); otherwise **NOT MEASURABLE**.
+
+**3. Movement:** pin direction vertical and opening about 90°. Both **GUESS.**
+
+**4. Hinge type:**
+- **"spring"** on 9 specs, from the seller tag.
+- **"not listed"** on the other 20.
+
+**5. Mounting:**
+- **"rivet-like marks visible"** on 9 specs, from the photos.
+- **"not determined"** on the other 20.
+
+**6. Temple length:** the seller number, kept for the temple step.
+
+**7. Checks** (none that just repeat a value back):
+- pivot beyond the front outline = warning;
+- left vs right only where both sides were measured on their own;
+- "not measurable (photo cut)" kept.
+
+**What it is not:** a measured hinge. The only real hinge number we have is Zenni's hinge-to-hinge width.
+
+
+
+
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+
+ now we are moving to new category in the list that issues
+
+ temple (arm)
+
+so this is the expected input for the temple (arm)
+
+ These are the inputs the temple (arm) build actually used, after your review.
+
+**1. From the hinge step** (hinge-29.json, accepted as provisional)
+- **Start point** of each temple: the hinge pivot (x, y, z), left and right.
+  - x: on the 8 Zenni, seller spacing with centring assumed; on the 21 EyeBuyDirect, a GUESS.
+  - y and z: GUESS on all 29.
+- **Pose:** opened 90°, pin vertical. GUESS.
+
+**2. From the seller** (sizes.json)
+- **Temple length L: 29 of 29.** Labelled SELLER NOMINAL LENGTH.
+- **What it means:** the length from the hinge screw to the tip, bend included, which equals ISO 8624's length to bend + length of drop. Sources: the ISO 8624 standard, and the EyeBuyDirect, Zenni and Warby Parker guides.
+- **Stamp check:** the number printed on the temple matches the listing on **21 of 21 EyeBuyDirect** (photo observation). No stamp is visible on the Zenni.
+
+**3. From the side photos** (shape only; mm only through the seller length)
+- **Sorted automatically:** one temple visible = a true side view; two visible = an angled view.
+- **True side view, tip whole: 5 Zenni** (#2010621, #2018921, #2030321, #4417721, #4444921). From these come:
+  - bend ratio r = length to bend ÷ length (ISO, measured from the temple start);
+  - tip angle;
+  - temple height.
+- **Tip cut, so only part of the temple shows: 3 Zenni** (#125221, #2025621, #220421). Not used for measurement.
+- **Angled views: 21 EyeBuyDirect.** These are diagnostics only: the angle distorts the shape and the start can't be seen.
+
+**4. From the measured population** (for the 24 specs that can't be measured)
+- Medians of the 5 measured: **r = 0.634, tip angle 28.5°, height 8.8 mm.** GUESS.
+
+**5. Not available, so GUESS or NOT MEASURABLE**
+- **Outward spread** and **tilt in the side view:** GUESS (0°).
+- **Side-to-side width:** NOT MEASURABLE (no top view on any spec).
+
+**Not used:**
+- the angled EyeBuyDirect ratios;
+- the front-edge start;
+- my old "first point where the trace bends away" rule;
+- the 0.6–0.9 range;
+- material (that goes to the Look step).
+
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+
+
+temple
+
+expected output of temple (arm)
+
+
+This is what the temple (arm) build gives for each spec and each side. Positions are in mm in the front's frame: (0, 0) is the nose-rest point, x goes across, y up, z backward.
+
+## The fields
+
+1. **Start point (root):** the hinge pivot (x, y, z). PROVISIONAL, with the hinge's own labels.
+2. **Temple length L:** SELLER NOMINAL.
+3. **Bend ratio r:** measured (PHOTO SHAPE, other side inferred by symmetry) on 5 Zenni; GUESS 0.634 on the other 24.
+4. **Length to bend l1 = r × L**, and **length of drop l2 = L − l1** (ISO 8624). l2 is length along the temple, not a vertical drop.
+5. **Tip angle:** measured on 5; GUESS 28.5° on the rest.
+6. **Temple height:** estimated on 5; GUESS 8.8 mm on the rest.
+7. **Bend point** = start + l1 straight back. **End point** = bend + l2 turned down by the tip angle.
+8. **Centre line:** a point every 5 mm along the temple, from the start to the tip.
+9. **Outward spread 0°, side tilt 0°, pose 90°:** GUESS. **Side-to-side width:** NOT MEASURABLE.
+10. **Photo info:** view type (true side or angled) and profile (whole, or partial where the tip is cut).
+11. **Checks:** starts exactly at the hinge; l1 + l2 = L; whether it was measured.
+
+## Example 1: Aura, right side (GUESS spec, EyeBuyDirect)
+
+- Start: (−63.21, 4.48, 5.0)
+- L = 140 (seller, matches the stamp)
+- r = 0.634 (GUESS), so **l1 = 88.76, l2 = 51.24**
+- Tip angle 28.5° (GUESS); height 8.8 mm (GUESS)
+- **Bend point (−63.21, 4.48, 93.76)**; **end point (−63.21, −19.97, 138.79)**
+  - The tip drops 24.45 mm, because 51.24 × sin 28.5° = 24.45.
+
+## Example 2: Zenni #2010621, right side (measured)
+
+- Start: (−66.5, 5.37, 5.0)
+- L = 140 (seller)
+- r = 0.653 (measured), so **l1 = 91.42, l2 = 48.58**
+- Tip angle 28.0° (measured); height 6.8 mm (estimate)
+- **Bend point (−66.5, 5.37, 96.42)**; **end point (−66.5, −17.44, 139.31)**
+
+## Not in the output
+
+- **No true 3D curve:** the bend is two straight parts meeting at a corner.
+- **No width or outward spread:** there's no top view.
+- **No measured shape on 24 of 29 specs.**
+
+The full file is [temple-29.json](eyewear-reconstruction/results/15-temple/temple-29.json). The drawings are in [temple_sheet.jpg](eyewear-reconstruction/results/15-temple/temple_sheet.jpg).
+
+
+
+
+
+
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+now next category in list is :
+
+temple (tip)
+
+
+this is the expected input for temple tip
+
+
+The temple tip (v5) is built from these inputs:
+
+**From earlier parts:**
+1. **Temple (arm) record** (`temple-29.json`): bend point, end point, drop length, tip angle, arm height. These are copied as they are, never recalculated.
+2. **Corrected single-arm height** (`corrected_height.json`): arm height minus the far-arm strip, from the side photo.
+
+**From the photos:**
+3. **Three-quarter photo** (one per frame): the near arm's 2D trace (`e2.json`), the isolation check and taper (`taper.json`), and the tip colour (surface-change check).
+4. **Side photo:** used indirectly, through the corrected arm height above.
+
+**From the shop:**
+5. **Material** as written on the product page (`sizes.json`): acetate, plastic or mixed.
+6. **Shop weight:** used only in the weight sensitivity test (`d_sensitivity.json`).
+
+**From outside sources:**
+7. **Mazzucchelli acetate sheet sizes** (MIDO 2024/2025): temple sheets 3.0–4.6 mm, mostly 4.0 mm.
+8. **Study 17 result** (`s6f-predict.json`): the 4.6 mm Zenni tip estimate, stored only as a candidate.
+
+**Not used:** no top view, no tip measurement from any shop, no real calibrated camera. That is why tip height and the 3D end shape cannot be measured.
+
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+this is the expected output from :
+
+temple tip
+
+
+
+
+The output of temple tip v5 is one record per frame (29) in `results/16-temple-tip/tip-29.json`.
+
+**Per frame:**
+1. **Material:** acetate (17), plastic (11) or acetate with metal (1), from the shop's page.
+2. **Single-arm height:** measured on 7 frames with a good side photo (5.68–10.62 mm). The others get a guess of 6.24 mm, the median of those 7.
+3. **Tip height:** a guess, the same number as the arm height above. It is labelled "borrowed body height, not tip evidence".
+4. **Tip height candidate:** 4.6 mm, the Zenni photo estimate. It is stored only and marked "not applied".
+5. **Side-to-side thickness:**
+   - acetate: 4.0 mm, labelled "acetate sheet prior", with a range of 3.0–4.0 mm "compatible with the chosen assumptions";
+   - plastic and mixed: not measurable.
+6. **Projected outline (2D shape):** not exported on any frame, because no endpoint check passed testing on new frames.
+7. **Endpoint diagnostic:** a number per frame, recorded for future work.
+8. **Surface change at the tip** (from colour): 26 show no change, 1 is unclear because the arm is patterned, and 2 are unclear because the arm could not be isolated.
+9. **Copied from the temple** (not recalculated): bend point, end point, drop length, tip angle, arm height.
+10. **3D end shape and inward curve:** not measurable.
+
+**What it is not:** no millimetre of the tip itself is measured. It is a set of labelled guesses and priors, accepted as provisional.
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+moving to next category of list
+
+nose pads
+
+
+here is the expected input for nose pads
+
+
+
+Nose pads take 5 inputs.
+
+**1. Seller data** (`data/shop-frames*/.../sizes.json` plus the saved product page):
+- **Zenni:** the "Feature" line, for example "Adjustable Nosepads", and the fit label, for example "Universal Bridge Fit".
+- **EyeBuyDirect:** whether the `nosepads` tag is present or absent, and the fit label "low-nose-bridge".
+- **Material** as written (for example Jasmine "Acetate, Metal"). It is used for checking only, not to decide the pad type.
+
+**2. Results from earlier parts, copied, never recomputed:**
+- **Front** (`results/13-front/front-29.json`): the bridge outline, the nose-rest point (the origin), the bridge height, the scale (mm per pixel) and the path of the front photo.
+- **Lens** (`results/12-lens/lens-29.json`): lens width (A) and bridge gap (DBL). They rebuild the scale, which is checked against the front's scale and stops the run if they differ.
+
+**3. Photos:**
+- **Front photo:** used to find the pad position on #4444921, and for the failed automatic detector, which is kept as a check only.
+- **EyeBuyDirect inside photo (from behind):** for my by-eye look.
+- **Zenni:** front view only; Zenni has no photo from behind.
+
+**4. By-eye data** (`results/18-nose-pads/look-29.json`), dated 2026-12-16:
+- moulded or pad arms, for each frame;
+- which views I looked at, per shop;
+- the pad position on #4444921, which I checked by eye.
+
+**5. Code from the lens part:** `scripts/12-lens/remove_arm.py`, which finds the two lens openings in the photo.
+
+**What is NOT input:**
+- No top view and no measured photo, so setback (z), pad angles, pad size and the nose-contact surface are not measurable.
+- No pixel-to-mm size taken from the photo alone. Every mm value comes from the seller's sizes through the lens scale.
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+nose pads
+
+outpust expected for nose pads
+
+
+
+My last answer was too long and full of labels. Here is the honest short version.
+
+**What the nose-pad output gives:**
+1. **Pad type, for each of the 29 frames:**
+   - 28 frames: the nose rest is moulded into the front, with no separate pads.
+   - 1 frame (#4444921): separate adjustable pads on metal arms.
+2. **Where the pads are, for that 1 frame only:** about 7.9 mm each side of centre and 13.5–13.8 mm below the top of the bridge, from the front photo.
+3. **The bridge shape:** copied from the front part, with nothing new measured.
+
+**What it does NOT give:**
+- No pad size.
+- No pad angles.
+- No depth (how far back the pads sit).
+- No shape of the surface that touches the nose.
+
+**What it means:** for 28 of 29 frames, nose pads add almost nothing new. The only new information is "moulded, no pads". The one real result is the pad position on #4444921.
+
+The pad type also came from my own eye plus the seller's text, not from an automatic method. Both automatic detectors failed, so this cannot run on millions of frames yet.
+
+
+
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+
+depth and curver
+
+
+
+we are moving to new catergory in the list :
+
+depth and curve
+
+the expected input is
+
+Depth and curve take 4 kinds of input.
+
+**1. Results from earlier parts, copied, never changed:**
+- **Front** (`front-29.json`): the front outline, the nose-rest point, and the current depth guess (5 mm, "flat, no tilt").
+- **Hinge** (`hinge-29.json`): hinge positions; their depth is still the 5 mm guess.
+- **Temple** (`temple-29.json`, plus the side-photo traces in `bend_iso.json`):
+  - the arm's straight-part line;
+  - the side-photo scale, seller temple length divided by the arm length in pixels;
+  - which photos are true side views (Zenni 8) and which are angled (EyeBuyDirect 21).
+- **Nose pads** (`nose-29.json`): empty slots for pad setback and pad angles.
+
+**2. Photos:**
+- The **8 Zenni true side photos**, for the front tilt and the whole front depth.
+- The **21 EyeBuyDirect angled side photos** cannot give a reliable angle or size, so they are not used for numbers.
+
+**3. Seller data:**
+- Temple length, used only through the side-photo scale above.
+- The shops say nothing about curve, tilt or depth on any of the 29 frames.
+
+**4. Typical values from outside sources** (used only where no photo can show the value; the pages refused automatic access, so marked "not verified"):
+- wrap of normal frames: about 5°;
+- front tilt: about 7–12°;
+- acetate front thickness: about 4–5 mm;
+- front curve: curve 6 or curve 4 (sources disagree).
+
+**What is NOT input:** no top view (none exists), and no size taken from photo pixels alone. Every mm value goes through the seller's temple length.
+
+
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+
+depth and curver
+
+
+the expected output of depth and curver
+
+
+The output file is `results/19-depth-curve/depth-29.json`, one record per frame (29).
+
+**For each frame:**
+
+| Value | Output | Why |
+|---|---|---|
+| Front-to-arm angle | not measurable | Side photos don't show a clear front line (works on 3 of 8); angled photos have an unknown camera turn |
+| Pantoscopic tilt | not measurable | It is measured on a face; these photos show the frame alone |
+| Front depth (mm) | not measurable | The arm's scale doesn't hold at the front, and the side outline mixes in the far rim and pads |
+| Rim thickness (mm) | not measurable | No photo shows it |
+| Wrap round the face | not measurable | No top view; the other views can't separate wrap from camera angle |
+
+**What the 3D model uses**, copied from the front part:
+- front depth: 5 mm (guess);
+- front shape: flat, no tilt (guess).
+
+**Also in each record:**
+- the frame's side-view type: true side (8), angled (20), unclear (1);
+- a note that hinge depth, nose-pad setback and angles, and arm pose stay in their own parts.
+
+**In simple words:** part 7 adds no new number. It records, with tested reasons, that depth and curve cannot be measured from these photos, so the model keeps the 5 mm, flat, no-tilt guesses. Measuring them later needs a top view or calibrated photos.
+
+
+
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+
+look
+
+
+we are moving to next categori that is 
+look
+
+the expected input of look is
+
+The look (part 8), as built, takes 5 inputs. This list comes from the code (`build_look.py`, `zoom_look.py`).
+
+**1. Seller data** (`data/shop-frames*/.../sizes.json`, one per frame):
+- **Material:** Acetate 17, Plastic 11, "Acetate, Metal" 1 (Jasmine). It is copied word for word and decides nothing.
+- **Colour name:** Black 22, Jet Black 1, Matte Black 4, Matte Navy 1, Burgundy 1. Copied word for word.
+- **The word "Matte"** in the colour name (5 frames). This is the seller's description of the finish, not a measurement.
+
+**2. Shop photos** (internal R&D only), made into 29 pictures by `zoom_look.py`:
+- **Front photo:** the right half of the frame, as the wearer sees it, at full size. The cut uses the box of pixels with grey ≤ 180.
+- **Side photo:** scaled to the same width.
+- These pictures are only for looking at by eye. The code takes no number from them.
+
+**3. What I saw by eye** (`look-observed-29.json`, dated 2026-12-16; all 29 pictures looked at full size). Per frame:
+- front colour;
+- finish (matte, glossy or unclear);
+- opacity;
+- pattern;
+- visible metal parts;
+- a note;
+- arm colour, for the 4 frames with patterned arms.
+
+**4. Render settings** (`render-presets.json`). These are my choices with no source, and your eye decides them:
+- base colour per colour family;
+- a placeholder colour for patterned parts;
+- roughness for matte, glossy and unclear;
+- silver and gold metal;
+- the lens, labelled as an assumed setting.
+
+**5. The colour test result** (`exp/exp_colour_counter.json`):
+- The photo colour failed the test (51% right on non-black frames), so it stays NOT MEASURED.
+- If that test ever passes, the build stops.
+
+**Also used:** `front-29.json`, only for the list of 29 frames, their order and shop, and the path to each front photo.
+
+**Not an input:**
+- colour measured from the photos;
+- a colour board or white reference;
+- the lens colour;
+- an automatic finish;
+- the three-quarter photos, the inside views and the photo from behind;
+- any millimetre value from another part;
+- the by-eye notes of 2026-12-13 (not looked at full size).
+
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+
+look
+
+expeced output is
+
+The output is one file, `results/20-look/look-29.json` (schema look-v1). It has 29 records, one per frame, and every value carries its source label. I read the file and counted the numbers below with a script.
+
+**File header**
+- schema look-v1, count 29, and where the rules are written (`20-look.md` sections 8–9).
+- **Pending:** per-part photo colour, textures for patterned and two-tone parts, and an automatic finish.
+
+**Each record**
+
+1. **Who:** spec, product_id, shop, and "INTERNAL R&D ONLY".
+
+2. **Seller fields**, copied word for word, labelled SELLER:
+   - composition (the material);
+   - colour name (it may name only the inner layer of a two-tone frame);
+   - finish word: "Matte" or none. It is labelled as the seller's description, not a measurement.
+
+3. **What I saw**, labelled BY EYE, full size, 2026-12-16:
+   - front colour, finish, opacity, pattern, visible metal (rivets and screws go to part 9);
+   - a note.
+
+4. **finish**, decided by one rule:
+   - Seller and photo agree: 5.
+   - Photo only: 23.
+   - Unknown: 1 (Aura).
+   - Totals: glossy 17, matte 11, unknown 1.
+   - No conflict between seller and photo.
+
+5. **colour_conflict**, seller colour name against the colour I saw:
+   - One frame: Spencer (seller "Black", seen charcoal).
+   - It is written down, not decided.
+
+6. **photo_colour_estimate:** "not measured" (the automatic colour failed the held-out test, 51%).
+
+7. **render**, labelled RENDER CHOICE, not a property of the frame:
+   - **Front:** base colour from the colour I saw, plus a roughness from the finish. It is drawn opaque; Surrey's unclear opacity is written beside it.
+   - **Arms:** the same as the front on 26 frames. A flat placeholder colour on 3 patterned frames (Botanist, Emory, Hubris), until a texture exists.
+   - **Metal parts:** on 23 frames, silver or gold, metallic 1.
+   - **Lens:** clear, labelled an assumed setting (transmission 1.0, ior 1.5).
+
+**A flaw I found while reading the output (not changed):** Botanist's hinge was seen as "dark silver", but the render gives it the same bright silver (0.9) as every other silver part. The build only tells gold from silver; "dark" is lost. It is a render choice, so it does not change any recorded fact. I have not fixed it; it waits for your word.
+
+**Not in the output:**
+- no colour measured from the photos;
+- no texture;
+- no millimetres or geometry (those are parts 1–7).
+
+
+
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+
+small details
+
+
+now we are moving towards new categories on the list
+small details
+
+
+this is the input for small details
+
+
+Small details is now built, so this list comes from the code (`build_details.py` and the scripts that made its inputs). Since my last answer, which gave the planned inputs, four things changed; they are listed at the end.
+
+**1. Seller data** (`sizes.json` and the saved product pages):
+- **Size string** (for example 52□18-145): compared with the size printed on the arm.
+- **Page text, visible text only** (`page_context.json`): sentences with the word "rivet". Only Morla has one: "three silver rivets for added detail".
+
+**2. Shop photos** (internal R&D only), all cut into full-size, not resized pictures:
+- **Side photo, 29 of 29:** the print inside the far arm, the hinge metal, the dots and the decoration. Zenni has no inside view, so for Zenni this is also where I looked for a logo.
+- **Inside view, EyeBuyDirect 21 of 21:** logo, compliance marks (CE, UKCA), origin text, and whether the front marks show from behind.
+- **Front photo, 29 of 29, both ends:** rivet marks (count, shape, colour), edge pieces, and on Zenni the print on the arm tips.
+
+**3. What I saw by eye, in two dated data files** (2026-12-17):
+- `temple-print-observed.json` (side strips): the print as printed, whether it is readable, logo, hinge metal, decoration.
+- `details-observed.json` (inside views and front photos): the state of each view (inspected with date, or no such view), then:
+  - brand logo, compliance mark, origin mark;
+  - front marks;
+  - edge pieces;
+  - Zenni arm-tip print.
+
+**4. The 29 frames:** `front-29.json`, only for the list, the order, the shop and the path to each front photo.
+
+**5. Hinge part (part 3), as a cross-check only** (`hinge-29.json`; never changed here):
+- **Mounting style:** compared with the front marks I counted.
+- **Hinge type:** compared with the long metal housing seen in the side strips.
+
+**Changed since my last answer:**
+1. **Look part (part 8):** I said its visible-metal data would be a cross-check. The build does not read it. Its findings only appear as notes in my data file (for example, Jasmine's gold arm section is mentioned as part 8's metal).
+2. **Front part's scale:** not used, because the render is not built.
+3. **Render settings file:** not made, for the same reason.
+4. **Sizes from the photos:** still none, and OCR is not used.
+
+**Not an input:**
+- no millimetres from photos for any detail;
+- no OCR (it failed the held-out test, and those held-out frames are now spent);
+- no automatic rivet detection (it failed in part 3).
+
+
+
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+
+
+small details
+
+
+
+output for small details
+
+
+The output is one file, `results/21-small-details/details-29.json` (schema details-v1), with one record per frame. Every value has its source label, and every observed field says which view it came from. The counts below are from `details_counts.json`.
+
+**File header**
+- schema, count (29), and where the rules are written (`21-small-details.md` sections 8–9, the build script).
+- **Pending:**
+  - automatic print reading;
+  - Zenni size prints;
+  - detail sizes and screws;
+  - decals;
+  - render of marks, dots and decoration.
+
+**Each record**
+1. **Who:** spec, product_id, shop, "INTERNAL R&D ONLY", schema note.
+2. **inspection:** the state of each view:
+   - side strip: 29 inspected;
+   - inside view: 21 inspected, 8 no such view (Zenni);
+   - front photo: 29 inspected.
+3. **temple_print:** the print copied exactly as printed, with how readable it is and which photo it came from.
+   - Example: "BOTANIST 52□18-145 C3".
+   - EyeBuyDirect: readable on 21. Zenni: "not readable" on 8.
+4. **temple_print_vs_seller:** match on 21; no readable print on 8. It is computed by script and labelled a consistency check, not an independent measurement.
+5. **brand_logo:**
+   - eyebuydirect on 17, ZENNI on 1;
+   - partly visible on 3;
+   - none seen on 1 (Aura);
+   - Zenni side strip, none legible, on 7.
+6. **compliance_marking:**
+   - CE on 16, CE + UKCA on 3, CE partly visible on 1;
+   - none seen on 1 (Aura);
+   - no such view on 8 (Zenni).
+7. **origin_marking** ("Made in China"): seen on 4, partly on 7, none seen on 18.
+8. **temple_tip_print** (Zenni only, front photo): the product number, readable on 1, partly on 3, none legible on 4. EyeBuyDirect: not looked for separately.
+9. **hinge_hardware_seen:** words such as long metal hinge housing, hinge barrel, plate with rivet heads, or no metal seen.
+   - Cross-check with the hinge part: agree on 27; a note on 2 (Jasmine, #2010621).
+   - It says the check was not blind.
+10. **front_face_marks:** count per side, shape and colour, on 9 frames (Aura, Pacific, Romy, Morla, Mandi, #125221, Hubris, #220421, #4444921).
+    - None seen on 18; unclear on 2 (Tower, #2010621).
+    - **Function:** on 6, "passes through the front, what it holds: not known"; on 3, "not known, no view from behind".
+11. **front_marks_vs_part3:** agree on 27, not decidable on 2. The hinge part is unchanged.
+12. **edge_pieces:** Jasmine's gold round piece at each end; #4444921's gold hinges. Others: none seen.
+13. **side_strip_decoration:**
+    - Dots on Aura, Pacific and #4444921, with the note "may be the front marks seen at an angle, not counted twice".
+    - #2030321's silver arrow-shaped piece.
+14. **seller_statement:** Morla, "three silver rivets for added detail", word for word. All others: none.
+15. **screws:** "not identified". Size: NOT MEASURABLE.
+16. **render:** "NOT BUILT", as your review said.
+17. **note:** where one was recorded (for example, Tower's faint specks).
+
+**Not in the output:**
+- no millimetre value for any detail;
+- no OCR value;
+- no render;
+- no change to the hinge or look parts (disagreements are written down, not fixed);
+- no claim about what the rivets hold.
+
+
+

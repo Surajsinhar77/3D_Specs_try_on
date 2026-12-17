@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-17",
+ "C1": {
+  "dev": 21,
+  "held_out": 82,
+  "id_overlap": [],
+  "name_overlap": []
+ },
+ "C2": {
+  "exact": [
+   28,
+   82,
+   [
+    0.248,
+    0.449
+   ]
+  ],
+  "wrong": [
+   3,
+   82,
+   [
+    0.013,
+    0.102
+   ]
+  ],
+  "precision_when_given": [
+   28,
+   31,
+   [
+    0.751,
+    0.967
+   ]
+  ],
+  "note": "Wilson 95 % score interval; the 90 % pass rule's upper bound for exact is far below 0.90"
+ },
+ "C3": {
+  "held_out_runs": [
+   "T1 (exp_print_ocr.json)",
+   "T1b (exp_print_ocr_v2.json)"
+  ],
+  "seen_before_T1b": "T1 held-out AGGREGATES were printed (1 correct, 37 wrong, 44 none); T1b's change was designed from the DEV OCR texts only; held-out texts were not looked at before T1b"
+ },
+ "C4": {
+  "json_square_U25A1_count": 21,
+  "md_square_U25A1_count": 5,
+  "md_valid_utf8": true,
+  "json_has_cp1252_mojibake": false,
+  "md_has_cp1252_mojibake": false
+ },
+ "C5": [
+  {
+   "file": "21-small-details.md",
+   "line": 20,
+   "text": "3. logos_seen: shop logo where a full-size look shows it (inner temple; part, words only), else \"not seen\"."
+  },
+  {
+   "file": "21-small-details.md",
+   "line": 22,
+   "text": "not seen in the photo). BY EYE. Cross-check with part 3, never a new hinge value."
+  },
+  {
+   "file": "temple-print-observed.json",
+   "line": 27,
+   "text": "\"2025621\": {\"print\": null, \"print_readable\": \"no\", \"logo\": null, \"hardware\": \"not seen in this strip\", \"decoration\": null, \"note\": \"faint marks on the far templ"
+  },
+  {
+   "file": "temple-print-observed.json",
+   "line": 29,
+   "text": "\"2018921\": {\"print\": null, \"print_readable\": \"no\", \"logo\": null, \"hardware\": \"not seen in this strip\", \"decoration\": null},"
+  },
+  {
+   "file": "temple-print-observed.json",
+   "line": 30,
+   "text": "\"220421\":  {\"print\": null, \"print_readable\": \"no\", \"logo\": null, \"hardware\": \"not seen in this strip\", \"decoration\": null},"
+  },
+  {
+   "file": "temple-print-observed.json",
+   "line": 33,
+   "text": "\"2030321\": {\"print\": null, \"print_readable\": \"no\", \"logo\": null, \"hardware\": \"not seen in this strip\", \"decoration\": \"silver arrow-shaped piece on the temple at"
+  },
+  {
+   "file": "temple-print-observed.json",
+   "line": 34,
+   "text": "\"4417721\": {\"print\": null, \"print_readable\": \"no\", \"logo\": null, \"hardware\": \"not seen in this strip\", \"decoration\": null}"
+  }
+ ],
+ "C6": [
+  {
+   "product_id": "18875",
+   "name": "Escape",
+   "truth_seller": [
+    54,
+    16,
+    135
+   ],
+   "read": [
+    40,
+    16,
+    135
+   ],
+   "ocr_text": "TT, ESCAPE 3407 16- 135 °C2",
+   "side_photo": "data/study-200/eyebuydirect/ebd-18875/pl6443_2.jpg"
+  },
+  {
+   "product_id": "19630",
+   "name": "Shallows",
+   "truth_seller": [
+    46,
+    16,
+    128
+   ],
+   "read": [
+    60,
+    16,
+    128
+   ],
+   "ocr_text": "i | irs ee EREEEGHALEOws 460116-128 C2 =. * mi \\",
+   "side_photo": "data/study-200/eyebuydirect/ebd-19630/pl6675_2.jpg"
+  },
+  {
+   "product_id": "32303",
+   "name": "Lowen",
+   "truth_seller": [
+    57,
+    17,
+    145
+   ],
+   "read": [
+    70,
+    17,
+    145
+   ],
+   "ocr_text": "LOWEN 570117 145 C3 (¥ \\,..",
+   "side_photo": "data/study-200/eyebuydirect/ebd-32303/pm1778_2.jpg"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "time": "2026-12-15 13:02:17",
+ "front_file": "results/13-front/front-29-v1.json",
+ "total": 22,
+ "failed": 7,
+ "verdict": "REJECTED",
+ "tests": [
+  {
+   "id": "L01",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "29 specs, seller A, B, DBL, W present as numbers",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L02",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "every value carries value, unit, source",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L03",
+   "part": "lens",
+   "kind": "PHYSICS",
+   "why": "both outlines exist, >= 10 points, all in 0..1, span the box",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L04",
+   "part": "lens",
+   "kind": "PHYSICS",
+   "why": "left/right lens difference <= 5% (after arm removal)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L05",
+   "part": "lens",
+   "kind": "KNOWN",
+   "why": "all 29 demo lenses are clear (no tinted lens in this set)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L06",
+   "part": "lens",
+   "kind": "KNOWN",
+   "why": "seller W conflict flagged on exactly the known 6 specs",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L07",
+   "part": "lens",
+   "kind": "EXCEPTION",
+   "why": "estimated / overridden lenses only where listed in exceptions.json",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L08",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "lens file is locked",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F01",
+   "part": "front",
+   "kind": "FORMAT",
+   "why": "29 specs, version v2",
+   "pass": false,
+   "failures": [
+    "Aura: version None",
+    "Botanist: version None",
+    "Bristol: version None",
+    "Effect: version None",
+    "Emory: version None",
+    "Finn: version None",
+    "Firefly: version None",
+    "Francisco: version None",
+    "Gaston: version None",
+    "Hubris: version None",
+    "Jasmine: version None",
+    "Kenneth: version None",
+    "Mandi: version None",
+    "Morla: version None",
+    "November: version None",
+    "Pacific: version None",
+    "Romy: version None",
+    "Spencer: version None",
+    "Surrey: version None",
+    "Suze: version None"
+   ],
+   "n_failures": 29
+  },
+  {
+   "id": "F02",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "every rim ray > 0",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F03",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "pure rim 1.0 to 20 mm (catches arm-in-lens and bridge run-through)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F04",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "horizontal groove inset 0 to 2 mm per side",
+   "pass": false,
+   "failures": [
+    "CRASH: KeyError: '12_groove_inset_horizontal'"
+   ],
+   "n_failures": 1
+  },
+  {
+   "id": "F05",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "checks 13, 15, 16, 17, 18 pass wherever measurable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F06",
+   "part": "front",
+   "kind": "KNOWN",
+   "why": "front height not measurable on exactly the 8 Zenni (top cut)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F07",
+   "part": "front",
+   "kind": "KNOWN",
+   "why": "front width and hinges not measurable on exactly the 4 side-cut Zenni",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F08",
+   "part": "front",
+   "kind": "EXCEPTION",
+   "why": "up-down inset negative only on listed specs",
+   "pass": false,
+   "failures": [
+    "CRASH: KeyError: '12b_groove_inset_vertical'"
+   ],
+   "n_failures": 1
+  },
+  {
+   "id": "F09",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "front width and height larger than the lenses where measurable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X01",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "front has the same 29 specs and the same photos as the lens",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X02",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "front lens-centre distance equals seller A + DBL (front v2 anchor)",
+   "pass": false,
+   "failures": [
+    "Aura: centre distance 71.08 vs A+DBL 69.0",
+    "Botanist: centre distance 71.19 vs A+DBL 70.0",
+    "Bristol: centre distance 75.01 vs A+DBL 73.0",
+    "Effect: centre distance 73.41 vs A+DBL 71.0",
+    "Emory: centre distance 71.11 vs A+DBL 69.0",
+    "Finn: centre distance 75.49 vs A+DBL 73.0",
+    "Firefly: centre distance 72.42 vs A+DBL 70.0",
+    "Francisco: centre distance 75.34 vs A+DBL 73.0",
+    "Gaston: centre distance 80.11 vs A+DBL 78.0",
+    "Hubris: centre distance 70.51 vs A+DBL 69.0",
+    "Jasmine: centre distance 64.32 vs A+DBL 62.0",
+    "Kenneth: centre distance 76.38 vs A+DBL 74.0",
+    "Mandi: centre distance 70.73 vs A+DBL 69.0",
+    "Morla: centre distance 73.83 vs A+DBL 71.0",
+    "November: centre distance 69.38 vs A+DBL 67.0",
+    "Pacific: centre distance 73.04 vs A+DBL 71.0",
+    "Romy: centre distance 73.34 vs A+DBL 71.0",
+    "Spencer: centre distance 77.56 vs A+DBL 75.0",
+    "Surrey: centre distance 72.91 vs A+DBL 71.0",
+    "Suze: centre distance 74.88 vs A+DBL 72.0"
+   ],
+   "n_failures": 29
+  },
+  {
+   "id": "X03",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "a lens override in lens-29 is used by the front",
+   "pass": false,
+   "failures": [
+    "Romy: front did not use the lens override"
+   ],
+   "n_failures": 1
+  },
+  {
+   "id": "S01",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "lens seller numbers unchanged; outline point counts within 3",
+   "pass": false,
+   "failures": [
+    "CRASH: KeyError: '12_groove_inset_horizontal'"
+   ],
+   "n_failures": 1
+  },
+  {
+   "id": "S02",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "front numbers within 0.5 mm of accepted; x/y warnings same list",
+   "pass": false,
+   "failures": [
+    "CRASH: KeyError: '12_groove_inset_horizontal'"
+   ],
+   "n_failures": 1
+  }
+ ]
+}

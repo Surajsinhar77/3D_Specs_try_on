@@ -1,0 +1,117 @@
+{
+ "records": 29,
+ "inspection_inside": {
+  "2026-12-17": 21,
+  "no such view": 8
+ },
+ "temple_print_vs_seller": {
+  "EyeBuyDirect | match": 21,
+  "Zenni Optical | no readable print": 8
+ },
+ "brand_logo_kind": {
+  "inspected": 1,
+  "logo seen": 18,
+  "partly": 3,
+  "inspected (side strip only)": 7
+ },
+ "brand_logo_values": {
+  "inspected, none seen": 1,
+  "eyebuydirect (icon + word), right inner temple": 15,
+  "EYEBUYDIRECT (word only), right inner temple": 2,
+  "partly: hidden behind the crossing temple, not legible": 1,
+  "partly: '...t.com' visible, right inner temple (rest hidden behind the crossing temple)": 1,
+  "partly: '...ebuydirect' visible, right inner temple": 1,
+  "inspected (side strip only), none legible": 7,
+  "ZENNI, far temple inner side": 1
+ },
+ "compliance": {
+  "\"inspected, none seen\"": 1,
+  "[\"CE\"]": 16,
+  "[\"CE\", \"UKCA\"]": 3,
+  "[\"CE (partly visible)\"]": 1,
+  "\"no such view\"": 8
+ },
+ "origin": {
+  "inspected, none seen": 18,
+  "partly": 7,
+  "seen": 4
+ },
+ "front_marks": {
+  "[2, 2] round silver": 3,
+  "inspected, none seen": 18,
+  "[1, 1] oval (pointed ends) silver": 1,
+  "[1, 1] round silver": 2,
+  "[3, 3] round, in a triangle silver": 1,
+  "unclear": 2,
+  "[1, 1] five-point star silver": 1,
+  "[2, 2] round gold": 1
+ },
+ "front_marks_frames": [
+  "Aura",
+  "Hubris",
+  "Mandi",
+  "Morla",
+  "Pacific",
+  "Romy",
+  "Black Rectangle Glasses #220421",
+  "Black Round Glasses #4444921",
+  "Black Square Eyeglasses #125221"
+ ],
+ "front_marks_unclear": [
+  "Tower",
+  "Black Rectangle Glasses #2010621"
+ ],
+ "function": {
+  "passes through the front (same marks seen from behind); what it holds: not known": 6,
+  "not applicable": 20,
+  "not known (no view from behind)": 3
+ },
+ "vs_part3": {
+  "agree": 27,
+  "not decidable (observation unclear or not inspected)": 2
+ },
+ "hinge_cross": {
+  "agree (no long housing, part 3 not spring)": 20,
+  "agree (long housing seen, part 3 spring)": 7,
+  "note: part 3 spring, no long housing seen in the side strip": 2
+ },
+ "hinge_note_frames": [
+  "Jasmine",
+  "Black Rectangle Glasses #2010621"
+ ],
+ "edge_pieces": {
+  "Jasmine": "gold round piece at each outer end of the front (on the edge, not the face), also seen from behind",
+  "Black Round Glasses #4444921": "gold hinges at both outer ends (part 3 / part 8)"
+ },
+ "decoration": {
+  "Aura": [
+   "two silver dots on the near temple near the front",
+   "may be the front-face marks seen at an angle: not counted twice"
+  ],
+  "Pacific": [
+   "two silver dots on the near temple near the front",
+   "may be the front-face marks seen at an angle: not counted twice"
+  ],
+  "Black Round Glasses #4444921": [
+   "two silver dots on the near temple near the hinge",
+   "may be the front-face marks seen at an angle: not counted twice"
+  ],
+  "Black Square Glasses #2030321": [
+   "silver arrow-shaped piece on the temple at the hinge",
+   null
+  ]
+ },
+ "seller_statements": {
+  "Morla": "week. Featuring chunky black acetate, strikingly round lenses, and three silver rivets for added detail. The distinct keyhole nose bridge should also be noted. Desig"
+ },
+ "temple_tip_print": {
+  "Black Cat-Eye Glasses #2025621": "inspected, none legible",
+  "Black Rectangle Glasses #2010621": "partly: a number like the product id (tiny)",
+  "Black Rectangle Glasses #2018921": "partly: '2018...'",
+  "Black Rectangle Glasses #220421": "inspected, none legible",
+  "Black Round Glasses #4444921": "inspected, none legible",
+  "Black Square Eyeglasses #125221": "inspected, none legible",
+  "Black Square Glasses #2030321": "2030321",
+  "Black Square Glasses #4417721": "partly: a number, faint"
+ }
+}

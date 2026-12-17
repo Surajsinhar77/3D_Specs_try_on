@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-16",
+ "rules": "scripts/19-depth-curve/exp_angle.py docstring (fixed before the run)",
+ "E1": [
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 0.0,
+   "projected_deg": 95.0,
+   "change_vs_true_side_deg": 0.0
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 5.0,
+   "projected_deg": 94.981,
+   "change_vs_true_side_deg": -0.019
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 10.0,
+   "projected_deg": 94.924,
+   "change_vs_true_side_deg": -0.076
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 15.0,
+   "projected_deg": 94.83,
+   "change_vs_true_side_deg": -0.17
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 0.0,
+   "projected_deg": 95.0,
+   "change_vs_true_side_deg": 0.0
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 5.0,
+   "projected_deg": 94.981,
+   "change_vs_true_side_deg": -0.019
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 10.0,
+   "projected_deg": 94.924,
+   "change_vs_true_side_deg": -0.076
+  },
+  {
+   "front_lean_deg": 5.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 15.0,
+   "projected_deg": 94.83,
+   "change_vs_true_side_deg": -0.17
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 0.0,
+   "projected_deg": 100.0,
+   "change_vs_true_side_deg": 0.0
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 5.0,
+   "projected_deg": 99.963,
+   "change_vs_true_side_deg": -0.037
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 10.0,
+   "projected_deg": 99.851,
+   "change_vs_true_side_deg": -0.149
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 0.0,
+   "yaw_deg": 15.0,
+   "projected_deg": 99.666,
+   "change_vs_true_side_deg": -0.334
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 0.0,
+   "projected_deg": 100.0,
+   "change_vs_true_side_deg": 0.0
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 5.0,
+   "projected_deg": 99.963,
+   "change_vs_true_side_deg": -0.037
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 10.0,
+   "projected_deg": 99.851,
+   "change_vs_true_side_deg": -0.149
+  },
+  {
+   "front_lean_deg": 10.0,
+   "spread_deg": 8.0,
+   "yaw_deg": 15.0,
+   "projected_deg": 99.666,
+   "change_vs_true_side_deg": -0.334
+  }
+ ],
+ "E1_max_change_yaw_le_10_deg": 0.149,
+ "E2": [
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "root_x": 118,
+   "status": "measured",
+   "back_edge_rms_px": 3.13,
+   "back_edge_lean_deg": 0.78,
+   "temple_axis_tilt_deg": 5.11,
+   "projected_front_to_temple_deg": 84.11,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 86.0
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "root_x": 148,
+   "status": "measured",
+   "back_edge_rms_px": 4.23,
+   "back_edge_lean_deg": 0.98,
+   "temple_axis_tilt_deg": 3.0,
+   "projected_front_to_temple_deg": 86.02,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 106.0
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "root_x": 96,
+   "status": "measured",
+   "back_edge_rms_px": 2.26,
+   "back_edge_lean_deg": -3.72,
+   "temple_axis_tilt_deg": -0.51,
+   "projected_front_to_temple_deg": 94.23,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 41.0
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "root_x": 134,
+   "status": "measured",
+   "back_edge_rms_px": 1.73,
+   "back_edge_lean_deg": -11.29,
+   "temple_axis_tilt_deg": 3.63,
+   "projected_front_to_temple_deg": 97.66,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 90.0
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "root_x": 108,
+   "status": "measured",
+   "back_edge_rms_px": 1.91,
+   "back_edge_lean_deg": -4.54,
+   "temple_axis_tilt_deg": 7.46,
+   "projected_front_to_temple_deg": 87.07,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 85.0
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "root_x": -26,
+   "status": "no usable temple axis or root"
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "root_x": 125,
+   "status": "measured",
+   "back_edge_rms_px": 1.85,
+   "back_edge_lean_deg": -4.38,
+   "temple_axis_tilt_deg": 6.2,
+   "projected_front_to_temple_deg": 88.17,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 88.0
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "root_x": 116,
+   "status": "measured",
+   "back_edge_rms_px": 9.65,
+   "back_edge_lean_deg": 2.41,
+   "temple_axis_tilt_deg": 7.51,
+   "projected_front_to_temple_deg": 80.08,
+   "front_cut_by_border_frac": 0.0,
+   "front_cut": false,
+   "front_profile_px_median": 53.0
+  }
+ ],
+ "verdict": {
+  "back_edge_fit_ok": "3 of 8",
+  "angle_usable": false,
+  "frames_not_cut": 7
+ }
+}

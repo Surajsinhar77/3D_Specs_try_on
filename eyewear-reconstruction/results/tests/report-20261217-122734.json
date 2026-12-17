@@ -1,0 +1,783 @@
+{
+ "time": "2026-12-17 12:27:34",
+ "front_file": "results/13-front/front-29.json",
+ "total": 86,
+ "failed": 0,
+ "verdict": "ACCEPTED",
+ "tests": [
+  {
+   "id": "L01",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "29 specs, seller A, B, DBL, W present as numbers",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L02",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "every value carries value, unit, source",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L03",
+   "part": "lens",
+   "kind": "PHYSICS",
+   "why": "both outlines exist, >= 10 points, all in 0..1, span the box",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L04",
+   "part": "lens",
+   "kind": "PHYSICS",
+   "why": "left/right lens difference <= 5% (after arm removal)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L05",
+   "part": "lens",
+   "kind": "KNOWN",
+   "why": "all 29 demo lenses are clear (no tinted lens in this set)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L06",
+   "part": "lens",
+   "kind": "KNOWN",
+   "why": "seller W conflict flagged on exactly the known 6 specs",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L07",
+   "part": "lens",
+   "kind": "EXCEPTION",
+   "why": "estimated / overridden lenses only where listed in exceptions.json",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L08",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "lens file is locked",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F01",
+   "part": "front",
+   "kind": "FORMAT",
+   "why": "29 specs, version v2",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F02",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "every rim ray > 0",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F03",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "pure rim 1.0 to 20 mm (catches arm-in-lens and bridge run-through)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F04",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "horizontal groove inset 0 to 2 mm per side",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F05",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "checks 13, 15, 16, 17, 18 pass wherever measurable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F06",
+   "part": "front",
+   "kind": "KNOWN",
+   "why": "front height not measurable on exactly the 8 Zenni (top cut)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F07",
+   "part": "front",
+   "kind": "KNOWN",
+   "why": "front width and front outer edge points not measurable on exactly the 4 side-cut Zenni",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F08",
+   "part": "front",
+   "kind": "EXCEPTION",
+   "why": "up-down inset negative only on listed specs",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F09",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "front width and height larger than the lenses where measurable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H01",
+   "part": "hinge",
+   "kind": "FORMAT",
+   "why": "29 specs, schema hinge-v1, every value has value, unit, source on both sides",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H02",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "Zenni pivot x = -W/2 and +W/2 exactly, source SELLER",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H03",
+   "part": "hinge",
+   "kind": "CROSS",
+   "why": "EyeBuyDirect inset comes from the Zenni data (median), never hard-coded; x = edge -+ inset",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H04",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "pivot y is labelled GUESS on every side (no y was measured)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H05",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "hinge_type 'spring' on exactly the 9 seller-tagged specs, else 'not listed'",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H06",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "mounting 'rivet-like marks visible' on exactly the 9 seen by eye, else 'not determined'",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H07",
+   "part": "hinge",
+   "kind": "PHYSICS",
+   "why": "left and right pivots within 2 mm in height and (EyeBuyDirect) in |x|",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H08",
+   "part": "hinge",
+   "kind": "PHYSICS",
+   "why": "pivot (x, y) lies outside the real 2D lens outline (seller size) and inside the front's height",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H10",
+   "part": "hinge",
+   "kind": "FORMAT",
+   "why": "x labels say what x is: Zenni = seller separation + centring ASSUMED; EyeBuyDirect = GUESS (cross-seller)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H09",
+   "part": "hinge",
+   "kind": "FORMAT",
+   "why": "no unsupported labels: never 'plain' or 'hidden' as a value",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T01",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "29 specs, schema temple-v1, value/unit/source on every field, both sides",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T02",
+   "part": "temple",
+   "kind": "CROSS",
+   "why": "temple root = hinge pivot exactly (x, y, z), both sides (dependency on the hinge)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T03",
+   "part": "temple",
+   "kind": "PHYSICS",
+   "why": "L = seller temple length; l1 + l2 = L",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T04",
+   "part": "temple",
+   "kind": "KNOWN",
+   "why": "measured set = photo-evidence set (true side, tip not cut, fit sane; 7 now); their r, angle from bend_iso.json; others = median of that set",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T05",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "labels: measured = PHOTO SHAPE + INFERRED BY SYMMETRY; all others GUESS; EyeBuyDirect never measured",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T06",
+   "part": "temple",
+   "kind": "PHYSICS",
+   "why": "centre line: path length = L, starts at the root, bend at root + l1 along +z, tip goes down and back",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T07",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "no top view: cross-section width NOT MEASURABLE; spread, tilt, pose labelled GUESS",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T08",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "no product-name or hand-list rules in the temple code (scalable: decisions from photo evidence only)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T09",
+   "part": "temple",
+   "kind": "CROSS",
+   "why": "GUESS values only inside the frame category of the measured set; ambiguous or angled views are never measured",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P01",
+   "part": "tip",
+   "kind": "FORMAT",
+   "why": "29 specs, schema tip-v3, value/unit/source on every field, both sides",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P02",
+   "part": "tip",
+   "kind": "CROSS",
+   "why": "references equal the temple's values exactly (the tip step never recomputes them)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P03",
+   "part": "tip",
+   "kind": "KNOWN",
+   "why": "single-arm height = measured band x (1 - strip) on measured temples, else the median GUESS; tip height = that, labelled GUESS (borrowed body height); the candidate is NOT APPLIED",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P04",
+   "part": "tip",
+   "kind": "PHYSICS",
+   "why": "acetate: side-to-side 4.0 mm ACETATE SHEET PRIOR inside the range compatible with the chosen assumptions; other materials NOT MEASURABLE; material read from the seller's sizes.json",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P05",
+   "part": "tip",
+   "kind": "FORMAT",
+   "why": "projected outline exported only with a valid endpoint check (none today: none exported, diagnostic recorded on every isolated record); if exported: passed isolation, 0..1, labelled 2D; surface labels never claim a sleeve",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P06",
+   "part": "tip",
+   "kind": "FORMAT",
+   "why": "no product-name or hand-list rules in the tip code",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P07",
+   "part": "tip",
+   "kind": "FORMAT",
+   "why": "no measured claim for what no view shows: 3D end shape and inward curve NOT MEASURABLE",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "P08",
+   "part": "tip",
+   "kind": "FORMAT",
+   "why": "no disproved explanation and no 'weight-consistent range' wording in any source text; candidates labelled NOT APPLIED",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N01",
+   "part": "nose",
+   "kind": "FORMAT",
+   "why": "29 specs, schema nose-v2, value/unit/source on every field (setback z and angles as separate fields)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N02",
+   "part": "nose",
+   "kind": "CROSS",
+   "why": "front references equal the front record exactly, labels kept (never recomputed)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N03",
+   "part": "nose",
+   "kind": "KNOWN",
+   "why": "pad type = seller-led rule recomputed from the seller fields and look-29.json; disagreements written as conflict",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N04",
+   "part": "nose",
+   "kind": "FORMAT",
+   "why": "fit labels kept literal and apart from pad type; a missing tag is never called a seller statement",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N05",
+   "part": "nose",
+   "kind": "GEOMETRY",
+   "why": "pad positions only for adjustable pads with a by-eye check; labelled FRONT-VIEW PROJECTED ESTIMATE; inside the bridge gap and left-right symmetric within 1.5 mm; pad size NOT MEASURABLE",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N06",
+   "part": "nose",
+   "kind": "FORMAT",
+   "why": "no product-name or hand-list rules in the nose code (observations live in look-29.json data)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N07",
+   "part": "nose",
+   "kind": "FORMAT",
+   "why": "no measured claim for what no view shows: contact surface, angles and stand-off NOT MEASURABLE; bridge outline named a front-view contour; the failed detector never decides",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "N08",
+   "part": "nose",
+   "kind": "FORMAT",
+   "why": "every by-eye look tagged method manual_review, automated false, with a backlog line; the views looked at and rear_of_bridge_seen equal look-29.json's per-shop record (a shop with no rear photo cannot be marked as rear seen); header counts match",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "D01",
+   "part": "depth",
+   "kind": "FORMAT",
+   "why": "29 specs, schema depth-v1, the five fields with value/unit/source and the right unit",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "D02",
+   "part": "depth",
+   "kind": "KNOWN",
+   "why": "no measured claim: the five fields NOT MEASURABLE with a reason, as long as the angle experiment says not usable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "D03",
+   "part": "depth",
+   "kind": "CROSS",
+   "why": "the model's working depth and curve values equal the front record exactly, labels kept (never recomputed)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "D04",
+   "part": "depth",
+   "kind": "FORMAT",
+   "why": "nothing derived for other parts: no hinge, pad, temple-pose or base-curve field in the depth record",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "D05",
+   "part": "depth",
+   "kind": "CROSS",
+   "why": "side_view equals bend_iso.json's view class for every frame (data, not a hand list)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "D06",
+   "part": "depth",
+   "kind": "FORMAT",
+   "why": "no product-name or hand-list rules in the depth code",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K01",
+   "part": "look",
+   "kind": "FORMAT",
+   "why": "29 specs, schema look-v1, only the agreed top fields (one field = one property), value/unit/source on seller, observed, finish, conflict and photo colour",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K02",
+   "part": "look",
+   "kind": "CROSS",
+   "why": "seller composition and colour name equal sizes.json verbatim; finish_word = 'Matte' only where the colour name has it, labelled a seller description",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K03",
+   "part": "look",
+   "kind": "KNOWN",
+   "why": "photo colour NOT MEASURED while the held-out colour test fails",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K04",
+   "part": "look",
+   "kind": "CROSS",
+   "why": "observed fields equal look-observed-29.json (dated full-size by-eye data), labelled BY EYE; nothing observed without a record",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K05",
+   "part": "look",
+   "kind": "KNOWN",
+   "why": "finish rule recomputed: seller word + observation agree / one only / conflict / unknown; colour conflict when the seller family and the observed family differ",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K06",
+   "part": "look",
+   "kind": "FORMAT",
+   "why": "render is a labelled RENDER CHOICE from render-presets.json: front metallic 0, metal parts metallic 1 only for observed metal, roughness from the finish preset, lens labelled ASSUMED RENDER CONFIGURATION",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "K07",
+   "part": "look",
+   "kind": "FORMAT",
+   "why": "no product-name or hand-list rules in the look code (observations live in the dated data file)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G01",
+   "part": "details",
+   "kind": "FORMAT",
+   "why": "29 specs, schema details-v1, only the agreed fields, value/unit/source on every observed field, inspection state per view",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G02",
+   "part": "details",
+   "kind": "CROSS",
+   "why": "temple print equals the dated by-eye reading; print-vs-seller recomputed by numbers equals the stored result (MISMATCH written, never hidden)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G03",
+   "part": "details",
+   "kind": "KNOWN",
+   "why": "no observed value from a view that was not inspected or does not exist; the bare words 'not seen' are never used",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G04",
+   "part": "details",
+   "kind": "CROSS",
+   "why": "brand, compliance and origin markings equal the dated observations and stay separate: no CE in the brand field, no shop name in the compliance field",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G05",
+   "part": "details",
+   "kind": "CROSS",
+   "why": "front-face marks equal the observations; their function is never claimed beyond 'passes through the front'; the part 3 comparison is recomputed and part 3 is unchanged",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G06",
+   "part": "details",
+   "kind": "FORMAT",
+   "why": "no mm for any detail (no unit mm, screw size NOT MEASURABLE); OCR not used; render not built",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "G07",
+   "part": "details",
+   "kind": "FORMAT",
+   "why": "no product-name or product-id rules in the details code (observations live in the dated data files)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X01",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "front has the same 29 specs and the same photos as the lens",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X02",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "front lens-centre distance equals seller A + DBL (front v2 anchor)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X03",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "a lens override in lens-29 is used by the front",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S01",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "lens seller numbers unchanged; outline point counts within 3",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S02",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "front numbers within 0.5 mm of accepted; x/y warnings same list",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S03",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "hinge pivots within 0.5 mm of accepted; labels, type and mounting unchanged",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S04",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "temple values within 0.5 mm / unchanged ratio, angle, status and labels vs accepted",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S07",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "depth view class, the five values, and the model's depth / curve values and label unchanged vs accepted",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S08",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "look seller fields, by-eye fields, finish and its source, colour conflict, photo-colour status and render choices unchanged vs accepted",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S06",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "nose pad type, labels, method, rear-seen flag and not-measurable fields unchanged; pad positions within 0.5 mm vs accepted",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S05",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "tip values within 0.5 mm; material, labels, thickness, outline export and candidate unchanged vs accepted",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "M01",
+   "part": "meta",
+   "kind": "FORMAT",
+   "why": "every test has input, expected, reason, evidence, challenge, history",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "M03",
+   "part": "meta",
+   "kind": "FORMAT",
+   "why": "every test id is unique and cases.json has no duplicate key (a duplicate silently replaces another part's record)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "M02",
+   "part": "meta",
+   "kind": "FORMAT",
+   "why": "no test removed; a retired test has a history entry with evidence",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  }
+ ]
+}

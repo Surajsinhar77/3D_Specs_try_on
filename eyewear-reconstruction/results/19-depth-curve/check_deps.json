@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "rules": "scripts/19-depth-curve/check_deps.py docstring",
+ "R1": {
+  "exp_angle.py": {
+   "results/19-depth-curve/exp/exp_angle.json": {
+    "same": true,
+    "sha256": "fbcf0514488eb2f1333a0c14aa64cd1ef0694229f0c1e2818a4c91329bc4180e"
+   },
+   "results/19-depth-curve/exp/exp_angle.jpg": {
+    "same": true,
+    "sha256": "6db15d551c25ed49fc871b1505f05ee354a8e115b8499bcefcd833441ff7535e"
+   }
+  },
+  "exp_methods.py": {
+   "results/19-depth-curve/exp/exp_methods.json": {
+    "same": true,
+    "sha256": "b368ebf83d50c1778d227e8511cb2015f31f77a06107fec7b3a6faea6c4c1766"
+   }
+  },
+  "build_depth.py": {
+   "results/19-depth-curve/depth-29.json": {
+    "same": true,
+    "sha256": "3ce0bfd233f8a8440a65296eed4b82fe0921367cbd2ed5ccfe50c6f9e79c883a"
+   }
+  }
+ },
+ "R3": {
+  "results/13-front/front-29.json": "c7e3f05774e6c89b32f9b1baff78fb23f52b031a5a44213daf327090e7b75ed2",
+  "results/15-temple/checks/bend_iso/bend_iso.json": "1303708baa350b7c8e0ecd9527f8edb82fdc4cf0c236e5af5e9d60a0d96c5283",
+  "results/19-depth-curve/exp/exp_angle.json": "fbcf0514488eb2f1333a0c14aa64cd1ef0694229f0c1e2818a4c91329bc4180e",
+  "results/19-depth-curve/exp/exp_methods.json": "b368ebf83d50c1778d227e8511cb2015f31f77a06107fec7b3a6faea6c4c1766"
+ },
+ "R2": {
+  "planted": "front-29 copy, first frame depth 5.0 -> 6.0",
+  "failed_tests": [
+   "D03"
+  ],
+  "D03_caught": true
+ },
+ "R4": {
+  "summary": "69 of 69 passed -> ACCEPTED",
+  "snapshot_tests": [
+   "PASS S01",
+   "PASS S02",
+   "PASS S03",
+   "PASS S04",
+   "PASS S06",
+   "PASS S05"
+  ]
+ },
+ "all_pass": true
+}

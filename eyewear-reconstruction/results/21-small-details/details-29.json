@@ -1,0 +1,2724 @@
+{
+ "schema": "details-v1",
+ "count": 29,
+ "rules": "research/21-small-details.md 8-9; build_details.py docstring",
+ "pending": "automatic print reading (review aid, fresh held-out needed), Zenni size prints (photos too small), detail sizes (NOT MEASURABLE), screws, decals, render of marks / dots / decoration",
+ "records": [
+  {
+   "spec": "Aura",
+   "product_id": "18089",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "AURA 50□19-140 C6",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl6304_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 50□19-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge plate with two rivet heads (far temple)",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      2,
+      2
+     ],
+     "shape": "round",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "passes through the front (same marks seen from behind); what it holds: not known"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "two silver dots on the near temple near the front",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": "may be the front-face marks seen at an angle: not counted twice"
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": "inside view: model text 'AURA 50□19-1...' on the left inner temple (partly hidden); the right inner temple shows no text"
+  },
+  {
+   "spec": "Botanist",
+   "product_id": "19655",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "BOTANIST 52□18-145 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl6717_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 52□18-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel (dark silver)",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Bristol",
+   "product_id": "13603",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "BRISTOL 54□19 140 C1",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl5143_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□19-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "EYEBUYDIRECT (word only), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Effect",
+   "product_id": "22005",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "EFFECT 54□17 145 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7713_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□17-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE",
+     "UKCA"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Emory",
+   "product_id": "12579",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "Emory 52□17-140 C1",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl4683_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 52□17-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: '...in China' (left inner temple, inside view)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Finn",
+   "product_id": "21730",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "FINN 55□18 148 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7613_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 55□18-148 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Firefly",
+   "product_id": "16015",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "FIREFLY 54□16 146 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl6014_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□16-146 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "partly: hidden behind the crossing temple, not legible",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE (partly visible)"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel, short plate",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Francisco",
+   "product_id": "23466",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "FRANCISCO 55□18 145 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl8313_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 55□18-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Gaston",
+   "product_id": "21992",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "GASTON 58□20 150 C4",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7682_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 58□20-150 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: 'Made in China' (temple tip, front photo, small)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Hubris",
+   "product_id": "19037",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "HUBRIS 48□21 137 C1",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl6449_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 48□21-137 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel with plate",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      1,
+      1
+     ],
+     "shape": "oval (pointed ends)",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "passes through the front (same marks seen from behind); what it holds: not known"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Jasmine",
+   "product_id": "22401",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "JASMINE S 47□15 135 C1",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7779_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 47□15-135 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: '...ina' (left inner temple, inside view)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "gold metal temple front section with the hinge",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "note: part 3 spring, no long housing seen in the side strip",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "gold round piece at each outer end of the front (on the edge, not the face), also seen from behind",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": "the gold metal temple front section is part 8's visible metal"
+  },
+  {
+   "spec": "Kenneth",
+   "product_id": "21986",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "KENNETH 54□20 148 C2",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7676_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□20-148 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: 'Made in China' (temple tip, front photo, small)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Mandi",
+   "product_id": "12743",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "Mandi 52□17-140 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl4732_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 52□17-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      1,
+      1
+     ],
+     "shape": "round",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "passes through the front (same marks seen from behind); what it holds: not known"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": "front photo 1200x600"
+  },
+  {
+   "spec": "Morla",
+   "product_id": "21868",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "MORLA 48□23 145 C2",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7729_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 48□23-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: 'Made in China' (temple tip, front photo)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      3,
+      3
+     ],
+     "shape": "round, in a triangle",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "passes through the front (same marks seen from behind); what it holds: not known"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "week. Featuring chunky black acetate, strikingly round lenses, and three silver rivets for added detail. The distinct keyhole nose bridge should also be noted. Desig",
+    "unit": null,
+    "source": "SELLER page text (visible text; page_context.json)"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "November",
+   "product_id": "19161",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "NOVEMBER 50□17 140 C5",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl6605_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 50□17-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE",
+     "UKCA"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "no metal seen at the hinge",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Pacific",
+   "product_id": "17061",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "Pacific 53□18-145 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl5827_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 53□18-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "partly: '...t.com' visible, right inner temple (rest hidden behind the crossing temple)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge plate with two rivet heads (far temple)",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      2,
+      2
+     ],
+     "shape": "round",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "passes through the front (same marks seen from behind); what it holds: not known"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "two silver dots on the near temple near the front",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": "may be the front-face marks seen at an angle: not counted twice"
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Romy",
+   "product_id": "21070",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "ROMY 49□22 150 C1",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7485_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 49□22-150 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      2,
+      2
+     ],
+     "shape": "round",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "passes through the front (same marks seen from behind); what it holds: not known"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Spencer",
+   "product_id": "21053",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "SPENCER 58□17 148 C3",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7185_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 58□17-148 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE",
+     "UKCA"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "Made in China (left inner temple, inside view)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel with plate",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Surrey",
+   "product_id": "23893",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "SURREY 54□17 140 C1",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl8463_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□17-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "EYEBUYDIRECT (word only), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Suze",
+   "product_id": "24858",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "SUZE 53□19 145 C1 T",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl8934_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 53□19-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "eyebuydirect (icon + word), right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Tower",
+   "product_id": "20717",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "2026-12-17",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "TOWER 53□20 148 C2",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "readable",
+    "photo": "pl7170_2.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "match",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 53□20-148 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "partly: '...ebuydirect' visible, right inner temple",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "compliance_marking": {
+    "value": [
+     "CE"
+    ],
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "not inspected for this field",
+    "unit": null,
+    "source": "not looked for separately on this shop's front photos"
+   },
+   "hinge_hardware_seen": {
+    "value": "long metal hinge housing",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (long housing seen, part 3 spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "unclear",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "not decidable (observation unclear or not inspected)",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": "two faint specks near the upper outer corners of the front: dust or tiny marks, not decidable"
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "product_id": "2025621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "2025621-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 52□19-143 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "inspected, none legible",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "not seen in this strip",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "product_id": "2010621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "2010621-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 56□16-140 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: 'Made in China' (temple tip, front photo, tiny)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "partly: a number like the product id (tiny)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "silver hinge piece",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "note: part 3 spring, no long housing seen in the side strip",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "unclear",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "not decidable (observation unclear or not inspected)",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": "faint specks near the upper outer corners, not decidable at 1200 px"
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "product_id": "2018921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "2018921-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□17-146 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "Made in China (temple tip, front photo)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "partly: '2018...'",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "not seen in this strip",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "product_id": "220421",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "220421-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 52□17-146 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "inspected, none legible",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "not seen in this strip",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      1,
+      1
+     ],
+     "shape": "five-point star",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not known (no view from behind)"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "product_id": "4444921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "4444921-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 49□21-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "partly: '...n China' (temple tip, front photo)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "inspected, none legible",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "gold hinge",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      2,
+      2
+     ],
+     "shape": "round",
+     "colour": "gold"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not known (no view from behind)"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "gold hinges at both outer ends (part 3 / part 8)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "two silver dots on the near temple near the hinge",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": "may be the front-face marks seen at an angle: not counted twice"
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "product_id": "125221",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "125221-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 50□20-147 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "ZENNI, far temple inner side",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "inspected, none legible",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "silver hinge barrel",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": {
+     "count": [
+      1,
+      1
+     ],
+     "shape": "round",
+     "colour": "silver"
+    },
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not known (no view from behind)"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'rivet-like marks visible' vs marks present now = True; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "product_id": "2030321",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "2030321-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 57□16-147 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "Made in China (temple tip, front photo)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "2030321",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "not seen in this strip",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "silver arrow-shaped piece on the temple at the hinge",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "product_id": "4417721",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "details-v1",
+   "inspection": {
+    "side_strip": "2026-12-17",
+    "inside_view": "no such view",
+    "front_photo": "2026-12-17"
+   },
+   "temple_print": {
+    "value": "not readable",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "readability": "unreadable",
+    "photo": "4417721-eyeglasses-side-view.jpg"
+   },
+   "temple_print_vs_seller": {
+    "value": "no readable print",
+    "unit": null,
+    "source": "script: printed numbers vs seller size string 54□15-145 (same shop: a consistency check, not an independent measurement)"
+   },
+   "brand_logo": {
+    "value": "inspected (side strip only), none legible",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "view": "side strip (no inside view from this shop)"
+   },
+   "compliance_marking": {
+    "value": "no such view",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "view": "inside view"
+   },
+   "origin_marking": {
+    "value": "Made in China (temple tip, front photo)",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "temple_tip_print": {
+    "value": "partly: a number, faint",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json) (front photo, temple tips)"
+   },
+   "hinge_hardware_seen": {
+    "value": "not seen in this strip",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "cross_check_part3": "agree (no long housing, part 3 not spring)",
+    "cross_check_note": "not blind: the seller's spring list was printed before the strips were looked at"
+   },
+   "front_face_marks": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)",
+    "function": "not applicable"
+   },
+   "front_marks_vs_part3": {
+    "value": "agree",
+    "unit": null,
+    "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
+   },
+   "edge_pieces": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE, full size (2026-12-17; details-observed.json)"
+   },
+   "side_strip_decoration": {
+    "value": "inspected, none seen",
+    "unit": null,
+    "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
+    "note": null
+   },
+   "seller_statement": {
+    "value": "none",
+    "unit": null,
+    "source": "no rivet sentence on the page"
+   },
+   "screws": {
+    "value": "not identified",
+    "unit": null,
+    "source": "hinge barrels are seen in the side strips, a screw head was not identified on any frame",
+    "size": "NOT MEASURABLE (no seller data, no photo scale at the screw)"
+   },
+   "render": {
+    "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
+   },
+   "note": null
+  }
+ ]
+}

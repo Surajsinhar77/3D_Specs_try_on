@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-16",
+ "rules": "scripts/19-depth-curve/exp_methods.py docstring (fixed before the run)",
+ "E3_angled_side": [
+  {
+   "front_lean_deg": 5.0,
+   "turn_deg": 20.0,
+   "change_deg": -0.3
+  },
+  {
+   "front_lean_deg": 5.0,
+   "turn_deg": 30.0,
+   "change_deg": -0.67
+  },
+  {
+   "front_lean_deg": 5.0,
+   "turn_deg": 45.0,
+   "change_deg": -1.46
+  },
+  {
+   "front_lean_deg": 10.0,
+   "turn_deg": 20.0,
+   "change_deg": -0.59
+  },
+  {
+   "front_lean_deg": 10.0,
+   "turn_deg": 30.0,
+   "change_deg": -1.32
+  },
+  {
+   "front_lean_deg": 10.0,
+   "turn_deg": 45.0,
+   "change_deg": -2.89
+  }
+ ],
+ "E5_inside_view_same_sag": [
+  {
+   "wrap_deg": 3.0,
+   "elevation_giving_same_sag_deg": 34.8
+  },
+  {
+   "wrap_deg": 5.0,
+   "elevation_giving_same_sag_deg": 20.0
+  },
+  {
+   "wrap_deg": 8.0,
+   "elevation_giving_same_sag_deg": 12.3
+  },
+  {
+   "wrap_deg": 12.0,
+   "elevation_giving_same_sag_deg": 8.1
+  }
+ ],
+ "E7_front_view_wrap": [
+  {
+   "wrap_deg": 3,
+   "projected_shortening_pct": 0.14,
+   "detectable_vs_1pct_rounding": false
+  },
+  {
+   "wrap_deg": 5,
+   "projected_shortening_pct": 0.38,
+   "detectable_vs_1pct_rounding": false
+  },
+  {
+   "wrap_deg": 8,
+   "projected_shortening_pct": 0.97,
+   "detectable_vs_1pct_rounding": false
+  },
+  {
+   "wrap_deg": 10,
+   "projected_shortening_pct": 1.52,
+   "detectable_vs_1pct_rounding": true
+  },
+  {
+   "wrap_deg": 15,
+   "projected_shortening_pct": 3.41,
+   "detectable_vs_1pct_rounding": true
+  }
+ ]
+}

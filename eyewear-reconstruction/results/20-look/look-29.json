@@ -1,0 +1,3338 @@
+{
+ "schema": "look-v1",
+ "count": 29,
+ "rules": "research/20-look.md 8-9; build_look.py docstring",
+ "pending": "per-part photo colour (needs a checked segmentation and a colour reference), textures for patterned / two-tone parts, automatic finish",
+ "records": [
+  {
+   "spec": "Aura",
+   "product_id": "18089",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Jet Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "unclear",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "soft sheen, neither clearly matte nor glossy"
+   },
+   "finish": {
+    "value": "unknown",
+    "unit": null,
+    "source": "no seller word; observation unclear"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.4,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.4
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Botanist",
+   "product_id": "19655",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": {
+      "temples": "multi-colour pattern (orange, blue, purple, red)"
+     },
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (dark silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "thin reddish edge at the front's outer edge: possible inner layer, unclear"
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.2,
+      0.1,
+      0.05
+     ],
+     "base_colour_source": "flat placeholder for a patterned temple (texture pending)",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (dark silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Bristol",
+   "product_id": "13603",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Matte Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "Matte",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "seller-stated + photo-observed (agree)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Effect",
+   "product_id": "22005",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Emory",
+   "product_id": "12579",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": {
+      "front": "fine wood-grain lines, same colour",
+      "temples": "outer side dark brown wood grain, inner side black (two-tone)"
+     },
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.2,
+      0.1,
+      0.05
+     ],
+     "base_colour_source": "flat placeholder for a patterned temple (texture pending)",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Finn",
+   "product_id": "21730",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Firefly",
+   "product_id": "16015",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Matte Navy",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "Matte",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "navy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "seller-stated + photo-observed (agree)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'navy' vs observed front colour 'navy'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.03,
+      0.04,
+      0.12
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.03,
+      0.04,
+      0.12
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Francisco",
+   "product_id": "23466",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Gaston",
+   "product_id": "21992",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Hubris",
+   "product_id": "19037",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Matte Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "Matte",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": {
+      "temples": "brown wood pattern"
+     },
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "seller-stated + photo-observed (agree)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.2,
+      0.1,
+      0.05
+     ],
+     "base_colour_source": "flat placeholder for a patterned temple (texture pending)",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Jasmine",
+   "product_id": "22401",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate, Metal",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "temple front section, about the first third (gold)",
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "temple front section, about the first third (gold)",
+      "base_colour": [
+       1.0,
+       0.77,
+       0.34
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     },
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Kenneth",
+   "product_id": "21986",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Mandi",
+   "product_id": "12743",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "photo smaller than the others (544 px wide crop)"
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Morla",
+   "product_id": "21868",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "November",
+   "product_id": "19161",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Matte Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "Matte",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "hinge dark, no metal visible"
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "seller-stated + photo-observed (agree)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Pacific",
+   "product_id": "17061",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Romy",
+   "product_id": "21070",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Spencer",
+   "product_id": "21053",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "charcoal grey",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "front and temples clearly charcoal / mid grey, not black (seller name 'Black')"
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "conflict",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'charcoal grey' (written, not decided)"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Surrey",
+   "product_id": "23893",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Burgundy",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "burgundy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "unclear",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "colour lightens near the endpiece; may be slightly translucent, not decidable from these photos"
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'burgundy' vs observed front colour 'burgundy'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.25,
+      0.02,
+      0.05
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE (observed opacity: unclear; rendered opaque by choice)"
+    },
+    "temples": {
+     "base_colour": [
+      0.25,
+      0.02,
+      0.05
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Suze",
+   "product_id": "24858",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Matte Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "Matte",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "seller-stated + photo-observed (agree)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Tower",
+   "product_id": "20717",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "product_id": "2025621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "hinge not visible"
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "product_id": "2010621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "small piece near the hinge, outer side (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "small piece near the hinge, outer side (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "product_id": "2018921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "hinge not visible"
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "product_id": "220421",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "hinge not visible; star rivets are part 9"
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "product_id": "4444921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "hinges (gold)",
+      "pad arms and pads (gold)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [
+     {
+      "part": "hinges (gold)",
+      "base_colour": [
+       1.0,
+       0.77,
+       0.34
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     },
+     {
+      "part": "pad arms and pads (gold)",
+      "base_colour": [
+       1.0,
+       0.77,
+       0.34
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "product_id": "125221",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": {
+      "temples": "herringbone texture moulded on the inner side, same colour"
+     },
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": [
+      "small piece near the hinge (silver)"
+     ],
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    }
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [
+     {
+      "part": "small piece near the hinge (silver)",
+      "base_colour": [
+       0.9,
+       0.9,
+       0.9
+      ],
+      "metallic": 1,
+      "roughness": 0.3
+     }
+    ],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "product_id": "2030321",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Plastic",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "matte",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "hinge not visible; silver arrow inlay is part 9"
+   },
+   "finish": {
+    "value": "matte",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.7,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.7
+    },
+    "metal_parts": [],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "product_id": "4417721",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "look-v1",
+   "seller": {
+    "composition": {
+     "value": "Acetate",
+     "unit": null,
+     "source": "SELLER (material as written)"
+    },
+    "colour_name": {
+     "value": "Black",
+     "unit": null,
+     "source": "SELLER (as written; may name an inner layer of a two-tone frame)"
+    },
+    "finish_word": {
+     "value": "none",
+     "unit": null,
+     "source": "SELLER DESCRIPTION (word in the colour name), not a measured finish"
+    }
+   },
+   "observed": {
+    "front_colour": {
+     "value": "black",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "finish": {
+     "value": "glossy",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "opacity": {
+     "value": "opaque",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "pattern": {
+     "value": {
+      "front": "fine ribbed texture on the endpiece, same colour"
+     },
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16)"
+    },
+    "visible_metal": {
+     "value": "none observed",
+     "unit": null,
+     "source": "BY EYE, full size (results/20-look/look-observed-29.json, 2026-12-16); rivets, screws, decor: part 9"
+    },
+    "note": "hinge not visible"
+   },
+   "finish": {
+    "value": "glossy",
+    "unit": null,
+    "source": "photo-observed (by eye, full size)"
+   },
+   "colour_conflict": {
+    "value": "none",
+    "unit": null,
+    "source": "seller colour name family 'black' vs observed front colour 'black'"
+   },
+   "photo_colour_estimate": {
+    "value": "not measured",
+    "unit": null,
+    "source": "NOT MEASURED (automatic colour failed the held-out test: exp_colour_counter.json CT2, 51 % on non-black; no colour reference in shop photos)"
+   },
+   "render": {
+    "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+    "front": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "observed front colour (full-size look)",
+     "metallic": 0,
+     "roughness": 0.15,
+     "alpha_mode": "OPAQUE"
+    },
+    "temples": {
+     "base_colour": [
+      0.02,
+      0.02,
+      0.02
+     ],
+     "base_colour_source": "same as the front",
+     "metallic": 0,
+     "roughness": 0.15
+    },
+    "metal_parts": [],
+    "lens": {
+     "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+     "base_colour": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "transmission": 1.0,
+     "roughness": 0.05,
+     "ior": 1.5,
+     "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+    }
+   }
+  }
+ ]
+}

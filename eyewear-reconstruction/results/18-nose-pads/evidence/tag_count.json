@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-16",
+ "pages_read": 167,
+ "pages_without_records": [],
+ "records_total_with_repeats": 4527,
+ "records_with_tag_with_repeats": 1348,
+ "unique_products": 1026,
+ "unique_with_tag": 332,
+ "attr_conflicts_between_repeats": 0,
+ "by_material_group": {
+  "acetate/plastic": {
+   "products": 559,
+   "with_nosepads_tag": 4
+  },
+  "metal only": {
+   "products": 245,
+   "with_nosepads_tag": 245
+  },
+  "mixed": {
+   "products": 89,
+   "with_nosepads_tag": 31
+  },
+  "none": {
+   "products": 133,
+   "with_nosepads_tag": 52
+  }
+ },
+ "rule": "scripts/18-nose-pads/tag_count.py docstring"
+}

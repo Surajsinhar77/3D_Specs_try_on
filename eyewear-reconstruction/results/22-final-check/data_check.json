@@ -1,0 +1,1065 @@
+{
+ "date": "2026-12-17",
+ "parts": {
+  "1 lens": {
+   "file": "results/12-lens/lens-29.json",
+   "top_keys": [
+    "count",
+    "locked",
+    "records",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "folder",
+    "front_photo",
+    "known_problem",
+    "lens_glass",
+    "lens_height",
+    "lens_position",
+    "lens_shape",
+    "lens_width",
+    "product_id",
+    "quality",
+    "seller_conflict",
+    "shop",
+    "spec",
+    "use"
+   ],
+   "unit_fields": {
+    ".lens_glass.thickness": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".lens_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    },
+    ".lens_position.gap_between_lenses_bridge": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    },
+    ".lens_position.lens_centre_distance": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    },
+    ".lens_position.total_front_width": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    },
+    ".lens_width": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    },
+    ".seller_conflict.front_width_minus_lenses_and_bridge": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    },
+    ".seller_conflict.lens_height_check": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "PHOTO SHAPE ratio x seller A, minus seller B": 29
+     }
+    }
+   }
+  },
+  "2 front": {
+   "file": "results/13-front/front-29.json",
+   "top_keys": [
+    "count",
+    "records",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "anchor",
+    "bridge_height_above_lens_bottom",
+    "bridge_outline_mm",
+    "checks",
+    "depth",
+    "estimates",
+    "frame",
+    "front_curve_and_tilt",
+    "front_height",
+    "front_outer_edge_point_mm",
+    "front_photo",
+    "front_width",
+    "known_limits",
+    "lens_centres_mm",
+    "nose_rest_point_mm",
+    "outer_outline_mm",
+    "photo_cut",
+    "rim_all_around",
+    "rim_plus_endpiece_mid_height",
+    "shop",
+    "spec",
+    "use",
+    "version"
+   ],
+   "unit_fields": {
+    ".bridge_height_above_lens_bottom": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".bridge_outline_mm": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".depth": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".front_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".front_outer_edge_point_mm.left": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "PHOTO SHAPE estimate": 29
+     }
+    },
+    ".front_outer_edge_point_mm.right": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "PHOTO SHAPE estimate": 29
+     }
+    },
+    ".front_width": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".nose_rest_point_mm": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "origin": 29
+     }
+    },
+    ".outer_outline_mm": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "PHOTO SHAPE placed by LENS ANCHOR": 29
+     }
+    },
+    ".rim_plus_endpiece_mid_height.left": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".rim_plus_endpiece_mid_height.right": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    }
+   }
+  },
+  "3 hinge": {
+   "file": "results/14-hinge/hinge-29.json",
+   "top_keys": [
+    "count",
+    "inset_mm",
+    "records",
+    "rules",
+    "schema",
+    "y_guess_offset_mm"
+   ],
+   "records": 29,
+   "record_keys": [
+    "checks",
+    "frame",
+    "hinge_type",
+    "left",
+    "long_housing_seen_in_side_photo",
+    "mounting_style",
+    "right",
+    "schema_note",
+    "shop",
+    "spec",
+    "temple_length",
+    "use",
+    "what_this_is_not"
+   ],
+   "unit_fields": {
+    ".left.pivot_x": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 21,
+      "SELLER SEPARATION": 8
+     }
+    },
+    ".left.pivot_y": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".left.pivot_z": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".right.pivot_x": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 21,
+      "SELLER SEPARATION": 8
+     }
+    },
+    ".right.pivot_y": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".right.pivot_z": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".temple_length": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER": 29
+     }
+    }
+   }
+  },
+  "4 temple": {
+   "file": "results/15-temple/temple-29.json",
+   "top_keys": [
+    "count",
+    "hinge_file",
+    "measured_set",
+    "n_min",
+    "populations",
+    "records",
+    "rules",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "checks",
+    "frame",
+    "frame_category",
+    "left",
+    "photo_evidence",
+    "right",
+    "schema_note",
+    "shop",
+    "spec",
+    "temple_length_L",
+    "use",
+    "what_this_is_not"
+   ],
+   "unit_fields": {
+    ".left.bend_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "root + l1 along +z": 29
+     }
+    },
+    ".left.centre_line": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "MODEL: ISO-axis-inspired two-segment approximation, sampled every 5 mm": 29
+     }
+    },
+    ".left.end_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "bend + l2 turned down by the tip angle": 29
+     }
+    },
+    ".left.length_of_drop_l2": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "DERIVED: L - l1": 29
+     }
+    },
+    ".left.length_to_bend_l1": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "DERIVED: r x L": 29
+     }
+    },
+    ".left.root": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "= hinge pivot": 29
+     }
+    },
+    ".left.temple_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 22,
+      "PHOTO-BASED ESTIMATE": 7
+     }
+    },
+    ".right.bend_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "root + l1 along +z": 29
+     }
+    },
+    ".right.centre_line": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "MODEL: ISO-axis-inspired two-segment approximation, sampled every 5 mm": 29
+     }
+    },
+    ".right.end_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "bend + l2 turned down by the tip angle": 29
+     }
+    },
+    ".right.length_of_drop_l2": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "DERIVED: L - l1": 29
+     }
+    },
+    ".right.length_to_bend_l1": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "DERIVED: r x L": 29
+     }
+    },
+    ".right.root": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "= hinge pivot": 29
+     }
+    },
+    ".right.temple_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 22,
+      "PHOTO-BASED ESTIMATE": 7
+     }
+    },
+    ".temple_length_L": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "SELLER NOMINAL LENGTH": 29
+     }
+    }
+   }
+  },
+  "5 temple tip": {
+   "file": "results/16-temple-tip/tip-29.json",
+   "top_keys": [
+    "count",
+    "projected_outline_export",
+    "records",
+    "rules",
+    "schema",
+    "side_to_side_acetate_prior_mm",
+    "side_to_side_range_compatible_with_assumptions_mm",
+    "temple_file"
+   ],
+   "records": 29,
+   "record_keys": [
+    "left",
+    "material",
+    "outline_endpoint_check",
+    "projected_outline",
+    "right",
+    "schema_note",
+    "shop",
+    "single_arm_height",
+    "spec",
+    "surface_change",
+    "temple_status",
+    "tip_height_candidates",
+    "use",
+    "what_this_is_not"
+   ],
+   "unit_fields": {
+    ".left.references_from_temple.bend_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "root + l1 along +z": 29
+     }
+    },
+    ".left.references_from_temple.end_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "bend + l2 turned down by the tip angle": 29
+     }
+    },
+    ".left.references_from_temple.length_of_drop_l2": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "DERIVED: L - l1": 29
+     }
+    },
+    ".left.references_from_temple.temple_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 22,
+      "PHOTO-BASED ESTIMATE": 7
+     }
+    },
+    ".left.side_to_side_thickness": {
+     "frames": 17,
+     "unit": "mm",
+     "with_value": 17,
+     "labels": {
+      "ACETATE SHEET PRIOR": 17
+     }
+    },
+    ".left.tip_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".right.references_from_temple.bend_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "root + l1 along +z": 29
+     }
+    },
+    ".right.references_from_temple.end_point": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "bend + l2 turned down by the tip angle": 29
+     }
+    },
+    ".right.references_from_temple.length_of_drop_l2": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "DERIVED: L - l1": 29
+     }
+    },
+    ".right.references_from_temple.temple_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 22,
+      "PHOTO-BASED ESTIMATE": 7
+     }
+    },
+    ".right.side_to_side_thickness": {
+     "frames": 17,
+     "unit": "mm",
+     "with_value": 17,
+     "labels": {
+      "ACETATE SHEET PRIOR": 17
+     }
+    },
+    ".right.tip_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".single_arm_height": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 22,
+      "PHOTO-DERIVED ESTIMATE": 7
+     }
+    },
+    ".tip_height_candidates.zenni_true_side_photo_cohort_median": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "CANDIDATE, NOT APPLIED": 29
+     }
+    }
+   }
+  },
+  "6 nose pads": {
+   "file": "results/18-nose-pads/nose-29.json",
+   "top_keys": [
+    "count",
+    "detector_diagnostic_v2",
+    "manual_review_backlog",
+    "records",
+    "rules",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "bridge_contour_note",
+    "contact_surface",
+    "pad_angles",
+    "pad_setback_z",
+    "pad_type",
+    "photo_detection_diagnostic",
+    "photo_look",
+    "references_from_front",
+    "schema_note",
+    "seller",
+    "shop",
+    "spec",
+    "use",
+    "what_this_is_not"
+   ],
+   "unit_fields": {
+    ".pad_angles": {
+     "frames": 29,
+     "unit": "deg",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    },
+    ".pad_setback_z": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    },
+    ".references_from_front.bridge_height_above_lens_bottom": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".references_from_front.bridge_outline_mm": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "LENS ANCHOR": 29
+     }
+    },
+    ".references_from_front.nose_rest_point_mm": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "origin": 29
+     }
+    }
+   }
+  },
+  "7 depth and curve": {
+   "file": "results/19-depth-curve/depth-29.json",
+   "top_keys": [
+    "count",
+    "experiments",
+    "pending",
+    "records",
+    "rules",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "face_form_angle",
+    "model_uses",
+    "not_derived_here",
+    "overall_front_depth",
+    "pantoscopic_tilt",
+    "projected_front_to_temple_angle",
+    "rim_cross_section_thickness",
+    "schema_note",
+    "shop",
+    "side_view",
+    "spec",
+    "use"
+   ],
+   "unit_fields": {
+    ".face_form_angle": {
+     "frames": 29,
+     "unit": "deg",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    },
+    ".model_uses.front_depth": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "GUESS": 29
+     }
+    },
+    ".overall_front_depth": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    },
+    ".pantoscopic_tilt": {
+     "frames": 29,
+     "unit": "deg",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    },
+    ".projected_front_to_temple_angle": {
+     "frames": 29,
+     "unit": "deg",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    },
+    ".rim_cross_section_thickness": {
+     "frames": 29,
+     "unit": "mm",
+     "with_value": 29,
+     "labels": {
+      "NOT MEASURABLE": 29
+     }
+    }
+   }
+  },
+  "8 look": {
+   "file": "results/20-look/look-29.json",
+   "top_keys": [
+    "count",
+    "pending",
+    "records",
+    "rules",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "colour_conflict",
+    "finish",
+    "observed",
+    "photo_colour_estimate",
+    "product_id",
+    "render",
+    "schema_note",
+    "seller",
+    "shop",
+    "spec",
+    "use"
+   ],
+   "unit_fields": {}
+  },
+  "9 small details": {
+   "file": "results/21-small-details/details-29.json",
+   "top_keys": [
+    "count",
+    "pending",
+    "records",
+    "rules",
+    "schema"
+   ],
+   "records": 29,
+   "record_keys": [
+    "brand_logo",
+    "compliance_marking",
+    "edge_pieces",
+    "front_face_marks",
+    "front_marks_vs_part3",
+    "hinge_hardware_seen",
+    "inspection",
+    "note",
+    "origin_marking",
+    "product_id",
+    "render",
+    "schema_note",
+    "screws",
+    "seller_statement",
+    "shop",
+    "side_strip_decoration",
+    "spec",
+    "temple_print",
+    "temple_print_vs_seller",
+    "temple_tip_print",
+    "use"
+   ],
+   "unit_fields": {}
+  }
+ },
+ "seller_weight": {
+  "rows": [
+   {
+    "spec": "Aura",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "17",
+    "grams": 17.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Botanist",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "15",
+    "grams": 15.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Bristol",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "20",
+    "grams": 20.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Effect",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "18",
+    "grams": 18.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Emory",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "22",
+    "grams": 22.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Finn",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "18",
+    "grams": 18.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Firefly",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "10",
+    "grams": 10.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Francisco",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "17",
+    "grams": 17.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Gaston",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "22",
+    "grams": 22.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Hubris",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "10",
+    "grams": 10.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Jasmine",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "16",
+    "grams": 16.0,
+    "material": "Acetate, Metal"
+   },
+   {
+    "spec": "Kenneth",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "25",
+    "grams": 25.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Mandi",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "19",
+    "grams": 19.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Morla",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "33",
+    "grams": 33.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "November",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "11",
+    "grams": 11.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Pacific",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "22",
+    "grams": 22.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Romy",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "29",
+    "grams": 29.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Spencer",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "12",
+    "grams": 12.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Surrey",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "18",
+    "grams": 18.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Suze",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "14",
+    "grams": 14.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Tower",
+    "shop": "EyeBuyDirect",
+    "weight_as_written": "20",
+    "grams": 20.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Black Cat-Eye Glasses #2025621",
+    "shop": "Zenni Optical",
+    "weight_as_written": "Lightweight(13 grams / 0.5 ounces)",
+    "grams": 13.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Black Rectangle Glasses #2010621",
+    "shop": "Zenni Optical",
+    "weight_as_written": "Lightweight(12 grams / 0.4 ounces)",
+    "grams": 12.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Black Rectangle Glasses #2018921",
+    "shop": "Zenni Optical",
+    "weight_as_written": "Lightweight(11 grams / 0.4 ounces)",
+    "grams": 11.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Black Rectangle Glasses #220421",
+    "shop": "Zenni Optical",
+    "weight_as_written": "Lightweight(18 grams / 0.6 ounces)",
+    "grams": 18.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Black Round Glasses #4444921",
+    "shop": "Zenni Optical",
+    "weight_as_written": "Lightweight(18 grams / 0.6 ounces)",
+    "grams": 18.0,
+    "material": "Acetate"
+   },
+   {
+    "spec": "Black Square Eyeglasses #125221",
+    "shop": "Zenni Optical",
+    "weight_as_written": "(23 grams / 0.8 ounces)",
+    "grams": 23.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Black Square Glasses #2030321",
+    "shop": "Zenni Optical",
+    "weight_as_written": "Lightweight(14 grams / 0.5 ounces)",
+    "grams": 14.0,
+    "material": "Plastic"
+   },
+   {
+    "spec": "Black Square Glasses #4417721",
+    "shop": "Zenni Optical",
+    "weight_as_written": "(22 grams / 0.8 ounces)",
+    "grams": 22.0,
+    "material": "Acetate"
+   }
+  ],
+  "with_weight": 29,
+  "frames_by_shop_material": {
+   "EyeBuyDirect | Acetate": 15,
+   "EyeBuyDirect | Plastic": 5,
+   "EyeBuyDirect | Acetate, Metal": 1,
+   "Zenni Optical | Plastic": 6,
+   "Zenni Optical | Acetate": 2
+  },
+  "grams_by_material": {
+   "Acetate": [
+    15.0,
+    17.0,
+    17.0,
+    18.0,
+    18.0,
+    18.0,
+    18.0,
+    19.0,
+    20.0,
+    20.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    25.0,
+    29.0,
+    33.0
+   ],
+   "Acetate, Metal": [
+    16.0
+   ],
+   "Plastic": [
+    10.0,
+    10.0,
+    11.0,
+    11.0,
+    12.0,
+    12.0,
+    13.0,
+    14.0,
+    14.0,
+    18.0,
+    23.0
+   ]
+  }
+ }
+}

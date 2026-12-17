@@ -1,0 +1,1346 @@
+{
+ "schema": "depth-v1",
+ "count": 29,
+ "rules": "research/19-depth-curve.md 6-8; build_depth.py docstring",
+ "experiments": {
+  "angle": "results/19-depth-curve/exp/exp_angle.json (angle_usable False, back-edge fit 3 of 8)",
+  "methods": "results/19-depth-curve/exp/exp_methods.json (E3, E5, E7)"
+ },
+ "pending": "a top view or calibrated views with a known scale in the front's plane, then validation on held-out physical measurements",
+ "records": [
+  {
+   "spec": "Aura",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Botanist",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Bristol",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Effect",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Emory",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Finn",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Firefly",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Francisco",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Gaston",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Hubris",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Jasmine",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Kenneth",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Mandi",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "view ambiguous",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (view ambiguous side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Morla",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "November",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Pacific",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Romy",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Spencer",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Surrey",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Suze",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Tower",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "angled",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (angled side view: the camera turn is not known (not measured); if it is 20-45 deg the angle changes by 0.3-2.9 deg (exp_methods.json E3, maths); and the front line is not defined even on true side views (E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 1.73 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 4.23 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 2.26 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: no usable temple axis or root (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 9.65 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 3.13 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 1.91 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "depth-v1",
+   "side_view": "true side",
+   "projected_front_to_temple_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (true side view, but the front line is not defined in the side silhouette: back-edge fit 3 of 8 frames with RMS <= 2 px (rule >= 6); this frame: RMS 1.85 px (exp_angle.json E2))"
+   },
+   "pantoscopic_tilt": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (an as-worn angle; these are unworn product photos)"
+   },
+   "overall_front_depth": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (the arm's photo scale does not hold at the front's foremost point, possibly about 70 mm farther from the camera; the side silhouette also holds the far rim, lens edges and pad arms: exp_angle.jpg)"
+   },
+   "rim_cross_section_thickness": {
+    "value": "not measurable",
+    "unit": "mm",
+    "source": "NOT MEASURABLE (no view shows it; no material prior applied as a frame value)"
+   },
+   "face_form_angle": {
+    "value": "not measurable",
+    "unit": "deg",
+    "source": "NOT MEASURABLE (no top view; inside view: wrap 3-12 deg gives the same picture for unknown camera heights 35-8 deg, exp_methods.json E5; front view: wrap under about 9 deg is below the seller's 1 % rounding, E7)"
+   },
+   "model_uses": {
+    "front_depth": {
+     "value": 5.0,
+     "unit": "mm",
+     "source": "GUESS (no top view)"
+    },
+    "front_curve_and_tilt": {
+     "value": "flat, no tilt",
+     "unit": null,
+     "source": "GUESS"
+    },
+    "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+   },
+   "not_derived_here": "hinge z, pad_setback_z, pad_angles, temple pose: only in their own parts' files"
+  }
+ ]
+}

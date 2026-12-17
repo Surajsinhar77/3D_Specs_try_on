@@ -1,0 +1,1387 @@
+{
+ "date": "2026-12-17",
+ "rules": "scripts/21-small-details/exp_print_ocr.py docstring (fixed before the run)",
+ "tesseract": "5.5.0.20241111",
+ "DEV": {
+  "n": 21,
+  "correct": 0,
+  "wrong": 15,
+  "none": 6,
+  "correct_share": 0.0,
+  "wrong_share": 0.714,
+  "baseline_constant_answer": {
+   "answer": [
+    52,
+    17,
+    140
+   ],
+   "correct_share": 0.095
+  },
+  "rows": [
+   {
+    "product_id": "18089",
+    "truth": [
+     50,
+     19,
+     140
+    ],
+    "read": null,
+    "ocr_text": ") f ee",
+    "result": "none"
+   },
+   {
+    "product_id": "13603",
+    "truth": [
+     54,
+     19,
+     140
+    ],
+    "read": [
+     40,
+     19,
+     140
+    ],
+    "ocr_text": "BRISTOL 54019 140 C1 . @",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "22005",
+    "truth": [
+     54,
+     17,
+     145
+    ],
+    "read": [
+     0,
+     17,
+     145
+    ],
+    "ocr_text": "i= EFFECT 540017 145 C3",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "19037",
+    "truth": [
+     48,
+     21,
+     137
+    ],
+    "read": [
+     80,
+     21,
+     137
+    ],
+    "ocr_text": "iD HUBRIS 48021 137 C1",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "22401",
+    "truth": [
+     47,
+     15,
+     135
+    ],
+    "read": null,
+    "ocr_text": "Eee, a AAA it nih ety",
+    "result": "none"
+   },
+   {
+    "product_id": "21868",
+    "truth": [
+     48,
+     23,
+     145
+    ],
+    "read": null,
+    "ocr_text": "=) =< | Eq cw = MORLA 4gq23 145 \u00a2>",
+    "result": "none"
+   },
+   {
+    "product_id": "19161",
+    "truth": [
+     50,
+     17,
+     140
+    ],
+    "read": [
+     1,
+     17,
+     140
+    ],
+    "ocr_text": "NOVEMBER 500117 140 C5",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21070",
+    "truth": [
+     49,
+     22,
+     150
+    ],
+    "read": [
+     49,
+     95,
+     150
+    ],
+    "ocr_text": "\u2014 S- \u2014 ROMY 49q 95 150 cy Cz -~",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21053",
+    "truth": [
+     58,
+     17,
+     148
+    ],
+    "read": [
+     1,
+     17,
+     148
+    ],
+    "ocr_text": "SPENCER 580117 148 C3",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "23893",
+    "truth": [
+     54,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "17 140 C1 m 4",
+    "result": "none"
+   },
+   {
+    "product_id": "20717",
+    "truth": [
+     53,
+     20,
+     148
+    ],
+    "read": [
+     7,
+     20,
+     143
+    ],
+    "ocr_text": "\u2014 TN = TOWER 530720 143 a",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "19655",
+    "truth": [
+     52,
+     18,
+     145
+    ],
+    "read": [
+     20,
+     18,
+     145
+    ],
+    "ocr_text": "BOTANIST 52018-145 C3 iN a z",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "12579",
+    "truth": [
+     52,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "- - . -~ [ r 20 = lat al moryv",
+    "result": "none"
+   },
+   {
+    "product_id": "21730",
+    "truth": [
+     55,
+     18,
+     148
+    ],
+    "read": null,
+    "ocr_text": "==",
+    "result": "none"
+   },
+   {
+    "product_id": "16015",
+    "truth": [
+     54,
+     16,
+     146
+    ],
+    "read": [
+     40,
+     16,
+     146
+    ],
+    "ocr_text": "\u2014\u2014\u2014 \u2014 FIREFLY 54016 146 C3",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "23466",
+    "truth": [
+     55,
+     18,
+     145
+    ],
+    "read": [
+     50,
+     18,
+     145
+    ],
+    "ocr_text": "FRANCISCO 550 18 145 C3",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21992",
+    "truth": [
+     58,
+     20,
+     150
+    ],
+    "read": [
+     58,
+     29,
+     150
+    ],
+    "ocr_text": "= C am) GASTON 58o29 150 C4",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21986",
+    "truth": [
+     54,
+     20,
+     148
+    ],
+    "read": [
+     40,
+     20,
+     148
+    ],
+    "ocr_text": "if KENNETH 54020 148 cp",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "12743",
+    "truth": [
+     52,
+     17,
+     140
+    ],
+    "read": [
+     20,
+     17,
+     140
+    ],
+    "ocr_text": "\u2014\u2014 - Mandi 52017-140 c3 \u2014=",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "17061",
+    "truth": [
+     53,
+     18,
+     145
+    ],
+    "read": [
+     30,
+     18,
+     145
+    ],
+    "ocr_text": "a oo 4 reg \\ Pacific 53018-145 \u00a23 @@",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "24858",
+    "truth": [
+     53,
+     19,
+     145
+    ],
+    "read": [
+     30,
+     19,
+     145
+    ],
+    "ocr_text": "Va =. sy SUZE 53019 145 (1 TF a",
+    "result": "WRONG"
+   }
+  ]
+ },
+ "HELD_OUT": {
+  "n": 82,
+  "correct": 1,
+  "wrong": 37,
+  "none": 44,
+  "correct_share": 0.012,
+  "wrong_share": 0.451,
+  "baseline_constant_answer": {
+   "answer": [
+    53,
+    17,
+    140
+   ],
+   "correct_share": 0.061
+  },
+  "rows": [
+   {
+    "product_id": "12473",
+    "truth": [
+     53,
+     17,
+     140
+    ],
+    "read": [
+     30,
+     17,
+     140
+    ],
+    "ocr_text": "ee =o OPAL 53017-140 co \u2014~ \u2014 _ \u2014\u2014\u2014",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "12737",
+    "truth": [
+     53,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "al b=) we, NY",
+    "result": "none"
+   },
+   {
+    "product_id": "12747",
+    "truth": [
+     53,
+     16,
+     145
+    ],
+    "read": [
+     30,
+     16,
+     145
+    ],
+    "ocr_text": "~a a \u2014 an \u00a5Y 53016-145 cy",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "12945",
+    "truth": [
+     52,
+     17,
+     142
+    ],
+    "read": [
+     0,
+     17,
+     142
+    ],
+    "ocr_text": "CHILLING 520017 142 C3 Aa",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "13367",
+    "truth": [
+     56,
+     17,
+     141
+    ],
+    "read": null,
+    "ocr_text": "cinieinnattiadi Pe - & i <a. 1] ee = i \u2014\u2014=\u2014\u2014 \u2014\u2014\u2014$<\u2014<<$$<$<$<$_$$_$_$_$$ $e",
+    "result": "none"
+   },
+   {
+    "product_id": "13481",
+    "truth": [
+     49,
+     22,
+     140
+    ],
+    "read": null,
+    "ocr_text": "Pe => ee",
+    "result": "none"
+   },
+   {
+    "product_id": "13545",
+    "truth": [
+     53,
+     15,
+     140
+    ],
+    "read": [
+     30,
+     15,
+     140
+    ],
+    "ocr_text": "\u2014 = Charlotte 53015-140 c2 \u2014",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "15283",
+    "truth": [
+     58,
+     16,
+     145
+    ],
+    "read": [
+     80,
+     16,
+     145
+    ],
+    "ocr_text": "SEG )) ~\u2014\u2014\u2014 _\u2014 \u2014_\u2014\u2014\u2014 ley \u2014 SYDNEY 58016 145 Ci \u2014> a \u2014. = = \u2014",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "15829",
+    "truth": [
+     50,
+     19,
+     137
+    ],
+    "read": [
+     1,
+     19,
+     137
+    ],
+    "ocr_text": "DINAH 500119 137 C3 \u201ca",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "15873",
+    "truth": [
+     48,
+     21,
+     143
+    ],
+    "read": null,
+    "ocr_text": "\u201c=e a",
+    "result": "none"
+   },
+   {
+    "product_id": "15889",
+    "truth": [
+     48,
+     19,
+     138
+    ],
+    "read": null,
+    "ocr_text": "-_\u2014 \u2014 \u2014\u2014\u2014\u2014=\u2014 (4 ee es be a ~ Ne j / y _\u2014\u2014\u2014\u2014\u2014 \u2014,",
+    "result": "none"
+   },
+   {
+    "product_id": "15929",
+    "truth": [
+     51,
+     17,
+     135
+    ],
+    "read": null,
+    "ocr_text": "\u2014 a te magne: ae eRe",
+    "result": "none"
+   },
+   {
+    "product_id": "16019",
+    "truth": [
+     54,
+     18,
+     143
+    ],
+    "read": [
+     40,
+     18,
+     143
+    ],
+    "ocr_text": "DELAWARE 54018 143 C2",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "16195",
+    "truth": [
+     55,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "PERSIAN \u201c\u2014\u2014D oo E27 140 Cl ~ a",
+    "result": "none"
+   },
+   {
+    "product_id": "16239",
+    "truth": [
+     51,
+     20,
+     144
+    ],
+    "read": [
+     0,
+     20,
+     144
+    ],
+    "ocr_text": "=i\u00bb CENTRAL 510020 144 C1 ~ @",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "16625",
+    "truth": [
+     50,
+     20,
+     145
+    ],
+    "read": [
+     0,
+     20,
+     145
+    ],
+    "ocr_text": "PENINSULA 50020 145 C2 vk all nr \u2014- % |] ee",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "16849",
+    "truth": [
+     55,
+     17,
+     145
+    ],
+    "read": null,
+    "ocr_text": "=> 4,",
+    "result": "none"
+   },
+   {
+    "product_id": "16925",
+    "truth": [
+     48,
+     21,
+     140
+    ],
+    "read": null,
+    "ocr_text": "os ~ ~-s sa rr\u201c * * an y\u00bb~",
+    "result": "none"
+   },
+   {
+    "product_id": "17891",
+    "truth": [
+     55,
+     18,
+     140
+    ],
+    "read": [
+     50,
+     18,
+     140
+    ],
+    "ocr_text": "\u2014 \u2014\u2014=<\u00ab Lisbon 55018 140 C4",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "18563",
+    "truth": [
+     49,
+     21,
+     145
+    ],
+    "read": [
+     90,
+     21,
+     145
+    ],
+    "ocr_text": "Gy 3 (4 SEQUENCE 490 21-145 \u00a21 \u2014\u2014 ee \u2014\u2014\u2014",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "18631",
+    "truth": [
+     51,
+     17,
+     143
+    ],
+    "read": [
+     10,
+     17,
+     143
+    ],
+    "ocr_text": "DAYS 51017 143 C2 \u00a5 |",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "18767",
+    "truth": [
+     51,
+     18,
+     140
+    ],
+    "read": [
+     10,
+     18,
+     140
+    ],
+    "ocr_text": "POETIC 51018 140 C2",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "18875",
+    "truth": [
+     54,
+     16,
+     135
+    ],
+    "read": [
+     7,
+     16,
+     135
+    ],
+    "ocr_text": "TT, ESCAPE 3407 16- 135 \u00b0C2",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "19175",
+    "truth": [
+     52,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "acc = \u00a9 CSC LER Ee ee ev \u2014sS =f > \u2014 \u2014= = | :",
+    "result": "none"
+   },
+   {
+    "product_id": "19630",
+    "truth": [
+     46,
+     16,
+     128
+    ],
+    "read": [
+     1,
+     16,
+     128
+    ],
+    "ocr_text": "i | irs ee EREEEGHALEOws 460116-128 C2 =. * mi \\",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "19644",
+    "truth": [
+     53,
+     16,
+     145
+    ],
+    "read": [
+     30,
+     16,
+     145
+    ],
+    "ocr_text": "a 4 PROLOGUE 530 16-145 C3 Arde oe |",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "19686",
+    "truth": [
+     54,
+     16,
+     147
+    ],
+    "read": [
+     40,
+     16,
+     147
+    ],
+    "ocr_text": "<)> PIANO 54016 147 cy",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "19932",
+    "truth": [
+     57,
+     19,
+     148
+    ],
+    "read": [
+     70,
+     19,
+     442
+    ],
+    "ocr_text": "= \u2014\u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014 \u2014. J, \u2014e \u2014 == BALLAST 57019 442 C3",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "20308",
+    "truth": [
+     54,
+     16,
+     145
+    ],
+    "read": null,
+    "ocr_text": "ai",
+    "result": "none"
+   },
+   {
+    "product_id": "20380",
+    "truth": [
+     52,
+     18,
+     142
+    ],
+    "read": [
+     25,
+     49,
+     445
+    ],
+    "ocr_text": "| 7 a ~ a JAN, 162549 445 2 es ee \\> _\u2014\u2014 ee NS \u00bb",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "20664",
+    "truth": [
+     53,
+     16,
+     140
+    ],
+    "read": [
+     30,
+     16,
+     140
+    ],
+    "ocr_text": "fi } Ce ANNETT 53016 140 C3 a",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "20667",
+    "truth": [
+     53,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "i T= TS | ==",
+    "result": "none"
+   },
+   {
+    "product_id": "20732",
+    "truth": [
+     54,
+     19,
+     142
+    ],
+    "read": null,
+    "ocr_text": "~~ \\\u2014., a 7 \u2014~S > \u2014\u2014\u2014_ >= GHERB OURG-54.5 ae \u2014 a \u2014 \u2014\u2014",
+    "result": "none"
+   },
+   {
+    "product_id": "20786",
+    "truth": [
+     53,
+     17,
+     140
+    ],
+    "read": [
+     53,
+     17,
+     140
+    ],
+    "ocr_text": "\u2014 f Lean PURSUIT 5317 140 \u00a2",
+    "result": "correct"
+   },
+   {
+    "product_id": "20805",
+    "truth": [
+     51,
+     20,
+     148
+    ],
+    "read": null,
+    "ocr_text": "Py \u2014< TOTET YESS . - 120 1242 C? in \u00a5 |",
+    "result": "none"
+   },
+   {
+    "product_id": "20903",
+    "truth": [
+     46,
+     20,
+     145
+    ],
+    "read": null,
+    "ocr_text": "= ~~ \u2014 CNAs OTT = \u2014 \u2014 \u2014 SS |} a eee \u2014 \u2014 RTT Se",
+    "result": "none"
+   },
+   {
+    "product_id": "21006",
+    "truth": [
+     54,
+     17,
+     140
+    ],
+    "read": [
+     40,
+     17,
+     140
+    ],
+    "ocr_text": "[ree ~ f\\; ARTE 54017 140 C14",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21122",
+    "truth": [
+     48,
+     15,
+     135
+    ],
+    "read": [
+     80,
+     15,
+     135
+    ],
+    "ocr_text": "Vala s \u2014 STEPS 48015 135 C4. = \\ i",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21126",
+    "truth": [
+     45,
+     17,
+     135
+    ],
+    "read": null,
+    "ocr_text": "\\f wees 135 C7 \\] a \u2014 \u2014\u2014",
+    "result": "none"
+   },
+   {
+    "product_id": "21168",
+    "truth": [
+     54,
+     18,
+     137
+    ],
+    "read": null,
+    "ocr_text": "q,",
+    "result": "none"
+   },
+   {
+    "product_id": "21179",
+    "truth": [
+     51,
+     18,
+     139
+    ],
+    "read": null,
+    "ocr_text": "i a",
+    "result": "none"
+   },
+   {
+    "product_id": "21215",
+    "truth": [
+     50,
+     22,
+     150
+    ],
+    "read": null,
+    "ocr_text": "X J WAYFARER a Hand Made in",
+    "result": "none"
+   },
+   {
+    "product_id": "21266",
+    "truth": [
+     54,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "2] Ry Beau CE",
+    "result": "none"
+   },
+   {
+    "product_id": "21359",
+    "truth": [
+     52,
+     18,
+     145
+    ],
+    "read": [
+     20,
+     18,
+     145
+    ],
+    "ocr_text": "1f. EQUALITY 52018 145 C7 a \u2014",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21573",
+    "truth": [
+     53,
+     17,
+     140
+    ],
+    "read": [
+     30,
+     17,
+     140
+    ],
+    "ocr_text": "at VISTA 53017 -140-c2 a",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "21713",
+    "truth": [
+     51,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "| SENAMSH 74290 C3 4 a",
+    "result": "none"
+   },
+   {
+    "product_id": "21733",
+    "truth": [
+     48,
+     23,
+     145
+    ],
+    "read": null,
+    "ocr_text": "a \u2014\\ y! = ~ \u00a9 Yo \\\\ sites SS \u2014\u2014\u2014 \u2014_ SSS Se \u2014\u2014F \u2014\u2014 A AN STO =>\u2014 \u2014\u2014 15-s=\u2014 \u2014 ~~ We =]- TS \u2014 \u2014\u2014\u2014\u2014\u2014\u2014 \u2014\u2014__",
+    "result": "none"
+   },
+   {
+    "product_id": "21969",
+    "truth": [
+     54,
+     21,
+     145
+    ],
+    "read": null,
+    "ocr_text": "ee 4 j i LE) EATHER 54",
+    "result": "none"
+   },
+   {
+    "product_id": "21972",
+    "truth": [
+     56,
+     18,
+     148
+    ],
+    "read": [
+     60,
+     18,
+     148
+    ],
+    "ocr_text": "| Boas SIXTO 56018 148 C3",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "22012",
+    "truth": [
+     54,
+     18,
+     145
+    ],
+    "read": [
+     40,
+     18,
+     145
+    ],
+    "ocr_text": "== \u00a2 \u2014\u2014\u2014e \u00ae mY CANVAS 54018 145 cj = a",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "22205",
+    "truth": [
+     51,
+     20,
+     145
+    ],
+    "read": null,
+    "ocr_text": "\\",
+    "result": "none"
+   },
+   {
+    "product_id": "22600",
+    "truth": [
+     58,
+     16,
+     145
+    ],
+    "read": [
+     80,
+     16,
+     145
+    ],
+    "ocr_text": "or = TEAM 58016 145 C3 \u2014_\u2014",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "23140",
+    "truth": [
+     52,
+     18,
+     140
+    ],
+    "read": null,
+    "ocr_text": "",
+    "result": "none"
+   },
+   {
+    "product_id": "23852",
+    "truth": [
+     52,
+     20,
+     145
+    ],
+    "read": null,
+    "ocr_text": "\u2018r SRANADA 52",
+    "result": "none"
+   },
+   {
+    "product_id": "23988",
+    "truth": [
+     53,
+     19,
+     145
+    ],
+    "read": [
+     30,
+     19,
+     145
+    ],
+    "ocr_text": "} \u201ciD URSUS 53019 145 \u00a23 A",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "24509",
+    "truth": [
+     55,
+     20,
+     140
+    ],
+    "read": null,
+    "ocr_text": "- _ \u2014_ mn, a / s \u2014\u2014",
+    "result": "none"
+   },
+   {
+    "product_id": "24978",
+    "truth": [
+     55,
+     16,
+     140
+    ],
+    "read": null,
+    "ocr_text": "WN",
+    "result": "none"
+   },
+   {
+    "product_id": "25989",
+    "truth": [
+     57,
+     19,
+     145
+    ],
+    "read": null,
+    "ocr_text": "KS 4 _ = = | SATURDAY 5775",
+    "result": "none"
+   },
+   {
+    "product_id": "27213",
+    "truth": [
+     55,
+     18,
+     142
+    ],
+    "read": null,
+    "ocr_text": "RAFTER MADE IN CHINA",
+    "result": "none"
+   },
+   {
+    "product_id": "28250",
+    "truth": [
+     51,
+     20,
+     145
+    ],
+    "read": null,
+    "ocr_text": "| ZD Ry Ban T DE IN CHINA C\u20ac UK \u2014\u2014",
+    "result": "none"
+   },
+   {
+    "product_id": "29668",
+    "truth": [
+     56,
+     18,
+     145
+    ],
+    "read": null,
+    "ocr_text": "ss vv iy % Ags n = iB |",
+    "result": "none"
+   },
+   {
+    "product_id": "30138",
+    "truth": [
+     50,
+     21,
+     140
+    ],
+    "read": null,
+    "ocr_text": "MADE IN USA b= | \u2014\u2014\u2014 \\ e '",
+    "result": "none"
+   },
+   {
+    "product_id": "30257",
+    "truth": [
+     48,
+     20,
+     145
+    ],
+    "read": [
+     80,
+     20,
+     145
+    ],
+    "ocr_text": "GROUNDBREAKER 480 20 145 C1",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "30262",
+    "truth": [
+     55,
+     20,
+     140
+    ],
+    "read": null,
+    "ocr_text": "SS NERT O20 140 C2 \u2014 =",
+    "result": "none"
+   },
+   {
+    "product_id": "30439",
+    "truth": [
+     50,
+     21,
+     145
+    ],
+    "read": null,
+    "ocr_text": "Em A\\ TT",
+    "result": "none"
+   },
+   {
+    "product_id": "30454",
+    "truth": [
+     55,
+     16,
+     140
+    ],
+    "read": null,
+    "ocr_text": "las fy ==> =>",
+    "result": "none"
+   },
+   {
+    "product_id": "30659",
+    "truth": [
+     53,
+     20,
+     140
+    ],
+    "read": null,
+    "ocr_text": ". x",
+    "result": "none"
+   },
+   {
+    "product_id": "31395",
+    "truth": [
+     57,
+     17,
+     145
+    ],
+    "read": null,
+    "ocr_text": "-\u2014 =, \u2014\u2014\u2014\u2014 \u2014\u2014 eel \u2014\u2014>_s - \u2014 t = id \u2014\u2014 \u2014s] aw ak \u2014\u2014\u2014\u2014 oa a il |",
+    "result": "none"
+   },
+   {
+    "product_id": "31415",
+    "truth": [
+     48,
+     15,
+     130
+    ],
+    "read": null,
+    "ocr_text": "\u2014 \u2014 _ | ee) \u2014- ZIPPITY 48t715 130 C2 ye",
+    "result": "none"
+   },
+   {
+    "product_id": "31421",
+    "truth": [
+     50,
+     18,
+     135
+    ],
+    "read": null,
+    "ocr_text": "\u2014\u2014 a ~ GIGGL 9) 18 CZ Mf | <<. ( \u2014\u2014\u2014 =a Ze _S\u2014 U]",
+    "result": "none"
+   },
+   {
+    "product_id": "32232",
+    "truth": [
+     58,
+     18,
+     124
+    ],
+    "read": null,
+    "ocr_text": "Mvp \"8018.19, C",
+    "result": "none"
+   },
+   {
+    "product_id": "32303",
+    "truth": [
+     57,
+     17,
+     145
+    ],
+    "read": [
+     1,
+     17,
+     145
+    ],
+    "ocr_text": "LOWEN 570117 145 C3 (\u00a5 \\,..",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32442",
+    "truth": [
+     54,
+     17,
+     140
+    ],
+    "read": [
+     40,
+     17,
+     140
+    ],
+    "ocr_text": "--\u2014\u2014 \u2018\\\u2014__ ; STERLING 54017 140 CS",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32466",
+    "truth": [
+     52,
+     17,
+     140
+    ],
+    "read": null,
+    "ocr_text": "NEA Se er wre aay \u2014",
+    "result": "none"
+   },
+   {
+    "product_id": "32493",
+    "truth": [
+     52,
+     18,
+     145
+    ],
+    "read": [
+     1,
+     18,
+     145
+    ],
+    "ocr_text": "DANA 520118 145 C3 A~",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32494",
+    "truth": [
+     52,
+     18,
+     140
+    ],
+    "read": [
+     52,
+     1,
+     118
+    ],
+    "ocr_text": "\u2018 \u2018 = as DANNI 5201118 140 Ci",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32512",
+    "truth": [
+     56,
+     19,
+     145
+    ],
+    "read": [
+     60,
+     19,
+     145
+    ],
+    "ocr_text": "EDDIE 56019 145 c4 \u2018i ais |",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32523",
+    "truth": [
+     53,
+     17,
+     145
+    ],
+    "read": [
+     30,
+     17,
+     145
+    ],
+    "ocr_text": "\u201d [Si DUKE 53017 145 c4 r_| 4",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32530",
+    "truth": [
+     51,
+     18,
+     145
+    ],
+    "read": null,
+    "ocr_text": "= ea\u201d - \u2014) = ERIG-5h4@e145 C4 SN A eet",
+    "result": "none"
+   },
+   {
+    "product_id": "32627",
+    "truth": [
+     45,
+     17,
+     130
+    ],
+    "read": null,
+    "ocr_text": "",
+    "result": "none"
+   },
+   {
+    "product_id": "32792",
+    "truth": [
+     48,
+     19,
+     135
+    ],
+    "read": [
+     80,
+     19,
+     135
+    ],
+    "ocr_text": "- hey NN BLAIRE 48019 135 cy",
+    "result": "WRONG"
+   },
+   {
+    "product_id": "32827",
+    "truth": [
+     48,
+     21,
+     145
+    ],
+    "read": [
+     80,
+     21,
+     145
+    ],
+    "ocr_text": "JACK 48021 145 ci",
+    "result": "WRONG"
+   }
+  ],
+  "pass": false
+ }
+}

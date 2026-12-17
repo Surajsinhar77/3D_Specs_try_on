@@ -1,0 +1,17 @@
+{
+ "what": "RENDER CHOICES for the 3D look (glTF metallic-roughness inputs), set by Claude on 2026-12-16 with NO source; they are render settings, not measurements of the frames. The owner's eye decides (D9 target 9). Colours are linear RGB 0-1.",
+ "date": "2026-12-16",
+ "base_colour_by_family": {
+  "black": [0.02, 0.02, 0.02],
+  "charcoal grey": [0.10, 0.10, 0.10],
+  "navy": [0.03, 0.04, 0.12],
+  "burgundy": [0.25, 0.02, 0.05]
+ },
+ "patterned_part_placeholder": {"base_colour": [0.20, 0.10, 0.05], "note": "one flat colour until a texture exists (pending); never presented as the pattern"},
+ "roughness_by_finish": {"matte": 0.70, "glossy": 0.15, "unclear": 0.40},
+ "metal_by_colour_word": {"silver": {"base_colour": [0.90, 0.90, 0.90], "roughness": 0.30},
+                          "gold": {"base_colour": [1.00, 0.77, 0.34], "roughness": 0.30}},
+ "lens": {"label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+          "base_colour": [1.0, 1.0, 1.0], "transmission": 1.0, "roughness": 0.05, "ior": 1.5,
+          "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"}
+}

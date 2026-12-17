@@ -1,0 +1,171 @@
+{
+ "n": 29,
+ "no_groove": {
+  "g": 0.0,
+  "median_abs": 1.04,
+  "worst": 2.59,
+  "within1": 14,
+  "within05": 9,
+  "too_big": 22,
+  "mean": 0.43
+ },
+ "groove_0.5": {
+  "g": 0.5,
+  "median_abs": 1.02,
+  "worst": 2.36,
+  "within1": 14,
+  "within05": 7,
+  "too_big": 23,
+  "mean": 0.65
+ },
+ "per_spec_g0.5": {
+  "Aura": 1.24,
+  "Botanist": -0.45,
+  "Bristol": 1.46,
+  "Effect": 0.81,
+  "Emory": 1.53,
+  "Finn": 1.66,
+  "Firefly": -0.35,
+  "Francisco": 0.54,
+  "Gaston": 2.36,
+  "Hubris": 1.02,
+  "Jasmine": 1.31,
+  "Kenneth": 2.21,
+  "Mandi": 0.61,
+  "Morla": 1.46,
+  "November": 0.4,
+  "Pacific": 0.48,
+  "Romy": 1.49,
+  "Spencer": 1.92,
+  "Surrey": 0.53,
+  "Suze": -1.32,
+  "Tower": 2.29,
+  "Black Cat-Eye Glasses #2025621": 0.23,
+  "Black Rectangle Glasses #2010621": -1.38,
+  "Black Rectangle Glasses #2018921": -2.25,
+  "Black Rectangle Glasses #220421": 0.62,
+  "Black Round Glasses #4444921": 0.19,
+  "Black Square Eyeglasses #125221": -0.82,
+  "Black Square Glasses #2030321": 0.31,
+  "Black Square Glasses #4417721": 0.89
+ },
+ "pattern_only_sweep": [
+  {
+   "g": 0.0,
+   "median_abs": 1.04,
+   "worst": 2.59,
+   "within1": 14,
+   "within05": 9,
+   "too_big": 22,
+   "mean": 0.43
+  },
+  {
+   "g": 0.25,
+   "median_abs": 0.93,
+   "worst": 2.42,
+   "within1": 15,
+   "within05": 9,
+   "too_big": 23,
+   "mean": 0.54
+  },
+  {
+   "g": 0.5,
+   "median_abs": 1.02,
+   "worst": 2.36,
+   "within1": 14,
+   "within05": 7,
+   "too_big": 23,
+   "mean": 0.65
+  },
+  {
+   "g": 0.75,
+   "median_abs": 1.1,
+   "worst": 2.4,
+   "within1": 14,
+   "within05": 5,
+   "too_big": 23,
+   "mean": 0.77
+  },
+  {
+   "g": 1.0,
+   "median_abs": 1.05,
+   "worst": 2.43,
+   "within1": 13,
+   "within05": 4,
+   "too_big": 24,
+   "mean": 0.88
+  },
+  {
+   "g": 1.25,
+   "median_abs": 1.18,
+   "worst": 2.48,
+   "within1": 12,
+   "within05": 4,
+   "too_big": 24,
+   "mean": 0.99
+  },
+  {
+   "g": 1.5,
+   "median_abs": 1.31,
+   "worst": 2.55,
+   "within1": 11,
+   "within05": 4,
+   "too_big": 25,
+   "mean": 1.1
+  },
+  {
+   "g": 1.75,
+   "median_abs": 1.39,
+   "worst": 2.61,
+   "within1": 8,
+   "within05": 4,
+   "too_big": 25,
+   "mean": 1.21
+  },
+  {
+   "g": 2.0,
+   "median_abs": 1.47,
+   "worst": 2.68,
+   "within1": 7,
+   "within05": 5,
+   "too_big": 25,
+   "mean": 1.32
+  },
+  {
+   "g": 2.25,
+   "median_abs": 1.61,
+   "worst": 2.74,
+   "within1": 7,
+   "within05": 4,
+   "too_big": 25,
+   "mean": 1.44
+  },
+  {
+   "g": 2.5,
+   "median_abs": 1.7,
+   "worst": 2.9,
+   "within1": 7,
+   "within05": 3,
+   "too_big": 27,
+   "mean": 1.55
+  },
+  {
+   "g": 2.75,
+   "median_abs": 1.83,
+   "worst": 3.07,
+   "within1": 7,
+   "within05": 3,
+   "too_big": 27,
+   "mean": 1.66
+  },
+  {
+   "g": 3.0,
+   "median_abs": 1.94,
+   "worst": 3.24,
+   "within1": 7,
+   "within05": 3,
+   "too_big": 28,
+   "mean": 1.77
+  }
+ ]
+}

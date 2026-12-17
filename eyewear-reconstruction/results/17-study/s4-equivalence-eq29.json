@@ -1,0 +1,15 @@
+{
+ "json": {
+  "results/15-temple/checks/bend_iso/bend_iso.json": "EQUAL",
+  "results/16-temple-tip/e2/e2.json": "EQUAL",
+  "results/16-temple-tip/taper.json": "EQUAL"
+ },
+ "images": {
+  "results/15-temple/checks/bend_iso": "29 of 29 equal",
+  "results/16-temple-tip/e2": "28 of 28 equal"
+ },
+ "stdout": {
+  "scripts/16-temple-tip/shadow_check.py": "EQUAL",
+  "scripts/16-temple-tip/endcap_check.py": "EQUAL"
+ }
+}

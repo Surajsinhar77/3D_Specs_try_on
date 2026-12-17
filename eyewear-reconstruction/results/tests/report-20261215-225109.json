@@ -1,0 +1,426 @@
+{
+ "time": "2026-12-15 22:51:09",
+ "front_file": "results/13-front/front-29.json",
+ "total": 44,
+ "failed": 1,
+ "verdict": "REJECTED",
+ "tests": [
+  {
+   "id": "L01",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "29 specs, seller A, B, DBL, W present as numbers",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L02",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "every value carries value, unit, source",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L03",
+   "part": "lens",
+   "kind": "PHYSICS",
+   "why": "both outlines exist, >= 10 points, all in 0..1, span the box",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L04",
+   "part": "lens",
+   "kind": "PHYSICS",
+   "why": "left/right lens difference <= 5% (after arm removal)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L05",
+   "part": "lens",
+   "kind": "KNOWN",
+   "why": "all 29 demo lenses are clear (no tinted lens in this set)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L06",
+   "part": "lens",
+   "kind": "KNOWN",
+   "why": "seller W conflict flagged on exactly the known 6 specs",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L07",
+   "part": "lens",
+   "kind": "EXCEPTION",
+   "why": "estimated / overridden lenses only where listed in exceptions.json",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "L08",
+   "part": "lens",
+   "kind": "FORMAT",
+   "why": "lens file is locked",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F01",
+   "part": "front",
+   "kind": "FORMAT",
+   "why": "29 specs, version v2",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F02",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "every rim ray > 0",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F03",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "pure rim 1.0 to 20 mm (catches arm-in-lens and bridge run-through)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F04",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "horizontal groove inset 0 to 2 mm per side",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F05",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "checks 13, 15, 16, 17, 18 pass wherever measurable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F06",
+   "part": "front",
+   "kind": "KNOWN",
+   "why": "front height not measurable on exactly the 8 Zenni (top cut)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F07",
+   "part": "front",
+   "kind": "KNOWN",
+   "why": "front width and front outer edge points not measurable on exactly the 4 side-cut Zenni",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F08",
+   "part": "front",
+   "kind": "EXCEPTION",
+   "why": "up-down inset negative only on listed specs",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "F09",
+   "part": "front",
+   "kind": "PHYSICS",
+   "why": "front width and height larger than the lenses where measurable",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H01",
+   "part": "hinge",
+   "kind": "FORMAT",
+   "why": "29 specs, schema hinge-v1, every value has value, unit, source on both sides",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H02",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "Zenni pivot x = -W/2 and +W/2 exactly, source SELLER",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H03",
+   "part": "hinge",
+   "kind": "CROSS",
+   "why": "EyeBuyDirect inset comes from the Zenni data (median), never hard-coded; x = edge -+ inset",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H04",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "pivot y is labelled GUESS on every side (no y was measured)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H05",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "hinge_type 'spring' on exactly the 9 seller-tagged specs, else 'not listed'",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H06",
+   "part": "hinge",
+   "kind": "KNOWN",
+   "why": "mounting 'rivet-like marks visible' on exactly the 9 seen by eye, else 'not determined'",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H07",
+   "part": "hinge",
+   "kind": "PHYSICS",
+   "why": "left and right pivots within 2 mm in height and (EyeBuyDirect) in |x|",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H08",
+   "part": "hinge",
+   "kind": "PHYSICS",
+   "why": "pivot (x, y) lies outside the real 2D lens outline (seller size) and inside the front's height",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H10",
+   "part": "hinge",
+   "kind": "FORMAT",
+   "why": "x labels say what x is: Zenni = seller separation + centring ASSUMED; EyeBuyDirect = GUESS (cross-seller)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "H09",
+   "part": "hinge",
+   "kind": "FORMAT",
+   "why": "no unsupported labels: never 'plain' or 'hidden' as a value",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T01",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "29 specs, schema temple-v1, value/unit/source on every field, both sides",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T02",
+   "part": "temple",
+   "kind": "CROSS",
+   "why": "temple root = hinge pivot exactly (x, y, z), both sides (dependency on the hinge)",
+   "pass": false,
+   "failures": [
+    "Aura right: root [-62.21, 4.48, 5.0] vs hinge [-63.21, 4.48, 5.0]",
+    "Aura left: root [63.65, 4.8, 5.0] vs hinge [62.65, 4.8, 5.0]",
+    "Botanist right: root [-64.84, 7.85, 5.0] vs hinge [-65.84, 7.85, 5.0]",
+    "Botanist left: root [65.45, 6.65, 5.0] vs hinge [64.45, 6.65, 5.0]",
+    "Bristol right: root [-66.65, 6.3, 5.0] vs hinge [-67.65, 6.3, 5.0]",
+    "Bristol left: root [68.4, 6.17, 5.0] vs hinge [67.4, 6.17, 5.0]",
+    "Effect right: root [-65.23, -8.56, 5.0] vs hinge [-66.23, -8.56, 5.0]",
+    "Effect left: root [66.3, -8.81, 5.0] vs hinge [65.3, -8.81, 5.0]",
+    "Emory right: root [-64.44, 3.87, 5.0] vs hinge [-65.44, 3.87, 5.0]",
+    "Emory left: root [66.51, 3.87, 5.0] vs hinge [65.51, 3.87, 5.0]",
+    "Finn right: root [-66.32, 4.46, 5.0] vs hinge [-67.32, 4.46, 5.0]",
+    "Finn left: root [68.62, 5.03, 5.0] vs hinge [67.62, 5.03, 5.0]",
+    "Firefly right: root [-62.47, 3.04, 5.0] vs hinge [-63.47, 3.04, 5.0]",
+    "Firefly left: root [64.53, 2.68, 5.0] vs hinge [63.53, 2.68, 5.0]",
+    "Francisco right: root [-66.15, 6.73, 5.0] vs hinge [-67.15, 6.73, 5.0]",
+    "Francisco left: root [68.16, 6.96, 5.0] vs hinge [67.16, 6.96, 5.0]",
+    "Gaston right: root [-72.94, 0.52, 5.0] vs hinge [-73.94, 0.52, 5.0]",
+    "Gaston left: root [75.49, 0.85, 5.0] vs hinge [74.49, 0.85, 5.0]",
+    "Hubris right: root [-61.2, 7.02, 5.0] vs hinge [-62.2, 7.02, 5.0]",
+    "Hubris left: root [63.86, 6.4, 5.0] vs hinge [62.86, 6.4, 5.0]"
+   ],
+   "n_failures": 58
+  },
+  {
+   "id": "T03",
+   "part": "temple",
+   "kind": "PHYSICS",
+   "why": "L = seller temple length; l1 + l2 = L",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T04",
+   "part": "temple",
+   "kind": "KNOWN",
+   "why": "measured set = photo-evidence set (true side, tip not cut, fit sane; 7 now); their r, angle from bend_iso.json; others = median of that set",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T05",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "labels: measured = PHOTO SHAPE + INFERRED BY SYMMETRY; all others GUESS; EyeBuyDirect never measured",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T06",
+   "part": "temple",
+   "kind": "PHYSICS",
+   "why": "centre line: path length = L, starts at the root, bend at root + l1 along +z, tip goes down and back",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T07",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "no top view: cross-section width NOT MEASURABLE; spread, tilt, pose labelled GUESS",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T08",
+   "part": "temple",
+   "kind": "FORMAT",
+   "why": "no product-name or hand-list rules in the temple code (scalable: decisions from photo evidence only)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "T09",
+   "part": "temple",
+   "kind": "CROSS",
+   "why": "GUESS values only inside the frame category of the measured set; ambiguous or angled views are never measured",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X01",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "front has the same 29 specs and the same photos as the lens",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X02",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "front lens-centre distance equals seller A + DBL (front v2 anchor)",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "X03",
+   "part": "cross",
+   "kind": "CROSS",
+   "why": "a lens override in lens-29 is used by the front",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S01",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "lens seller numbers unchanged; outline point counts within 3",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S02",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "front numbers within 0.5 mm of accepted; x/y warnings same list",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "S03",
+   "part": "cross",
+   "kind": "SNAPSHOT",
+   "why": "hinge pivots within 0.5 mm of accepted; labels, type and mounting unchanged",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "M01",
+   "part": "meta",
+   "kind": "FORMAT",
+   "why": "every test has input, expected, reason, evidence, challenge, history",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  },
+  {
+   "id": "M02",
+   "part": "meta",
+   "kind": "FORMAT",
+   "why": "no test removed; a retired test has a history entry with evidence",
+   "pass": true,
+   "failures": [],
+   "n_failures": 0
+  }
+ ]
+}

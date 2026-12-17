@@ -1,0 +1,165 @@
+{
+ "records": 29,
+ "observed_records": 29,
+ "seller_composition": {
+  "Acetate": 17,
+  "Plastic": 11,
+  "Acetate, Metal": 1
+ },
+ "seller_colour_name": {
+  "Jet Black": 1,
+  "Black": 22,
+  "Matte Black": 4,
+  "Matte Navy": 1,
+  "Burgundy": 1
+ },
+ "seller_finish_word": {
+  "none": 24,
+  "Matte": 5
+ },
+ "observed_front_colour": {
+  "black": 26,
+  "navy": 1,
+  "charcoal grey": 1,
+  "burgundy": 1
+ },
+ "observed_finish": {
+  "unclear": 1,
+  "matte": 11,
+  "glossy": 17
+ },
+ "observed_opacity": {
+  "opaque": 28,
+  "unclear": 1
+ },
+ "opacity_not_opaque": [
+  "Surrey"
+ ],
+ "patterned": {
+  "Botanist": {
+   "temples": "multi-colour pattern (orange, blue, purple, red)"
+  },
+  "Emory": {
+   "front": "fine wood-grain lines, same colour",
+   "temples": "outer side dark brown wood grain, inner side black (two-tone)"
+  },
+  "Hubris": {
+   "temples": "brown wood pattern"
+  },
+  "Black Square Eyeglasses #125221": {
+   "temples": "herringbone texture moulded on the inner side, same colour"
+  },
+  "Black Square Glasses #4417721": {
+   "front": "fine ribbed texture on the endpiece, same colour"
+  }
+ },
+ "temples_colour_field": {
+  "Botanist": "patterned",
+  "Emory": "patterned",
+  "Hubris": "patterned",
+  "Black Square Eyeglasses #125221": "same as front"
+ },
+ "metal_frames": 23,
+ "metal_parts": {
+  "hinge (silver)": 19,
+  "hinge (dark silver)": 1,
+  "temple front section, about the first third (gold)": 1,
+  "small piece near the hinge, outer side (silver)": 1,
+  "hinges (gold)": 1,
+  "pad arms and pads (gold)": 1,
+  "small piece near the hinge (silver)": 1
+ },
+ "no_metal": [
+  "November",
+  "Black Cat-Eye Glasses #2025621",
+  "Black Rectangle Glasses #2018921",
+  "Black Rectangle Glasses #220421",
+  "Black Square Glasses #2030321",
+  "Black Square Glasses #4417721"
+ ],
+ "no_metal_shop": {
+  "EyeBuyDirect": 1,
+  "Zenni Optical": 5
+ },
+ "finish": {
+  "unknown": 1,
+  "matte": 11,
+  "glossy": 17
+ },
+ "finish_source": {
+  "no seller word; observation unclear": 1,
+  "photo-observed (by eye, full size)": 23,
+  "seller-stated + photo-observed (agree)": 5
+ },
+ "finish_unknown": [
+  "Aura"
+ ],
+ "matte_word_frames_observed": {
+  "Bristol": "matte",
+  "Firefly": "matte",
+  "Hubris": "matte",
+  "November": "matte",
+  "Suze": "matte"
+ },
+ "colour_conflict": [
+  "Spencer"
+ ],
+ "photo_colour": {
+  "not measured": 29
+ },
+ "render_front_source": {
+  "observed front colour (full-size look)": 29
+ },
+ "render_front_colour": {
+  "[0.02, 0.02, 0.02]": 26,
+  "[0.03, 0.04, 0.12]": 1,
+  "[0.1, 0.1, 0.1]": 1,
+  "[0.25, 0.02, 0.05]": 1
+ },
+ "render_temples_source": {
+  "same as the front": 26,
+  "flat placeholder for a patterned temple (texture pending)": 3
+ },
+ "render_alpha_not_plain": {
+  "Surrey": "OPAQUE (observed opacity: unclear; rendered opaque by choice)"
+ },
+ "render_metal_words": {
+  "silver": 21,
+  "silver (seen dark)": 1,
+  "gold": 3
+ },
+ "render_lens_labels": {
+  "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)": 29
+ },
+ "feasibility_T1": {
+  "agree": "29 of 29",
+  "pass": true
+ },
+ "feasibility_T2": {
+  "glossy_n": 14,
+  "matte_n": 10,
+  "glossy_min": 0.0143,
+  "matte_max": 0.0364,
+  "auc": 0.739,
+  "pass": false
+ },
+ "counter_CT1": {
+  "n": 29,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "majority_answer": "black/grey",
+  "majority_accuracy": 0.931,
+  "majority_balanced_accuracy": 0.333
+ },
+ "counter_CT2": {
+  "frames_with_front_photo": 174,
+  "mixed_or_unknown_not_scored": 7,
+  "nonblack_mask_ok_accuracy": 0.513,
+  "nonblack_mask_ok_n": 78,
+  "pass": false
+ },
+ "counter_CT3": {
+  "black_frames_n": 27,
+  "spencer_L_rank_from_lightest": 1
+ }
+}

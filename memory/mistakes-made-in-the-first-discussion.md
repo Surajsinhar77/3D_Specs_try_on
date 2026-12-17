@@ -311,3 +311,172 @@ time, and each time he was right. The rules are also in `CLAUDE.md`.
     assumption and build a new frame model close to that frame (as an LLM fills gaps).
     **Rule:** before picking a method, ask "can this input give this output at all?"; if not, the method is
     wrong from the root. When corrected, say what thinking was wrong and the new thinking, not "dropped".
+
+38. (2026-12-15) Front v1: scaled each visible lens opening to the seller lens width, then compared the visible
+    bridge gap with the seller bridge (a boxed size). Failed 0 of 29, always +1.18 to +4.19 mm; Claude reported
+    it as a data/groove question instead of seeing its own wrong comparison. The owner's pasted review found it;
+    Claude's test proved it (centre-distance difference = gap difference within 0.010 mm on 29/29). Also: per-spec
+    fixes (Surrey, Romy) were made instead of general rules.
+    **Rules:** compare like with like (write what each side measures before a check); a result with the same sign
+    on almost every spec is a method error first; fixes must be general rules, per-spec exceptions written in the
+    data and counted; re-run all checks after any change. Details and evidence:
+    `eyewear-reconstruction/docs/06-SCALE-LESSONS.md`.
+
+39. (2026-12-15, written 14:50:47) SERIOUS, IN THE MIDDLE OF DEVELOPMENT: Claude changed the component order
+    five times in about one hour, each time blindly, with no research, no physics check and no evidence, and
+    claimed a part was "done" that was never built.
+
+    What happened, step by step:
+    1. 2026-12-14 Claude gave the order: lens, front, HINGE, temple (arm), temple tip, nose pads, depth and curve,
+       look, small details, final check (hinge before temple because the temple starts at the hinge).
+    2. 2026-12-15 the owner's message said "move to the next component (Temples)". Claude copied "Temples" into
+       CLAUDE.md, research/13-front.md and docs/06 and never pointed out that it skipped the hinge.
+    3. The owner asked WHY temple and not hinge. Claude answered "you are right" and at once changed the three
+       files to "Hinge", and wrote a mistake note saying Temples was wrong. No check. Change 1.
+    4. Owner: "don't blindly make changes". Claude then checked only DATA AVAILABILITY (seller temple length
+       29/29, side photos 29/29, no hinge size data) and argued temple should come first because "the hinge
+       points are already in the front output". It moved the hinge body to small details. Change 2 (undo), then
+       the owner said "yes" to this wrong argument and Claude wrote it into docs/06 section E, the playbook and
+       CLAUDE.md. Change 3.
+    5. Claude wrote the new list as "Temple" instead of the old exact name "Temple (arm)" and dropped the old
+       wording of each part. Owner caught it. Change 4.
+    6. Owner: hinge is a separate part, not part of the front. Claude made Hinge a separate point but PLACED IT
+       AFTER the temple (position 4) by its own choice, again without research. Change 5.
+    7. Owner: "you are keeping changing blindly ... you said hinge already done at front, but temple not touched,
+       then how is hinge done ... do google search". Only then Claude searched and read its own code.
+
+    What the research and the code showed (evidence):
+    - A hinge has two halves: one sits in the back of the endpiece (often riveted), the other on the temple; a
+      pin or screw joins them and the temple turns around it (AAO "nine essential parts of eyeglasses";
+      lens.com "frame endpiece"; eyeglasses.com "frame parts"). Patents: the hinge plate is set into the rear
+      face of the front; a stop on the endpiece limits the opening angle, about a right angle (US 4050785,
+      US 5980039). Spring hinges sit on the temple shaft (EyeBuyDirect "parts of glasses").
+    - Physics: the temple's start point and opening angle come from the hinge pin, so HINGE MUST COME BEFORE THE
+      TEMPLE. The old order was correct.
+    - The "hinge anchor" in the front (scripts/13-front/build_front.py line 118, front-29.json "hinge_anchor_mm")
+      is only the OUTERMOST POINT of the front outline in the front photo. The real hinge is behind the
+      endpiece; its depth, size, pin and type were never measured. Saying "the hinge is already done in the
+      front" was FALSE; the name "hinge_anchor" is wrong.
+    - The wrong argument mixed "how much data a part has" (difficulty) with "which part depends on which"
+      (order). Data never changes dependency.
+
+    Damage: wrong order written into docs/06 section E, memory/component-rnd-playbook.md, CLAUDE.md,
+    research/13-front.md; a wrong mistake note written and rewritten; the owner's time and trust lost in the
+    middle of development; the owner had to find the error himself again.
+
+    **Rules:**
+    - A "why?" from the owner is a QUESTION: answer it with research first; change no file until the answer is
+      checked (search, physics, code, data) and the owner says yes.
+    - Before saying "you are right" or "I was wrong", check. Agreeing without checking is as blind as refusing.
+    - Order of parts = physical dependency (what attaches to what, what turns around what), checked by search.
+      Data availability says only how hard a part is, never the order.
+    - Never call a part "done" unless its own output was built and checked; a point computed in another part is
+      only an input. Name values for what they really are (outermost front point, not hinge).
+    - When rewriting an agreed list, keep its exact names and wording; change only what was agreed, and show
+      the old and new side by side.
+    - Never place or decide anything by own choice and write it into files; propose, with evidence, and wait.
+    - Point out a difference between an agreed plan and a new instruction at once, before writing anything.
+
+40. (2026-12-15, hinge build) Claude called 2 Zenni hinge points "impossible" and wrote that its own earlier idea was
+    "REFUTED", from a weak test (x only, against the lens BOX). The owner's review found it; Claude's 2D test proved
+    it: all 58 points are outside the real lens outline by >= 1.59 mm. Also: build rules changed during the build
+    (inset 4.44 -> 4.21) without amending the written rules; labels said more than the evidence (Zenni x "SELLER"
+    for a separation + centring assumption; EyeBuyDirect x "ESTIMATE" for a cross-seller guess); one `python -c`
+    with several statements; a wrong clock time written (16:43 instead of 16:29), and twice more the same day
+    (16:52:44 instead of 16:52:19; 17:31:28 instead of 17:15:51). Cause: the file was written in the SAME step
+    as the clock read, so a time was typed before the clock answer was seen. Rule: read the clock in one step,
+    write the time in the NEXT step, copying the value shown.
+    **Rules:** a strong word (impossible, proven, refuted) needs a test that can actually decide it; test in the
+    real geometry (2D shape), not a simplified box; a rule changed during a build is written as a dated amendment
+    at once; a label names exactly what the value is (separation + assumption, borrowed heuristic = GUESS).
+
+41. (2026-12-15, temple) Hidden per-spec rules in the code: a product-name test (startswith("Black")) to exclude
+    Mandi, and a by-eye "tip cut" list that was WRONG (zoomed: the 3 tips were whole, grazing the border by 5-10 px;
+    judged first on a small sheet). The owner's review found the name rule; Claude found the wrong list while fixing
+    it. Also: after changing the tip rule, the build was rerun without rerunning the upstream measurement (the
+    measured set came out 4; test T04 caught it); a pointless shell command started Python waiting for input
+    (stopped, nothing written); the root was called "ISO" while it is the joint, not the screw axis.
+    **Rules:** every decision comes from a data rule, never a name or a hand list (test T08 scans the code);
+    judge by eye at full zoom before writing a verdict; after changing an upstream step, rerun in dependency order
+    (measurement -> build -> tests); name a proxy as a proxy.
+
+42. (2026-12-15/16, temple tip) Claude explained the bad 3/4 taper ratios as "the ratio divides two different physical
+    sizes" from looking at a few overlays, and wrote it into the record and the chat as the reason. The owner asked to
+    check the assumption with logic and maths first. The projection maths showed the view direction changes the ratio by
+    at most about +-20 % (0.85-1.20 for a no-taper arm), so it could not explain 0.35-1.52; the real causes were in the
+    single-photo measurement (shadow/shine in the tip window, a misplaced bend). Recorded and corrected
+    (16-temple-tip.md 16).
+    **Rule:** an explanation of a failure is a hypothesis until a calculation or a test decides it; write it as
+    "likely" until then, and check it with the maths of the model, not only by eye.
+
+43. (2026-12-16, study 17) Process slips while building the 200-frame study: Python was fed through the shell six
+    times (one `python -` heredoc that hung and was stopped; five `python -c` with several statements, two of them after this entry was first written; none wrote
+    data, all against the rule); one scratch list was written to `/tmp` (that is C:\Users\...\Temp), deleted at once;
+    times were written into the design ("about 12:00", "about 12:10") without a clock read, corrected to clock-read
+    bounds; a waiter grepped a UTF-16 log and would never have fired (replaced). A first explanation of a failure
+    (tracker on a thin band) was written before testing and was wrong (the cause was holes from printed text in the
+    NEW module's mask); the test caught it before it went into the record.
+    **Rules (again):** every snippet goes into a script file, even a one-line read; scratch only under
+    `work/`; read the clock in one step and write the time in the next; a waiter must be tested on the log's encoding;
+    an explanation stays "likely" until a probe decides it.
+    **Again on 2026-12-16 evening (nose-pad evidence fixes):** one more multi-statement `python -c` (read only) and a
+    leftover empty `python -` heredoc that hung in the background (stopped with TaskStop); and the evidence pictures
+    and the tag-count probe behind the nose record had been deleted as "scratch", so 3 claims could not be re-checked
+    until they were re-made (one number, "x 487-540", did not reproduce). **Rule added:** a file that a written claim
+    cites is evidence, not scratch: keep it under results/<part>/evidence/ with its script, never in work/.
+
+44. (2026-12-16 evening, part 7 depth and curve plan) The plan repeated FIVE earlier mistakes at once; the owner's
+    pasted review found most of them, an experiment confirmed: (a) wrong name for a value: "pantoscopic angle" for the
+    frame's front-to-temple angle (pantoscopic tilt is as-worn) (mistake 40); (b) "front depth in mm" from the arm's
+    photo scale, a different plane, and "CAN measure" written before any test (36, 37, 6); the experiment then failed
+    its own rule (back-edge line 3 of 8) because a side silhouette has no defined front line; (c) hinge z and pad
+    setback derived from one combined front number (39); (d) a 4-5 mm ACETATE prior applied to all frames, the exact
+    fix of tip review 4; (e) "the front reaches the photo border" from one look, disproved by the data (0 of 7 cut)
+    (41). The owner: "same mistake repeating is the biggest error".
+    **Rule:** before writing any plan or output list, go through this file's rules for each planned value: name =
+    exactly what it is; mm only through seller data in the same plane; "CAN" only after a small test; no value derived
+    from another part's number; priors only for their own material; no "seen" claim without checking the data.
+    Same evening (part 8 data check): a stray, pointless `python -I -c "print(1)"` was put in front of a grep command
+    (mistake 33 again; one harmless statement, nothing written). Read every command whole before sending it.
+
+45. (2026-12-16 night, part 8 look plan) Wrote "colour CAN (tested)" from a test that could not decide: its pass rule
+    (27 of 29) equalled what a constant "black" answer gets, and it ran only on the same 29 frames. The owner's pasted
+    review found it; the held-out counter test (174 frames) then FAILED (51 % on non-black). Also one output field
+    mixed two properties (material class with opacity) and the lens rule was not labelled as an assumption.
+    **Rule:** before a pass rule, compute what a constant / majority answer scores and require more; test on held-out
+    frames when they exist (study-200 exists); one field = one property.
+    Same night, during the part 8 build: (a) new test ids L01-L07 clashed with the lens tests' ids; the duplicate keys
+    silently replaced the lens records in cases.json and the meta tests did not see it (new test M03 now checks);
+    (b) a number ("13 glossy, ...") written into the record before counting (corrected from the data: 17 / 11 / 1);
+    (c) a no-op sed in a command (mistake 33 again). **Rule:** grep the existing ids before naming new tests; count
+    by script before writing any number.
+    2026-12-17 (look input/output answers and save): (d) two read-only checks run as multi-statement `python -c`
+    (mistake 43 again; nothing written); (e) the "input of look" answer of the plan stage listed views (inside, from
+    behind, three-quarter) and uses (material decides metal, grey rule gives colour) that the build does not use; the
+    owner saw two different answers. **Rule:** answer "input / output" from the built code and files, and say what
+    changed since an earlier answer; (f) while writing the register a file count was first written 33 instead of 34
+    (caught on re-check before showing it).
+    Same day, part 9 data check: (g) one more two-statement `python -c "import cv2;print(...)"` and one pointless shell
+    command (an empty heredoc into a file, then rm; nothing run); (h) a sed edit that turned a small script into
+    unreadable code (rewritten cleanly at once); (i) test T1's size pattern did not allow the square sign to be read as
+    a digit, so a reader that was mostly right scored 0 of 21: a test's own parser must be checked on a few known
+    outputs BEFORE the run. **Rule:** before running a fixed-rule test, run its parsing on 2-3 hand-checked examples.
+    Part 9 review 1 (owner's paste, checked 12:08): (j) the plan's "else not seen" hid "not inspected" (20 inside views
+    never looked at); (k) CE (a compliance marking) was put with the shop logo; (l) the held-out set was used twice
+    (T1, T1b) without saying it is now used. **Rule:** every observed field carries an inspection state (inspected /
+    not inspected); markings split into brand, model/size text and compliance; say when a held-out set is spent.
+    Part 9 build (12:19): (m) twice a command called a script that did not exist (sheet_sizes.py; details_counts.py
+    before it was written), hidden by "2>/dev/null": pointless commands again (mistake 33); (n) the build's keyword
+    did not match the data's own words ("long metal housing" vs "long metal hinge housing"): 0 matches went unnoticed
+    until the count; (o) a first front-sheet set was shrunk by the viewer: caught, remade, not used. **Rule:** match
+    keywords against the data vocabulary by script (count hits) before trusting a cross-check; never hide errors of
+    a command with 2>/dev/null.
+    Part 9 save (12:30): (p) reused part 8's compare script without reading its output path: it overwrote part 8's
+    evidence file (restored byte-exact from the same inputs; script amended with an optional path); (q) the first
+    dependency-check input list named a file the build does not read (corrected before writing). **Rule:** before
+    reusing another part's script, read where it writes; an evidence file of a saved part is never a scratch target.
+    Part 10 plan (2026-12-17): (r) AGAIN an empty `python -` heredoc sent as a "no-op guard": it hung and was stopped
+    with TaskStop (nothing written; no python left, checked) - the THIRD time this exact slip happened (43 twice),
+    right after the owner said "don't make any mistake". **Rule, absolute:** never type `python -`, `python -c` or a
+    heredoc into python; never send a command whose only purpose is to "show" something; every Bash call must do
+    real work through a script file or a plain shell tool.

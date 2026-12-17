@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-16",
+ "rules": "scripts/20-look/exp_feasibility.py docstring (fixed before the run)",
+ "T1": {
+  "agree": "29 of 29",
+  "pass": true,
+  "disagree": []
+ },
+ "T2": {
+  "glossy_n": 14,
+  "matte_n": 10,
+  "glossy_min": 0.0143,
+  "matte_max": 0.0364,
+  "auc": 0.739,
+  "pass": false,
+  "per_shop": {
+   "EyeBuyDirect": {
+    "glossy": [
+     0.0143,
+     0.0177,
+     0.0188,
+     0.022,
+     0.025,
+     0.0256,
+     0.0323,
+     0.033,
+     0.0578
+    ],
+    "matte": [
+     0.0117,
+     0.0166,
+     0.0167,
+     0.0174,
+     0.0183,
+     0.0206,
+     0.0304
+    ],
+    "no_overlap": false
+   },
+   "Zenni Optical": {
+    "glossy": [
+     0.0354,
+     0.044,
+     0.0464,
+     0.0534,
+     0.0736
+    ],
+    "matte": [
+     0.029,
+     0.033,
+     0.0364
+    ],
+    "no_overlap": false
+   }
+  }
+ },
+ "rows": [
+  {
+   "spec": "Aura",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Jet Black",
+   "lab_median": [
+    22.7,
+    -1.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0281,
+   "finish_seen": "not noted",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Botanist",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    18.4,
+    0.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0323,
+   "finish_seen": "not noted",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Bristol",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Matte Black",
+   "lab_median": [
+    14.1,
+    0.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0174,
+   "finish_seen": "matte",
+   "seller_says_matte": true
+  },
+  {
+   "spec": "Effect",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    14.9,
+    0.0,
+    1.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0578,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Emory",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    8.2,
+    2.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0117,
+   "finish_seen": "matte",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Finn",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    17.6,
+    1.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.033,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Firefly",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Matte Navy",
+   "lab_median": [
+    17.3,
+    4.0,
+    -9.0
+   ],
+   "photo_family": "blue",
+   "seller_family": "blue",
+   "highlight_share": 0.0166,
+   "finish_seen": "matte",
+   "seller_says_matte": true
+  },
+  {
+   "spec": "Francisco",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    9.0,
+    1.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0172,
+   "finish_seen": "not noted",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Gaston",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    4.7,
+    0.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0188,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Hubris",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Matte Black",
+   "lab_median": [
+    16.9,
+    0.0,
+    1.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0304,
+   "finish_seen": "matte",
+   "seller_says_matte": true
+  },
+  {
+   "spec": "Jasmine",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    10.6,
+    2.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0323,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Kenneth",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    6.3,
+    0.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0143,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Mandi",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    14.5,
+    0.0,
+    -1.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0478,
+   "finish_seen": "not noted",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Morla",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    12.9,
+    2.0,
+    -4.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0177,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "November",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Matte Black",
+   "lab_median": [
+    17.6,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0167,
+   "finish_seen": "matte",
+   "seller_says_matte": true
+  },
+  {
+   "spec": "Pacific",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    18.4,
+    -1.0,
+    -2.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0232,
+   "finish_seen": "not noted",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Romy",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    10.6,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.022,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Spencer",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    27.8,
+    1.0,
+    -3.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0183,
+   "finish_seen": "matte",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Surrey",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Burgundy",
+   "lab_median": [
+    21.2,
+    24.0,
+    4.0
+   ],
+   "photo_family": "red",
+   "seller_family": "red",
+   "highlight_share": 0.025,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Suze",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Matte Black",
+   "lab_median": [
+    14.9,
+    1.0,
+    -1.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0206,
+   "finish_seen": "matte",
+   "seller_says_matte": true
+  },
+  {
+   "spec": "Tower",
+   "shop": "EyeBuyDirect",
+   "seller_colour": "Black",
+   "lab_median": [
+    15.3,
+    1.0,
+    -4.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0256,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    9.0,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0354,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    22.4,
+    0.0,
+    -1.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0364,
+   "finish_seen": "matte",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    9.0,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0464,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    5.9,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0534,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    13.7,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.0736,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    16.9,
+    1.0,
+    -3.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.029,
+   "finish_seen": "matte",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    18.0,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.033,
+   "finish_seen": "matte",
+   "seller_says_matte": false
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "shop": "Zenni Optical",
+   "seller_colour": "Black",
+   "lab_median": [
+    10.6,
+    0.0,
+    0.0
+   ],
+   "photo_family": "black/grey",
+   "seller_family": "black/grey",
+   "highlight_share": 0.044,
+   "finish_seen": "glossy",
+   "seller_says_matte": false
+  }
+ ]
+}

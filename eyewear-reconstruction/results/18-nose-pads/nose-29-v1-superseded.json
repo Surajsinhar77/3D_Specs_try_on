@@ -1,0 +1,5594 @@
+{
+ "schema": "nose-v1",
+ "count": 29,
+ "rules": "research/18-nose-pads.md 1-7; build_nose.py docstring (amendment)",
+ "detector_diagnostic_v2": {
+  "band_in": 0.15,
+  "min_area_frac": 0.0003,
+  "chroma": 15,
+  "mid_grey": [
+   90,
+   200
+  ],
+  "thick_px": 3.0,
+  "status": "failed (diagnostic only)"
+ },
+ "records": [
+  {
+   "spec": "Aura",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1463, left 1608"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -10.17,
+       5.02
+      ],
+      [
+       -10.17,
+       -19.19
+      ],
+      [
+       -9.21,
+       -17.35
+      ],
+      [
+       -8.07,
+       -14.55
+      ],
+      [
+       -6.73,
+       -10.42
+      ],
+      [
+       -5.85,
+       -7.12
+      ],
+      [
+       -5.85,
+       -5.78
+      ],
+      [
+       -6.73,
+       -4.07
+      ],
+      [
+       -6.93,
+       -3.43
+      ],
+      [
+       -6.99,
+       -2.67
+      ],
+      [
+       -6.8,
+       -2.03
+      ],
+      [
+       -6.54,
+       -1.65
+      ],
+      [
+       -5.91,
+       -1.14
+      ],
+      [
+       -4.96,
+       -0.7
+      ],
+      [
+       -3.75,
+       -0.32
+      ],
+      [
+       -2.29,
+       -0.06
+      ],
+      [
+       0.83,
+       0.0
+      ],
+      [
+       2.92,
+       -0.19
+      ],
+      [
+       4.7,
+       -0.64
+      ],
+      [
+       6.1,
+       -1.33
+      ],
+      [
+       6.54,
+       -1.72
+      ],
+      [
+       6.93,
+       -2.35
+      ],
+      [
+       6.99,
+       -3.43
+      ],
+      [
+       6.86,
+       -4.0
+      ],
+      [
+       6.04,
+       -5.46
+      ],
+      [
+       5.85,
+       -6.1
+      ],
+      [
+       6.04,
+       -7.62
+      ],
+      [
+       6.86,
+       -11.06
+      ],
+      [
+       7.94,
+       -14.49
+      ],
+      [
+       9.09,
+       -17.41
+      ],
+      [
+       10.23,
+       -19.76
+      ],
+      [
+       10.23,
+       4.83
+      ],
+      [
+       8.77,
+       4.45
+      ],
+      [
+       7.81,
+       4.45
+      ],
+      [
+       2.41,
+       5.15
+      ],
+      [
+       -1.65,
+       5.21
+      ],
+      [
+       -6.67,
+       4.57
+      ],
+      [
+       -8.13,
+       4.51
+      ],
+      [
+       -8.83,
+       4.57
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 31.9,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Botanist",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 2972, left 2918"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.4,
+       7.43
+      ],
+      [
+       -9.4,
+       -13.08
+      ],
+      [
+       -8.35,
+       -10.52
+      ],
+      [
+       -5.98,
+       -2.89
+      ],
+      [
+       -5.46,
+       -1.71
+      ],
+      [
+       -4.47,
+       -0.72
+      ],
+      [
+       -3.81,
+       -0.39
+      ],
+      [
+       -2.96,
+       -0.13
+      ],
+      [
+       -1.97,
+       0.0
+      ],
+      [
+       1.97,
+       0.0
+      ],
+      [
+       3.09,
+       -0.13
+      ],
+      [
+       3.94,
+       -0.39
+      ],
+      [
+       4.67,
+       -0.85
+      ],
+      [
+       5.39,
+       -1.71
+      ],
+      [
+       6.18,
+       -3.75
+      ],
+      [
+       8.02,
+       -10.38
+      ],
+      [
+       9.4,
+       -14.26
+      ],
+      [
+       9.4,
+       7.16
+      ],
+      [
+       6.77,
+       6.18
+      ],
+      [
+       5.19,
+       5.85
+      ],
+      [
+       -5.13,
+       5.85
+      ],
+      [
+       -6.57,
+       6.18
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 26.23,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Bristol",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 962"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -10.16,
+       8.52
+      ],
+      [
+       -10.16,
+       -14.18
+      ],
+      [
+       -9.27,
+       -12.13
+      ],
+      [
+       -8.04,
+       -8.86
+      ],
+      [
+       -5.93,
+       -2.11
+      ],
+      [
+       -5.52,
+       -1.5
+      ],
+      [
+       -4.63,
+       -0.68
+      ],
+      [
+       -3.75,
+       -0.27
+      ],
+      [
+       -2.11,
+       0.0
+      ],
+      [
+       3.14,
+       -0.14
+      ],
+      [
+       4.23,
+       -0.41
+      ],
+      [
+       4.91,
+       -0.75
+      ],
+      [
+       5.73,
+       -1.5
+      ],
+      [
+       6.07,
+       -1.98
+      ],
+      [
+       6.48,
+       -2.93
+      ],
+      [
+       8.66,
+       -9.68
+      ],
+      [
+       10.22,
+       -13.84
+      ],
+      [
+       10.22,
+       8.38
+      ],
+      [
+       7.91,
+       7.16
+      ],
+      [
+       6.48,
+       6.75
+      ],
+      [
+       1.98,
+       6.34
+      ],
+      [
+       -1.23,
+       6.34
+      ],
+      [
+       -4.02,
+       6.48
+      ],
+      [
+       -6.2,
+       6.82
+      ],
+      [
+       -8.38,
+       7.57
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 28.42,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Effect",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1956, left 1920"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.35,
+       -2.72
+      ],
+      [
+       -9.35,
+       -27.26
+      ],
+      [
+       -7.56,
+       -22.88
+      ],
+      [
+       -6.23,
+       -18.84
+      ],
+      [
+       -6.04,
+       -17.91
+      ],
+      [
+       -6.04,
+       -16.65
+      ],
+      [
+       -6.3,
+       -15.52
+      ],
+      [
+       -6.3,
+       -14.92
+      ],
+      [
+       -6.1,
+       -14.13
+      ],
+      [
+       -5.77,
+       -13.53
+      ],
+      [
+       -4.91,
+       -12.73
+      ],
+      [
+       -3.71,
+       -12.27
+      ],
+      [
+       -1.92,
+       -12.0
+      ],
+      [
+       1.06,
+       -11.94
+      ],
+      [
+       2.65,
+       -12.07
+      ],
+      [
+       4.31,
+       -12.47
+      ],
+      [
+       5.11,
+       -12.87
+      ],
+      [
+       5.9,
+       -13.66
+      ],
+      [
+       6.3,
+       -14.79
+      ],
+      [
+       6.3,
+       -15.59
+      ],
+      [
+       6.04,
+       -16.71
+      ],
+      [
+       6.1,
+       -18.37
+      ],
+      [
+       7.36,
+       -22.48
+      ],
+      [
+       9.35,
+       -27.46
+      ],
+      [
+       9.35,
+       -2.92
+      ],
+      [
+       8.42,
+       -4.05
+      ],
+      [
+       7.89,
+       -4.91
+      ],
+      [
+       7.03,
+       -6.83
+      ],
+      [
+       6.7,
+       -8.16
+      ],
+      [
+       6.57,
+       -8.42
+      ],
+      [
+       5.97,
+       -8.95
+      ],
+      [
+       5.84,
+       -8.89
+      ],
+      [
+       5.64,
+       -9.02
+      ],
+      [
+       5.17,
+       -9.02
+      ],
+      [
+       3.98,
+       -8.82
+      ],
+      [
+       1.06,
+       -8.62
+      ],
+      [
+       -1.19,
+       -8.62
+      ],
+      [
+       -5.7,
+       -8.95
+      ],
+      [
+       -6.17,
+       -8.75
+      ],
+      [
+       -6.5,
+       -8.36
+      ],
+      [
+       -7.03,
+       -6.5
+      ],
+      [
+       -7.83,
+       -4.78
+      ],
+      [
+       -8.69,
+       -3.45
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 43.24,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Emory",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1068, left 1036"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.2,
+       8.67
+      ],
+      [
+       -9.2,
+       -15.36
+      ],
+      [
+       -7.68,
+       -11.39
+      ],
+      [
+       -6.62,
+       -7.88
+      ],
+      [
+       -5.5,
+       -3.44
+      ],
+      [
+       -4.9,
+       -2.05
+      ],
+      [
+       -4.11,
+       -1.13
+      ],
+      [
+       -3.38,
+       -0.6
+      ],
+      [
+       -2.58,
+       -0.26
+      ],
+      [
+       -1.32,
+       0.0
+      ],
+      [
+       1.39,
+       0.0
+      ],
+      [
+       2.19,
+       -0.13
+      ],
+      [
+       2.85,
+       -0.33
+      ],
+      [
+       3.64,
+       -0.73
+      ],
+      [
+       4.17,
+       -1.13
+      ],
+      [
+       4.77,
+       -1.79
+      ],
+      [
+       5.3,
+       -2.71
+      ],
+      [
+       5.56,
+       -3.51
+      ],
+      [
+       6.56,
+       -7.48
+      ],
+      [
+       7.81,
+       -11.65
+      ],
+      [
+       9.27,
+       -15.36
+      ],
+      [
+       9.27,
+       8.67
+      ],
+      [
+       4.83,
+       7.75
+      ],
+      [
+       1.66,
+       7.42
+      ],
+      [
+       -3.77,
+       7.48
+      ],
+      [
+       -6.09,
+       8.08
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 24.83,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Finn",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.87,
+       6.61
+      ],
+      [
+       -9.87,
+       -18.86
+      ],
+      [
+       -7.42,
+       -11.03
+      ],
+      [
+       -6.67,
+       -8.04
+      ],
+      [
+       -6.47,
+       -6.74
+      ],
+      [
+       -6.26,
+       -6.2
+      ],
+      [
+       -6.26,
+       -5.79
+      ],
+      [
+       -5.92,
+       -4.56
+      ],
+      [
+       -5.86,
+       -3.88
+      ],
+      [
+       -5.31,
+       -1.91
+      ],
+      [
+       -4.7,
+       -1.09
+      ],
+      [
+       -3.88,
+       -0.54
+      ],
+      [
+       -2.79,
+       -0.14
+      ],
+      [
+       -2.11,
+       0.0
+      ],
+      [
+       1.63,
+       0.0
+      ],
+      [
+       2.93,
+       -0.2
+      ],
+      [
+       3.61,
+       -0.41
+      ],
+      [
+       4.36,
+       -0.82
+      ],
+      [
+       5.24,
+       -1.97
+      ],
+      [
+       5.92,
+       -3.75
+      ],
+      [
+       6.4,
+       -6.54
+      ],
+      [
+       7.15,
+       -9.6
+      ],
+      [
+       7.42,
+       -10.35
+      ],
+      [
+       7.42,
+       -10.69
+      ],
+      [
+       8.51,
+       -14.1
+      ],
+      [
+       8.51,
+       -14.37
+      ],
+      [
+       9.87,
+       -18.25
+      ],
+      [
+       9.87,
+       6.54
+      ],
+      [
+       8.38,
+       5.79
+      ],
+      [
+       6.67,
+       5.38
+      ],
+      [
+       0.82,
+       5.58
+      ],
+      [
+       -3.13,
+       5.58
+      ],
+      [
+       -6.33,
+       5.38
+      ],
+      [
+       -7.29,
+       5.45
+      ],
+      [
+       -8.58,
+       5.86
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 35.07,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Firefly",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       8.87,
+       5.98
+      ],
+      [
+       5.01,
+       5.34
+      ],
+      [
+       1.35,
+       5.01
+      ],
+      [
+       -2.31,
+       5.01
+      ],
+      [
+       -4.31,
+       5.14
+      ],
+      [
+       -5.98,
+       5.4
+      ],
+      [
+       -6.62,
+       5.4
+      ],
+      [
+       -8.87,
+       5.91
+      ],
+      [
+       -8.87,
+       -13.31
+      ],
+      [
+       -7.33,
+       -9.51
+      ],
+      [
+       -7.26,
+       -9.06
+      ],
+      [
+       -6.62,
+       -7.46
+      ],
+      [
+       -5.72,
+       -4.31
+      ],
+      [
+       -5.14,
+       -2.76
+      ],
+      [
+       -5.14,
+       -2.51
+      ],
+      [
+       -4.69,
+       -1.54
+      ],
+      [
+       -4.37,
+       -1.16
+      ],
+      [
+       -3.86,
+       -0.77
+      ],
+      [
+       -2.25,
+       -0.19
+      ],
+      [
+       -0.45,
+       0.0
+      ],
+      [
+       1.22,
+       0.0
+      ],
+      [
+       2.64,
+       -0.13
+      ],
+      [
+       3.6,
+       -0.39
+      ],
+      [
+       4.37,
+       -1.03
+      ],
+      [
+       4.69,
+       -1.61
+      ],
+      [
+       5.66,
+       -4.11
+      ],
+      [
+       7.71,
+       -10.99
+      ],
+      [
+       8.87,
+       -13.82
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 25.45,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Francisco",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.79,
+       8.77
+      ],
+      [
+       -9.79,
+       -14.78
+      ],
+      [
+       -8.23,
+       -10.8
+      ],
+      [
+       -8.17,
+       -10.39
+      ],
+      [
+       -7.9,
+       -9.92
+      ],
+      [
+       -6.14,
+       -4.66
+      ],
+      [
+       -5.6,
+       -3.31
+      ],
+      [
+       -4.99,
+       -2.16
+      ],
+      [
+       -3.91,
+       -1.01
+      ],
+      [
+       -2.43,
+       -0.34
+      ],
+      [
+       -0.74,
+       0.0
+      ],
+      [
+       1.15,
+       0.0
+      ],
+      [
+       2.36,
+       -0.2
+      ],
+      [
+       3.91,
+       -0.88
+      ],
+      [
+       4.86,
+       -1.75
+      ],
+      [
+       5.26,
+       -2.36
+      ],
+      [
+       6.01,
+       -3.98
+      ],
+      [
+       6.07,
+       -4.45
+      ],
+      [
+       7.22,
+       -8.1
+      ],
+      [
+       9.85,
+       -15.05
+      ],
+      [
+       9.85,
+       8.77
+      ],
+      [
+       6.75,
+       8.1
+      ],
+      [
+       6.28,
+       8.1
+      ],
+      [
+       4.05,
+       7.69
+      ],
+      [
+       2.09,
+       7.56
+      ],
+      [
+       -1.62,
+       7.56
+      ],
+      [
+       -3.78,
+       7.69
+      ],
+      [
+       -5.94,
+       7.96
+      ],
+      [
+       -7.02,
+       8.23
+      ],
+      [
+       -7.49,
+       8.23
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 31.86,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Gaston",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -10.69,
+       12.25
+      ],
+      [
+       -10.69,
+       -21.6
+      ],
+      [
+       -10.24,
+       -20.41
+      ],
+      [
+       -10.24,
+       -20.04
+      ],
+      [
+       -9.72,
+       -18.7
+      ],
+      [
+       -9.72,
+       -18.41
+      ],
+      [
+       -9.2,
+       -17.0
+      ],
+      [
+       -9.13,
+       -16.4
+      ],
+      [
+       -8.09,
+       -13.06
+      ],
+      [
+       -7.94,
+       -12.17
+      ],
+      [
+       -7.42,
+       -10.61
+      ],
+      [
+       -7.42,
+       -10.24
+      ],
+      [
+       -7.05,
+       -9.13
+      ],
+      [
+       -5.57,
+       -3.19
+      ],
+      [
+       -4.97,
+       -2.0
+      ],
+      [
+       -4.53,
+       -1.41
+      ],
+      [
+       -3.93,
+       -0.89
+      ],
+      [
+       -2.75,
+       -0.3
+      ],
+      [
+       -1.86,
+       -0.07
+      ],
+      [
+       1.34,
+       0.0
+      ],
+      [
+       3.12,
+       -0.3
+      ],
+      [
+       4.23,
+       -0.74
+      ],
+      [
+       4.97,
+       -1.26
+      ],
+      [
+       5.57,
+       -2.08
+      ],
+      [
+       6.16,
+       -3.56
+      ],
+      [
+       6.61,
+       -5.27
+      ],
+      [
+       6.75,
+       -6.31
+      ],
+      [
+       7.27,
+       -8.16
+      ],
+      [
+       7.35,
+       -8.91
+      ],
+      [
+       7.79,
+       -10.39
+      ],
+      [
+       7.94,
+       -11.43
+      ],
+      [
+       8.31,
+       -12.54
+      ],
+      [
+       8.53,
+       -13.73
+      ],
+      [
+       8.98,
+       -14.99
+      ],
+      [
+       8.98,
+       -15.36
+      ],
+      [
+       10.76,
+       -21.0
+      ],
+      [
+       10.76,
+       12.1
+      ],
+      [
+       8.39,
+       7.57
+      ],
+      [
+       7.72,
+       6.9
+      ],
+      [
+       7.27,
+       6.68
+      ],
+      [
+       4.9,
+       6.61
+      ],
+      [
+       2.23,
+       6.9
+      ],
+      [
+       0.37,
+       6.98
+      ],
+      [
+       -6.68,
+       6.68
+      ],
+      [
+       -7.42,
+       6.9
+      ],
+      [
+       -8.09,
+       7.5
+      ],
+      [
+       -8.53,
+       8.16
+      ],
+      [
+       -9.65,
+       10.69
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 36.51,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Hubris",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "low-nose-bridge",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -11.01,
+       4.24
+      ],
+      [
+       -11.01,
+       -14.62
+      ],
+      [
+       -10.26,
+       -12.98
+      ],
+      [
+       -9.24,
+       -10.38
+      ],
+      [
+       -7.72,
+       -5.76
+      ],
+      [
+       -7.6,
+       -4.87
+      ],
+      [
+       -7.91,
+       -2.79
+      ],
+      [
+       -7.72,
+       -2.03
+      ],
+      [
+       -7.41,
+       -1.52
+      ],
+      [
+       -6.96,
+       -1.08
+      ],
+      [
+       -6.14,
+       -0.63
+      ],
+      [
+       -4.75,
+       -0.32
+      ],
+      [
+       -1.14,
+       0.0
+      ],
+      [
+       2.09,
+       0.0
+      ],
+      [
+       4.05,
+       -0.19
+      ],
+      [
+       5.57,
+       -0.51
+      ],
+      [
+       6.71,
+       -0.95
+      ],
+      [
+       7.41,
+       -1.65
+      ],
+      [
+       7.79,
+       -2.79
+      ],
+      [
+       7.72,
+       -3.73
+      ],
+      [
+       7.47,
+       -4.75
+      ],
+      [
+       7.53,
+       -6.14
+      ],
+      [
+       8.86,
+       -10.32
+      ],
+      [
+       9.75,
+       -12.53
+      ],
+      [
+       10.95,
+       -15.13
+      ],
+      [
+       10.95,
+       4.11
+      ],
+      [
+       10.19,
+       3.54
+      ],
+      [
+       9.37,
+       3.36
+      ],
+      [
+       8.48,
+       3.48
+      ],
+      [
+       7.22,
+       3.92
+      ],
+      [
+       5.51,
+       4.05
+      ],
+      [
+       -6.39,
+       4.05
+      ],
+      [
+       -7.34,
+       3.92
+      ],
+      [
+       -8.42,
+       3.54
+      ],
+      [
+       -9.56,
+       3.42
+      ],
+      [
+       -10.32,
+       3.67
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 28.23,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Jasmine",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1302, left 926"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -8.29,
+       8.72
+      ],
+      [
+       -8.29,
+       -11.66
+      ],
+      [
+       -7.24,
+       -9.58
+      ],
+      [
+       -6.63,
+       -8.1
+      ],
+      [
+       -4.67,
+       -2.21
+      ],
+      [
+       -4.17,
+       -1.53
+      ],
+      [
+       -3.07,
+       -0.61
+      ],
+      [
+       -2.09,
+       -0.18
+      ],
+      [
+       -1.04,
+       0.0
+      ],
+      [
+       1.41,
+       0.0
+      ],
+      [
+       2.52,
+       -0.18
+      ],
+      [
+       3.68,
+       -0.61
+      ],
+      [
+       4.3,
+       -1.1
+      ],
+      [
+       5.03,
+       -2.39
+      ],
+      [
+       5.71,
+       -4.24
+      ],
+      [
+       6.63,
+       -7.24
+      ],
+      [
+       8.35,
+       -11.17
+      ],
+      [
+       8.35,
+       8.66
+      ],
+      [
+       5.71,
+       6.51
+      ],
+      [
+       4.3,
+       5.77
+      ],
+      [
+       3.38,
+       5.46
+      ],
+      [
+       2.03,
+       5.22
+      ],
+      [
+       -0.98,
+       5.16
+      ],
+      [
+       -2.64,
+       5.34
+      ],
+      [
+       -4.42,
+       5.83
+      ],
+      [
+       -6.02,
+       6.81
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 23.39,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Kenneth",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1235, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       10.77,
+       10.21
+      ],
+      [
+       9.38,
+       9.1
+      ],
+      [
+       8.06,
+       7.85
+      ],
+      [
+       7.5,
+       7.5
+      ],
+      [
+       5.63,
+       7.16
+      ],
+      [
+       2.08,
+       6.95
+      ],
+      [
+       -3.75,
+       7.02
+      ],
+      [
+       -6.81,
+       7.37
+      ],
+      [
+       -7.5,
+       7.57
+      ],
+      [
+       -8.41,
+       8.06
+      ],
+      [
+       -10.84,
+       9.94
+      ],
+      [
+       -10.84,
+       -20.15
+      ],
+      [
+       -9.59,
+       -16.61
+      ],
+      [
+       -8.06,
+       -11.6
+      ],
+      [
+       -7.78,
+       -10.14
+      ],
+      [
+       -7.37,
+       -8.82
+      ],
+      [
+       -6.05,
+       -3.2
+      ],
+      [
+       -5.35,
+       -1.81
+      ],
+      [
+       -4.59,
+       -1.04
+      ],
+      [
+       -3.34,
+       -0.42
+      ],
+      [
+       -1.18,
+       -0.07
+      ],
+      [
+       0.49,
+       0.0
+      ],
+      [
+       1.95,
+       -0.14
+      ],
+      [
+       3.68,
+       -0.56
+      ],
+      [
+       4.66,
+       -1.11
+      ],
+      [
+       5.07,
+       -1.53
+      ],
+      [
+       5.42,
+       -2.15
+      ],
+      [
+       6.39,
+       -5.42
+      ],
+      [
+       6.81,
+       -7.43
+      ],
+      [
+       8.75,
+       -14.38
+      ],
+      [
+       9.03,
+       -15.7
+      ],
+      [
+       10.77,
+       -20.78
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 35.3,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Mandi",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 531, left 565"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.07,
+       1.13
+      ],
+      [
+       -9.07,
+       -19.16
+      ],
+      [
+       -7.81,
+       -15.38
+      ],
+      [
+       -5.29,
+       -9.2
+      ],
+      [
+       -4.28,
+       -8.07
+      ],
+      [
+       -3.53,
+       -7.56
+      ],
+      [
+       -1.39,
+       -6.93
+      ],
+      [
+       1.64,
+       -6.93
+      ],
+      [
+       2.77,
+       -7.18
+      ],
+      [
+       3.91,
+       -7.69
+      ],
+      [
+       5.17,
+       -8.7
+      ],
+      [
+       5.92,
+       -9.83
+      ],
+      [
+       9.07,
+       -18.4
+      ],
+      [
+       9.07,
+       1.13
+      ],
+      [
+       5.17,
+       0.25
+      ],
+      [
+       2.52,
+       0.0
+      ],
+      [
+       -0.88,
+       0.0
+      ],
+      [
+       -2.77,
+       0.25
+      ],
+      [
+       -2.9,
+       0.13
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 29.24,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Morla",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1286, left 1178"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -12.39,
+       7.69
+      ],
+      [
+       -12.39,
+       -23.34
+      ],
+      [
+       -10.43,
+       -20.34
+      ],
+      [
+       -8.67,
+       -17.02
+      ],
+      [
+       -7.24,
+       -13.76
+      ],
+      [
+       -6.26,
+       -10.95
+      ],
+      [
+       -5.87,
+       -9.19
+      ],
+      [
+       -5.8,
+       -7.76
+      ],
+      [
+       -5.93,
+       -7.17
+      ],
+      [
+       -6.58,
+       -6.13
+      ],
+      [
+       -7.24,
+       -4.56
+      ],
+      [
+       -7.3,
+       -3.33
+      ],
+      [
+       -6.98,
+       -2.35
+      ],
+      [
+       -6.65,
+       -1.83
+      ],
+      [
+       -6.0,
+       -1.17
+      ],
+      [
+       -4.56,
+       -0.46
+      ],
+      [
+       -3.52,
+       -0.2
+      ],
+      [
+       -2.09,
+       0.0
+      ],
+      [
+       0.91,
+       0.0
+      ],
+      [
+       3.06,
+       -0.26
+      ],
+      [
+       5.02,
+       -0.78
+      ],
+      [
+       6.06,
+       -1.37
+      ],
+      [
+       6.78,
+       -2.09
+      ],
+      [
+       7.11,
+       -2.67
+      ],
+      [
+       7.3,
+       -3.39
+      ],
+      [
+       7.24,
+       -4.56
+      ],
+      [
+       6.91,
+       -5.54
+      ],
+      [
+       5.87,
+       -7.43
+      ],
+      [
+       5.74,
+       -8.02
+      ],
+      [
+       5.74,
+       -8.87
+      ],
+      [
+       5.93,
+       -9.84
+      ],
+      [
+       6.78,
+       -12.58
+      ],
+      [
+       8.41,
+       -16.63
+      ],
+      [
+       10.3,
+       -20.34
+      ],
+      [
+       11.47,
+       -22.3
+      ],
+      [
+       12.39,
+       -23.6
+      ],
+      [
+       12.39,
+       7.43
+      ],
+      [
+       10.95,
+       6.72
+      ],
+      [
+       9.78,
+       6.32
+      ],
+      [
+       8.93,
+       6.13
+      ],
+      [
+       7.43,
+       6.13
+      ],
+      [
+       3.98,
+       6.72
+      ],
+      [
+       1.24,
+       6.98
+      ],
+      [
+       -2.74,
+       6.91
+      ],
+      [
+       -7.04,
+       6.32
+      ],
+      [
+       -8.8,
+       6.32
+      ],
+      [
+       -9.71,
+       6.45
+      ],
+      [
+       -10.56,
+       6.72
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 30.9,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "November",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1180, left 942"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.3,
+       7.13
+      ],
+      [
+       -9.3,
+       -12.95
+      ],
+      [
+       -8.24,
+       -10.16
+      ],
+      [
+       -6.63,
+       -5.33
+      ],
+      [
+       -5.39,
+       -2.73
+      ],
+      [
+       -4.83,
+       -1.98
+      ],
+      [
+       -4.15,
+       -1.3
+      ],
+      [
+       -3.53,
+       -0.87
+      ],
+      [
+       -1.98,
+       -0.12
+      ],
+      [
+       -1.05,
+       0.0
+      ],
+      [
+       0.99,
+       0.0
+      ],
+      [
+       2.67,
+       -0.37
+      ],
+      [
+       4.03,
+       -1.18
+      ],
+      [
+       5.02,
+       -2.17
+      ],
+      [
+       5.52,
+       -2.85
+      ],
+      [
+       6.14,
+       -4.03
+      ],
+      [
+       9.36,
+       -12.64
+      ],
+      [
+       9.36,
+       7.13
+      ],
+      [
+       8.12,
+       6.14
+      ],
+      [
+       7.13,
+       5.58
+      ],
+      [
+       5.02,
+       5.02
+      ],
+      [
+       2.36,
+       4.71
+      ],
+      [
+       -2.48,
+       4.77
+      ],
+      [
+       -4.46,
+       4.96
+      ],
+      [
+       -5.83,
+       5.21
+      ],
+      [
+       -6.88,
+       5.52
+      ],
+      [
+       -7.56,
+       5.83
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 27.02,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Pacific",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.7,
+       9.57
+      ],
+      [
+       -9.7,
+       -13.46
+      ],
+      [
+       -7.59,
+       -8.27
+      ],
+      [
+       -5.47,
+       -2.05
+      ],
+      [
+       -5.13,
+       -1.5
+      ],
+      [
+       -4.44,
+       -0.82
+      ],
+      [
+       -3.83,
+       -0.41
+      ],
+      [
+       -3.14,
+       -0.14
+      ],
+      [
+       -1.71,
+       0.0
+      ],
+      [
+       1.44,
+       0.0
+      ],
+      [
+       2.6,
+       -0.14
+      ],
+      [
+       4.1,
+       -0.68
+      ],
+      [
+       5.06,
+       -1.5
+      ],
+      [
+       5.47,
+       -2.12
+      ],
+      [
+       6.15,
+       -3.62
+      ],
+      [
+       7.45,
+       -7.72
+      ],
+      [
+       9.7,
+       -13.39
+      ],
+      [
+       9.7,
+       9.29
+      ],
+      [
+       8.41,
+       8.54
+      ],
+      [
+       6.15,
+       6.7
+      ],
+      [
+       5.13,
+       6.15
+      ],
+      [
+       4.51,
+       5.95
+      ],
+      [
+       2.39,
+       5.74
+      ],
+      [
+       -1.78,
+       5.74
+      ],
+      [
+       -3.62,
+       5.95
+      ],
+      [
+       -4.85,
+       6.29
+      ],
+      [
+       -5.74,
+       6.83
+      ],
+      [
+       -7.79,
+       8.54
+      ],
+      [
+       -9.02,
+       9.29
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 27.54,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Romy",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1750, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -11.78,
+       11.51
+      ],
+      [
+       -11.78,
+       -19.59
+      ],
+      [
+       -10.14,
+       -16.58
+      ],
+      [
+       -8.84,
+       -13.56
+      ],
+      [
+       -6.44,
+       -6.92
+      ],
+      [
+       -5.69,
+       -4.18
+      ],
+      [
+       -4.79,
+       -2.19
+      ],
+      [
+       -3.97,
+       -1.23
+      ],
+      [
+       -2.67,
+       -0.41
+      ],
+      [
+       -1.51,
+       -0.07
+      ],
+      [
+       0.21,
+       0.0
+      ],
+      [
+       2.05,
+       -0.21
+      ],
+      [
+       3.29,
+       -0.55
+      ],
+      [
+       4.04,
+       -1.03
+      ],
+      [
+       4.73,
+       -1.78
+      ],
+      [
+       5.07,
+       -2.33
+      ],
+      [
+       5.96,
+       -4.59
+      ],
+      [
+       7.47,
+       -9.93
+      ],
+      [
+       8.9,
+       -14.04
+      ],
+      [
+       10.07,
+       -16.78
+      ],
+      [
+       11.71,
+       -19.93
+      ],
+      [
+       11.71,
+       11.51
+      ],
+      [
+       7.81,
+       8.84
+      ],
+      [
+       6.64,
+       8.22
+      ],
+      [
+       5.89,
+       8.01
+      ],
+      [
+       3.22,
+       7.88
+      ],
+      [
+       -4.79,
+       7.88
+      ],
+      [
+       -6.3,
+       8.01
+      ],
+      [
+       -7.88,
+       8.77
+      ],
+      [
+       -10.96,
+       11.03
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 28.98,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Spencer",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 1568, left 1362"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.42,
+       7.9
+      ],
+      [
+       -9.42,
+       -13.09
+      ],
+      [
+       -7.0,
+       -6.37
+      ],
+      [
+       -6.1,
+       -3.39
+      ],
+      [
+       -5.47,
+       -2.15
+      ],
+      [
+       -4.36,
+       -1.04
+      ],
+      [
+       -3.12,
+       -0.42
+      ],
+      [
+       -1.25,
+       0.0
+      ],
+      [
+       0.9,
+       0.0
+      ],
+      [
+       3.05,
+       -0.42
+      ],
+      [
+       3.95,
+       -0.83
+      ],
+      [
+       4.57,
+       -1.32
+      ],
+      [
+       5.61,
+       -2.7
+      ],
+      [
+       6.51,
+       -4.92
+      ],
+      [
+       7.48,
+       -8.38
+      ],
+      [
+       9.42,
+       -14.0
+      ],
+      [
+       9.42,
+       7.9
+      ],
+      [
+       5.96,
+       7.27
+      ],
+      [
+       1.39,
+       6.93
+      ],
+      [
+       -3.74,
+       7.0
+      ],
+      [
+       -6.65,
+       7.34
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 34.43,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Surrey",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 36270, left 36683"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       9.14,
+       8.95
+      ],
+      [
+       6.47,
+       6.34
+      ],
+      [
+       5.81,
+       5.81
+      ],
+      [
+       4.96,
+       5.36
+      ],
+      [
+       3.66,
+       5.03
+      ],
+      [
+       0.46,
+       4.83
+      ],
+      [
+       -3.14,
+       4.9
+      ],
+      [
+       -4.18,
+       5.03
+      ],
+      [
+       -5.16,
+       5.29
+      ],
+      [
+       -5.68,
+       5.55
+      ],
+      [
+       -6.73,
+       6.34
+      ],
+      [
+       -9.21,
+       8.69
+      ],
+      [
+       -9.21,
+       -10.06
+      ],
+      [
+       -7.77,
+       -7.71
+      ],
+      [
+       -5.42,
+       -3.33
+      ],
+      [
+       -4.25,
+       -1.63
+      ],
+      [
+       -3.27,
+       -0.85
+      ],
+      [
+       -1.89,
+       -0.33
+      ],
+      [
+       -0.26,
+       0.0
+      ],
+      [
+       0.78,
+       0.0
+      ],
+      [
+       1.57,
+       -0.13
+      ],
+      [
+       2.94,
+       -0.72
+      ],
+      [
+       3.79,
+       -1.37
+      ],
+      [
+       4.51,
+       -2.16
+      ],
+      [
+       5.36,
+       -3.46
+      ],
+      [
+       7.12,
+       -6.92
+      ],
+      [
+       9.14,
+       -10.39
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 22.27,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Suze",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -10.45,
+       9.47
+      ],
+      [
+       -10.45,
+       -18.35
+      ],
+      [
+       -9.47,
+       -16.24
+      ],
+      [
+       -8.55,
+       -13.87
+      ],
+      [
+       -7.17,
+       -9.4
+      ],
+      [
+       -6.31,
+       -6.18
+      ],
+      [
+       -5.65,
+       -4.21
+      ],
+      [
+       -5.0,
+       -2.63
+      ],
+      [
+       -4.21,
+       -1.38
+      ],
+      [
+       -3.55,
+       -0.79
+      ],
+      [
+       -2.63,
+       -0.33
+      ],
+      [
+       -0.92,
+       0.0
+      ],
+      [
+       1.05,
+       0.0
+      ],
+      [
+       2.89,
+       -0.39
+      ],
+      [
+       3.88,
+       -0.99
+      ],
+      [
+       4.8,
+       -2.1
+      ],
+      [
+       5.39,
+       -3.29
+      ],
+      [
+       6.18,
+       -5.46
+      ],
+      [
+       7.89,
+       -11.51
+      ],
+      [
+       8.61,
+       -13.68
+      ],
+      [
+       9.53,
+       -16.04
+      ],
+      [
+       10.52,
+       -18.21
+      ],
+      [
+       10.52,
+       9.47
+      ],
+      [
+       5.92,
+       8.81
+      ],
+      [
+       1.18,
+       8.55
+      ],
+      [
+       -4.41,
+       8.68
+      ],
+      [
+       -7.23,
+       8.94
+      ],
+      [
+       -7.56,
+       9.07
+      ],
+      [
+       -8.15,
+       9.07
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 27.55,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Tower",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (EyeBuyDirect page gives no pad-type text)"
+    },
+    "nosepads_tag": {
+     "value": "absent",
+     "unit": null,
+     "source": "SELLER TAG (EyeBuyDirect 'nosepads': on 245 of 245 metal and 4 of 559 acetate/plastic frames in the saved pages; absence is consistent with no separate pads but is not a stated type)"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 2447, left 2478"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated; EyeBuyDirect 'nosepads' tag absent (consistent)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -10.62,
+       8.65
+      ],
+      [
+       -10.62,
+       -19.2
+      ],
+      [
+       -8.78,
+       -14.78
+      ],
+      [
+       -7.63,
+       -11.44
+      ],
+      [
+       -6.81,
+       -8.65
+      ],
+      [
+       -6.67,
+       -7.9
+      ],
+      [
+       -6.67,
+       -6.61
+      ],
+      [
+       -6.95,
+       -4.56
+      ],
+      [
+       -6.95,
+       -3.4
+      ],
+      [
+       -6.74,
+       -2.45
+      ],
+      [
+       -6.2,
+       -1.5
+      ],
+      [
+       -5.79,
+       -1.09
+      ],
+      [
+       -4.83,
+       -0.54
+      ],
+      [
+       -3.27,
+       -0.14
+      ],
+      [
+       -1.43,
+       0.0
+      ],
+      [
+       1.23,
+       0.0
+      ],
+      [
+       4.09,
+       -0.34
+      ],
+      [
+       5.38,
+       -0.82
+      ],
+      [
+       5.92,
+       -1.23
+      ],
+      [
+       6.47,
+       -1.91
+      ],
+      [
+       6.74,
+       -2.45
+      ],
+      [
+       6.95,
+       -3.4
+      ],
+      [
+       6.95,
+       -4.56
+      ],
+      [
+       6.67,
+       -6.67
+      ],
+      [
+       6.67,
+       -7.83
+      ],
+      [
+       6.81,
+       -8.65
+      ],
+      [
+       8.51,
+       -14.03
+      ],
+      [
+       9.74,
+       -17.23
+      ],
+      [
+       10.62,
+       -19.2
+      ],
+      [
+       10.62,
+       8.65
+      ],
+      [
+       8.85,
+       7.42
+      ],
+      [
+       7.63,
+       6.88
+      ],
+      [
+       7.01,
+       6.74
+      ],
+      [
+       -2.93,
+       6.74
+      ],
+      [
+       -4.77,
+       6.61
+      ],
+      [
+       -6.47,
+       6.61
+      ],
+      [
+       -7.83,
+       6.95
+      ],
+      [
+       -9.19,
+       7.63
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 31.6,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Universal Bridge Fit, Custom engraving, Lightweight)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -10.04,
+       8.22
+      ],
+      [
+       -10.04,
+       -11.37
+      ],
+      [
+       -8.22,
+       -8.59
+      ],
+      [
+       -5.93,
+       -3.63
+      ],
+      [
+       -4.96,
+       -2.18
+      ],
+      [
+       -3.87,
+       -1.09
+      ],
+      [
+       -2.9,
+       -0.48
+      ],
+      [
+       -0.97,
+       0.0
+      ],
+      [
+       0.85,
+       0.0
+      ],
+      [
+       2.78,
+       -0.48
+      ],
+      [
+       3.75,
+       -1.09
+      ],
+      [
+       4.84,
+       -2.18
+      ],
+      [
+       5.81,
+       -3.63
+      ],
+      [
+       8.1,
+       -8.59
+      ],
+      [
+       9.92,
+       -11.37
+      ],
+      [
+       9.92,
+       8.22
+      ],
+      [
+       7.5,
+       7.5
+      ],
+      [
+       4.23,
+       6.89
+      ],
+      [
+       -1.09,
+       6.65
+      ],
+      [
+       -5.81,
+       7.14
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 20.8,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Spring Hinges, Lightweight, Universal Bridge Fit, Custom engraving)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 758, left 786"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -8.83,
+       6.41
+      ],
+      [
+       -8.83,
+       -11.13
+      ],
+      [
+       -6.66,
+       -4.11
+      ],
+      [
+       -5.81,
+       -2.18
+      ],
+      [
+       -4.96,
+       -1.21
+      ],
+      [
+       -3.75,
+       -0.48
+      ],
+      [
+       -3.03,
+       -0.24
+      ],
+      [
+       -0.73,
+       0.0
+      ],
+      [
+       2.3,
+       -0.12
+      ],
+      [
+       3.51,
+       -0.36
+      ],
+      [
+       4.6,
+       -0.85
+      ],
+      [
+       5.69,
+       -1.94
+      ],
+      [
+       6.66,
+       -3.87
+      ],
+      [
+       8.83,
+       -11.01
+      ],
+      [
+       8.83,
+       6.41
+      ],
+      [
+       3.87,
+       5.81
+      ],
+      [
+       -3.87,
+       5.81
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 24.2,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Custom engraving, Lightweight, Universal Bridge Fit)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 127"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.14,
+       6.71
+      ],
+      [
+       -9.14,
+       -11.92
+      ],
+      [
+       -7.75,
+       -8.91
+      ],
+      [
+       -5.09,
+       -2.08
+      ],
+      [
+       -3.82,
+       -0.69
+      ],
+      [
+       -1.27,
+       0.0
+      ],
+      [
+       1.39,
+       0.0
+      ],
+      [
+       2.78,
+       -0.23
+      ],
+      [
+       3.82,
+       -0.69
+      ],
+      [
+       4.74,
+       -1.5
+      ],
+      [
+       5.56,
+       -2.89
+      ],
+      [
+       7.18,
+       -7.41
+      ],
+      [
+       9.14,
+       -11.8
+      ],
+      [
+       9.14,
+       6.71
+      ],
+      [
+       6.25,
+       5.9
+      ],
+      [
+       2.08,
+       5.32
+      ],
+      [
+       -1.97,
+       5.32
+      ],
+      [
+       -4.4,
+       5.56
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 25.34,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Custom engraving, Universal Bridge Fit)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 296, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.53,
+       8.95
+      ],
+      [
+       -9.53,
+       -12.9
+      ],
+      [
+       -7.32,
+       -7.44
+      ],
+      [
+       -6.63,
+       -5.23
+      ],
+      [
+       -5.35,
+       -2.44
+      ],
+      [
+       -4.3,
+       -1.28
+      ],
+      [
+       -3.6,
+       -0.81
+      ],
+      [
+       -2.21,
+       -0.23
+      ],
+      [
+       -0.93,
+       0.0
+      ],
+      [
+       0.81,
+       0.0
+      ],
+      [
+       2.67,
+       -0.35
+      ],
+      [
+       4.42,
+       -1.28
+      ],
+      [
+       5.23,
+       -2.09
+      ],
+      [
+       6.51,
+       -4.65
+      ],
+      [
+       7.67,
+       -8.02
+      ],
+      [
+       9.65,
+       -12.79
+      ],
+      [
+       9.65,
+       8.95
+      ],
+      [
+       6.05,
+       8.49
+      ],
+      [
+       1.74,
+       8.25
+      ],
+      [
+       -4.65,
+       8.37
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 25.69,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "adjustable nose pads stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Adjustable Nosepads, Custom engraving, High Rx)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "not listed",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "pad arms with pads (gold)",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 785, left 817"
+   },
+   "pad_type": {
+    "value": "adjustable pads on pad arms",
+    "unit": null,
+    "source": "SELLER (stated) + BY-EYE LOOK (agrees)"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -11.41,
+       3.96
+      ],
+      [
+       -11.41,
+       -20.73
+      ],
+      [
+       -9.9,
+       -17.24
+      ],
+      [
+       -9.67,
+       -17.0
+      ],
+      [
+       -9.55,
+       -17.24
+      ],
+      [
+       -7.8,
+       -14.79
+      ],
+      [
+       -7.69,
+       -14.33
+      ],
+      [
+       -7.45,
+       -14.33
+      ],
+      [
+       -7.34,
+       -14.09
+      ],
+      [
+       -7.57,
+       -13.98
+      ],
+      [
+       -6.64,
+       -12.93
+      ],
+      [
+       -6.64,
+       -12.7
+      ],
+      [
+       -6.64,
+       -12.93
+      ],
+      [
+       -7.45,
+       -13.74
+      ],
+      [
+       -8.15,
+       -14.91
+      ],
+      [
+       -8.39,
+       -14.91
+      ],
+      [
+       -8.62,
+       -15.49
+      ],
+      [
+       -8.97,
+       -15.72
+      ],
+      [
+       -9.08,
+       -15.37
+      ],
+      [
+       -7.22,
+       -12.93
+      ],
+      [
+       -7.22,
+       -12.0
+      ],
+      [
+       -6.99,
+       -11.41
+      ],
+      [
+       -6.76,
+       -11.18
+      ],
+      [
+       -6.41,
+       -11.18
+      ],
+      [
+       -6.87,
+       -11.06
+      ],
+      [
+       -7.22,
+       -11.3
+      ],
+      [
+       -7.92,
+       -12.35
+      ],
+      [
+       -8.15,
+       -12.23
+      ],
+      [
+       -7.22,
+       -6.52
+      ],
+      [
+       -7.34,
+       -5.36
+      ],
+      [
+       -8.04,
+       -3.49
+      ],
+      [
+       -7.92,
+       -2.45
+      ],
+      [
+       -7.57,
+       -1.75
+      ],
+      [
+       -6.76,
+       -0.93
+      ],
+      [
+       -5.94,
+       -0.58
+      ],
+      [
+       -4.19,
+       -0.23
+      ],
+      [
+       -1.51,
+       0.0
+      ],
+      [
+       1.51,
+       0.0
+      ],
+      [
+       4.89,
+       -0.35
+      ],
+      [
+       6.41,
+       -0.7
+      ],
+      [
+       7.69,
+       -1.75
+      ],
+      [
+       8.04,
+       -2.56
+      ],
+      [
+       8.04,
+       -3.96
+      ],
+      [
+       7.45,
+       -5.24
+      ],
+      [
+       7.34,
+       -6.76
+      ],
+      [
+       8.27,
+       -12.23
+      ],
+      [
+       7.8,
+       -12.23
+      ],
+      [
+       6.99,
+       -11.06
+      ],
+      [
+       6.52,
+       -11.3
+      ],
+      [
+       6.99,
+       -11.3
+      ],
+      [
+       7.34,
+       -12.11
+      ],
+      [
+       7.1,
+       -12.58
+      ],
+      [
+       8.15,
+       -14.21
+      ],
+      [
+       9.2,
+       -15.37
+      ],
+      [
+       9.2,
+       -15.84
+      ],
+      [
+       9.08,
+       -15.96
+      ],
+      [
+       8.85,
+       -15.49
+      ],
+      [
+       8.5,
+       -15.37
+      ],
+      [
+       8.5,
+       -15.02
+      ],
+      [
+       6.99,
+       -13.28
+      ],
+      [
+       6.64,
+       -12.58
+      ],
+      [
+       6.64,
+       -12.81
+      ],
+      [
+       7.92,
+       -14.91
+      ],
+      [
+       9.55,
+       -16.89
+      ],
+      [
+       9.55,
+       -17.24
+      ],
+      [
+       9.78,
+       -16.89
+      ],
+      [
+       10.48,
+       -18.64
+      ],
+      [
+       11.53,
+       -20.73
+      ],
+      [
+       11.53,
+       3.96
+      ],
+      [
+       10.37,
+       3.38
+      ],
+      [
+       8.97,
+       3.38
+      ],
+      [
+       7.45,
+       3.84
+      ],
+      [
+       5.47,
+       3.96
+      ],
+      [
+       -5.24,
+       3.96
+      ],
+      [
+       -7.45,
+       3.84
+      ],
+      [
+       -8.85,
+       3.38
+      ],
+      [
+       -10.25,
+       3.38
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 34.36,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   },
+   "pad_position_right": {
+    "value": [
+     -7.9,
+     -13.8
+    ],
+    "unit": "mm (front frame)",
+    "source": "FRONT-VIEW PROJECTED ESTIMATE (detector-v2 piece centroid, location checked by eye; front lens-anchor scale; pads stand behind the front plane, depth and perspective uncorrected)"
+   },
+   "pad_position_left": {
+    "value": [
+     7.91,
+     -13.52
+    ],
+    "unit": "mm (front frame)",
+    "source": "FRONT-VIEW PROJECTED ESTIMATE (detector-v2 piece centroid, location checked by eye; front lens-anchor scale; pads stand behind the front plane, depth and perspective uncorrected)"
+   },
+   "pad_size": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (the front view shows the pads nearly edge-on)"
+   }
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Custom engraving, High Rx, Universal Bridge Fit)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 707, left 387"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       10.72,
+       9.68
+      ],
+      [
+       7.69,
+       8.86
+      ],
+      [
+       3.96,
+       7.58
+      ],
+      [
+       0.82,
+       6.99
+      ],
+      [
+       -0.93,
+       6.99
+      ],
+      [
+       -3.26,
+       7.34
+      ],
+      [
+       -8.28,
+       8.86
+      ],
+      [
+       -10.84,
+       9.44
+      ],
+      [
+       -10.84,
+       -18.77
+      ],
+      [
+       -8.51,
+       -13.76
+      ],
+      [
+       -7.23,
+       -10.37
+      ],
+      [
+       -5.25,
+       -4.2
+      ],
+      [
+       -4.31,
+       -2.1
+      ],
+      [
+       -3.26,
+       -0.93
+      ],
+      [
+       -2.33,
+       -0.35
+      ],
+      [
+       -1.05,
+       0.0
+      ],
+      [
+       1.05,
+       0.0
+      ],
+      [
+       2.33,
+       -0.35
+      ],
+      [
+       3.15,
+       -0.82
+      ],
+      [
+       4.2,
+       -1.98
+      ],
+      [
+       4.9,
+       -3.38
+      ],
+      [
+       8.51,
+       -14.45
+      ],
+      [
+       10.72,
+       -19.35
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 29.03,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Extended Fit, Custom engraving, High Rx, Universal Bridge Fit)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 0, left 0"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -8.68,
+       10.42
+      ],
+      [
+       -8.68,
+       -14.89
+      ],
+      [
+       -6.57,
+       -9.55
+      ],
+      [
+       -5.33,
+       -5.58
+      ],
+      [
+       -5.09,
+       -4.22
+      ],
+      [
+       -4.47,
+       -2.6
+      ],
+      [
+       -3.6,
+       -1.36
+      ],
+      [
+       -2.73,
+       -0.62
+      ],
+      [
+       -0.99,
+       0.0
+      ],
+      [
+       0.87,
+       0.0
+      ],
+      [
+       1.98,
+       -0.25
+      ],
+      [
+       3.1,
+       -0.87
+      ],
+      [
+       4.22,
+       -2.11
+      ],
+      [
+       5.09,
+       -4.09
+      ],
+      [
+       6.08,
+       -7.94
+      ],
+      [
+       8.68,
+       -14.76
+      ],
+      [
+       8.68,
+       10.42
+      ],
+      [
+       4.84,
+       9.3
+      ],
+      [
+       0.74,
+       8.93
+      ],
+      [
+       -4.96,
+       9.3
+      ],
+      [
+       -7.94,
+       10.05
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 33.0,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "nose-v1",
+   "what_this_is_not": "not a measured nose pad: no pad size, angle or contact surface is measured",
+   "seller": {
+    "pad_text": {
+     "value": "not stated",
+     "unit": null,
+     "source": "SELLER (Zenni Feature line: Custom engraving, Universal Bridge Fit)"
+    },
+    "nosepads_tag": {
+     "value": "not applicable",
+     "unit": null,
+     "source": "Zenni has no such tag"
+    },
+    "fit_label": {
+     "value": "Universal Bridge Fit",
+     "unit": null,
+     "source": "SELLER (fit label as written; says nothing about pad construction)"
+    }
+   },
+   "photo_look": {
+    "value": "moulded nose rest, no pad arms",
+    "unit": null,
+    "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)"
+   },
+   "photo_detection_diagnostic": {
+    "value": "diagnostic only",
+    "unit": null,
+    "source": "AUTOMATIC v2 (failed: fires on frame shine and coloured frames; research/18-nose-pads.md 7) pieces px: right 840, left 871"
+   },
+   "pad_type": {
+    "value": "integrated (moulded into the front)",
+    "unit": null,
+    "source": "BY-EYE LOOK (look-29.json, not automatic); seller pad type not stated"
+   },
+   "references_from_front": {
+    "bridge_outline_mm": {
+     "value": [
+      [
+       -9.05,
+       10.32
+      ],
+      [
+       -9.05,
+       -11.13
+      ],
+      [
+       -6.03,
+       -4.52
+      ],
+      [
+       -5.91,
+       -3.94
+      ],
+      [
+       -4.75,
+       -1.86
+      ],
+      [
+       -3.71,
+       -0.81
+      ],
+      [
+       -2.2,
+       -0.12
+      ],
+      [
+       -1.51,
+       0.0
+      ],
+      [
+       2.09,
+       -0.12
+      ],
+      [
+       3.59,
+       -0.81
+      ],
+      [
+       4.64,
+       -1.86
+      ],
+      [
+       5.8,
+       -3.94
+      ],
+      [
+       5.8,
+       -4.29
+      ],
+      [
+       8.93,
+       -11.13
+      ],
+      [
+       8.93,
+       10.32
+      ],
+      [
+       4.17,
+       8.7
+      ],
+      [
+       0.23,
+       8.0
+      ],
+      [
+       -1.74,
+       8.12
+      ],
+      [
+       -3.36,
+       8.47
+      ],
+      [
+       -6.96,
+       9.51
+      ]
+     ],
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    },
+    "nose_rest_point_mm": {
+     "value": [
+      0.0,
+      0.0
+     ],
+     "unit": "mm",
+     "source": "origin"
+    },
+    "bridge_height_above_lens_bottom": {
+     "value": 27.6,
+     "unit": "mm",
+     "source": "LENS ANCHOR"
+    }
+   },
+   "bridge_contour_note": "the front's bridge outline is a FRONT-VIEW contour, not the surface that touches the nose",
+   "contact_surface": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (moulded pad flares sit behind the rim; no calibrated or top view)"
+   },
+   "pad_angles_and_standoff": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (no top view; part 7 depth and curve)"
+   }
+  }
+ ]
+}

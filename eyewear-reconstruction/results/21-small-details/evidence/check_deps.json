@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-17",
+ "rules": "scripts/21-small-details/check_deps.py docstring",
+ "R1": {
+  "data_check.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  },
+  "page_context.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  },
+  "zoom_side_print.py": {
+   "files": 38,
+   "all_same": true,
+   "changed": []
+  },
+  "compare_print.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  },
+  "zoom_inside_front.py": {
+   "files": 73,
+   "all_same": true,
+   "changed": []
+  },
+  "build_details.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  },
+  "details_counts.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  }
+ },
+ "R2": {
+  "results/13-front/front-29.json": "c7e3f05774e6c89b32f9b1baff78fb23f52b031a5a44213daf327090e7b75ed2",
+  "results/14-hinge/hinge-29.json": "5e4001fc34505dfe18c15f2873db4f9d4828a78c61413ce8a99d8389b7650aa9",
+  "results/21-small-details/page_context.json": "65812e92b52ec1e33d5dad50fe7728749fe5783bf66a8a6dff0e8f816a600c30",
+  "results/21-small-details/temple-print-observed.json": "ddd748b39af573bef0f0c1f5a32fad157e783f3187d7797569a59fc8ee9d231e",
+  "results/21-small-details/details-observed.json": "c3031c4224f4aafecf86f4b0768ed647d0baf091a323b370aaef45138a50b8be",
+  "shop sizes.json files (count)": 29,
+  "details-29.json": "aebe8237ed45fcde6c78c579875793842038fd51d06fafa86ee198d5332917a0"
+ },
+ "R3": {
+  "changed_frame": "Aura",
+  "failed_tests": [
+   "H06",
+   "G05",
+   "S03"
+  ],
+  "G05_caught": true
+ },
+ "R4": {
+  "summary": "86 of 86 passed -> ACCEPTED",
+  "failed": []
+ },
+ "all_pass": true
+}

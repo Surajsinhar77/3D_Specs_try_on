@@ -1,0 +1,14 @@
+{
+ "note": "Warnings and per-spec repairs allowed ONLY if listed here. A new, unlisted one fails the run. Each entry: key, spec, added, reason, evidence. Remove an entry when a general rule fixes it.",
+ "exceptions": [
+  {"key": "lens_estimate_mirror", "spec": "Surrey", "added": "2026-12-14", "reason": "left lens: arm crossed the whole opening; replaced by right lens mirrored", "evidence": "research/12-lens.md 6.4"},
+  {"key": "lens_override", "spec": "Romy", "added": "2026-12-15", "reason": "right lens: far arm on the nose side; lower nose-side quarter repaired", "evidence": "research/12-lens.md 10"},
+  {"key": "front_12b_negative", "spec": "Bristol", "added": "2026-12-15", "reason": "up-down inset negative (visible opening taller than seller B)", "evidence": "research/13-front.md 10, 11"},
+  {"key": "front_12b_negative", "spec": "Emory", "added": "2026-12-15", "reason": "same", "evidence": "research/13-front.md 11"},
+  {"key": "front_12b_negative", "spec": "Gaston", "added": "2026-12-15", "reason": "same", "evidence": "research/13-front.md 11"},
+  {"key": "front_12b_negative", "spec": "Kenneth", "added": "2026-12-15", "reason": "same", "evidence": "research/13-front.md 11"},
+  {"key": "front_12b_negative", "spec": "Spencer", "added": "2026-12-15", "reason": "same", "evidence": "research/13-front.md 11"},
+  {"key": "front_12b_negative", "spec": "Tower", "added": "2026-12-15", "reason": "same", "evidence": "research/13-front.md 11"},
+  {"key": "front_19_mismatch", "spec": "*see snapshot*", "added": "2026-12-15", "reason": "x/y mismatch over 3% is a warning; the accepted list of 11 specs is in snapshots/front.json", "evidence": "research/13-front.md 11"}
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-17",
+ "rules": "scripts/22-final-check/exp_weight.py docstring (fixed before the run)",
+ "n": 15,
+ "mae_prediction_g": 2.17,
+ "mae_baseline_median_g": 3.4,
+ "baseline_median_g": 20.0,
+ "spearman": 0.838,
+ "mean_signed_error_g": -0.94,
+ "pass": true,
+ "rows": [
+  {
+   "spec": "Aura",
+   "A": 50.0,
+   "B": 41.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 4386.2,
+   "lens_areas_mm2": [
+    1665.1,
+    1676.1
+   ],
+   "front_area_mm2": 1045.1,
+   "depth_mm": 5.0,
+   "L": 140.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 5.23,
+   "v_temple_cm3": 6.99,
+   "pred_g": 18.1,
+   "pred_lo_g": 17.0,
+   "pred_hi_g": 19.4,
+   "seller_g": 17.0
+  },
+  {
+   "spec": "Botanist",
+   "A": 52.0,
+   "B": 38.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 4248.5,
+   "lens_areas_mm2": [
+    1649.9,
+    1667.6
+   ],
+   "front_area_mm2": 931.0,
+   "depth_mm": 5.0,
+   "L": 145.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 4.65,
+   "v_temple_cm3": 7.24,
+   "pred_g": 17.7,
+   "pred_lo_g": 16.6,
+   "pred_hi_g": 18.9,
+   "seller_g": 15.0
+  },
+  {
+   "spec": "Bristol",
+   "A": 54.0,
+   "B": 39.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 4648.6,
+   "lens_areas_mm2": [
+    1761.4,
+    1759.6
+   ],
+   "front_area_mm2": 1127.5,
+   "depth_mm": 5.0,
+   "L": 140.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 5.64,
+   "v_temple_cm3": 6.99,
+   "pred_g": 18.7,
+   "pred_lo_g": 17.5,
+   "pred_hi_g": 19.9,
+   "seller_g": 20.0
+  },
+  {
+   "spec": "Effect",
+   "A": 54.0,
+   "B": 44.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5191.0,
+   "lens_areas_mm2": [
+    1961.7,
+    1960.7
+   ],
+   "front_area_mm2": 1268.6,
+   "depth_mm": 5.0,
+   "L": 145.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 6.34,
+   "v_temple_cm3": 7.24,
+   "pred_g": 19.9,
+   "pred_lo_g": 18.7,
+   "pred_hi_g": 21.2,
+   "seller_g": 18.0
+  },
+  {
+   "spec": "Emory",
+   "A": 52.0,
+   "B": 33.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 4274.9,
+   "lens_areas_mm2": [
+    1486.6,
+    1488.1
+   ],
+   "front_area_mm2": 1300.1,
+   "depth_mm": 5.0,
+   "L": 140.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 6.5,
+   "v_temple_cm3": 6.99,
+   "pred_g": 19.8,
+   "pred_lo_g": 18.6,
+   "pred_hi_g": 21.1,
+   "seller_g": 22.0
+  },
+  {
+   "spec": "Finn",
+   "A": 55.0,
+   "B": 45.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5210.3,
+   "lens_areas_mm2": [
+    2091.1,
+    2083.8
+   ],
+   "front_area_mm2": 1035.4,
+   "depth_mm": 5.0,
+   "L": 148.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 5.18,
+   "v_temple_cm3": 7.39,
+   "pred_g": 18.6,
+   "pred_lo_g": 17.5,
+   "pred_hi_g": 19.8,
+   "seller_g": 18.0
+  },
+  {
+   "spec": "Francisco",
+   "A": 55.0,
+   "B": 43.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5050.5,
+   "lens_areas_mm2": [
+    2013.2,
+    2015.5
+   ],
+   "front_area_mm2": 1021.8,
+   "depth_mm": 5.0,
+   "L": 145.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 5.11,
+   "v_temple_cm3": 7.24,
+   "pred_g": 18.3,
+   "pred_lo_g": 17.2,
+   "pred_hi_g": 19.5,
+   "seller_g": 17.0
+  },
+  {
+   "spec": "Gaston",
+   "A": 58.0,
+   "B": 52.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 6730.0,
+   "lens_areas_mm2": [
+    2599.6,
+    2585.1
+   ],
+   "front_area_mm2": 1545.3,
+   "depth_mm": 5.0,
+   "L": 150.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 7.73,
+   "v_temple_cm3": 7.49,
+   "pred_g": 22.0,
+   "pred_lo_g": 20.8,
+   "pred_hi_g": 23.4,
+   "seller_g": 22.0
+  },
+  {
+   "spec": "Kenneth",
+   "A": 54.0,
+   "B": 47.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5956.4,
+   "lens_areas_mm2": [
+    2099.4,
+    2093.6
+   ],
+   "front_area_mm2": 1763.3,
+   "depth_mm": 5.0,
+   "L": 148.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 8.82,
+   "v_temple_cm3": 7.39,
+   "pred_g": 23.3,
+   "pred_lo_g": 22.1,
+   "pred_hi_g": 24.7,
+   "seller_g": 25.0
+  },
+  {
+   "spec": "Mandi",
+   "A": 52.0,
+   "B": 32.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 3813.6,
+   "lens_areas_mm2": [
+    1443.0,
+    1435.6
+   ],
+   "front_area_mm2": 934.9,
+   "depth_mm": 5.0,
+   "L": 140.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 4.67,
+   "v_temple_cm3": 6.99,
+   "pred_g": 17.4,
+   "pred_lo_g": 16.3,
+   "pred_hi_g": 18.6,
+   "seller_g": 19.0
+  },
+  {
+   "spec": "Morla",
+   "A": 48.0,
+   "B": 41.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5004.1,
+   "lens_areas_mm2": [
+    1553.1,
+    1569.1
+   ],
+   "front_area_mm2": 1881.9,
+   "depth_mm": 5.0,
+   "L": 145.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 9.41,
+   "v_temple_cm3": 7.24,
+   "pred_g": 23.9,
+   "pred_lo_g": 22.6,
+   "pred_hi_g": 25.3,
+   "seller_g": 33.0
+  },
+  {
+   "spec": "Pacific",
+   "A": 53.0,
+   "B": 39.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 4651.5,
+   "lens_areas_mm2": [
+    1751.1,
+    1753.7
+   ],
+   "front_area_mm2": 1146.8,
+   "depth_mm": 5.0,
+   "L": 145.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 5.73,
+   "v_temple_cm3": 7.24,
+   "pred_g": 19.1,
+   "pred_lo_g": 18.0,
+   "pred_hi_g": 20.4,
+   "seller_g": 22.0
+  },
+  {
+   "spec": "Romy",
+   "A": 49.0,
+   "B": 41.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5251.4,
+   "lens_areas_mm2": [
+    1663.5,
+    1668.7
+   ],
+   "front_area_mm2": 1919.2,
+   "depth_mm": 5.0,
+   "L": 150.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 9.6,
+   "v_temple_cm3": 7.49,
+   "pred_g": 24.5,
+   "pred_lo_g": 23.2,
+   "pred_hi_g": 25.9,
+   "seller_g": 29.0
+  },
+  {
+   "spec": "Surrey",
+   "A": 54.0,
+   "B": 40.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 4546.6,
+   "lens_areas_mm2": [
+    1726.7,
+    1726.7
+   ],
+   "front_area_mm2": 1093.2,
+   "depth_mm": 5.0,
+   "L": 140.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 5.47,
+   "v_temple_cm3": 6.99,
+   "pred_g": 18.4,
+   "pred_lo_g": 17.3,
+   "pred_hi_g": 19.7,
+   "seller_g": 18.0
+  },
+  {
+   "spec": "Tower",
+   "A": 53.0,
+   "B": 44.0,
+   "uv_range": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "outer_area_mm2": 5330.9,
+   "lens_areas_mm2": [
+    1945.1,
+    1950.2
+   ],
+   "front_area_mm2": 1435.6,
+   "depth_mm": 5.0,
+   "L": 148.0,
+   "temple_h_mm": 6.24,
+   "temple_h_label": "GUESS",
+   "t_mm": 4.0,
+   "v_front_cm3": 7.18,
+   "v_temple_cm3": 7.39,
+   "pred_g": 21.2,
+   "pred_lo_g": 20.0,
+   "pred_hi_g": 22.5,
+   "seller_g": 20.0
+  }
+ ]
+}

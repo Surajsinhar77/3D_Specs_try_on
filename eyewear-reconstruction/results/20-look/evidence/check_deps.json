@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-17",
+ "rules": "scripts/20-look/check_deps.py docstring",
+ "R1": {
+  "data_check.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  },
+  "exp_feasibility.py": {
+   "files": 2,
+   "all_same": true,
+   "changed": []
+  },
+  "exp_colour_counter.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  },
+  "zoom_look.py": {
+   "files": 29,
+   "all_same": true,
+   "changed": []
+  },
+  "build_look.py": {
+   "files": 1,
+   "all_same": true,
+   "changed": []
+  }
+ },
+ "R2": {
+  "results/13-front/front-29.json": "c7e3f05774e6c89b32f9b1baff78fb23f52b031a5a44213daf327090e7b75ed2",
+  "results/20-look/look-observed-29.json": "e7d3168991eb445c7a6f71144deda887324afffcd13ff56b5d066209702cd50b",
+  "results/20-look/render-presets.json": "ed459bc7c9154dbadf1d3d3ea3f743f74468dd84a4bdd8f302d60b8251800c7a",
+  "results/20-look/exp/exp_colour_counter.json": "ab438800dd00238b8cc09ab799a2b0ccea96b0374af3c000b4084e6db9adf8e4",
+  "shop sizes.json files (count)": 29
+ },
+ "R3": {
+  "refused": true,
+  "look-29.json untouched": true,
+  "counter file restored": true
+ },
+ "R4": {
+  "summary": "79 of 79 passed -> ACCEPTED",
+  "failed": []
+ },
+ "all_pass": true
+}

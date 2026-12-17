@@ -90,3 +90,13 @@ project:
 
 
 **Read first (2026-12-14):** `docs/05-ROOT-CAUSE-OF-FAILURE.md`: why items 10 and 11 failed (Claude expected mm from photos), the wrong assumptions, each point's success or fail, and the rules from now on.
+
+**Lens research (2026-12-14):** `research/12-lens.md`: lens input, expected output, judging and steps; updated as tests run. Plan only until the owner's word.
+
+**Gold reference (2026-12-14):** `research/12-lens.md` section 9 (formulas and learnings). Read it before R&D on any new component or new data set.
+
+**Scale lessons (2026-12-15):** `docs/06-SCALE-LESSONS.md`: rules for 3M+ specs and the lens/front mistakes with evidence. Read before every new component.
+
+**Test suite (2026-12-15):** `tests/run_all.py`: all tests of all parts must pass before any change is accepted. See `tests/README.md`.
+
+**Parts done (2026-12-15):** lens `research/12-lens.md` (results/12-lens/lens-29.json); front `research/13-front.md` (results/13-front/front-29.json); hinge `research/14-hinge.md`, read its section 0 first (results/14-hinge/hinge-29.json; accepted as PROVISIONAL, not measured). Part order: `docs/06-SCALE-LESSONS.md` section E.

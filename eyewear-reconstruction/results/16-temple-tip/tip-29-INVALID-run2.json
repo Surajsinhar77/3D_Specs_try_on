@@ -1,0 +1,6893 @@
+{
+ "schema": "tip-v1",
+ "count": 29,
+ "rules": "research/16-temple-tip.md section 8",
+ "temple_file": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\15-temple\\temple-29.json",
+ "records": [
+  {
+   "spec": "Aura",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.21,
+       4.48,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.21,
+       -20.36,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.65,
+       4.8,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.65,
+       -20.04,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Botanist",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -65.84,
+       7.85,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -65.84,
+       -17.88,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       64.45,
+       6.65,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       64.45,
+       -19.08,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Bristol",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.65,
+       6.3,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.65,
+       -18.54,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.4,
+       6.17,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.4,
+       -18.67,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Effect",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -66.23,
+       -8.56,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -66.23,
+       -34.29,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.3,
+       -8.81,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.3,
+       -34.54,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Emory",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -65.44,
+       3.87,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -65.44,
+       -20.97,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.51,
+       3.87,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.51,
+       -20.97,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Finn",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.32,
+       4.46,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.32,
+       -21.8,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.62,
+       5.03,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.62,
+       -21.23,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Firefly",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.47,
+       3.04,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.47,
+       -22.87,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.53,
+       2.68,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.53,
+       -23.23,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Francisco",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.15,
+       6.73,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.15,
+       -19.0,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.16,
+       6.96,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.16,
+       -18.77,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Gaston",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -73.94,
+       0.52,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -73.94,
+       -26.1,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       74.49,
+       0.85,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       74.49,
+       -25.77,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Hubris",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.2,
+       7.02,
+       91.86
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.2,
+       -17.29,
+       135.71
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.14,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.86,
+       6.4,
+       91.86
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.86,
+       -17.91,
+       135.71
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.14,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Jasmine",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -59.92,
+       7.75,
+       90.59
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -59.92,
+       -16.2,
+       133.8
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.41,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       60.11,
+       7.79,
+       90.59
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       60.11,
+       -16.16,
+       133.8
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.41,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Kenneth",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -69.63,
+       8.89,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -69.63,
+       -17.37,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       68.58,
+       9.04,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       68.58,
+       -17.22,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Mandi",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.31,
+       -1.01,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.31,
+       -25.85,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.44,
+       0.25,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.44,
+       -24.59,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Morla",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -64.37,
+       4.3,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -64.37,
+       -21.43,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       64.74,
+       3.98,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       64.74,
+       -21.75,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "November",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -60.65,
+       5.89,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -60.65,
+       -18.95,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       61.41,
+       6.18,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       61.41,
+       -18.66,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Pacific",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.92,
+       7.52,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.92,
+       -18.21,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.23,
+       7.96,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.23,
+       -17.77,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Romy",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -68.79,
+       9.74,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -68.79,
+       -16.88,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.31,
+       9.8,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.31,
+       -16.82,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Spencer",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -68.92,
+       3.68,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -68.92,
+       -22.58,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       69.09,
+       3.51,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       69.09,
+       -22.75,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Surrey",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -64.57,
+       2.38,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -64.57,
+       -22.46,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       64.57,
+       1.73,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       64.57,
+       -23.11,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Suze",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -64.97,
+       3.78,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -64.97,
+       -21.95,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.31,
+       3.69,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.31,
+       -22.04,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Tower",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.31,
+       7.97,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.31,
+       -18.29,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.31,
+       7.97,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.31,
+       -18.29,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "not visible",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 0.4 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.0,
+       6.75,
+       93.66
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.0,
+       -21.16,
+       140.29
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.34,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 30.9,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.0,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 0.0,
+       "edge_up_norm": 0.0,
+       "edge_down_norm": 0.0,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 8.25,
+       "edge_up_norm": 0.54,
+       "edge_down_norm": 0.492,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.074,
+       "thickness_mm": 4.06,
+       "edge_up_norm": 0.246,
+       "edge_down_norm": 0.262,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.11,
+       "thickness_mm": 4.32,
+       "edge_up_norm": 0.262,
+       "edge_down_norm": 0.278,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.147,
+       "thickness_mm": 4.76,
+       "edge_up_norm": 0.286,
+       "edge_down_norm": 0.31,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.184,
+       "thickness_mm": 4.95,
+       "edge_up_norm": 0.294,
+       "edge_down_norm": 0.325,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.221,
+       "thickness_mm": 5.39,
+       "edge_up_norm": 0.325,
+       "edge_down_norm": 0.349,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.258,
+       "thickness_mm": 5.77,
+       "edge_up_norm": 0.341,
+       "edge_down_norm": 0.381,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.294,
+       "thickness_mm": 6.03,
+       "edge_up_norm": 0.357,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.331,
+       "thickness_mm": 6.28,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.421,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.368,
+       "thickness_mm": 6.54,
+       "edge_up_norm": 0.381,
+       "edge_down_norm": 0.437,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.405,
+       "thickness_mm": 6.79,
+       "edge_up_norm": 0.405,
+       "edge_down_norm": 0.444,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.442,
+       "thickness_mm": 6.92,
+       "edge_up_norm": 0.413,
+       "edge_down_norm": 0.452,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.478,
+       "thickness_mm": 7.11,
+       "edge_up_norm": 0.421,
+       "edge_down_norm": 0.468,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.515,
+       "thickness_mm": 7.36,
+       "edge_up_norm": 0.429,
+       "edge_down_norm": 0.492,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.552,
+       "thickness_mm": 7.68,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.508,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.589,
+       "thickness_mm": 7.74,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.516,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.626,
+       "thickness_mm": 8.06,
+       "edge_up_norm": 0.492,
+       "edge_down_norm": 0.516,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.662,
+       "thickness_mm": 8.31,
+       "edge_up_norm": 0.532,
+       "edge_down_norm": 0.508,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.699,
+       "thickness_mm": 8.38,
+       "edge_up_norm": 0.556,
+       "edge_down_norm": 0.492,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.736,
+       "thickness_mm": 8.0,
+       "edge_up_norm": 0.548,
+       "edge_down_norm": 0.452,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.773,
+       "thickness_mm": 7.23,
+       "edge_up_norm": 0.524,
+       "edge_down_norm": 0.381,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.81,
+       "thickness_mm": 5.77,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.357,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.847,
+       "thickness_mm": 5.9,
+       "edge_up_norm": 0.381,
+       "edge_down_norm": 0.357,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.883,
+       "thickness_mm": 5.9,
+       "edge_up_norm": 0.397,
+       "edge_down_norm": 0.341,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.92,
+       "thickness_mm": 5.46,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.317,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.957,
+       "thickness_mm": 4.32,
+       "edge_up_norm": 0.294,
+       "edge_down_norm": 0.246,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 0.994,
+       "thickness_mm": 3.24,
+       "edge_up_norm": 0.222,
+       "edge_down_norm": 0.183,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.127 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.0,
+       6.75,
+       93.66
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.0,
+       -21.16,
+       140.29
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.34,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 30.9,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.0,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 0.0,
+       "edge_up_norm": 0.0,
+       "edge_down_norm": 0.0,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 8.25,
+       "edge_up_norm": 0.54,
+       "edge_down_norm": 0.492,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.074,
+       "thickness_mm": 4.06,
+       "edge_up_norm": 0.246,
+       "edge_down_norm": 0.262,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.11,
+       "thickness_mm": 4.32,
+       "edge_up_norm": 0.262,
+       "edge_down_norm": 0.278,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.147,
+       "thickness_mm": 4.76,
+       "edge_up_norm": 0.286,
+       "edge_down_norm": 0.31,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.184,
+       "thickness_mm": 4.95,
+       "edge_up_norm": 0.294,
+       "edge_down_norm": 0.325,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.221,
+       "thickness_mm": 5.39,
+       "edge_up_norm": 0.325,
+       "edge_down_norm": 0.349,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.258,
+       "thickness_mm": 5.77,
+       "edge_up_norm": 0.341,
+       "edge_down_norm": 0.381,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.294,
+       "thickness_mm": 6.03,
+       "edge_up_norm": 0.357,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.331,
+       "thickness_mm": 6.28,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.421,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.368,
+       "thickness_mm": 6.54,
+       "edge_up_norm": 0.381,
+       "edge_down_norm": 0.437,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.405,
+       "thickness_mm": 6.79,
+       "edge_up_norm": 0.405,
+       "edge_down_norm": 0.444,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.442,
+       "thickness_mm": 6.92,
+       "edge_up_norm": 0.413,
+       "edge_down_norm": 0.452,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.478,
+       "thickness_mm": 7.11,
+       "edge_up_norm": 0.421,
+       "edge_down_norm": 0.468,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.515,
+       "thickness_mm": 7.36,
+       "edge_up_norm": 0.429,
+       "edge_down_norm": 0.492,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.552,
+       "thickness_mm": 7.68,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.508,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.589,
+       "thickness_mm": 7.74,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.516,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.626,
+       "thickness_mm": 8.06,
+       "edge_up_norm": 0.492,
+       "edge_down_norm": 0.516,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.662,
+       "thickness_mm": 8.31,
+       "edge_up_norm": 0.532,
+       "edge_down_norm": 0.508,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.699,
+       "thickness_mm": 8.38,
+       "edge_up_norm": 0.556,
+       "edge_down_norm": 0.492,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.736,
+       "thickness_mm": 8.0,
+       "edge_up_norm": 0.548,
+       "edge_down_norm": 0.452,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.773,
+       "thickness_mm": 7.23,
+       "edge_up_norm": 0.524,
+       "edge_down_norm": 0.381,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.81,
+       "thickness_mm": 5.77,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.357,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.847,
+       "thickness_mm": 5.9,
+       "edge_up_norm": 0.381,
+       "edge_down_norm": 0.357,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.883,
+       "thickness_mm": 5.9,
+       "edge_up_norm": 0.397,
+       "edge_down_norm": 0.341,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.92,
+       "thickness_mm": 5.46,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.317,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.957,
+       "thickness_mm": 4.32,
+       "edge_up_norm": 0.294,
+       "edge_down_norm": 0.246,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 0.994,
+       "thickness_mm": 3.24,
+       "edge_up_norm": 0.222,
+       "edge_down_norm": 0.183,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.127 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "not visible",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 4.3 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -66.5,
+       5.37,
+       96.42
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -66.5,
+       -17.44,
+       139.31
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 48.58,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 6.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 7.3,
+       "edge_up_norm": 0.721,
+       "edge_down_norm": 0.356,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.041,
+       "thickness_mm": 4.95,
+       "edge_up_norm": 0.375,
+       "edge_down_norm": 0.356,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.082,
+       "thickness_mm": 4.56,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.327,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.124,
+       "thickness_mm": 3.91,
+       "edge_up_norm": 0.308,
+       "edge_down_norm": 0.269,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.165,
+       "thickness_mm": 3.45,
+       "edge_up_norm": 0.26,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.206,
+       "thickness_mm": 3.71,
+       "edge_up_norm": 0.25,
+       "edge_down_norm": 0.298,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.247,
+       "thickness_mm": 4.17,
+       "edge_up_norm": 0.279,
+       "edge_down_norm": 0.337,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.288,
+       "thickness_mm": 4.69,
+       "edge_up_norm": 0.327,
+       "edge_down_norm": 0.365,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.329,
+       "thickness_mm": 4.82,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.365,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.371,
+       "thickness_mm": 5.08,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.385,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.412,
+       "thickness_mm": 5.41,
+       "edge_up_norm": 0.385,
+       "edge_down_norm": 0.413,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.453,
+       "thickness_mm": 5.6,
+       "edge_up_norm": 0.394,
+       "edge_down_norm": 0.433,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.494,
+       "thickness_mm": 5.74,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.442,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.535,
+       "thickness_mm": 6.13,
+       "edge_up_norm": 0.433,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.576,
+       "thickness_mm": 6.45,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.5,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.618,
+       "thickness_mm": 6.65,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.51,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.659,
+       "thickness_mm": 6.97,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.558,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.7,
+       "thickness_mm": 7.3,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.606,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.741,
+       "thickness_mm": 7.76,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.692,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.782,
+       "thickness_mm": 7.43,
+       "edge_up_norm": 0.683,
+       "edge_down_norm": 0.413,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.823,
+       "thickness_mm": 5.67,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.433,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.865,
+       "thickness_mm": 5.87,
+       "edge_up_norm": 0.413,
+       "edge_down_norm": 0.452,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.906,
+       "thickness_mm": 6.13,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.5,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.947,
+       "thickness_mm": 6.65,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.51,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.988,
+       "thickness_mm": 5.74,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.5,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 1.029,
+       "thickness_mm": 2.93,
+       "edge_up_norm": 0.125,
+       "edge_down_norm": 0.308,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.130 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       66.5,
+       5.36,
+       96.42
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       66.5,
+       -17.45,
+       139.31
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 48.58,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 6.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 7.3,
+       "edge_up_norm": 0.721,
+       "edge_down_norm": 0.356,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.041,
+       "thickness_mm": 4.95,
+       "edge_up_norm": 0.375,
+       "edge_down_norm": 0.356,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.082,
+       "thickness_mm": 4.56,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.327,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.124,
+       "thickness_mm": 3.91,
+       "edge_up_norm": 0.308,
+       "edge_down_norm": 0.269,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.165,
+       "thickness_mm": 3.45,
+       "edge_up_norm": 0.26,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.206,
+       "thickness_mm": 3.71,
+       "edge_up_norm": 0.25,
+       "edge_down_norm": 0.298,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.247,
+       "thickness_mm": 4.17,
+       "edge_up_norm": 0.279,
+       "edge_down_norm": 0.337,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.288,
+       "thickness_mm": 4.69,
+       "edge_up_norm": 0.327,
+       "edge_down_norm": 0.365,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.329,
+       "thickness_mm": 4.82,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.365,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.371,
+       "thickness_mm": 5.08,
+       "edge_up_norm": 0.365,
+       "edge_down_norm": 0.385,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.412,
+       "thickness_mm": 5.41,
+       "edge_up_norm": 0.385,
+       "edge_down_norm": 0.413,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.453,
+       "thickness_mm": 5.6,
+       "edge_up_norm": 0.394,
+       "edge_down_norm": 0.433,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.494,
+       "thickness_mm": 5.74,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.442,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.535,
+       "thickness_mm": 6.13,
+       "edge_up_norm": 0.433,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.576,
+       "thickness_mm": 6.45,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.5,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.618,
+       "thickness_mm": 6.65,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.51,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.659,
+       "thickness_mm": 6.97,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.558,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.7,
+       "thickness_mm": 7.3,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.606,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.741,
+       "thickness_mm": 7.76,
+       "edge_up_norm": 0.452,
+       "edge_down_norm": 0.692,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.782,
+       "thickness_mm": 7.43,
+       "edge_up_norm": 0.683,
+       "edge_down_norm": 0.413,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.823,
+       "thickness_mm": 5.67,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.433,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.865,
+       "thickness_mm": 5.87,
+       "edge_up_norm": 0.413,
+       "edge_down_norm": 0.452,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.906,
+       "thickness_mm": 6.13,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.5,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.947,
+       "thickness_mm": 6.65,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.51,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.988,
+       "thickness_mm": 5.74,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.5,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 1.029,
+       "thickness_mm": 2.93,
+       "edge_up_norm": 0.125,
+       "edge_down_norm": 0.308,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.130 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "not visible",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 3.1 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.0,
+       5.87,
+       96.4
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.0,
+       -22.66,
+       142.95
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.6,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 31.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 11.6,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 10.61,
+       "edge_up_norm": 0.701,
+       "edge_down_norm": 0.212,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 5.05,
+       "edge_up_norm": 0.217,
+       "edge_down_norm": 0.217,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.073,
+       "thickness_mm": 4.8,
+       "edge_up_norm": 0.207,
+       "edge_down_norm": 0.207,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.11,
+       "thickness_mm": 4.36,
+       "edge_up_norm": 0.19,
+       "edge_down_norm": 0.185,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.147,
+       "thickness_mm": 4.17,
+       "edge_up_norm": 0.185,
+       "edge_down_norm": 0.174,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.183,
+       "thickness_mm": 3.98,
+       "edge_up_norm": 0.168,
+       "edge_down_norm": 0.174,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.22,
+       "thickness_mm": 4.42,
+       "edge_up_norm": 0.179,
+       "edge_down_norm": 0.201,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.256,
+       "thickness_mm": 4.8,
+       "edge_up_norm": 0.19,
+       "edge_down_norm": 0.223,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.293,
+       "thickness_mm": 5.37,
+       "edge_up_norm": 0.212,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.33,
+       "thickness_mm": 6.0,
+       "edge_up_norm": 0.228,
+       "edge_down_norm": 0.288,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.366,
+       "thickness_mm": 6.57,
+       "edge_up_norm": 0.25,
+       "edge_down_norm": 0.315,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.403,
+       "thickness_mm": 7.2,
+       "edge_up_norm": 0.277,
+       "edge_down_norm": 0.342,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.44,
+       "thickness_mm": 7.71,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.37,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.476,
+       "thickness_mm": 8.15,
+       "edge_up_norm": 0.304,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.513,
+       "thickness_mm": 8.65,
+       "edge_up_norm": 0.332,
+       "edge_down_norm": 0.413,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.549,
+       "thickness_mm": 9.1,
+       "edge_up_norm": 0.348,
+       "edge_down_norm": 0.435,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.586,
+       "thickness_mm": 9.54,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.457,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.623,
+       "thickness_mm": 10.11,
+       "edge_up_norm": 0.386,
+       "edge_down_norm": 0.484,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.659,
+       "thickness_mm": 10.8,
+       "edge_up_norm": 0.446,
+       "edge_down_norm": 0.484,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.696,
+       "thickness_mm": 11.88,
+       "edge_up_norm": 0.571,
+       "edge_down_norm": 0.451,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.733,
+       "thickness_mm": 10.74,
+       "edge_up_norm": 0.554,
+       "edge_down_norm": 0.37,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.769,
+       "thickness_mm": 10.55,
+       "edge_up_norm": 0.549,
+       "edge_down_norm": 0.359,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.806,
+       "thickness_mm": 8.27,
+       "edge_up_norm": 0.315,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.842,
+       "thickness_mm": 9.03,
+       "edge_up_norm": 0.375,
+       "edge_down_norm": 0.402,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.879,
+       "thickness_mm": 9.16,
+       "edge_up_norm": 0.446,
+       "edge_down_norm": 0.342,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.916,
+       "thickness_mm": 7.58,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.288,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.952,
+       "thickness_mm": 6.0,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.223,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 0.989,
+       "thickness_mm": 4.23,
+       "edge_up_norm": 0.207,
+       "edge_down_norm": 0.158,
+       "note": "ok"
+      },
+      {
+       "s_mm": 56.0,
+       "s_over_l2": 1.026,
+       "thickness_mm": 1.83,
+       "edge_up_norm": 0.103,
+       "edge_down_norm": 0.054,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.126 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.0,
+       5.87,
+       96.4
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.0,
+       -22.66,
+       142.95
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.6,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 31.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 11.6,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 10.61,
+       "edge_up_norm": 0.701,
+       "edge_down_norm": 0.212,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 5.05,
+       "edge_up_norm": 0.217,
+       "edge_down_norm": 0.217,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.073,
+       "thickness_mm": 4.8,
+       "edge_up_norm": 0.207,
+       "edge_down_norm": 0.207,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.11,
+       "thickness_mm": 4.36,
+       "edge_up_norm": 0.19,
+       "edge_down_norm": 0.185,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.147,
+       "thickness_mm": 4.17,
+       "edge_up_norm": 0.185,
+       "edge_down_norm": 0.174,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.183,
+       "thickness_mm": 3.98,
+       "edge_up_norm": 0.168,
+       "edge_down_norm": 0.174,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.22,
+       "thickness_mm": 4.42,
+       "edge_up_norm": 0.179,
+       "edge_down_norm": 0.201,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.256,
+       "thickness_mm": 4.8,
+       "edge_up_norm": 0.19,
+       "edge_down_norm": 0.223,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.293,
+       "thickness_mm": 5.37,
+       "edge_up_norm": 0.212,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.33,
+       "thickness_mm": 6.0,
+       "edge_up_norm": 0.228,
+       "edge_down_norm": 0.288,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.366,
+       "thickness_mm": 6.57,
+       "edge_up_norm": 0.25,
+       "edge_down_norm": 0.315,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.403,
+       "thickness_mm": 7.2,
+       "edge_up_norm": 0.277,
+       "edge_down_norm": 0.342,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.44,
+       "thickness_mm": 7.71,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.37,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.476,
+       "thickness_mm": 8.15,
+       "edge_up_norm": 0.304,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.513,
+       "thickness_mm": 8.65,
+       "edge_up_norm": 0.332,
+       "edge_down_norm": 0.413,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.549,
+       "thickness_mm": 9.1,
+       "edge_up_norm": 0.348,
+       "edge_down_norm": 0.435,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.586,
+       "thickness_mm": 9.54,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.457,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.623,
+       "thickness_mm": 10.11,
+       "edge_up_norm": 0.386,
+       "edge_down_norm": 0.484,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.659,
+       "thickness_mm": 10.8,
+       "edge_up_norm": 0.446,
+       "edge_down_norm": 0.484,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.696,
+       "thickness_mm": 11.88,
+       "edge_up_norm": 0.571,
+       "edge_down_norm": 0.451,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.733,
+       "thickness_mm": 10.74,
+       "edge_up_norm": 0.554,
+       "edge_down_norm": 0.37,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.769,
+       "thickness_mm": 10.55,
+       "edge_up_norm": 0.549,
+       "edge_down_norm": 0.359,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.806,
+       "thickness_mm": 8.27,
+       "edge_up_norm": 0.315,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.842,
+       "thickness_mm": 9.03,
+       "edge_up_norm": 0.375,
+       "edge_down_norm": 0.402,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.879,
+       "thickness_mm": 9.16,
+       "edge_up_norm": 0.446,
+       "edge_down_norm": 0.342,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.916,
+       "thickness_mm": 7.58,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.288,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.952,
+       "thickness_mm": 6.0,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.223,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 0.989,
+       "thickness_mm": 4.23,
+       "edge_up_norm": 0.207,
+       "edge_down_norm": 0.158,
+       "note": "ok"
+      },
+      {
+       "s_mm": 56.0,
+       "s_over_l2": 1.026,
+       "thickness_mm": 1.83,
+       "edge_up_norm": 0.103,
+       "edge_down_norm": 0.054,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.126 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "unclear",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 None vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.5,
+       5.62,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.5,
+       -20.29,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.5,
+       5.74,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.5,
+       -20.17,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "thickness_profile": {
+     "value": 8.8,
+     "unit": "mm",
+     "source": "GUESS (constant = the temple's height; no measured profile)"
+    },
+    "drop_outline": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no true side view of a measured temple)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "visible change (possible sleeve)",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 17.9 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -66.0,
+       3.53,
+       99.98
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -66.0,
+       -20.34,
+       143.94
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.02,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 7.4,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 5.46,
+       "edge_up_norm": 0.491,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.04,
+       "thickness_mm": 4.26,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.284,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.08,
+       "thickness_mm": 3.94,
+       "edge_up_norm": 0.276,
+       "edge_down_norm": 0.259,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.12,
+       "thickness_mm": 3.43,
+       "edge_up_norm": 0.241,
+       "edge_down_norm": 0.224,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.16,
+       "thickness_mm": 3.24,
+       "edge_up_norm": 0.19,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.2,
+       "thickness_mm": 4.07,
+       "edge_up_norm": 0.233,
+       "edge_down_norm": 0.319,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.24,
+       "thickness_mm": 5.08,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.28,
+       "thickness_mm": 5.85,
+       "edge_up_norm": 0.336,
+       "edge_down_norm": 0.457,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.32,
+       "thickness_mm": 6.35,
+       "edge_up_norm": 0.371,
+       "edge_down_norm": 0.491,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.36,
+       "thickness_mm": 6.8,
+       "edge_up_norm": 0.405,
+       "edge_down_norm": 0.517,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.4,
+       "thickness_mm": 7.37,
+       "edge_up_norm": 0.431,
+       "edge_down_norm": 0.569,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.44,
+       "thickness_mm": 7.75,
+       "edge_up_norm": 0.474,
+       "edge_down_norm": 0.578,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.48,
+       "thickness_mm": 8.13,
+       "edge_up_norm": 0.5,
+       "edge_down_norm": 0.603,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.52,
+       "thickness_mm": 8.45,
+       "edge_up_norm": 0.526,
+       "edge_down_norm": 0.621,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.56,
+       "thickness_mm": 8.7,
+       "edge_up_norm": 0.543,
+       "edge_down_norm": 0.638,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.6,
+       "thickness_mm": 9.15,
+       "edge_up_norm": 0.569,
+       "edge_down_norm": 0.672,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.64,
+       "thickness_mm": 9.47,
+       "edge_up_norm": 0.603,
+       "edge_down_norm": 0.681,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.68,
+       "thickness_mm": 10.04,
+       "edge_up_norm": 0.69,
+       "edge_down_norm": 0.672,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.72,
+       "thickness_mm": 10.42,
+       "edge_up_norm": 0.759,
+       "edge_down_norm": 0.655,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.76,
+       "thickness_mm": 9.98,
+       "edge_up_norm": 0.802,
+       "edge_down_norm": 0.552,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.8,
+       "thickness_mm": 9.53,
+       "edge_up_norm": 0.759,
+       "edge_down_norm": 0.534,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.84,
+       "thickness_mm": 7.56,
+       "edge_up_norm": 0.466,
+       "edge_down_norm": 0.56,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.88,
+       "thickness_mm": 7.94,
+       "edge_up_norm": 0.509,
+       "edge_down_norm": 0.569,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.92,
+       "thickness_mm": 8.51,
+       "edge_up_norm": 0.612,
+       "edge_down_norm": 0.543,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.96,
+       "thickness_mm": 8.01,
+       "edge_up_norm": 0.621,
+       "edge_down_norm": 0.466,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 1.0,
+       "thickness_mm": 5.34,
+       "edge_up_norm": 0.552,
+       "edge_down_norm": 0.172,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.127 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       66.0,
+       3.89,
+       99.98
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       66.0,
+       -19.98,
+       143.94
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.02,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 7.4,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 5.46,
+       "edge_up_norm": 0.491,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.04,
+       "thickness_mm": 4.26,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.284,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.08,
+       "thickness_mm": 3.94,
+       "edge_up_norm": 0.276,
+       "edge_down_norm": 0.259,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.12,
+       "thickness_mm": 3.43,
+       "edge_up_norm": 0.241,
+       "edge_down_norm": 0.224,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.16,
+       "thickness_mm": 3.24,
+       "edge_up_norm": 0.19,
+       "edge_down_norm": 0.25,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.2,
+       "thickness_mm": 4.07,
+       "edge_up_norm": 0.233,
+       "edge_down_norm": 0.319,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.24,
+       "thickness_mm": 5.08,
+       "edge_up_norm": 0.293,
+       "edge_down_norm": 0.397,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.28,
+       "thickness_mm": 5.85,
+       "edge_up_norm": 0.336,
+       "edge_down_norm": 0.457,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.32,
+       "thickness_mm": 6.35,
+       "edge_up_norm": 0.371,
+       "edge_down_norm": 0.491,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.36,
+       "thickness_mm": 6.8,
+       "edge_up_norm": 0.405,
+       "edge_down_norm": 0.517,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.4,
+       "thickness_mm": 7.37,
+       "edge_up_norm": 0.431,
+       "edge_down_norm": 0.569,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.44,
+       "thickness_mm": 7.75,
+       "edge_up_norm": 0.474,
+       "edge_down_norm": 0.578,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.48,
+       "thickness_mm": 8.13,
+       "edge_up_norm": 0.5,
+       "edge_down_norm": 0.603,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.52,
+       "thickness_mm": 8.45,
+       "edge_up_norm": 0.526,
+       "edge_down_norm": 0.621,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.56,
+       "thickness_mm": 8.7,
+       "edge_up_norm": 0.543,
+       "edge_down_norm": 0.638,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.6,
+       "thickness_mm": 9.15,
+       "edge_up_norm": 0.569,
+       "edge_down_norm": 0.672,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.64,
+       "thickness_mm": 9.47,
+       "edge_up_norm": 0.603,
+       "edge_down_norm": 0.681,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.68,
+       "thickness_mm": 10.04,
+       "edge_up_norm": 0.69,
+       "edge_down_norm": 0.672,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.72,
+       "thickness_mm": 10.42,
+       "edge_up_norm": 0.759,
+       "edge_down_norm": 0.655,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.76,
+       "thickness_mm": 9.98,
+       "edge_up_norm": 0.802,
+       "edge_down_norm": 0.552,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.8,
+       "thickness_mm": 9.53,
+       "edge_up_norm": 0.759,
+       "edge_down_norm": 0.534,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.84,
+       "thickness_mm": 7.56,
+       "edge_up_norm": 0.466,
+       "edge_down_norm": 0.56,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.88,
+       "thickness_mm": 7.94,
+       "edge_up_norm": 0.509,
+       "edge_down_norm": 0.569,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.92,
+       "thickness_mm": 8.51,
+       "edge_up_norm": 0.612,
+       "edge_down_norm": 0.543,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.96,
+       "thickness_mm": 8.01,
+       "edge_up_norm": 0.621,
+       "edge_down_norm": 0.466,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 1.0,
+       "thickness_mm": 5.34,
+       "edge_up_norm": 0.552,
+       "edge_down_norm": 0.172,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.127 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "not visible",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 2.1 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.0,
+       4.83,
+       102.61
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.0,
+       -23.57,
+       143.02
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.39,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 35.1,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 14.3,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 20.76,
+       "edge_up_norm": 1.181,
+       "edge_down_norm": 0.27,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.04,
+       "thickness_mm": 13.04,
+       "edge_up_norm": 0.239,
+       "edge_down_norm": 0.673,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.081,
+       "thickness_mm": 8.35,
+       "edge_up_norm": 0.221,
+       "edge_down_norm": 0.363,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.121,
+       "thickness_mm": 9.81,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.429,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.162,
+       "thickness_mm": 10.82,
+       "edge_up_norm": 0.288,
+       "edge_down_norm": 0.469,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.202,
+       "thickness_mm": 12.09,
+       "edge_up_norm": 0.323,
+       "edge_down_norm": 0.522,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.243,
+       "thickness_mm": 13.23,
+       "edge_up_norm": 0.367,
+       "edge_down_norm": 0.558,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.283,
+       "thickness_mm": 13.8,
+       "edge_up_norm": 0.394,
+       "edge_down_norm": 0.571,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.324,
+       "thickness_mm": 14.62,
+       "edge_up_norm": 0.429,
+       "edge_down_norm": 0.593,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.364,
+       "thickness_mm": 15.25,
+       "edge_up_norm": 0.465,
+       "edge_down_norm": 0.602,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.405,
+       "thickness_mm": 16.01,
+       "edge_up_norm": 0.527,
+       "edge_down_norm": 0.593,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.445,
+       "thickness_mm": 16.83,
+       "edge_up_norm": 0.611,
+       "edge_down_norm": 0.566,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.486,
+       "thickness_mm": 16.71,
+       "edge_up_norm": 0.65,
+       "edge_down_norm": 0.518,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.526,
+       "thickness_mm": 15.63,
+       "edge_up_norm": 0.637,
+       "edge_down_norm": 0.456,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.567,
+       "thickness_mm": 14.17,
+       "edge_up_norm": 0.619,
+       "edge_down_norm": 0.372,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.607,
+       "thickness_mm": 14.43,
+       "edge_up_norm": 0.677,
+       "edge_down_norm": 0.332,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.648,
+       "thickness_mm": 13.29,
+       "edge_up_norm": 0.58,
+       "edge_down_norm": 0.35,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.688,
+       "thickness_mm": 9.87,
+       "edge_up_norm": 0.336,
+       "edge_down_norm": 0.354,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.729,
+       "thickness_mm": 9.62,
+       "edge_up_norm": 0.314,
+       "edge_down_norm": 0.358,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.769,
+       "thickness_mm": 9.81,
+       "edge_up_norm": 0.336,
+       "edge_down_norm": 0.35,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.81,
+       "thickness_mm": 10.25,
+       "edge_up_norm": 0.381,
+       "edge_down_norm": 0.336,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.85,
+       "thickness_mm": 10.5,
+       "edge_up_norm": 0.42,
+       "edge_down_norm": 0.314,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.891,
+       "thickness_mm": 10.06,
+       "edge_up_norm": 0.425,
+       "edge_down_norm": 0.279,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.931,
+       "thickness_mm": 8.35,
+       "edge_up_norm": 0.358,
+       "edge_down_norm": 0.226,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.972,
+       "thickness_mm": 5.95,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.159,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 1.012,
+       "thickness_mm": 3.35,
+       "edge_up_norm": 0.146,
+       "edge_down_norm": 0.088,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.127 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.0,
+       5.3,
+       102.61
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.0,
+       -23.1,
+       143.02
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.39,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 35.1,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 14.3,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 20.76,
+       "edge_up_norm": 1.181,
+       "edge_down_norm": 0.27,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.04,
+       "thickness_mm": 13.04,
+       "edge_up_norm": 0.239,
+       "edge_down_norm": 0.673,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.081,
+       "thickness_mm": 8.35,
+       "edge_up_norm": 0.221,
+       "edge_down_norm": 0.363,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.121,
+       "thickness_mm": 9.81,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.429,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.162,
+       "thickness_mm": 10.82,
+       "edge_up_norm": 0.288,
+       "edge_down_norm": 0.469,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.202,
+       "thickness_mm": 12.09,
+       "edge_up_norm": 0.323,
+       "edge_down_norm": 0.522,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.243,
+       "thickness_mm": 13.23,
+       "edge_up_norm": 0.367,
+       "edge_down_norm": 0.558,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.283,
+       "thickness_mm": 13.8,
+       "edge_up_norm": 0.394,
+       "edge_down_norm": 0.571,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.324,
+       "thickness_mm": 14.62,
+       "edge_up_norm": 0.429,
+       "edge_down_norm": 0.593,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.364,
+       "thickness_mm": 15.25,
+       "edge_up_norm": 0.465,
+       "edge_down_norm": 0.602,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.405,
+       "thickness_mm": 16.01,
+       "edge_up_norm": 0.527,
+       "edge_down_norm": 0.593,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.445,
+       "thickness_mm": 16.83,
+       "edge_up_norm": 0.611,
+       "edge_down_norm": 0.566,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.486,
+       "thickness_mm": 16.71,
+       "edge_up_norm": 0.65,
+       "edge_down_norm": 0.518,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.526,
+       "thickness_mm": 15.63,
+       "edge_up_norm": 0.637,
+       "edge_down_norm": 0.456,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.567,
+       "thickness_mm": 14.17,
+       "edge_up_norm": 0.619,
+       "edge_down_norm": 0.372,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.607,
+       "thickness_mm": 14.43,
+       "edge_up_norm": 0.677,
+       "edge_down_norm": 0.332,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.648,
+       "thickness_mm": 13.29,
+       "edge_up_norm": 0.58,
+       "edge_down_norm": 0.35,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.688,
+       "thickness_mm": 9.87,
+       "edge_up_norm": 0.336,
+       "edge_down_norm": 0.354,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.729,
+       "thickness_mm": 9.62,
+       "edge_up_norm": 0.314,
+       "edge_down_norm": 0.358,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.769,
+       "thickness_mm": 9.81,
+       "edge_up_norm": 0.336,
+       "edge_down_norm": 0.35,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.81,
+       "thickness_mm": 10.25,
+       "edge_up_norm": 0.381,
+       "edge_down_norm": 0.336,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.85,
+       "thickness_mm": 10.5,
+       "edge_up_norm": 0.42,
+       "edge_down_norm": 0.314,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.891,
+       "thickness_mm": 10.06,
+       "edge_up_norm": 0.425,
+       "edge_down_norm": 0.279,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.931,
+       "thickness_mm": 8.35,
+       "edge_up_norm": 0.358,
+       "edge_down_norm": 0.226,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.972,
+       "thickness_mm": 5.95,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.159,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 1.012,
+       "thickness_mm": 3.35,
+       "edge_up_norm": 0.146,
+       "edge_down_norm": 0.088,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.127 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "not visible",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 7.5 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -65.0,
+       10.36,
+       98.2
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -65.0,
+       -15.72,
+       145.25
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.8,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 9.1,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 8.63,
+       "edge_up_norm": 0.736,
+       "edge_down_norm": 0.214,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 5.0,
+       "edge_up_norm": 0.286,
+       "edge_down_norm": 0.264,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.074,
+       "thickness_mm": 4.54,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.243,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.112,
+       "thickness_mm": 4.15,
+       "edge_up_norm": 0.229,
+       "edge_down_norm": 0.229,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.149,
+       "thickness_mm": 4.41,
+       "edge_up_norm": 0.229,
+       "edge_down_norm": 0.257,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.186,
+       "thickness_mm": 5.06,
+       "edge_up_norm": 0.25,
+       "edge_down_norm": 0.307,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.223,
+       "thickness_mm": 5.45,
+       "edge_up_norm": 0.271,
+       "edge_down_norm": 0.329,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.26,
+       "thickness_mm": 6.17,
+       "edge_up_norm": 0.3,
+       "edge_down_norm": 0.379,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.297,
+       "thickness_mm": 6.62,
+       "edge_up_norm": 0.314,
+       "edge_down_norm": 0.414,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.335,
+       "thickness_mm": 7.21,
+       "edge_up_norm": 0.35,
+       "edge_down_norm": 0.443,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.372,
+       "thickness_mm": 7.59,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.409,
+       "thickness_mm": 8.18,
+       "edge_up_norm": 0.407,
+       "edge_down_norm": 0.493,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.446,
+       "thickness_mm": 8.5,
+       "edge_up_norm": 0.414,
+       "edge_down_norm": 0.521,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.483,
+       "thickness_mm": 9.02,
+       "edge_up_norm": 0.436,
+       "edge_down_norm": 0.557,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.52,
+       "thickness_mm": 9.35,
+       "edge_up_norm": 0.457,
+       "edge_down_norm": 0.571,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.558,
+       "thickness_mm": 9.8,
+       "edge_up_norm": 0.479,
+       "edge_down_norm": 0.6,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.595,
+       "thickness_mm": 10.19,
+       "edge_up_norm": 0.5,
+       "edge_down_norm": 0.621,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.632,
+       "thickness_mm": 10.97,
+       "edge_up_norm": 0.579,
+       "edge_down_norm": 0.629,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.669,
+       "thickness_mm": 11.36,
+       "edge_up_norm": 0.664,
+       "edge_down_norm": 0.586,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.706,
+       "thickness_mm": 11.04,
+       "edge_up_norm": 0.693,
+       "edge_down_norm": 0.521,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.743,
+       "thickness_mm": 10.0,
+       "edge_up_norm": 0.671,
+       "edge_down_norm": 0.429,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.781,
+       "thickness_mm": 9.54,
+       "edge_up_norm": 0.629,
+       "edge_down_norm": 0.421,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.818,
+       "thickness_mm": 7.4,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.45,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.855,
+       "thickness_mm": 7.79,
+       "edge_up_norm": 0.407,
+       "edge_down_norm": 0.45,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.892,
+       "thickness_mm": 8.18,
+       "edge_up_norm": 0.429,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.929,
+       "thickness_mm": 8.57,
+       "edge_up_norm": 0.479,
+       "edge_down_norm": 0.464,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.967,
+       "thickness_mm": 8.37,
+       "edge_up_norm": 0.55,
+       "edge_down_norm": 0.371,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 1.004,
+       "thickness_mm": 5.97,
+       "edge_up_norm": 0.343,
+       "edge_down_norm": 0.314,
+       "note": "ok"
+      },
+      {
+       "s_mm": 56.0,
+       "s_over_l2": 1.041,
+       "thickness_mm": 1.95,
+       "edge_up_norm": 0.107,
+       "edge_down_norm": 0.107,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.130 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.0,
+       10.6,
+       98.2
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.0,
+       -15.48,
+       145.25
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.8,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 9.1,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 8.63,
+       "edge_up_norm": 0.736,
+       "edge_down_norm": 0.214,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 5.0,
+       "edge_up_norm": 0.286,
+       "edge_down_norm": 0.264,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.074,
+       "thickness_mm": 4.54,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.243,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.112,
+       "thickness_mm": 4.15,
+       "edge_up_norm": 0.229,
+       "edge_down_norm": 0.229,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.149,
+       "thickness_mm": 4.41,
+       "edge_up_norm": 0.229,
+       "edge_down_norm": 0.257,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.186,
+       "thickness_mm": 5.06,
+       "edge_up_norm": 0.25,
+       "edge_down_norm": 0.307,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.223,
+       "thickness_mm": 5.45,
+       "edge_up_norm": 0.271,
+       "edge_down_norm": 0.329,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.26,
+       "thickness_mm": 6.17,
+       "edge_up_norm": 0.3,
+       "edge_down_norm": 0.379,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.297,
+       "thickness_mm": 6.62,
+       "edge_up_norm": 0.314,
+       "edge_down_norm": 0.414,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.335,
+       "thickness_mm": 7.21,
+       "edge_up_norm": 0.35,
+       "edge_down_norm": 0.443,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.372,
+       "thickness_mm": 7.59,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.409,
+       "thickness_mm": 8.18,
+       "edge_up_norm": 0.407,
+       "edge_down_norm": 0.493,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.446,
+       "thickness_mm": 8.5,
+       "edge_up_norm": 0.414,
+       "edge_down_norm": 0.521,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.483,
+       "thickness_mm": 9.02,
+       "edge_up_norm": 0.436,
+       "edge_down_norm": 0.557,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.52,
+       "thickness_mm": 9.35,
+       "edge_up_norm": 0.457,
+       "edge_down_norm": 0.571,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.558,
+       "thickness_mm": 9.8,
+       "edge_up_norm": 0.479,
+       "edge_down_norm": 0.6,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.595,
+       "thickness_mm": 10.19,
+       "edge_up_norm": 0.5,
+       "edge_down_norm": 0.621,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.632,
+       "thickness_mm": 10.97,
+       "edge_up_norm": 0.579,
+       "edge_down_norm": 0.629,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.669,
+       "thickness_mm": 11.36,
+       "edge_up_norm": 0.664,
+       "edge_down_norm": 0.586,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.706,
+       "thickness_mm": 11.04,
+       "edge_up_norm": 0.693,
+       "edge_down_norm": 0.521,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.743,
+       "thickness_mm": 10.0,
+       "edge_up_norm": 0.671,
+       "edge_down_norm": 0.429,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.781,
+       "thickness_mm": 9.54,
+       "edge_up_norm": 0.629,
+       "edge_down_norm": 0.421,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.818,
+       "thickness_mm": 7.4,
+       "edge_up_norm": 0.364,
+       "edge_down_norm": 0.45,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.855,
+       "thickness_mm": 7.79,
+       "edge_up_norm": 0.407,
+       "edge_down_norm": 0.45,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.892,
+       "thickness_mm": 8.18,
+       "edge_up_norm": 0.429,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.929,
+       "thickness_mm": 8.57,
+       "edge_up_norm": 0.479,
+       "edge_down_norm": 0.464,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.967,
+       "thickness_mm": 8.37,
+       "edge_up_norm": 0.55,
+       "edge_down_norm": 0.371,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 1.004,
+       "thickness_mm": 5.97,
+       "edge_up_norm": 0.343,
+       "edge_down_norm": 0.314,
+       "note": "ok"
+      },
+      {
+       "s_mm": 56.0,
+       "s_over_l2": 1.041,
+       "thickness_mm": 1.95,
+       "edge_up_norm": 0.107,
+       "edge_down_norm": 0.107,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.130 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v1",
+   "what_this_is_not": "not a measured tip; only true side views of measured temples give a profile; no top view",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "sleeve": {
+    "value": "not visible",
+    "unit": null,
+    "source": "data rule (amended 8a: measured temples only, non-merged samples only, else unclear): colour difference end 10% vs mid-drop, CIE76 1.6 vs 15.0; 'not visible' is not 'no sleeve' (a similar-material sleeve can be missed)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.5,
+       6.82,
+       95.92
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.5,
+       -17.31,
+       144.32
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.08,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 26.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 7.88,
+       "edge_up_norm": 0.64,
+       "edge_down_norm": 0.257,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 4.85,
+       "edge_up_norm": 0.279,
+       "edge_down_norm": 0.272,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.074,
+       "thickness_mm": 4.52,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.257,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.111,
+       "thickness_mm": 3.88,
+       "edge_up_norm": 0.235,
+       "edge_down_norm": 0.206,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.148,
+       "thickness_mm": 3.81,
+       "edge_up_norm": 0.206,
+       "edge_down_norm": 0.228,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.185,
+       "thickness_mm": 4.59,
+       "edge_up_norm": 0.243,
+       "edge_down_norm": 0.279,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.222,
+       "thickness_mm": 5.23,
+       "edge_up_norm": 0.265,
+       "edge_down_norm": 0.331,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.259,
+       "thickness_mm": 6.01,
+       "edge_up_norm": 0.294,
+       "edge_down_norm": 0.39,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.296,
+       "thickness_mm": 6.65,
+       "edge_up_norm": 0.331,
+       "edge_down_norm": 0.426,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.333,
+       "thickness_mm": 7.17,
+       "edge_up_norm": 0.36,
+       "edge_down_norm": 0.456,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.37,
+       "thickness_mm": 7.62,
+       "edge_up_norm": 0.397,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.407,
+       "thickness_mm": 7.75,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.478,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.444,
+       "thickness_mm": 8.08,
+       "edge_up_norm": 0.426,
+       "edge_down_norm": 0.493,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.481,
+       "thickness_mm": 8.53,
+       "edge_up_norm": 0.456,
+       "edge_down_norm": 0.515,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.518,
+       "thickness_mm": 8.72,
+       "edge_up_norm": 0.463,
+       "edge_down_norm": 0.529,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.555,
+       "thickness_mm": 8.92,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.544,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.592,
+       "thickness_mm": 9.3,
+       "edge_up_norm": 0.507,
+       "edge_down_norm": 0.551,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.629,
+       "thickness_mm": 9.56,
+       "edge_up_norm": 0.529,
+       "edge_down_norm": 0.559,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.666,
+       "thickness_mm": 9.76,
+       "edge_up_norm": 0.566,
+       "edge_down_norm": 0.544,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.703,
+       "thickness_mm": 9.76,
+       "edge_up_norm": 0.566,
+       "edge_down_norm": 0.544,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.74,
+       "thickness_mm": 9.76,
+       "edge_up_norm": 0.581,
+       "edge_down_norm": 0.529,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.777,
+       "thickness_mm": 8.98,
+       "edge_up_norm": 0.581,
+       "edge_down_norm": 0.441,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.814,
+       "thickness_mm": 8.08,
+       "edge_up_norm": 0.581,
+       "edge_down_norm": 0.338,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.851,
+       "thickness_mm": 6.01,
+       "edge_up_norm": 0.338,
+       "edge_down_norm": 0.346,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.888,
+       "thickness_mm": 6.07,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.346,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.925,
+       "thickness_mm": 5.88,
+       "edge_up_norm": 0.316,
+       "edge_down_norm": 0.353,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.962,
+       "thickness_mm": 5.81,
+       "edge_up_norm": 0.375,
+       "edge_down_norm": 0.287,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 0.999,
+       "thickness_mm": 4.2,
+       "edge_up_norm": 0.265,
+       "edge_down_norm": 0.213,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.129 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.5,
+       6.82,
+       95.92
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.5,
+       -17.31,
+       144.32
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.08,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 26.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "thickness_profile": {
+     "value": [
+      {
+       "s_mm": 0.0,
+       "s_over_l2": 0.0,
+       "thickness_mm": 7.88,
+       "edge_up_norm": 0.64,
+       "edge_down_norm": 0.257,
+       "note": "ok"
+      },
+      {
+       "s_mm": 2.0,
+       "s_over_l2": 0.037,
+       "thickness_mm": 4.85,
+       "edge_up_norm": 0.279,
+       "edge_down_norm": 0.272,
+       "note": "ok"
+      },
+      {
+       "s_mm": 4.0,
+       "s_over_l2": 0.074,
+       "thickness_mm": 4.52,
+       "edge_up_norm": 0.257,
+       "edge_down_norm": 0.257,
+       "note": "ok"
+      },
+      {
+       "s_mm": 6.0,
+       "s_over_l2": 0.111,
+       "thickness_mm": 3.88,
+       "edge_up_norm": 0.235,
+       "edge_down_norm": 0.206,
+       "note": "ok"
+      },
+      {
+       "s_mm": 8.0,
+       "s_over_l2": 0.148,
+       "thickness_mm": 3.81,
+       "edge_up_norm": 0.206,
+       "edge_down_norm": 0.228,
+       "note": "ok"
+      },
+      {
+       "s_mm": 10.0,
+       "s_over_l2": 0.185,
+       "thickness_mm": 4.59,
+       "edge_up_norm": 0.243,
+       "edge_down_norm": 0.279,
+       "note": "ok"
+      },
+      {
+       "s_mm": 12.0,
+       "s_over_l2": 0.222,
+       "thickness_mm": 5.23,
+       "edge_up_norm": 0.265,
+       "edge_down_norm": 0.331,
+       "note": "ok"
+      },
+      {
+       "s_mm": 14.0,
+       "s_over_l2": 0.259,
+       "thickness_mm": 6.01,
+       "edge_up_norm": 0.294,
+       "edge_down_norm": 0.39,
+       "note": "ok"
+      },
+      {
+       "s_mm": 16.0,
+       "s_over_l2": 0.296,
+       "thickness_mm": 6.65,
+       "edge_up_norm": 0.331,
+       "edge_down_norm": 0.426,
+       "note": "ok"
+      },
+      {
+       "s_mm": 18.0,
+       "s_over_l2": 0.333,
+       "thickness_mm": 7.17,
+       "edge_up_norm": 0.36,
+       "edge_down_norm": 0.456,
+       "note": "ok"
+      },
+      {
+       "s_mm": 20.0,
+       "s_over_l2": 0.37,
+       "thickness_mm": 7.62,
+       "edge_up_norm": 0.397,
+       "edge_down_norm": 0.471,
+       "note": "ok"
+      },
+      {
+       "s_mm": 22.0,
+       "s_over_l2": 0.407,
+       "thickness_mm": 7.75,
+       "edge_up_norm": 0.404,
+       "edge_down_norm": 0.478,
+       "note": "ok"
+      },
+      {
+       "s_mm": 24.0,
+       "s_over_l2": 0.444,
+       "thickness_mm": 8.08,
+       "edge_up_norm": 0.426,
+       "edge_down_norm": 0.493,
+       "note": "ok"
+      },
+      {
+       "s_mm": 26.0,
+       "s_over_l2": 0.481,
+       "thickness_mm": 8.53,
+       "edge_up_norm": 0.456,
+       "edge_down_norm": 0.515,
+       "note": "ok"
+      },
+      {
+       "s_mm": 28.0,
+       "s_over_l2": 0.518,
+       "thickness_mm": 8.72,
+       "edge_up_norm": 0.463,
+       "edge_down_norm": 0.529,
+       "note": "ok"
+      },
+      {
+       "s_mm": 30.0,
+       "s_over_l2": 0.555,
+       "thickness_mm": 8.92,
+       "edge_up_norm": 0.471,
+       "edge_down_norm": 0.544,
+       "note": "ok"
+      },
+      {
+       "s_mm": 32.0,
+       "s_over_l2": 0.592,
+       "thickness_mm": 9.3,
+       "edge_up_norm": 0.507,
+       "edge_down_norm": 0.551,
+       "note": "ok"
+      },
+      {
+       "s_mm": 34.0,
+       "s_over_l2": 0.629,
+       "thickness_mm": 9.56,
+       "edge_up_norm": 0.529,
+       "edge_down_norm": 0.559,
+       "note": "ok"
+      },
+      {
+       "s_mm": 36.0,
+       "s_over_l2": 0.666,
+       "thickness_mm": 9.76,
+       "edge_up_norm": 0.566,
+       "edge_down_norm": 0.544,
+       "note": "ok"
+      },
+      {
+       "s_mm": 38.0,
+       "s_over_l2": 0.703,
+       "thickness_mm": 9.76,
+       "edge_up_norm": 0.566,
+       "edge_down_norm": 0.544,
+       "note": "ok"
+      },
+      {
+       "s_mm": 40.0,
+       "s_over_l2": 0.74,
+       "thickness_mm": 9.76,
+       "edge_up_norm": 0.581,
+       "edge_down_norm": 0.529,
+       "note": "ok"
+      },
+      {
+       "s_mm": 42.0,
+       "s_over_l2": 0.777,
+       "thickness_mm": 8.98,
+       "edge_up_norm": 0.581,
+       "edge_down_norm": 0.441,
+       "note": "ok"
+      },
+      {
+       "s_mm": 44.0,
+       "s_over_l2": 0.814,
+       "thickness_mm": 8.08,
+       "edge_up_norm": 0.581,
+       "edge_down_norm": 0.338,
+       "note": "ok"
+      },
+      {
+       "s_mm": 46.0,
+       "s_over_l2": 0.851,
+       "thickness_mm": 6.01,
+       "edge_up_norm": 0.338,
+       "edge_down_norm": 0.346,
+       "note": "ok"
+      },
+      {
+       "s_mm": 48.0,
+       "s_over_l2": 0.888,
+       "thickness_mm": 6.07,
+       "edge_up_norm": 0.346,
+       "edge_down_norm": 0.346,
+       "note": "ok"
+      },
+      {
+       "s_mm": 50.0,
+       "s_over_l2": 0.925,
+       "thickness_mm": 5.88,
+       "edge_up_norm": 0.316,
+       "edge_down_norm": 0.353,
+       "note": "ok"
+      },
+      {
+       "s_mm": 52.0,
+       "s_over_l2": 0.962,
+       "thickness_mm": 5.81,
+       "edge_up_norm": 0.375,
+       "edge_down_norm": 0.287,
+       "note": "ok"
+      },
+      {
+       "s_mm": 54.0,
+       "s_over_l2": 0.999,
+       "thickness_mm": 4.2,
+       "edge_up_norm": 0.265,
+       "edge_down_norm": 0.213,
+       "note": "ok"
+      }
+     ],
+     "unit": "mm",
+     "source": "PHOTO-DERIVED ESTIMATE (thickness across the band, perpendicular to the traced centre line; every 2 mm = sampling, not accuracy; 1 px = 0.129 mm; scale from the joint-proxy path and perspective unverified; one temple seen, other side INFERRED BY SYMMETRY)"
+    },
+    "drop_outline": {
+     "value": "edge_up_norm / edge_down_norm in the thickness profile",
+     "unit": null,
+     "source": "PHOTO SHAPE (edge offsets divided by the temple's straight-part band height, rule 5 as amended in 8a)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no view shows it)"
+    }
+   }
+  }
+ ]
+}

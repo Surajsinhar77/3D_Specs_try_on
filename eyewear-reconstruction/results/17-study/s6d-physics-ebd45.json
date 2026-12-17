@@ -1,0 +1,40 @@
+{
+ "acetate": {
+  "n": 20,
+  "weight_g_range": [
+   16.0,
+   31.0
+  ],
+  "jackknife_se_a_mm_c_g": [
+   0.93,
+   2.09
+  ],
+  "a_mm": 6.54,
+  "c_g": 5.53,
+  "corr_weight_area": 0.9,
+  "loo_median_abs_err_model_g": 1.32,
+  "loo_median_abs_err_median_g": 2.0,
+  "loo_p90_model_g": 2.65,
+  "loo_p90_median_g": 4.0,
+  "physically_identifiable": true
+ },
+ "plastic": {
+  "n": 19,
+  "weight_g_range": [
+   9.0,
+   28.0
+  ],
+  "jackknife_se_a_mm_c_g": [
+   2.82,
+   5.18
+  ],
+  "a_mm": 9.15,
+  "c_g": -3.51,
+  "corr_weight_area": 0.784,
+  "loo_median_abs_err_model_g": 2.03,
+  "loo_median_abs_err_median_g": 2.5,
+  "loo_p90_model_g": 5.36,
+  "loo_p90_median_g": 6.1,
+  "physically_identifiable": false
+ }
+}

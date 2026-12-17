@@ -1,0 +1,587 @@
+{
+ "date": "2026-12-16",
+ "rules": "scripts/20-look/exp_colour_counter.py docstring (fixed before the run)",
+ "CT1": {
+  "n": 29,
+  "families": [
+   "black/grey",
+   "blue",
+   "red"
+  ],
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "majority_answer": "black/grey",
+  "majority_accuracy": 0.931,
+  "majority_balanced_accuracy": 0.333
+ },
+ "CT2": {
+  "frames_with_front_photo": 174,
+  "mixed_or_unknown_not_scored": 7,
+  "mask_failed": {
+   "n": 10,
+   "by_seller_family": {
+    "black": 3,
+    "blue": 1,
+    "green": 0,
+    "grey": 0,
+    "light": 6,
+    "purple": 0,
+    "red": 0,
+    "warm": 0
+   }
+  },
+  "all_scored_incl_mask_failed": {
+   "n": 167,
+   "families": [
+    "black",
+    "blue",
+    "green",
+    "grey",
+    "light",
+    "purple",
+    "red",
+    "warm"
+   ],
+   "accuracy": 0.707,
+   "balanced_accuracy": 0.489,
+   "majority_answer": "black",
+   "majority_accuracy": 0.491,
+   "majority_balanced_accuracy": 0.125
+  },
+  "mask_ok": {
+   "n": 157,
+   "families": [
+    "black",
+    "blue",
+    "green",
+    "grey",
+    "light",
+    "purple",
+    "red",
+    "warm"
+   ],
+   "accuracy": 0.752,
+   "balanced_accuracy": 0.497,
+   "majority_answer": "black",
+   "majority_accuracy": 0.503,
+   "majority_balanced_accuracy": 0.125
+  },
+  "nonblack_mask_ok_accuracy": 0.513,
+  "nonblack_mask_ok_n": 78,
+  "misses": [
+   {
+    "frame": "ebd-15829",
+    "colour": "Matte White",
+    "seller": "light",
+    "photo": "mask failed",
+    "lab": 0.0006
+   },
+   {
+    "frame": "ebd-15929",
+    "colour": "Frosted White",
+    "seller": "light",
+    "photo": "warm",
+    "lab": [
+     71.0,
+     8.0,
+     15.0
+    ]
+   },
+   {
+    "frame": "ebd-16625",
+    "colour": "Matte White",
+    "seller": "light",
+    "photo": "mask failed",
+    "lab": 0.0006
+   },
+   {
+    "frame": "ebd-16849",
+    "colour": "Gray",
+    "seller": "grey",
+    "photo": "black",
+    "lab": [
+     20.0,
+     1.0,
+     -2.0
+    ]
+   },
+   {
+    "frame": "ebd-18875",
+    "colour": "Matte Pink",
+    "seller": "red",
+    "photo": "warm",
+    "lab": [
+     47.1,
+     10.0,
+     9.0
+    ]
+   },
+   {
+    "frame": "ebd-19630",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "black",
+    "lab": [
+     14.1,
+     2.0,
+     -5.0
+    ]
+   },
+   {
+    "frame": "ebd-19644",
+    "colour": "Cream",
+    "seller": "light",
+    "photo": "mask failed",
+    "lab": 0.0006
+   },
+   {
+    "frame": "ebd-20786",
+    "colour": "Purple",
+    "seller": "purple",
+    "photo": "red",
+    "lab": [
+     31.0,
+     21.0,
+     -8.0
+    ]
+   },
+   {
+    "frame": "ebd-20903",
+    "colour": "Champagne",
+    "seller": "warm",
+    "photo": "grey",
+    "lab": [
+     65.5,
+     4.0,
+     1.0
+    ]
+   },
+   {
+    "frame": "ebd-21126",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "purple",
+    "lab": [
+     33.3,
+     12.0,
+     -42.0
+    ]
+   },
+   {
+    "frame": "ebd-21359",
+    "colour": "Navy",
+    "seller": "blue",
+    "photo": "purple",
+    "lab": [
+     23.5,
+     15.0,
+     -33.0
+    ]
+   },
+   {
+    "frame": "ebd-21573",
+    "colour": "Teal",
+    "seller": "green",
+    "photo": "blue",
+    "lab": [
+     44.3,
+     -15.0,
+     -8.0
+    ]
+   },
+   {
+    "frame": "ebd-22205",
+    "colour": "Champagne",
+    "seller": "warm",
+    "photo": "grey",
+    "lab": [
+     52.9,
+     4.0,
+     5.0
+    ]
+   },
+   {
+    "frame": "ebd-23852",
+    "colour": "Dark Brown",
+    "seller": "warm",
+    "photo": "black",
+    "lab": [
+     11.4,
+     6.0,
+     2.0
+    ]
+   },
+   {
+    "frame": "ebd-24509",
+    "colour": "White",
+    "seller": "light",
+    "photo": "mask failed",
+    "lab": 0.0005
+   },
+   {
+    "frame": "ebd-24978",
+    "colour": "White",
+    "seller": "light",
+    "photo": "grey",
+    "lab": [
+     66.3,
+     2.0,
+     -5.0
+    ]
+   },
+   {
+    "frame": "ebd-30138",
+    "colour": "White",
+    "seller": "light",
+    "photo": "mask failed",
+    "lab": 0.0005
+   },
+   {
+    "frame": "ebd-30659",
+    "colour": "White",
+    "seller": "light",
+    "photo": "mask failed",
+    "lab": 0.0002
+   },
+   {
+    "frame": "ebd-31415",
+    "colour": "Teal",
+    "seller": "green",
+    "photo": "grey",
+    "lab": [
+     50.6,
+     -3.0,
+     -6.0
+    ]
+   },
+   {
+    "frame": "ebd-31421",
+    "colour": "Pink",
+    "seller": "red",
+    "photo": "warm",
+    "lab": [
+     37.6,
+     7.0,
+     9.0
+    ]
+   },
+   {
+    "frame": "ebd-32232",
+    "colour": "White",
+    "seller": "light",
+    "photo": "warm",
+    "lab": [
+     62.0,
+     44.0,
+     34.0
+    ]
+   },
+   {
+    "frame": "ebd-32466",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "green",
+    "lab": [
+     67.5,
+     -7.0,
+     17.0
+    ]
+   },
+   {
+    "frame": "ebd-32494",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "purple",
+    "lab": [
+     32.2,
+     3.0,
+     -14.0
+    ]
+   },
+   {
+    "frame": "zenni-106231",
+    "colour": "Gray",
+    "seller": "grey",
+    "photo": "black",
+    "lab": [
+     13.7,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "frame": "zenni-125118",
+    "colour": "Red",
+    "seller": "red",
+    "photo": "black",
+    "lab": [
+     12.2,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "frame": "zenni-125518",
+    "colour": "Red",
+    "seller": "red",
+    "photo": "warm",
+    "lab": [
+     31.0,
+     41.0,
+     27.0
+    ]
+   },
+   {
+    "frame": "zenni-2016817",
+    "colour": "Purple",
+    "seller": "purple",
+    "photo": "red",
+    "lab": [
+     26.3,
+     19.0,
+     -7.0
+    ]
+   },
+   {
+    "frame": "zenni-2023415",
+    "colour": "Cream",
+    "seller": "light",
+    "photo": "warm",
+    "lab": [
+     55.7,
+     11.0,
+     15.0
+    ]
+   },
+   {
+    "frame": "zenni-2027616",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "grey",
+    "lab": [
+     41.6,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "frame": "zenni-2030019",
+    "colour": "Pink",
+    "seller": "red",
+    "photo": "black",
+    "lab": [
+     24.7,
+     5.0,
+     3.0
+    ]
+   },
+   {
+    "frame": "zenni-2032417",
+    "colour": "Purple",
+    "seller": "purple",
+    "photo": "red",
+    "lab": [
+     68.6,
+     50.0,
+     -1.0
+    ]
+   },
+   {
+    "frame": "zenni-2033612",
+    "colour": "Purple",
+    "seller": "purple",
+    "photo": "red",
+    "lab": [
+     59.2,
+     9.0,
+     0.0
+    ]
+   },
+   {
+    "frame": "zenni-2038816",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "purple",
+    "lab": [
+     17.6,
+     11.0,
+     -26.0
+    ]
+   },
+   {
+    "frame": "zenni-206219",
+    "colour": "Pink",
+    "seller": "red",
+    "photo": "purple",
+    "lab": [
+     67.1,
+     12.0,
+     -9.0
+    ]
+   },
+   {
+    "frame": "zenni-206816",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "purple",
+    "lab": [
+     24.7,
+     16.0,
+     -25.0
+    ]
+   },
+   {
+    "frame": "zenni-270218",
+    "colour": "Red",
+    "seller": "red",
+    "photo": "black",
+    "lab": [
+     14.5,
+     2.0,
+     -1.0
+    ]
+   },
+   {
+    "frame": "zenni-4415124",
+    "colour": "Green",
+    "seller": "green",
+    "photo": "warm",
+    "lab": [
+     45.9,
+     -2.0,
+     12.0
+    ]
+   },
+   {
+    "frame": "zenni-4417324",
+    "colour": "Green",
+    "seller": "green",
+    "photo": "grey",
+    "lab": [
+     39.6,
+     -1.0,
+     2.0
+    ]
+   },
+   {
+    "frame": "zenni-4422424",
+    "colour": "Green",
+    "seller": "green",
+    "photo": "warm",
+    "lab": [
+     34.5,
+     2.0,
+     17.0
+    ]
+   },
+   {
+    "frame": "zenni-4434924",
+    "colour": "Green",
+    "seller": "green",
+    "photo": "grey",
+    "lab": [
+     32.2,
+     -2.0,
+     0.0
+    ]
+   },
+   {
+    "frame": "zenni-4442712",
+    "colour": "Gray",
+    "seller": "grey",
+    "photo": "black",
+    "lab": [
+     27.8,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "frame": "zenni-4443115",
+    "colour": "Brown",
+    "seller": "warm",
+    "photo": "grey",
+    "lab": [
+     32.5,
+     3.0,
+     5.0
+    ]
+   },
+   {
+    "frame": "zenni-4466912",
+    "colour": "Gray",
+    "seller": "grey",
+    "photo": "black",
+    "lab": [
+     27.8,
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "frame": "zenni-503021",
+    "colour": "Black",
+    "seller": "black",
+    "photo": "grey",
+    "lab": [
+     42.4,
+     -1.0,
+     -3.0
+    ]
+   },
+   {
+    "frame": "zenni-640821",
+    "colour": "Black",
+    "seller": "black",
+    "photo": "mask failed",
+    "lab": 0.4365
+   },
+   {
+    "frame": "zenni-6498921",
+    "colour": "Black",
+    "seller": "black",
+    "photo": "mask failed",
+    "lab": 0.508
+   },
+   {
+    "frame": "zenni-6499621",
+    "colour": "Black",
+    "seller": "black",
+    "photo": "mask failed",
+    "lab": 0.5146
+   },
+   {
+    "frame": "zenni-8111016",
+    "colour": "Blue",
+    "seller": "blue",
+    "photo": "mask failed",
+    "lab": 0.4848
+   },
+   {
+    "frame": "zenni-99107624",
+    "colour": "Green",
+    "seller": "green",
+    "photo": "black",
+    "lab": [
+     11.8,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "pass": false
+ },
+ "CT3": {
+  "spencer_lab": [
+   27.8,
+   1.0,
+   -3.0
+  ],
+  "black_frames_n": 27,
+  "spencer_L_rank_from_lightest": 1,
+  "L_range_black_frames": [
+   4.7,
+   27.8
+  ]
+ }
+}

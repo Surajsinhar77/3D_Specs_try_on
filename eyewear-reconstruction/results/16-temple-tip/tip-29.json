@@ -1,0 +1,4596 @@
+{
+ "schema": "tip-v3",
+ "count": 29,
+ "rules": "research/16-temple-tip.md sections 14-15 and 17 (v5)",
+ "side_to_side_acetate_prior_mm": 4.0,
+ "side_to_side_range_compatible_with_assumptions_mm": [
+  3.0,
+  4.0
+ ],
+ "projected_outline_export": "none (no valid endpoint check; 16-temple-tip.md 18)",
+ "temple_file": "E:\\hare krishna\\stratup\\try-ON\\eyewear-reconstruction\\results\\15-temple\\temple-29.json",
+ "records": [
+  {
+   "spec": "Aura",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.08,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 52.3 px = 0.08 (area 131 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.21,
+       4.48,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.21,
+       -20.36,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.65,
+       4.8,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.65,
+       -20.04,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Botanist",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.22,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 57.5 px = 0.22 (area 264 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "unclear (patterned temple)",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 21.2, mid spread 31.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -65.84,
+       7.85,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -65.84,
+       -17.88,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       64.45,
+       6.65,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       64.45,
+       -19.08,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Bristol",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.15,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 67.1 px = 0.15 (area 300 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.4, mid spread 1.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.65,
+       6.3,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.65,
+       -18.54,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.4,
+       6.17,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.4,
+       -18.67,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Effect",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.45,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 22.0 px = 0.45 (area 154 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.0, mid spread 2.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -66.23,
+       -8.56,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -66.23,
+       -34.29,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.3,
+       -8.81,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.3,
+       -34.54,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Emory",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.03,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 73.1 px = 0.03 (area 27 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.4, mid spread 2.2, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -65.44,
+       3.87,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -65.44,
+       -20.97,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.51,
+       3.87,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.51,
+       -20.97,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Finn",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.19,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 43.9 px = 0.19 (area 124 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 3.2, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.32,
+       4.46,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.32,
+       -21.8,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.62,
+       5.03,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.62,
+       -21.23,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Firefly",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.19,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 45.4 px = 0.19 (area 138 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.0, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.47,
+       3.04,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.47,
+       -22.87,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.53,
+       2.68,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.53,
+       -23.23,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Francisco",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.14,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 60.7 px = 0.14 (area 181 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.0, mid spread 2.5, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.15,
+       6.73,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.15,
+       -19.0,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.16,
+       6.96,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.16,
+       -18.77,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Gaston",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.16,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 53.3 px = 0.16 (area 137 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.0, mid spread 2.8, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -73.94,
+       0.52,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -73.94,
+       -26.1,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       74.49,
+       0.85,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       74.49,
+       -25.77,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Hubris",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "not run",
+    "unit": null,
+    "source": "isolation failed"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (three-quarter isolation failed: path too short)"
+   },
+   "surface_change": {
+    "value": "unclear (not isolated)",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance None, mid spread None, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.2,
+       7.02,
+       91.86
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.2,
+       -17.29,
+       135.71
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.14,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.86,
+       6.4,
+       91.86
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.86,
+       -17.91,
+       135.71
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.14,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Jasmine",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate, metal",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.2,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 49.0 px = 0.2 (area 209 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 2.8, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -59.92,
+       7.75,
+       90.59
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -59.92,
+       -16.2,
+       133.8
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.41,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'acetate, metal': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       60.11,
+       7.79,
+       90.59
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       60.11,
+       -16.16,
+       133.8
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.41,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'acetate, metal': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Kenneth",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.0,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 70.3 px = 0.0 (area 0 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.0, mid spread 2.8, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -69.63,
+       8.89,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -69.63,
+       -17.37,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       68.58,
+       9.04,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       68.58,
+       -17.22,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Mandi",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.0,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 32.8 px = 0.0 (area 0 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 2.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.31,
+       -1.01,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.31,
+       -25.85,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.44,
+       0.25,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.44,
+       -24.59,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Morla",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.11,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 41.6 px = 0.11 (area 118 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 2.2, mid spread 2.2, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -64.37,
+       4.3,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -64.37,
+       -21.43,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       64.74,
+       3.98,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       64.74,
+       -21.75,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "November",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.18,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 57.1 px = 0.18 (area 224 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -60.65,
+       5.89,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -60.65,
+       -18.95,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       61.41,
+       6.18,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       61.41,
+       -18.66,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Pacific",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.37,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 58.4 px = 0.37 (area 702 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.92,
+       7.52,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.92,
+       -18.21,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.23,
+       7.96,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.23,
+       -17.77,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Romy",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.17,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 59.5 px = 0.17 (area 318 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 3.6, mid spread 2.8, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -68.79,
+       9.74,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -68.79,
+       -16.88,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.31,
+       9.8,
+       100.1
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.31,
+       -16.82,
+       148.12
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.9,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Spencer",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.27,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 43.2 px = 0.27 (area 253 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.0, mid spread 2.2, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -68.92,
+       3.68,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -68.92,
+       -22.58,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       69.09,
+       3.51,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       69.09,
+       -22.75,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Surrey",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.2,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 50.2 px = 0.2 (area 136 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 8.9, mid spread 4.5, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -64.57,
+       2.38,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -64.57,
+       -22.46,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       64.57,
+       1.73,
+       93.76
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       64.57,
+       -23.11,
+       138.58
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 51.24,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Suze",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.19,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 42.0 px = 0.19 (area 163 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 2.0, mid spread 1.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -64.97,
+       3.78,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -64.97,
+       -21.95,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.31,
+       3.69,
+       96.93
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.31,
+       -22.04,
+       143.35
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.07,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Tower",
+   "shop": "EyeBuyDirect",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.09,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 64.0 px = 0.09 (area 62 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 2.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -67.31,
+       7.97,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -67.31,
+       -18.29,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       67.31,
+       7.97,
+       98.83
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       67.31,
+       -18.29,
+       146.21
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.17,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.09,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.45,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 22.0 px = 0.45 (area 146 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 0.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.0,
+       6.75,
+       93.66
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.0,
+       -21.16,
+       140.29
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.34,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 30.9,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.0,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 6.09,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.0,
+       6.75,
+       93.66
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.0,
+       -21.16,
+       140.29
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.34,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 30.9,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.0,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 6.09,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.62,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 26.0 px = 0.62 (area 643 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 4.5, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -66.5,
+       5.37,
+       96.42
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -66.5,
+       -17.44,
+       139.31
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 48.58,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 6.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       66.5,
+       5.36,
+       96.42
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       66.5,
+       -17.45,
+       139.31
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 48.58,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 6.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 8.91,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.97,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 26.0 px = 0.97 (area 1011 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 0.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.0,
+       5.87,
+       96.4
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.0,
+       -22.66,
+       142.95
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.6,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 31.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 11.6,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 8.91,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.0,
+       5.87,
+       96.4
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.0,
+       -22.66,
+       142.95
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.6,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 31.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 11.6,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 8.91,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "guess",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.24,
+    "unit": "mm",
+    "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.98,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 28.0 px = 0.98 (area 1204 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 0.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -62.5,
+       5.62,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -62.5,
+       -20.29,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       62.5,
+       5.74,
+       97.56
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       62.5,
+       -20.17,
+       144.3
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.44,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "GUESS (population: median of 7 photo-derived values, category fullrim; sample range r 0.62 to 0.664, not an error bound; not for other frame categories)"
+     }
+    },
+    "tip_height": {
+     "value": 6.24,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 5.68,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.99,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 23.8 px = 0.99 (area 1013 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 2.8, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -66.0,
+       3.53,
+       99.98
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -66.0,
+       -20.34,
+       143.94
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.02,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 7.4,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 5.68,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       66.0,
+       3.89,
+       99.98
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       66.0,
+       -19.98,
+       143.94
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 50.02,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 28.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 7.4,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 5.68,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 10.62,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 0.28,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 38.0 px = 0.28 (area 271 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 0.0, mid spread 0.0, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.0,
+       4.83,
+       102.61
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.0,
+       -23.57,
+       143.02
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.39,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 35.1,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 14.3,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 10.62,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.0,
+       5.3,
+       102.61
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.0,
+       -23.1,
+       143.02
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 49.39,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 35.1,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 14.3,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 10.62,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "plastic",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 5.9,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "not run",
+    "unit": null,
+    "source": "isolation failed"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT MEASURABLE (three-quarter isolation failed: skeleton too small)"
+   },
+   "surface_change": {
+    "value": "unclear (not isolated)",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance None, mid spread None, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -65.0,
+       10.36,
+       98.2
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -65.0,
+       -15.72,
+       145.25
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.8,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 9.1,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 5.9,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       65.0,
+       10.6,
+       98.2
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       65.0,
+       -15.48,
+       145.25
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 53.8,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 29.0,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 9.1,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 5.9,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (material 'plastic': the acetate sheet prior does not apply and no source gives this material's temple thickness)"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "shop": "Zenni Optical",
+   "use": "INTERNAL R&D ONLY",
+   "schema_note": "tip-v3",
+   "temple_status": {
+    "value": "measured",
+    "unit": null,
+    "source": "temple-29.json"
+   },
+   "material": {
+    "value": "acetate",
+    "unit": null,
+    "source": "SELLER (material as written on the product page)"
+   },
+   "what_this_is_not": "not a measured tip: no mm of the tip itself is measured; a 2D projected outline and labelled priors/guesses",
+   "single_arm_height": {
+    "value": 6.64,
+    "unit": "mm",
+    "source": "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-temple strip; strip = far temple confirmed on #125221 by texture, assumed on the others; joint-proxy scale, perspective unverified)"
+   },
+   "tip_height_candidates": {
+    "zenni_true_side_photo_cohort_median": {
+     "value": 4.6,
+     "unit": "mm",
+     "source": "CANDIDATE, NOT APPLIED (study 17, research/17-study.md 5e: tip width px x side-view mm/px x (1 - strip share) on 30 ZENNI true-side photos, range 2.63-6.58 = spread of estimates, not an error range; assumes seller L / arm path px is a valid scale (joint proxy) and the mid-arm far-temple strip holds at the tip; no EyeBuyDirect side view measured; seller sizes do not predict it better than the median)"
+    }
+   },
+   "outline_endpoint_check": {
+    "value": "no valid check",
+    "unit": 1.0,
+    "source": "DIAGNOSTIC: largest untraced piece near the trace end, widest point / local arm width 22.0 px = 1.0 (area 1038 px); no threshold is valid (16-temple-tip.md 18)"
+   },
+   "projected_outline": {
+    "value": "not measurable",
+    "unit": null,
+    "source": "NOT EXPORTED (endpoint completeness cannot be checked automatically yet: two rules failed, 16-temple-tip.md 18; the 2D trace stays in e2/e2.json for research)"
+   },
+   "surface_change": {
+    "value": "no colour change detected",
+    "unit": null,
+    "source": "chroma rule (a*, b*), end 10 % vs mid; distance 1.4, mid spread 1.4, threshold 15; not a sleeve detector (no positive example in the data)"
+   },
+   "right": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       -63.5,
+       6.82,
+       95.92
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       -63.5,
+       -17.31,
+       144.32
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.08,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 26.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 6.64,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   },
+   "left": {
+    "references_from_temple": {
+     "bend_point": {
+      "value": [
+       63.5,
+       6.82,
+       95.92
+      ],
+      "unit": "mm",
+      "source": "root + l1 along +z"
+     },
+     "end_point": {
+      "value": [
+       63.5,
+       -17.31,
+       144.32
+      ],
+      "unit": "mm",
+      "source": "bend + l2 turned down by the tip angle"
+     },
+     "length_of_drop_l2": {
+      "value": 54.08,
+      "unit": "mm",
+      "source": "DERIVED: L - l1 (ISO 8624 length of drop; path length, not a vertical drop)"
+     },
+     "tip_angle": {
+      "value": 26.5,
+      "unit": "degrees",
+      "source": "PHOTO-DERIVED ESTIMATE (true side view; root = temple/endpiece JOINT PROXY, not the ISO screw axis; perspective unverified; one temple seen, the other side INFERRED BY SYMMETRY)"
+     },
+     "temple_height": {
+      "value": 8.8,
+      "unit": "mm",
+      "source": "PHOTO-BASED ESTIMATE (band px x L / joint-proxy path px; scale unverified)"
+     }
+    },
+    "tip_height": {
+     "value": 6.64,
+     "unit": "mm",
+     "source": "GUESS (borrowed: the single-arm BODY height, not tip evidence; the three-quarter taper ratio is NOT used: it depends on the shop's photo style (EyeBuyDirect about 0.95-1.02, Zenni about 0.69-0.71) and correlates 0.23 with the side-view ratio, research/17-study.md 5e; see tip_height_candidates)"
+    },
+    "side_to_side_thickness": {
+     "value": 4.0,
+     "unit": "mm",
+     "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+    },
+    "end_shape_3d": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no calibrated views)"
+    },
+    "inward_curve": {
+     "value": "not measurable",
+     "unit": null,
+     "source": "NOT MEASURABLE (no top view)"
+    }
+   }
+  }
+ ]
+}

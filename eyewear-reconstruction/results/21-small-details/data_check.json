@@ -1,0 +1,1462 @@
+{
+ "date": "2026-12-17",
+ "rules": "scripts/21-small-details/data_check.py docstring",
+ "views_by_shop": {
+  "EyeBuyDirect | front": 21,
+  "EyeBuyDirect | inside (from behind, slightly above)": 21,
+  "EyeBuyDirect | side": 21,
+  "EyeBuyDirect | three-quarter": 21,
+  "Zenni Optical | front": 8,
+  "Zenni Optical | other (close-up from behind, nose pads and hinge)": 1,
+  "Zenni Optical | other (front, tinted demo lenses)": 8,
+  "Zenni Optical | other (try-on cut-out, front, RGBA)": 8,
+  "Zenni Optical | other (try-on cut-out, three-quarter, RGBA)": 8,
+  "Zenni Optical | other (try-on layer: lens outlines + far temples, front)": 8,
+  "Zenni Optical | other (try-on lens layer, three-quarter; JPEG bytes)": 7,
+  "Zenni Optical | side": 8,
+  "Zenni Optical | three-quarter": 8
+ },
+ "pixels_by_shop_view": {
+  "EyeBuyDirect | front": [
+   "1200x600",
+   "2400x1200"
+  ],
+  "EyeBuyDirect | inside (from behind, slightly above)": [
+   "2400x1200"
+  ],
+  "EyeBuyDirect | side": [
+   "1200x600",
+   "2400x1200"
+  ],
+  "EyeBuyDirect | three-quarter": [
+   "1200x600",
+   "2400x1200"
+  ],
+  "Zenni Optical | front": [
+   "1200x319",
+   "1200x335",
+   "1200x340",
+   "1200x363",
+   "1200x394",
+   "1200x412",
+   "1200x421",
+   "1200x439"
+  ],
+  "Zenni Optical | other (close-up from behind, nose pads and hinge)": [
+   "1200x772"
+  ],
+  "Zenni Optical | other (front, tinted demo lenses)": [
+   "1200x319",
+   "1200x326",
+   "1200x340",
+   "1200x357",
+   "1200x393",
+   "1200x407",
+   "1200x412",
+   "1200x438"
+  ],
+  "Zenni Optical | other (try-on cut-out, front, RGBA)": [
+   "1600x427",
+   "1600x435",
+   "1600x453",
+   "1600x476",
+   "1600x525",
+   "1600x543",
+   "1600x550",
+   "1600x585"
+  ],
+  "Zenni Optical | other (try-on cut-out, three-quarter, RGBA)": [
+   "1600x531",
+   "1600x534",
+   "1600x572",
+   "1600x605",
+   "1600x606",
+   "1600x663",
+   "1600x667",
+   "1600x694"
+  ],
+  "Zenni Optical | other (try-on layer: lens outlines + far temples, front)": [
+   "1600x427",
+   "1600x435",
+   "1600x453",
+   "1600x476",
+   "1600x525",
+   "1600x543",
+   "1600x550",
+   "1600x585"
+  ],
+  "Zenni Optical | other (try-on lens layer, three-quarter; JPEG bytes)": [
+   "1600x531",
+   "1600x534",
+   "1600x572",
+   "1600x605",
+   "1600x606",
+   "1600x663",
+   "1600x667"
+  ],
+  "Zenni Optical | side": [
+   "1200x312",
+   "1200x335",
+   "1200x336",
+   "1200x345",
+   "1200x395",
+   "1200x399",
+   "1200x409",
+   "1200x444"
+  ],
+  "Zenni Optical | three-quarter": [
+   "1200x401",
+   "1200x410",
+   "1200x430",
+   "1200x456",
+   "1200x464",
+   "1200x497",
+   "1200x508",
+   "1200x516"
+  ]
+ },
+ "frames_with_seller_field_words": {},
+ "frames_with_seen_note_words": {
+  "Aura": [
+   "dot",
+   "rivet"
+  ],
+  "Emory": [
+   "text"
+  ],
+  "Mandi": [
+   "dot",
+   "rivet"
+  ],
+  "Morla": [
+   "dot",
+   "rivet"
+  ],
+  "Pacific": [
+   "dot",
+   "rivet"
+  ],
+  "Surrey": [
+   "pin"
+  ],
+  "Black Rectangle Glasses #220421": [
+   "rivet"
+  ]
+ },
+ "page_copies_found": 29,
+ "page_word_frames": {
+  "logo": 29,
+  "stud": 29,
+  "screw": 29,
+  "spring hinge": 29,
+  "rivet": 2,
+  "embellish": 8,
+  "engrav": 8,
+  "printed": 8,
+  "flex hinge": 1
+ },
+ "hinge_mounting_style": {
+  "rivet-like marks visible": 9,
+  "mounting style not determined": 20
+ },
+ "hinge_type": {
+  "not listed": 20,
+  "spring": 9
+ },
+ "rows": [
+  {
+   "spec": "Aura",
+   "product_id": "18089",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "dot",
+    "rivet"
+   ],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; black acetate, opaque, full-rim round (P3-like); 2-dot rivets",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 13,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": "soft sheen, neither clearly matte nor glossy",
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Botanist",
+   "product_id": "19655",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; black acetate front, opaque, full-rim rectangle; temples multi-colour pattern (front solid, temples patterned, like item 6b's Hubris)",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 5,
+    "screw": 6,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "thin reddish edge at the front's outer edge: possible inner layer, unclear",
+   "look_visible_metal": [
+    "hinge (dark silver)"
+   ]
+  },
+  {
+   "spec": "Bristol",
+   "product_id": "13603",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte black acetate, opaque, full-rim rectangle; wide rim",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 11,
+    "stud": 6,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Effect",
+   "product_id": "22005",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate, opaque, full-rim aviator shape with double bridge (top bar)",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 11,
+    "stud": 4,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Emory",
+   "product_id": "12579",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "text"
+   ],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; matte black / very dark wood-texture acetate front, opaque, full-rim rectangle; dark brown wood-pattern temples",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 13,
+    "stud": 4,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Finn",
+   "product_id": "21730",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; glossy black acetate, opaque, full-rim square",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 13,
+    "stud": 4,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Firefly",
+   "product_id": "16015",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; matte navy plastic, opaque, full-rim rectangle",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Francisco",
+   "product_id": "23466",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; black acetate, opaque, full-rim rectangle",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Gaston",
+   "product_id": "21992",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; glossy black acetate, opaque, full-rim square (large)",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Hubris",
+   "product_id": "19037",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte black plastic front, opaque, full-rim round; temples wood-pattern brown (temples patterned, front solid)",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 6,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Jasmine",
+   "product_id": "22401",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate front, opaque, full-rim cat-eye; gold metal temple cores/accents",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 25,
+    "stud": 4,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "temple front section, about the first third (gold)",
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Kenneth",
+   "product_id": "21986",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; glossy black acetate, opaque, thick full-rim square",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Mandi",
+   "product_id": "12743",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "1200x600"
+    ],
+    [
+     "three-quarter",
+     "1200x600"
+    ],
+    [
+     "side",
+     "1200x600"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "dot",
+    "rivet"
+   ],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; black acetate, opaque, full-rim rectangle; 1-dot rivets",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 19,
+    "stud": 10,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": "photo smaller than the others (544 px wide crop)",
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Morla",
+   "product_id": "21868",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "dot",
+    "rivet"
+   ],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate, opaque, thick full-rim round (keyhole-like bridge); 3-dot rivets",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 13,
+    "rivet": 2,
+    "stud": 5,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "November",
+   "product_id": "19161",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte black plastic, opaque, full-rim rectangle",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "hinge dark, no metal visible",
+   "look_visible_metal": []
+  },
+  {
+   "spec": "Pacific",
+   "product_id": "17061",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "dot",
+    "rivet"
+   ],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; black acetate, opaque, full-rim rectangle; 2-dot rivets",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 6,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Romy",
+   "product_id": "21070",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate, opaque, thick full-rim square",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 7,
+    "screw": 5,
+    "spring hinge": 1,
+    "rivet": 2
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Spencer",
+   "product_id": "21053",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte charcoal/dark gray plastic (listed 'Black'), opaque, full-rim rectangle, large; temples lighter gray",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "front and temples clearly charcoal / mid grey, not black (seller name 'Black')",
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Surrey",
+   "product_id": "23893",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "pin"
+   ],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy deep burgundy acetate, looks opaque (JUDGEMENT; hinge pin faintly visible near the hinge in _3), full-rim oval with thick flared end-pieces",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "colour lightens near the endpiece; may be slightly translucent, not decidable from these photos",
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Suze",
+   "product_id": "24858",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-14: frame alone, no person; matte black plastic, opaque, full-rim rectangle",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "stud": 4,
+    "screw": 5,
+    "spring hinge": 1
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Tower",
+   "product_id": "20717",
+   "shop": "EyeBuyDirect",
+   "views": [
+    [
+     "front",
+     "2400x1200"
+    ],
+    [
+     "three-quarter",
+     "2400x1200"
+    ],
+    [
+     "side",
+     "2400x1200"
+    ],
+    [
+     "inside (from behind, slightly above)",
+     "2400x1200"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate, opaque, full-rim square",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 99,
+    "spring hinge": 16,
+    "stud": 5,
+    "screw": 5
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Black Cat-Eye Glasses #2025621",
+   "product_id": "2025621",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x401"
+    ],
+    [
+     "front",
+     "1200x319"
+    ],
+    [
+     "side",
+     "1200x312"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x319"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x531"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x531"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x427"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x427"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black plastic, opaque, full-rim cat-eye, narrow lenses",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "engrav": 143,
+    "screw": 5,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "hinge not visible",
+   "look_visible_metal": []
+  },
+  {
+   "spec": "Black Rectangle Glasses #2010621",
+   "product_id": "2010621",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x410"
+    ],
+    [
+     "front",
+     "1200x335"
+    ],
+    [
+     "side",
+     "1200x336"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x326"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x534"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x534"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x435"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x435"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte black plastic, opaque, full-rim rectangle, narrow",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "spring hinge": 21,
+    "engrav": 125,
+    "stud": 14,
+    "printed": 2,
+    "screw": 2,
+    "flex hinge": 1
+   },
+   "hinge_type": "spring",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": null,
+   "look_visible_metal": [
+    "small piece near the hinge, outer side (silver)"
+   ]
+  },
+  {
+   "spec": "Black Rectangle Glasses #2018921",
+   "product_id": "2018921",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x430"
+    ],
+    [
+     "front",
+     "1200x340"
+    ],
+    [
+     "side",
+     "1200x345"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x340"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x572"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x572"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x453"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x453"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black plastic, opaque, full-rim rectangle",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "engrav": 144,
+    "screw": 5,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "hinge not visible",
+   "look_visible_metal": []
+  },
+  {
+   "spec": "Black Rectangle Glasses #220421",
+   "product_id": "220421",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x464"
+    ],
+    [
+     "front",
+     "1200x363"
+    ],
+    [
+     "side",
+     "1200x335"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x357"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x606"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x606"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x476"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x476"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [
+    "rivet"
+   ],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black plastic, opaque, full-rim rectangle (wayfarer-like), star rivets",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "screw": 5,
+    "engrav": 125,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": "hinge not visible; star rivets are part 9",
+   "look_visible_metal": []
+  },
+  {
+   "spec": "Black Round Glasses #4444921",
+   "product_id": "4444921",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x508"
+    ],
+    [
+     "front",
+     "1200x421"
+    ],
+    [
+     "side",
+     "1200x409"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x412"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x667"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x667"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x550"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x550"
+    ],
+    [
+     "other (close-up from behind, nose pads and hinge)",
+     "1200x772"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate, opaque, full-rim round (panto), gold metal hinges and pad arms",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "engrav": 142,
+    "screw": 5,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": null,
+   "look_visible_metal": [
+    "hinges (gold)",
+    "pad arms and pads (gold)"
+   ]
+  },
+  {
+   "spec": "Black Square Eyeglasses #125221",
+   "product_id": "125221",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x497"
+    ],
+    [
+     "front",
+     "1200x394"
+    ],
+    [
+     "side",
+     "1200x399"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x393"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x663"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x663"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x525"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x525"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte black plastic, opaque, thick full-rim square (wayfarer-like)",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "engrav": 141,
+    "screw": 5,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "rivet-like marks visible",
+   "look_note": null,
+   "look_visible_metal": [
+    "small piece near the hinge (silver)"
+   ]
+  },
+  {
+   "spec": "Black Square Glasses #2030321",
+   "product_id": "2030321",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x516"
+    ],
+    [
+     "front",
+     "1200x439"
+    ],
+    [
+     "side",
+     "1200x444"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x438"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x694"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x585"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x585"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; matte black plastic, opaque, full-rim square; rim thinner than most here (JUDGEMENT, about 2 mm)",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "screw": 5,
+    "engrav": 125,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "hinge not visible; silver arrow inlay is part 9",
+   "look_visible_metal": []
+  },
+  {
+   "spec": "Black Square Glasses #4417721",
+   "product_id": "4417721",
+   "shop": "Zenni Optical",
+   "views": [
+    [
+     "three-quarter",
+     "1200x456"
+    ],
+    [
+     "front",
+     "1200x412"
+    ],
+    [
+     "side",
+     "1200x395"
+    ],
+    [
+     "other (front, tinted demo lenses)",
+     "1200x407"
+    ],
+    [
+     "other (try-on cut-out, three-quarter, RGBA)",
+     "1600x605"
+    ],
+    [
+     "other (try-on lens layer, three-quarter; JPEG bytes)",
+     "1600x605"
+    ],
+    [
+     "other (try-on cut-out, front, RGBA)",
+     "1600x543"
+    ],
+    [
+     "other (try-on layer: lens outlines + far temples, front)",
+     "1600x543"
+    ]
+   ],
+   "seller_fields_words": [],
+   "seen_notes_words": [],
+   "seen_notes": "SEEN 2026-12-13: frame alone, no person; glossy black acetate, opaque, full-rim square",
+   "page_copy_exists": true,
+   "page_copy_word_hits": {
+    "logo": 239,
+    "embellish": 3,
+    "screw": 5,
+    "engrav": 125,
+    "stud": 14,
+    "printed": 2,
+    "spring hinge": 3
+   },
+   "hinge_type": "not listed",
+   "hinge_mounting_style": "mounting style not determined",
+   "look_note": "hinge not visible",
+   "look_visible_metal": []
+  }
+ ]
+}
