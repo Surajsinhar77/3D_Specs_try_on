@@ -9,7 +9,7 @@ C = lambda it: dict(collections.Counter(it))
 kind = lambda v: v if isinstance(v, str) else "dict/list"
 out = {
     "records": len(R),
-    "inspection_inside": C(x["inspection"]["inside_view"] for x in R),
+    "inspection_folded_top": C(x["inspection"]["folded_top_view"] for x in R),
     "temple_print_vs_seller": C(x["shop"] + " | " + x["temple_print_vs_seller"]["value"] for x in R),
     "brand_logo_kind": C(("logo seen" if not str(x["brand_logo"]["value"]).startswith(("partly", "inspected", "no such", "not"))
                           else str(x["brand_logo"]["value"]).split(":")[0].split(",")[0]) for x in R),
@@ -27,8 +27,8 @@ out = {
     "hinge_cross": C(x["hinge_hardware_seen"]["cross_check_part3"] for x in R),
     "hinge_note_frames": [x["spec"] for x in R if x["hinge_hardware_seen"]["cross_check_part3"].startswith("note")],
     "edge_pieces": {x["spec"]: x["edge_pieces"]["value"] for x in R if not str(x["edge_pieces"]["value"]).startswith(("inspected", "not"))},
-    "decoration": {x["spec"]: [x["side_strip_decoration"]["value"], x["side_strip_decoration"].get("note")] for x in R
-                   if not str(x["side_strip_decoration"]["value"]).startswith(("inspected", "not"))},
+    "decoration": {x["spec"]: [x["arm_outer_decoration"]["value"], x["arm_outer_decoration"].get("correction")] for x in R
+                   if not str(x["arm_outer_decoration"]["value"]).startswith(("inspected", "not"))},
     "seller_statements": {x["spec"]: x["seller_statement"]["value"] for x in R if x["seller_statement"]["value"] != "none"},
     "temple_tip_print": {x["spec"]: x["temple_tip_print"]["value"] for x in R if x["temple_tip_print"]["value"] != "not inspected for this field"},
 }

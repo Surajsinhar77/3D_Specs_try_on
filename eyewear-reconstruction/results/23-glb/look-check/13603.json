@@ -1,0 +1,525 @@
+{
+ "product_id": "13603",
+ "date": "2026-12-17 22:10:38",
+ "glb_sha256": "05088aa3f659f1eb25efb862ef404db2e575c5fdf1c84a6cf7d521977e24d23c",
+ "viewer_sha256": "4d015c5027dd50b43a7d0b97bfcc716d3a44a97efeeba1653a1410204fa69003",
+ "tolerance_rgb": 25,
+ "parts": [
+  {
+   "part": "hinge_housing",
+   "photo_rgb": [
+    202,
+    195,
+    188
+   ],
+   "render_rgb": [
+    191,
+    191,
+    191
+   ],
+   "max_channel_diff": 11,
+   "pixels": 519,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    760,
+    222,
+    840,
+    236
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg"
+  },
+  {
+   "part": "arm_mark",
+   "photo_rgb": [
+    200,
+    198,
+    196
+   ],
+   "render_rgb": [
+    192,
+    192,
+    192
+   ],
+   "max_channel_diff": 8,
+   "pixels": 140,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    419,
+    463,
+    431,
+    475
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg"
+  },
+  {
+   "part": "temple",
+   "photo_rgb": [
+    48,
+    48,
+    57
+   ],
+   "render_rgb": [
+    62,
+    62,
+    62
+   ],
+   "max_channel_diff": 14,
+   "pixels": 67565,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    900,
+    470,
+    1100,
+    500
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg"
+  },
+  {
+   "part": "nose_pad",
+   "photo_rgb": [
+    61,
+    60,
+    65
+   ],
+   "render_rgb": [
+    59,
+    59,
+    59
+   ],
+   "max_channel_diff": 6,
+   "pixels": 2483,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    450,
+    540,
+    476,
+    620
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg"
+  },
+  {
+   "part": "front",
+   "photo_rgb": [
+    47,
+    47,
+    55
+   ],
+   "render_rgb": [
+    56,
+    56,
+    56
+   ],
+   "max_channel_diff": 9,
+   "pixels": 26567,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    326,
+    560,
+    342,
+    740
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg"
+  },
+  {
+   "part": "print",
+   "photo_rgb": [
+    206,
+    214,
+    229
+   ],
+   "render_rgb": [
+    200,
+    204,
+    207
+   ],
+   "max_channel_diff": 22,
+   "pixels": 664,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    1072,
+    240,
+    1352,
+    282
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg"
+  },
+  {
+   "part": "logo",
+   "photo_rgb": [
+    233,
+    239,
+    245
+   ],
+   "render_rgb": [
+    241,
+    241,
+    241
+   ],
+   "max_channel_diff": 8,
+   "pixels": 1268,
+   "tolerance": 25,
+   "pass": true,
+   "photo_box": [
+    1475,
+    390,
+    1775,
+    428
+   ],
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_3.jpg"
+  }
+ ],
+ "geometry": [
+  {
+   "part": "print_closed",
+   "photo": {
+    "first_mm": 31.9,
+    "last_visible_mm": 39.53
+   },
+   "render": {
+    "first_mm": 32.31,
+    "last_visible_mm": 39.85
+   },
+   "diff_mm": {
+    "first_mm": 0.41,
+    "last_visible_mm": 0.32
+   },
+   "tolerance_mm": 1.0,
+   "pass": true,
+   "render_letters": [
+    {
+     "from_mm": 32.31,
+     "to_mm": 33.29,
+     "visible_share": 1.0,
+     "visible_from_mm": 32.31,
+     "visible_to_mm": 33.29
+    },
+    {
+     "from_mm": 33.78,
+     "to_mm": 34.77,
+     "visible_share": 1.0,
+     "visible_from_mm": 33.78,
+     "visible_to_mm": 34.77
+    },
+    {
+     "from_mm": 35.26,
+     "to_mm": 35.42,
+     "visible_share": 1.0,
+     "visible_from_mm": 35.26,
+     "visible_to_mm": 35.42
+    },
+    {
+     "from_mm": 35.91,
+     "to_mm": 36.9,
+     "visible_share": 1.0,
+     "visible_from_mm": 35.91,
+     "visible_to_mm": 36.9
+    },
+    {
+     "from_mm": 37.72,
+     "to_mm": 38.05,
+     "visible_share": 0.71,
+     "visible_from_mm": 37.72,
+     "visible_to_mm": 38.05
+    },
+    {
+     "from_mm": 38.87,
+     "to_mm": 40.34,
+     "visible_share": 0.21,
+     "visible_from_mm": 38.87,
+     "visible_to_mm": 39.85
+    },
+    {
+     "from_mm": 40.83,
+     "to_mm": 41.65,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 42.64,
+     "to_mm": 45.1,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 45.59,
+     "to_mm": 46.74,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 47.39,
+     "to_mm": 47.89,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 48.54,
+     "to_mm": 49.53,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 50.67,
+     "to_mm": 51.17,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 51.99,
+     "to_mm": 52.97,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 53.46,
+     "to_mm": 54.44,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 55.43,
+     "to_mm": 56.74,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    },
+    {
+     "from_mm": 57.4,
+     "to_mm": 57.89,
+     "visible_share": 0.0,
+     "visible_from_mm": null,
+     "visible_to_mm": null
+    }
+   ],
+   "photo_letters": [
+    {
+     "from_mm": 31.9,
+     "to_mm": 32.99,
+     "visible_share": 0.92
+    },
+    {
+     "from_mm": 33.4,
+     "to_mm": 34.69,
+     "visible_share": 0.96
+    },
+    {
+     "from_mm": 35.1,
+     "to_mm": 35.31,
+     "visible_share": 0.92
+    },
+    {
+     "from_mm": 35.78,
+     "to_mm": 36.94,
+     "visible_share": 0.92
+    },
+    {
+     "from_mm": 37.28,
+     "to_mm": 38.44,
+     "visible_share": 0.5
+    },
+    {
+     "from_mm": 38.85,
+     "to_mm": 39.53,
+     "visible_share": 0.17
+    }
+   ]
+  },
+  {
+   "part": "logo_closed",
+   "photo": {
+    "first_mm": 91.2,
+    "last_visible_mm": 110.9
+   },
+   "render": {
+    "first_mm": 91.51,
+    "last_visible_mm": 110.86
+   },
+   "diff_mm": {
+    "first_mm": 0.31,
+    "last_visible_mm": 0.04
+   },
+   "tolerance_mm": 1.0,
+   "pass": true,
+   "render_letters": [
+    {
+     "from_mm": 91.51,
+     "to_mm": 92.33,
+     "visible_share": 1.0,
+     "visible_from_mm": 91.51,
+     "visible_to_mm": 92.33
+    },
+    {
+     "from_mm": 92.82,
+     "to_mm": 93.64,
+     "visible_share": 1.0,
+     "visible_from_mm": 92.82,
+     "visible_to_mm": 93.64
+    },
+    {
+     "from_mm": 94.13,
+     "to_mm": 94.95,
+     "visible_share": 1.0,
+     "visible_from_mm": 94.13,
+     "visible_to_mm": 94.95
+    },
+    {
+     "from_mm": 95.44,
+     "to_mm": 96.43,
+     "visible_share": 1.0,
+     "visible_from_mm": 95.44,
+     "visible_to_mm": 96.43
+    },
+    {
+     "from_mm": 96.92,
+     "to_mm": 99.21,
+     "visible_share": 1.0,
+     "visible_from_mm": 96.92,
+     "visible_to_mm": 99.21
+    },
+    {
+     "from_mm": 99.71,
+     "to_mm": 100.85,
+     "visible_share": 1.0,
+     "visible_from_mm": 99.71,
+     "visible_to_mm": 100.85
+    },
+    {
+     "from_mm": 101.35,
+     "to_mm": 101.35,
+     "visible_share": 1.0,
+     "visible_from_mm": 101.35,
+     "visible_to_mm": 101.35
+    },
+    {
+     "from_mm": 101.84,
+     "to_mm": 102.82,
+     "visible_share": 1.0,
+     "visible_from_mm": 101.84,
+     "visible_to_mm": 102.82
+    },
+    {
+     "from_mm": 103.31,
+     "to_mm": 103.97,
+     "visible_share": 1.0,
+     "visible_from_mm": 103.31,
+     "visible_to_mm": 103.97
+    },
+    {
+     "from_mm": 104.46,
+     "to_mm": 105.61,
+     "visible_share": 1.0,
+     "visible_from_mm": 104.46,
+     "visible_to_mm": 105.61
+    },
+    {
+     "from_mm": 106.27,
+     "to_mm": 106.76,
+     "visible_share": 1.0,
+     "visible_from_mm": 106.27,
+     "visible_to_mm": 106.76
+    },
+    {
+     "from_mm": 109.05,
+     "to_mm": 109.87,
+     "visible_share": 1.0,
+     "visible_from_mm": 109.05,
+     "visible_to_mm": 109.87
+    },
+    {
+     "from_mm": 110.37,
+     "to_mm": 110.86,
+     "visible_share": 1.0,
+     "visible_from_mm": 110.37,
+     "visible_to_mm": 110.86
+    }
+   ],
+   "photo_letters": [
+    {
+     "from_mm": 91.2,
+     "to_mm": 92.02,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 92.36,
+     "to_mm": 93.38,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 93.79,
+     "to_mm": 94.68,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 95.08,
+     "to_mm": 96.11,
+     "visible_share": 0.79
+    },
+    {
+     "from_mm": 96.52,
+     "to_mm": 97.74,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 98.08,
+     "to_mm": 99.11,
+     "visible_share": 0.79
+    },
+    {
+     "from_mm": 99.52,
+     "to_mm": 100.67,
+     "visible_share": 0.79
+    },
+    {
+     "from_mm": 101.15,
+     "to_mm": 101.36,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 101.83,
+     "to_mm": 102.86,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 103.26,
+     "to_mm": 104.15,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 104.49,
+     "to_mm": 105.65,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 105.85,
+     "to_mm": 106.94,
+     "visible_share": 0.79
+    },
+    {
+     "from_mm": 108.72,
+     "to_mm": 109.6,
+     "visible_share": 0.83
+    },
+    {
+     "from_mm": 110.01,
+     "to_mm": 110.9,
+     "visible_share": 0.86
+    }
+   ]
+  }
+ ],
+ "all_pass": true
+}

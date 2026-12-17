@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import framework
-import test_lens, test_front, test_hinge, test_temple, test_tip, test_nose, test_depth, test_look, test_details, test_final, test_cross, test_meta   # add new parts here
+import test_lens, test_front, test_hinge, test_temple, test_tip, test_nose, test_depth, test_look, test_details, test_final, test_glb, test_cross, test_meta   # add new parts here
 
 args = sys.argv[1:]
 if "--front" in args:
@@ -27,6 +27,8 @@ if "--details" in args:
     test_details.DETAILS["path"] = args[args.index("--details") + 1]
 if "--final" in args:
     test_final.FINAL["path"] = args[args.index("--final") + 1]
+if "--glb" in args:
+    test_glb.GLB["dir"] = args[args.index("--glb") + 1]
 if "--tip" in args:
     test_tip.TIP["path"] = args[args.index("--tip") + 1]
 if "--temple" in args:

@@ -1,6 +1,7 @@
 """Part 9 inspection pictures (2026-12-17, owner's "yes continue" to 21-small-details.md 8), all NOT resized:
 A. EyeBuyDirect INSIDE view (21): the upper band where the inner temples show (logos, model text, compliance marks,
-   the hinge plates seen from behind): from 30 px above the topmost frame pixel (grey <= 180) to 30 % of the image
+   the hinge pieces; CORRECTED 2026-12-17: this "inside" photo is a front-top view with the arms folded,
+   results/view-label-corrections.json): from 30 px above the topmost frame pixel (grey <= 180) to 30 % of the image
    height below it, full width. -> evidence/inside/<product_id>.png, sheets inside-sheet-<n>.png (3 per sheet).
 B. FRONT photo (29): both endpieces = the outer 22 % of the frame box width on each side, full box height (+20 px).
    -> evidence/front-ends/<product_id>.png (wearer-right end | wearer-left end, side by side), sheets of 4.

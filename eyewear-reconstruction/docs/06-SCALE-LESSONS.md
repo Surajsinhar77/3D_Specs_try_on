@@ -63,6 +63,22 @@ Read this before any new component (Hinge done as provisional 2026-12-15; Temple
 11. FINDING (hinge): when no method measures a value (pivot y: 3 methods failed), write it as a GUESS with the
    failed methods recorded; do not keep tuning one method (rule 25). Part ORDER comes from physical dependency
    (the temple turns around the hinge pin), never from how much data a part has (mistake 39).
+12. MISTAKE (small details, found by the owner on 2026-12-17 when he compared the Bristol 3D model with the shop
+   photos): part 9 cut a strip of the top 22 % of each side photo to look at the far arm's print, then recorded
+   "decoration: none" for the whole side view. On Bristol the two silver dots sit lower, on the NEAR arm's outer side
+   (about row 470; the strip ended at row 446), so a saved record said "none" for something it never looked at.
+   Lesson for 3M+: a crop made for ONE purpose must not be used to say "none seen" about anything outside it; every
+   by-eye or automatic "none" carries the area actually inspected (crop rows / columns), and a test checks that the
+   inspected area covers the whole object the claim is about. Second lesson: drawing the record in 3D and putting it
+   next to the shop photo found a gap that 87 tests did not: a visual comparison with the source photo is part of the
+   check for every part that has a look.
+13. MISTAKE (data labels, found 2026-12-17 while drawing the Bristol print): the EyeBuyDirect photo named "inside (from
+   behind, slightly above)" at collection is a front-top view with the arms folded (the arm print is cut by the
+   front's rim; only this reading agrees with the non-mirrored side photo). Claims built on the label (part 6: back
+   of the bridge seen on 21 frames; part 9: marks "seen from behind" on 6 frames; part 9: left / right temple = image
+   sides) are unsupported until corrected (owner's word). Lesson for 3M+: a view label from collection is DATA that
+   can be wrong; check it on the picture (occlusion: what hides what; mirroring: does text read normally) before a
+   claim uses it, and store sides as the wearer's sides with how they were derived.
 
 ## C. Per-spec exceptions in the data (count must stay small)
 

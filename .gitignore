@@ -59,6 +59,9 @@ evidence/sources/
 work/chrome-rig/
 work/downloads/
 work/tmp/
+# the frame-to-3D project's own scratch (headless Chrome profile of the look check); added 2026-12-17 because the rule
+# above matches only the top-level work/tmp
+eyewear-reconstruction/work/
 node_modules/
 .claude/settings.local.json
 .env

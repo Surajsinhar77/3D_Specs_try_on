@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-17",
+ "note": "median sRGB 0-255 of each box; photos uncalibrated",
+ "boxes": [
+  {
+   "name": "render_hinge_housing",
+   "picture": "results/23-glb/evidence/viewer3-13603-left.png",
+   "box": [
+    315,
+    351,
+    340,
+    357
+   ],
+   "median_rgb": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "name": "render_arm_body",
+   "picture": "results/23-glb/evidence/viewer3-13603-left.png",
+   "box": [
+    420,
+    327,
+    520,
+    335
+   ],
+   "median_rgb": [
+    55,
+    55,
+    55
+   ]
+  }
+ ]
+}

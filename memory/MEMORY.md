@@ -23,4 +23,6 @@ automatically.
 - [Never touch abhay_check.txt](never-touch-abhay-check.md) — owner's own file: never edit, write or offer to write it.
 - [Component R&D playbook](component-rnd-playbook.md) — owner 2026-12-14: before any new component or data set, read 12-lens.md sections 8-9 (formulas, learnings) and follow the same order.
 - [Check all, then report; no over-engineering](check-all-then-report-no-overengineering.md) — owner 2026-12-16: do every check myself before stopping, never end with "should I check X?"; change files only when understood and required; working solution first, 3M+ hardening later.
+- [Code design and patterns](code-design-patterns.md) — owner 2026-12-17: system design, design patterns, producer-consumer wherever they fit; design written before code; same code for 1 and many frames; no over-engineering.
 - [Scale-first rules](scale-first-rules.md) — owner 2026-12-15: work as if 3M+ specs; general rules, automatic checks, per-spec exceptions written and counted; see eyewear-reconstruction/docs/06-SCALE-LESSONS.md.
+- [Build only through the pipeline](build-only-through-pipeline.md) — owner 2026-12-17: 3D models only via scripts/23-glb/build_frames.py; look check colour AND shape (closed-arm text, 1 mm) + all tests must pass; new frames need shape checks (B12); fitted values in data files.

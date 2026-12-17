@@ -254,3 +254,11 @@ D-F10. Seller data has no curve, tilt, wrap, base or depth on any of the 29 page
 
 D-F11. Pending (not dropped): a top view, or calibrated views with a known scale in the front's plane; then
 validation against physical measurements on held-out frames before any value moves from NOT MEASURABLE.
+
+## 10. Note on the view label (written after the clock read 15:27:26)
+
+Experiment E5 (scripts/19-depth-curve/exp_methods.py) calls the EyeBuyDirect photo "inside view (from behind, slightly
+above)". It is a front-top view with the arms folded (results/view-label-corrections.json, 2026-12-17). E5's argument
+(the apparent sag of the front's top edge depends on the camera's elevation, so wrap is not decidable without it)
+holds the same from in front as from behind at the same elevation: the conclusion (NOT MEASURABLE) does not change,
+no value of this part changes, and S07 is unchanged (snapshot 15:27:21: depth EQUAL). Only the wording was wrong.

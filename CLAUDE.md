@@ -180,7 +180,45 @@ tip); corrected output = R&D evidence ledger. BUILT v1 at his "yes continue" (22
 final-29.json (schema final-v1), label-map.json (0 unmapped of 4150), part-status.json (quotes checked), tests Q01-Q09,
 96 of 96, 8 of 8 planted, check_deps R1-R4 pass, repeatable. SAVED at his "yes": register FC-F1..FC-F20 written first
 (22-final-check.md 10, 13:59), snapshot 14:00:27 (9 earlier sections EQUAL, final NEW, test S10, 97 of 97, 9 of 9 planted).
-ALL 10 PARTS BUILT AND SAVED. Next on his word: the GLB prototype from final-29.json (guesses still marked). Order restored 2026-12-15 at his "yes" (old order: lens, front, hinge, temple (arm), ...); 5 blind order changes before that = mistake 39.
+ALL 10 PARTS BUILT AND SAVED. Committed aeeda49 (pushed by him). GLB plan at his "yes make plan" (2026-12-17 14:21):
+eyewear-reconstruction/research/23-glb.md: T1 PASS (Node + installed three.js 0.187 writes a GLB with a FileReader stand-in);
+all 8 Zenni outlines photo-cut; app rescales GLB width (real size not used in the app); first frame proposed Bristol.
+His rule (14:23, memory/code-design-patterns.md): system design, design patterns, producer-consumer where they fit: design
+in 23-glb.md 8 (layers; adapter, builder, strategy, factory, pipeline; bounded queue + worker threads: T2 PASS).
+BUILT Bristol at his go (23-glb.md 9, 14:37): results/23-glb/models/13603.glb (116 KB, 1412 triangles, all checks pass,
+repeatable); viewer scripts/23-glb/viewer (free 360 rotation); its server (serve.py, 127.0.0.1:8796) RUNS in its own
+window for him (Claude started it; close it when he is done). He checked: rotation works. Tests B01-B06 added (103 of 103,
+5 of 5 planted); viewer lists models from index.json (no id in code). His comparison with the shop photos (15:00): front
+OK; nose pads, arm dots, hinge, print missing. FIXED at his "yes fix ... save" (23-glb.md 10): part 9 re-inspected on the
+whole frame (it had missed Bristol's arm dots), corrected, G08, re-saved 15:11:14; model now has hinge housings, arm marks,
+nose pads, the print (right arm); 105 of 105. FOUND, waits for his word: the EBD "inside (from behind)" photo label is
+wrong (front-top, arms folded): parts 6 and 9 claims rest on it (mistake 45; docs/06 B 13); CORRECTED at his word, saved 15:27:21. Colour check of
+his circled parts (23-glb.md 11, 15:33): hinge, dots, pads now close to the photos (pad colour changed); arm body
+render 70 vs photo 48 OPEN (waits for his word); viewer studio environment added; app has none (app-side). 105 of 105.
+His second review (about 15:39): pads are black moulded plastic (the "pad colour" had sampled the LENS edge: withdrawn),
+arm is curved. FIXED (23-glb.md 12, 15:55): pads = front material, joined; arm shape from the side photo
+(arm_profile.py, ratios only, overlay eye-checked); automatic look check (look_check.py, all 6 parts pass); ONE build
+command scripts/23-glb/build_frames.py (profile -> build -> embed -> look check -> all tests); tests B08-B10; 9 of 9
+planted errors caught; 108 of 108. memory/build-only-through-pipeline.md.
+His third review (about 16:02): arm OK, rest "exact matching"; pad top looks white = PENDING (needs a close pad photo).
+Closed arms ADDED (23-glb.md 13, 16:12): fold_planner.mjs (inner-face hinge axis; right 87.5 deg, left 75 deg, nothing
+passes through anything), viewer "Close arms" button, test B11; 10 of 10 planted caught; 109 of 109; build_frames ACCEPTED.
+His closed-arm review (about 16:17): text did not match. ROOT CAUSES (23-glb.md 14, 16:23): fold order guessed without
+zooming pl5143_3 (left arm folds first: seen) and brand words never drawn; FIXED (left first; logo panel from part 9
+plain words; look check part "logo" with arms closed; B07 finds images by name); 109 of 109; 11 of 11 planted.
+His next review (about 16:25): crossing arm still covers the print 5 mm too late. ROOT CAUSE TESTED (23-glb.md 15, 16:32):
+the bend position is a part 4 POPULATION GUESS (88.76 mm); Bristol's own side photo gives 98.0 mm and predicts the folded
+photo (7.8 vs 7.6 mm visible text; guess 15.9). Model NOT changed yet (his word: root cause first).
+Review of section 15 tested (23-glb.md 16, 17:22): review right on 4 of 5 points; with matched camera, per-letter
+measurement and 24 renders the bend is still the dominant cause, plus print start about 2.7 mm early. Model NOT changed.
+FIX APPLIED at his "yes do it" (23-glb.md 17, 17:58): one arm skeleton source (photo drop, l1 FITTED 95.0 on the folded
+photo), print start 25.85, housing 10, text colour from photo, brand word at frame lengths, look-check SHAPE step
+(text start/cut 1 mm): print +0.41/+0.32, logo +0.31/-0.04 mm; 109 of 109; planted 12 of 12; build_frames ACCEPTED.
+He CONFIRMED it works (about 22:08). New test B12 (23-glb.md 18): a new frame with a folded photo and a text panel must
+list closed-arm shape checks (or a reason); 110 of 110; memory/build-only-through-pipeline.md updated.
+Evidence register GLB-F1..F14 written at his word (23-glb.md 19, 22:12; crops results/23-glb/evidence/register/ by
+evidence_crops.py; each B07-B12 record points to its line). Nothing committed.
+Viewer server (pids 16716 / 22020, port 8796) still running for him. Order restored 2026-12-15 at his "yes" (old order: lens, front, hinge, temple (arm), ...); 5 blind order changes before that = mistake 39.
 2026-12-16 (10:32 to 13:36, clock reads): study 17 on a large frame set, at his word ("collect 200 frames and run the study but not fix"): `eyewear-reconstruction/research/17-study.md` (design, rules fixed before the data, results 5c to 5f); code `scripts/17-study/`, data `data/study-200/` (outside the `shop-frames*` glob on purpose), results `results/17-study/`. 175 collected, 73 kept by R2 (EyeBuyDirect 45, Zenni 28). Existing results unchanged (410 of 410 SHA-256, tests 52 of 52). Key: lens height from photo ratio holds out at median 0.47 mm; three-quarter taper ratio rejected for tip height (shop-dependent, corr 0.23 with the side route); side-view direct tip height median 4.6 mm (photo-derived, 2 assumptions) vs current GUESS 6.24: a PROPOSAL for his decision, nothing applied. Nothing running at 13:36.
 
 

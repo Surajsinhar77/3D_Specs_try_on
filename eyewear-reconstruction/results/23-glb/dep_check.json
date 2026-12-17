@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-17",
+ "frame": "Bristol",
+ "identity": {
+  "shop": "EyeBuyDirect",
+  "product_id": "13603",
+  "name": "Bristol"
+ },
+ "front_checks": {
+  "11_rim_positive": {
+   "pass": true,
+   "min_rim_mm": 2.28,
+   "rays_measured": 72,
+   "rays_not_measurable": 0
+  },
+  "12_groove_inset_horizontal": {
+   "value_mm_per_side": 0.72,
+   "pass": true,
+   "rule": "(A - visible width) / 2 must be 0 to 2 mm (visible opening smaller than the lens in the groove)",
+   "visible_aperture_gap_mm": 20.45,
+   "seller_DBL_mm": 19.0,
+   "note": "visible gap is its own measurement; not required to equal DBL (boxed)"
+  },
+  "12b_groove_inset_vertical": {
+   "value_mm_per_side": -0.06,
+   "warning": true,
+   "note": "negative = visible opening taller than seller B: impossible, so seller B or the photo view is off"
+  },
+  "13_width_logic": {
+   "pass": true,
+   "front_width": 143.89,
+   "min_needed": 132.46
+  },
+  "14_width_vs_seller": {
+   "front_width_mm": 143.89,
+   "seller_W_mm": 134.0,
+   "diff_mm": 9.89,
+   "seller_definition": "measuring instruction: temple screw to temple screw (shop FAQ on 12 of 12 saved product pages); published width follows it: not established; numeric consistency with the measured front: checked separately (apparent conflict on Suze)"
+  },
+  "15_height_gt_B": {
+   "pass": true,
+   "front_height": 44.37
+  },
+  "16_halves_mirror_pct": {
+   "value": 1.61,
+   "pass": true
+  },
+  "17_outer_edge_same_height": {
+   "diff_mm": 0.13,
+   "pass": true
+  },
+  "18_bridge_centre_offset_mm": {
+   "value": 0.03,
+   "pass": true
+  },
+  "19_xy_mismatch_pct": {
+   "value": -2.99,
+   "warning": false
+  }
+ },
+ "front_size": {
+  "width": {
+   "value": 143.89,
+   "unit": "mm",
+   "source": "LENS ANCHOR"
+  },
+  "height": {
+   "value": 44.37,
+   "unit": "mm",
+   "source": "LENS ANCHOR"
+  },
+  "depth": {
+   "value": 5.0,
+   "unit": "mm",
+   "source": "GUESS (no top view)"
+  },
+  "anchor": {
+   "mm_per_px": 0.06816,
+   "from": "v2: one uniform scale = seller lens centre distance (A + DBL) / lens centre distance in the photo (lens anchor; not pixels-to-mm from the photo alone)"
+  }
+ },
+ "outline_range": {
+  "x": [
+   -72.05,
+   71.77
+  ],
+  "y": [
+   -31.29,
+   13.02
+  ],
+  "points": 140
+ },
+ "lens_centres_mm": {
+  "right": [
+   -36.53,
+   -8.89
+  ],
+  "left": [
+   36.47,
+   -8.83
+  ]
+ },
+ "lens_A_B": [
+  54.0,
+  39.0
+ ],
+ "right_lens_outline_uv": {
+  "points": 22,
+  "u": [
+   0.0,
+   1.0
+  ],
+  "v": [
+   0.0,
+   1.0
+  ],
+  "first": [
+   0.0717,
+   0.0855
+  ],
+  "source": "PHOTO SHAPE"
+ },
+ "left_lens_outline_uv": {
+  "points": 23,
+  "u": [
+   0.0,
+   1.0
+  ],
+  "v": [
+   0.0,
+   1.0
+  ],
+  "first": [
+   0.924,
+   0.0822
+  ],
+  "source": "PHOTO SHAPE"
+ },
+ "lens_shape_note": "visible lens opening, temple arm removed (outer dents filled by straight lines: estimate). Right/left = wearer's; right lens is on the image left. To get mm: u x lens_width, v x lens_height.",
+ "lens_glass": {
+  "type": {
+   "value": "clear or no lens (photo cannot tell)",
+   "unit": null,
+   "source": "PHOTO (colour inside opening vs background)"
+  },
+  "colour_difference_right_left": {
+   "value": [
+    0.2,
+    0.2
+   ],
+   "unit": "Lab a*b* distance (OpenCV 8-bit)",
+   "source": "PHOTO"
+  },
+  "rule": "clear if colour distance <= 5 (rule v2; v1 by brightness failed, called all tinted)",
+  "thickness": {
+   "value": 2.0,
+   "unit": "mm",
+   "source": "GUESS"
+  }
+ },
+ "hinge": {
+  "right": {
+   "pivot_x": {
+    "value": -67.65,
+    "unit": "mm",
+    "source": "GUESS (cross-seller heuristic: front outer edge point minus 4.21 mm, the median inset of 4 Zenni frames; no evidence it transfers to EyeBuyDirect)",
+    "zenni_sample_range_not_an_error_bound": [
+     -70.32,
+     -65.48
+    ]
+   },
+   "pivot_y": {
+    "value": 6.3,
+    "unit": "mm",
+    "source": "GUESS (= y of the front outer edge point; y could not be measured, 14-hinge.md 8.1)"
+   },
+   "pivot_z": {
+    "value": 5.0,
+    "unit": "mm",
+    "source": "GUESS (= front depth guess; hinge at the back face)"
+   }
+  },
+  "left": {
+   "pivot_x": {
+    "value": 67.4,
+    "unit": "mm",
+    "source": "GUESS (cross-seller heuristic: front outer edge point minus 4.21 mm, the median inset of 4 Zenni frames; no evidence it transfers to EyeBuyDirect)",
+    "zenni_sample_range_not_an_error_bound": [
+     70.07,
+     65.23
+    ]
+   },
+   "pivot_y": {
+    "value": 6.17,
+    "unit": "mm",
+    "source": "GUESS (= y of the front outer edge point; y could not be measured, 14-hinge.md 8.1)"
+   },
+   "pivot_z": {
+    "value": 5.0,
+    "unit": "mm",
+    "source": "GUESS (= front depth guess; hinge at the back face)"
+   }
+  }
+ },
+ "temple_right": {
+  "points": 30,
+  "first": [
+   -67.65,
+   6.3,
+   5.0
+  ],
+  "last": [
+   -67.65,
+   -18.54,
+   138.58
+  ],
+  "polyline_length_mm": 140.0,
+  "seller_L": 140.0,
+  "root": {
+   "value": [
+    -67.65,
+    6.3,
+    5.0
+   ],
+   "unit": "mm",
+   "source": "= hinge pivot (hinge-29.json, PROVISIONAL); labels: x GUESS, y GUESS, z GUESS"
+  },
+  "source": "MODEL: ISO-axis-inspired two-segment approximation, sampled every 5 mm (not the rounded bend; not a measured 3D temple)"
+ },
+ "temple_left": {
+  "points": 30,
+  "first": [
+   67.4,
+   6.17,
+   5.0
+  ],
+  "last": [
+   67.4,
+   -18.67,
+   138.58
+  ],
+  "polyline_length_mm": 140.0,
+  "seller_L": 140.0,
+  "root": {
+   "value": [
+    67.4,
+    6.17,
+    5.0
+   ],
+   "unit": "mm",
+   "source": "= hinge pivot (hinge-29.json, PROVISIONAL); labels: x GUESS, y GUESS, z GUESS"
+  },
+  "source": "MODEL: ISO-axis-inspired two-segment approximation, sampled every 5 mm (not the rounded bend; not a measured 3D temple)"
+ },
+ "single_arm_height": {
+  "value": 6.24,
+  "unit": "mm",
+  "source": "GUESS (median single-arm height of 7 measured specs, range [5.68, 10.62])"
+ },
+ "tip_thickness": {
+  "value": 4.0,
+  "unit": "mm",
+  "source": "ACETATE SHEET PRIOR (Mazzucchelli MIDO 2024/2025 temple sheets 3.0-4.6 mm, mostly 4.0; a sheet thickness, a finished tip may be thinner); range COMPATIBLE WITH THE CHOSEN ASSUMPTIONS [3.0, 4.0] mm (d_sensitivity.json, 15 acetate frames; not a measured range); not measured for this spec"
+ },
+ "look_render": {
+  "label": "RENDER CHOICE (results/20-look/render-presets.json; not a property of the frame)",
+  "front": {
+   "base_colour": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "base_colour_source": "observed front colour (full-size look)",
+   "metallic": 0,
+   "roughness": 0.7,
+   "alpha_mode": "OPAQUE"
+  },
+  "temples": {
+   "base_colour": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "base_colour_source": "same as the front",
+   "metallic": 0,
+   "roughness": 0.7
+  },
+  "metal_parts": [
+   {
+    "part": "hinge (silver)",
+    "base_colour": [
+     0.9,
+     0.9,
+     0.9
+    ],
+    "metallic": 1,
+    "roughness": 0.3
+   }
+  ],
+  "lens": {
+   "label": "ASSUMED RENDER CONFIGURATION (clear demo lens; not a property of the lenses the shop sells)",
+   "base_colour": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "transmission": 1.0,
+   "roughness": 0.05,
+   "ior": 1.5,
+   "note": "transmission and ior need the glTF extensions KHR_materials_transmission / KHR_materials_ior"
+  }
+ },
+ "depth_model": {
+  "front_depth": {
+   "value": 5.0,
+   "unit": "mm",
+   "source": "GUESS (no top view)"
+  },
+  "front_curve_and_tilt": {
+   "value": "flat, no tilt",
+   "unit": null,
+   "source": "GUESS"
+  },
+  "note": "copied exactly from results/13-front/front-29.json (GUESS labels kept); part 7 adds no number"
+ }
+}

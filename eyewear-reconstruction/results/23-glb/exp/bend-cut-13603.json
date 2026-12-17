@@ -1,0 +1,50 @@
+{
+ "frame": "Bristol",
+ "product_id": "13603",
+ "date": "2026-12-17",
+ "hold_out_pl5143_3": {
+  "first_letter_starts_mm": 31.9,
+  "last_visible_letter_part_ends_mm": 39.5,
+  "note": "letter columns on the folded shop photo, scaled by the seller front width (comparison scale)"
+ },
+ "side_photo": {
+  "bend_fraction": 0.7101,
+  "l1_mm": 97.97,
+  "drop_deg": 32.77
+ },
+ "cases": [
+  {
+   "case": "a: part 4 guesses",
+   "l1_mm": 88.76,
+   "drop_deg": 29,
+   "fold_deg": {
+    "left": 87.5,
+    "right": 75.5
+   },
+   "first_letter_starts_mm": 28.03,
+   "covering_arm_reaches_text_line_mm": 43.93
+  },
+  {
+   "case": "b: side-photo angle only",
+   "l1_mm": 88.76,
+   "drop_deg": 32.77,
+   "fold_deg": {
+    "left": 87.5,
+    "right": 75.5
+   },
+   "first_letter_starts_mm": 28.03,
+   "covering_arm_reaches_text_line_mm": 44.54
+  },
+  {
+   "case": "c: side-photo bend + angle",
+   "l1_mm": 97.97,
+   "drop_deg": 32.77,
+   "fold_deg": {
+    "left": 87.5,
+    "right": 70
+   },
+   "first_letter_starts_mm": 27.4,
+   "covering_arm_reaches_text_line_mm": 35.21
+  }
+ ]
+}

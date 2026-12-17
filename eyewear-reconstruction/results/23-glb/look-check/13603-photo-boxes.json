@@ -1,0 +1,20 @@
+{
+ "what": "Photo side of the automatic look check for one frame (look_check.py): for each visible part, a box on the shop photo placed BY EYE on a zoomed full-size crop (each crop is re-saved by every run for checking), and the view in which the part is sampled in the render. Photos are uncalibrated studio photos: the check compares, it does not measure colour.",
+ "date": "2026-12-17",
+ "tolerance_rgb": 25,
+ "tolerance_reason": "largest allowed difference in any of R, G, B (0-255). Uncalibrated photos differ from a render by lighting; the two errors the owner found were far larger: silver hinge with no environment 58 vs 202 (diff 144) and see-through grey pads 226 vs the black pad (diff about 170). 25 separates those clearly from a right material. Choice, not a measured limit.",
+ "parts": [
+  {"part": "hinge_housing", "solo": "hinge_housing_", "view": "left", "zoom": 1.6, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg", "box": [760, 222, 840, 236], "seen": "far arm's inner metal housing, side photo (checked by eye 2026-12-17)"},
+  {"part": "arm_mark", "solo": "arm_mark_", "view": "left", "zoom": 1.6, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg", "box": [419, 463, 431, 475], "seen": "first silver dot, near arm (checked by eye 2026-12-17)"},
+  {"part": "temple", "solo": "temple_", "view": "left", "zoom": 1.6, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg", "box": [900, 470, 1100, 500], "seen": "near arm body, matte black (checked by eye 2026-12-17)"},
+  {"part": "nose_pad", "solo": "nose_pad_", "view": "left", "zoom": 1.6, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg", "box": [450, 540, 476, 620], "seen": "the black moulded pad ridge behind the near rim (zoomed crop 2026-12-17; the light strip right of it is the clear lens, NOT the pad)"},
+  {"part": "front", "solo": "front", "view": "left", "zoom": 1.6, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg", "box": [326, 560, 342, 740], "seen": "near rim seen from the side, matte black (first box [300,560,340,760] was one third white background: moved after looking at its crop, 2026-12-17)"},
+  {"part": "print", "solo": "print_", "view": "left", "zoom": 1.6, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_2.jpg", "box": [1072, 240, 1352, 282], "photo_stat": "p95", "erode": 0, "thin_strokes": true, "seen": "letters on the far arm; bright 5 % of the box = the letters"},
+  {"part": "logo", "solo": "logo_", "view": "front", "zoom": 1.6, "fold": true, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_3.jpg", "box": [1475, 390, 1775, 428], "photo_stat": "p95", "erode": 0, "thin_strokes": true, "seen": "EYEBUYDIRECT  CE on the folded left arm, seen through the image-right lens (zoomed crop 2026-12-17); compared with the arms CLOSED"}
+ ],
+ "geometry_reason": "SHAPE checks added 2026-12-17 after the owner found the closed-arm text cut in the wrong place while every colour passed: where the text starts and where it is cut, per letter from pixels, same definitions on the photo and a near-flat render (fov 8, tilt 0: the folded photo was taken level, front height/width 0.3085 vs 0.3058 in the straight front photo; 23-glb.md 16). Tolerance 1 mm: the cut it must catch was 5 mm off; letter pitch about 1.45 mm.",
+ "geometry": [
+  {"name": "print_closed", "solo": "print_", "view": "front", "zoom": 1.6, "fold": true, "fov": 8, "tilt": 0, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_3.jpg", "photo_box": [590, 395, 760, 432], "photo_scale_rows": [250, 450], "measures": ["first_mm", "last_visible_mm"], "tolerance_mm": 1.0},
+  {"name": "logo_closed", "solo": "logo_", "view": "front", "zoom": 1.6, "fold": true, "fov": 8, "tilt": 0, "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_3.jpg", "photo_box": [1475, 390, 1775, 428], "photo_scale_rows": [250, 450], "measures": ["first_mm", "last_visible_mm"], "tolerance_mm": 1.0}
+ ]
+}

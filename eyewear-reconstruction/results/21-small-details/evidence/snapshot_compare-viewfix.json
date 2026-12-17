@@ -1,0 +1,25 @@
+{
+ "what": "accepted snapshot sections before vs after the view-label correction save",
+ "before": {
+  "file": "accepted-before-viewfix.json",
+  "accepted": "2026-12-17 15:11:14",
+  "sha256": "97a30faf91df4296d6f43abd6fb6bd42065bbbeb3a3a00e496143e5d2111616a"
+ },
+ "after": {
+  "file": "accepted.json",
+  "accepted": "2026-12-17 15:27:21",
+  "sha256": "7a95fb564a932043beb4070156c276c787576889670faade3bf067bacc946f10"
+ },
+ "sections": {
+  "depth": "EQUAL",
+  "details": "CHANGED",
+  "final": "EQUAL",
+  "front": "EQUAL",
+  "hinge": "EQUAL",
+  "lens": "EQUAL",
+  "look": "EQUAL",
+  "nose": "CHANGED",
+  "temple": "EQUAL",
+  "tip": "EQUAL"
+ }
+}

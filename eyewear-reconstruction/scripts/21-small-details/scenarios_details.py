@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 base = json.loads((ROOT / "results/21-small-details/details-29.json").read_text(encoding="utf-8"))
 R = base["records"]
 ebd = next(i for i, x in enumerate(R) if x["temple_print"]["value"] not in ("not readable", "not inspected"))
-noinside = next(i for i, x in enumerate(R) if x["inspection"]["inside_view"] == "no such view")
+noinside = next(i for i, x in enumerate(R) if x["inspection"]["folded_top_view"] == "no such view")
 withlogo = next(i for i, x in enumerate(R) if isinstance(x["compliance_marking"]["value"], list))
 withmarks = next(i for i, x in enumerate(R) if isinstance(x["front_face_marks"]["value"], dict))
 

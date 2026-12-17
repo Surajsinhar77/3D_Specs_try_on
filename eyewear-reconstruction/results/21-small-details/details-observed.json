@@ -1,36 +1,729 @@
 {
- "what": "Part 9 small details: BY-EYE observations, 2026-12-17, from full-size pictures made by scripts/21-small-details/zoom_inside_front.py: evidence/inside/<product_id>.png (EyeBuyDirect inside view, upper band, inside-sheet-1..7) and evidence/front-ends/<product_id>.png (front photo, both ends, front-sheet-1..15, 2 per sheet so the viewer did not shrink them; a first 4-per-sheet set WAS shrunk by the viewer and was not used for any verdict). Side strips: temple-print-observed.json. Words only, no sizes. 'inspected, none seen' = the view was looked at and nothing of that kind is visible in it; 'no such view' = the shop gives no such photo; partly = some characters hidden or too small. Counts are [photo-left end, photo-right end] of the front photo. 'seen_from_behind' = the same marks are visible on the back of the front in the inside view (they pass through the front); what they hold is NOT decided (21-small-details.md 7 point 6). Zenni photos are 1200 px wide: small marks may be missed there.",
+ "what": "Part 9 small details: BY-EYE observations, 2026-12-17, from full-size pictures made by scripts/21-small-details/zoom_inside_front.py: evidence/inside/<product_id>.png (EyeBuyDirect inside view, upper band, inside-sheet-1..7) and evidence/front-ends/<product_id>.png (front photo, both ends, front-sheet-1..15, 2 per sheet so the viewer did not shrink them; a first 4-per-sheet set WAS shrunk by the viewer and was not used for any verdict). Side strips: temple-print-observed.json. Words only, no sizes. 'inspected, none seen' = the view was looked at and nothing of that kind is visible in it; 'no such view' = the shop gives no such photo; partly = some characters hidden or too small. Counts are [photo-left end, photo-right end] of the front photo. 'seen_from_behind' = the same marks are visible on the back of the front in the inside view (they pass through the front); what they hold is NOT decided (21-small-details.md 7 point 6). Zenni photos are 1200 px wide: small marks may be missed there. AMENDED 2026-12-17 (owner's 'yes fix the issue'; results/view-label-corrections.json): the 'inside' photo is a front-top view with the arms folded: key folded_top_view, wearer's sides, no view from behind.",
  "date": "2026-12-17",
- "fields": "inside_view (inspected date | no such view) | front_photo (inspected date) | brand_logo (words + place | inspected, none seen | partly: text | no such view) | compliance_marking (list | inspected, none seen | no such view) | origin_marking (text as seen | null) | front_face_marks {count, shape, colour, seen_from_behind} or null | edge_pieces | temple_tip_print (Zenni: text seen on the temple tips in the front photo) | note",
+ "fields": "folded_top_view (inspected date | no such view) | front_photo (inspected date) | brand_logo (words + place | inspected, none seen | partly: text | no such view) | compliance_marking (list | inspected, none seen | no such view) | origin_marking (text as seen | null) | front_face_marks {count, shape, colour, seen_from_behind} or null | edge_pieces | temple_tip_print (Zenni: text seen on the temple tips in the front photo) | note",
  "by_product_id": {
-  "18089":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "inspected, none seen", "compliance_marking": "inspected, none seen", "origin_marking": null, "front_face_marks": {"count": [2, 2], "shape": "round", "colour": "silver", "seen_from_behind": "yes"}, "edge_pieces": null, "note": "inside view: model text 'AURA 50□19-1...' on the left inner temple (partly hidden); the right inner temple shows no text"},
-  "19655":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "13603":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "EYEBUYDIRECT (word only), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "22005":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE", "UKCA"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "12579":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": "partly: '...in China' (left inner temple, inside view)", "front_face_marks": null, "edge_pieces": null},
-  "21730":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "16015":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "partly: hidden behind the crossing temple, not legible", "compliance_marking": ["CE (partly visible)"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "23466":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "21992":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": "partly: 'Made in China' (temple tip, front photo, small)", "front_face_marks": null, "edge_pieces": null},
-  "19037":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": {"count": [1, 1], "shape": "oval (pointed ends)", "colour": "silver", "seen_from_behind": "yes"}, "edge_pieces": null},
-  "22401":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": "partly: '...ina' (left inner temple, inside view)", "front_face_marks": null, "edge_pieces": "gold round piece at each outer end of the front (on the edge, not the face), also seen from behind", "note": "the gold metal temple front section is part 8's visible metal"},
-  "21986":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": "partly: 'Made in China' (temple tip, front photo, small)", "front_face_marks": null, "edge_pieces": null},
-  "12743":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": {"count": [1, 1], "shape": "round", "colour": "silver", "seen_from_behind": "yes"}, "edge_pieces": null, "note": "front photo 1200x600"},
-  "21868":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": "partly: 'Made in China' (temple tip, front photo)", "front_face_marks": {"count": [3, 3], "shape": "round, in a triangle", "colour": "silver", "seen_from_behind": "yes"}, "edge_pieces": null},
-  "19161":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE", "UKCA"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "17061":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "partly: '...t.com' visible, right inner temple (rest hidden behind the crossing temple)", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": {"count": [2, 2], "shape": "round", "colour": "silver", "seen_from_behind": "yes"}, "edge_pieces": null},
-  "21070":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": {"count": [2, 2], "shape": "round", "colour": "silver", "seen_from_behind": "yes"}, "edge_pieces": null},
-  "21053":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE", "UKCA"], "origin_marking": "Made in China (left inner temple, inside view)", "front_face_marks": null, "edge_pieces": null},
-  "23893":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "EYEBUYDIRECT (word only), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "24858":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "eyebuydirect (icon + word), right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": null, "edge_pieces": null},
-  "20717":   {"inside_view": "2026-12-17", "front_photo": "2026-12-17", "brand_logo": "partly: '...ebuydirect' visible, right inner temple", "compliance_marking": ["CE"], "origin_marking": null, "front_face_marks": "unclear", "edge_pieces": null, "note": "two faint specks near the upper outer corners of the front: dust or tiny marks, not decidable"},
-  "2025621": {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": null, "front_face_marks": null, "edge_pieces": null, "temple_tip_print": null},
-  "2010621": {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": "partly: 'Made in China' (temple tip, front photo, tiny)", "front_face_marks": "unclear", "edge_pieces": null, "temple_tip_print": "partly: a number like the product id (tiny)", "note": "faint specks near the upper outer corners, not decidable at 1200 px"},
-  "2018921": {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": "Made in China (temple tip, front photo)", "front_face_marks": null, "edge_pieces": null, "temple_tip_print": "partly: '2018...'"},
-  "220421":  {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": null, "front_face_marks": {"count": [1, 1], "shape": "five-point star", "colour": "silver", "seen_from_behind": "no such view"}, "edge_pieces": null, "temple_tip_print": null},
-  "4444921": {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": "partly: '...n China' (temple tip, front photo)", "front_face_marks": {"count": [2, 2], "shape": "round", "colour": "gold", "seen_from_behind": "no such view"}, "edge_pieces": "gold hinges at both outer ends (part 3 / part 8)", "temple_tip_print": null},
-  "125221":  {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": null, "front_face_marks": {"count": [1, 1], "shape": "round", "colour": "silver", "seen_from_behind": "no such view"}, "edge_pieces": null, "temple_tip_print": null},
-  "2030321": {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": "Made in China (temple tip, front photo)", "front_face_marks": null, "edge_pieces": null, "temple_tip_print": "2030321"},
-  "4417721": {"inside_view": "no such view", "front_photo": "2026-12-17", "brand_logo": "no such view", "compliance_marking": "no such view", "origin_marking": "Made in China (temple tip, front photo)", "front_face_marks": null, "edge_pieces": null, "temple_tip_print": "partly: a number, faint"}
- }
+  "18089": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "inspected, none seen",
+   "compliance_marking": "inspected, none seen",
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     2,
+     2
+    ],
+    "shape": "round",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "note": "folded-arm front-top view: model text 'AURA 50□19-1...' on the wearer's right inner temple (partly hidden); the wearer's left inner temple shows no text",
+   "folded_top_view": "2026-12-17"
+  },
+  "19655": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "13603": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "EYEBUYDIRECT (word only), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "22005": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE",
+    "UKCA"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "12579": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": "partly: '...in China' (wearer's right inner temple, folded-arm front-top view)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "21730": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "16015": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "partly: hidden behind the crossing temple, not legible",
+   "compliance_marking": [
+    "CE (partly visible)"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "23466": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "21992": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": "partly: 'Made in China' (temple tip, front photo, small)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "19037": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     1,
+     1
+    ],
+    "shape": "oval (pointed ends)",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "22401": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": "partly: '...ina' (wearer's right inner temple, folded-arm front-top view)",
+   "front_face_marks": null,
+   "edge_pieces": "gold round piece at each outer end of the front (on the edge, not the face), also seen in the folded-arm front-top view",
+   "note": "the gold metal temple front section is part 8's visible metal",
+   "folded_top_view": "2026-12-17"
+  },
+  "21986": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": "partly: 'Made in China' (temple tip, front photo, small)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "12743": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     1,
+     1
+    ],
+    "shape": "round",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "note": "front photo 1200x600",
+   "folded_top_view": "2026-12-17"
+  },
+  "21868": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": "partly: 'Made in China' (temple tip, front photo)",
+   "front_face_marks": {
+    "count": [
+     3,
+     3
+    ],
+    "shape": "round, in a triangle",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "19161": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE",
+    "UKCA"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "17061": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "partly: '...t.com' visible, wearer's left inner temple (rest hidden behind the crossing temple)",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     2,
+     2
+    ],
+    "shape": "round",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "21070": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     2,
+     2
+    ],
+    "shape": "round",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "21053": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE",
+    "UKCA"
+   ],
+   "origin_marking": "Made in China (wearer's right inner temple, folded-arm front-top view)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "23893": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "EYEBUYDIRECT (word only), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "24858": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "eyebuydirect (icon + word), wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "folded_top_view": "2026-12-17"
+  },
+  "20717": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "partly: '...ebuydirect' visible, wearer's left inner temple",
+   "compliance_marking": [
+    "CE"
+   ],
+   "origin_marking": null,
+   "front_face_marks": "unclear",
+   "edge_pieces": null,
+   "note": "two faint specks near the upper outer corners of the front: dust or tiny marks, not decidable",
+   "folded_top_view": "2026-12-17"
+  },
+  "2025621": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": null,
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "temple_tip_print": null,
+   "folded_top_view": "no such view"
+  },
+  "2010621": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": "partly: 'Made in China' (temple tip, front photo, tiny)",
+   "front_face_marks": "unclear",
+   "edge_pieces": null,
+   "temple_tip_print": "partly: a number like the product id (tiny)",
+   "note": "faint specks near the upper outer corners, not decidable at 1200 px",
+   "folded_top_view": "no such view"
+  },
+  "2018921": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": "Made in China (temple tip, front photo)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "temple_tip_print": "partly: '2018...'",
+   "folded_top_view": "no such view"
+  },
+  "220421": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     1,
+     1
+    ],
+    "shape": "five-point star",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "temple_tip_print": null,
+   "folded_top_view": "no such view"
+  },
+  "4444921": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": "partly: '...n China' (temple tip, front photo)",
+   "front_face_marks": {
+    "count": [
+     2,
+     2
+    ],
+    "shape": "round",
+    "colour": "gold",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": "gold hinges at both outer ends (part 3 / part 8)",
+   "temple_tip_print": null,
+   "folded_top_view": "no such view"
+  },
+  "125221": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": null,
+   "front_face_marks": {
+    "count": [
+     1,
+     1
+    ],
+    "shape": "round",
+    "colour": "silver",
+    "seen_from_behind": "no such view"
+   },
+   "edge_pieces": null,
+   "temple_tip_print": null,
+   "folded_top_view": "no such view"
+  },
+  "2030321": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": "Made in China (temple tip, front photo)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "temple_tip_print": "2030321",
+   "folded_top_view": "no such view"
+  },
+  "4417721": {
+   "front_photo": "2026-12-17",
+   "brand_logo": "no such view",
+   "compliance_marking": "no such view",
+   "origin_marking": "Made in China (temple tip, front photo)",
+   "front_face_marks": null,
+   "edge_pieces": null,
+   "temple_tip_print": "partly: a number, faint",
+   "folded_top_view": "no such view"
+  }
+ },
+ "amendments": [
+  {
+   "date": "2026-12-17",
+   "by": "owner's 'yes fix the issue'",
+   "changes": [
+    {
+     "product_id": "18089",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "18089",
+     "field": "note",
+     "old": "inside view: model text 'AURA 50□19-1...' on the left inner temple (partly hidden); the right inner temple shows no text",
+     "new": "folded-arm front-top view: model text 'AURA 50□19-1...' on the wearer's right inner temple (partly hidden); the wearer's left inner temple shows no text"
+    },
+    {
+     "product_id": "18089",
+     "field": "front_face_marks.seen_from_behind",
+     "old": "yes",
+     "new": "no such view"
+    },
+    {
+     "product_id": "19655",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "19655",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "13603",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "13603",
+     "field": "brand_logo",
+     "old": "EYEBUYDIRECT (word only), right inner temple",
+     "new": "EYEBUYDIRECT (word only), wearer's left inner temple"
+    },
+    {
+     "product_id": "22005",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "22005",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "12579",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "12579",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "12579",
+     "field": "origin_marking",
+     "old": "partly: '...in China' (left inner temple, inside view)",
+     "new": "partly: '...in China' (wearer's right inner temple, folded-arm front-top view)"
+    },
+    {
+     "product_id": "21730",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "21730",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "16015",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "23466",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "23466",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "21992",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "21992",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "19037",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "19037",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "19037",
+     "field": "front_face_marks.seen_from_behind",
+     "old": "yes",
+     "new": "no such view"
+    },
+    {
+     "product_id": "22401",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "22401",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "22401",
+     "field": "origin_marking",
+     "old": "partly: '...ina' (left inner temple, inside view)",
+     "new": "partly: '...ina' (wearer's right inner temple, folded-arm front-top view)"
+    },
+    {
+     "product_id": "22401",
+     "field": "edge_pieces",
+     "old": "gold round piece at each outer end of the front (on the edge, not the face), also seen from behind",
+     "new": "gold round piece at each outer end of the front (on the edge, not the face), also seen in the folded-arm front-top view"
+    },
+    {
+     "product_id": "21986",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "21986",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "12743",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "12743",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "12743",
+     "field": "front_face_marks.seen_from_behind",
+     "old": "yes",
+     "new": "no such view"
+    },
+    {
+     "product_id": "21868",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "21868",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "21868",
+     "field": "front_face_marks.seen_from_behind",
+     "old": "yes",
+     "new": "no such view"
+    },
+    {
+     "product_id": "19161",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "19161",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "17061",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "17061",
+     "field": "brand_logo",
+     "old": "partly: '...t.com' visible, right inner temple (rest hidden behind the crossing temple)",
+     "new": "partly: '...t.com' visible, wearer's left inner temple (rest hidden behind the crossing temple)"
+    },
+    {
+     "product_id": "17061",
+     "field": "front_face_marks.seen_from_behind",
+     "old": "yes",
+     "new": "no such view"
+    },
+    {
+     "product_id": "21070",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "21070",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "21070",
+     "field": "front_face_marks.seen_from_behind",
+     "old": "yes",
+     "new": "no such view"
+    },
+    {
+     "product_id": "21053",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "21053",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "21053",
+     "field": "origin_marking",
+     "old": "Made in China (left inner temple, inside view)",
+     "new": "Made in China (wearer's right inner temple, folded-arm front-top view)"
+    },
+    {
+     "product_id": "23893",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "23893",
+     "field": "brand_logo",
+     "old": "EYEBUYDIRECT (word only), right inner temple",
+     "new": "EYEBUYDIRECT (word only), wearer's left inner temple"
+    },
+    {
+     "product_id": "24858",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "24858",
+     "field": "brand_logo",
+     "old": "eyebuydirect (icon + word), right inner temple",
+     "new": "eyebuydirect (icon + word), wearer's left inner temple"
+    },
+    {
+     "product_id": "20717",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "20717",
+     "field": "brand_logo",
+     "old": "partly: '...ebuydirect' visible, right inner temple",
+     "new": "partly: '...ebuydirect' visible, wearer's left inner temple"
+    },
+    {
+     "product_id": "2025621",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "2010621",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "2018921",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "220421",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "4444921",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "125221",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "2030321",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    },
+    {
+     "product_id": "4417721",
+     "field": "inside_view",
+     "change": "key renamed folded_top_view"
+    }
+   ]
+  }
+ ]
 }

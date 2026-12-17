@@ -1,0 +1,20 @@
+{
+ "what": "Corrections of photo VIEW LABELS written at data collection (data/shop-frames*/.../sizes.json are raw collected data and stay unchanged). Parts read this file instead of trusting the label. Written 2026-12-17 at the owner's 'yes fix the issue' (docs/06-SCALE-LESSONS.md B 13; mistake 45).",
+ "date": "2026-12-17",
+ "corrections": [
+  {
+   "shop": "EyeBuyDirect",
+   "label_as_collected": "inside (from behind, slightly above)",
+   "frames": 21,
+   "corrected_view": "front-top view with the arms FOLDED behind the front",
+   "rear_of_frame_seen": false,
+   "sides": "image left = wearer's RIGHT, image right = wearer's LEFT (camera in front)",
+   "evidence": [
+    "On all 21 pictures (results/21-small-details/evidence/inside-sheet-1..7) the arm print is cut by the front's rim or by the other folded arm (e.g. 'AURA 50[]19-1...', 'BOTANI...', 'BRIST...', 'SPENCER...'): the arms are BEHIND the front, so the camera is in front.",
+    "Bristol pl5143_3.jpg (looked at full size 2026-12-17): both arms cross behind the front; the model text 'BRISTO...' starts at the image-left hinge, 'EYEBUYDIRECT CE' is on the image-right arm.",
+    "Bristol side photo pl5143_2.jpg: the letters read normally (not mirrored) and the front is on the image left, so the camera is on the wearer's left and the far arm showing the model text is the wearer's RIGHT arm; only the 'camera in front' reading of the folded view agrees with it."
+   ],
+   "consequences": "part 6: the back of the bridge is NOT seen on these 21 (rear_of_bridge_seen false); part 9: marks seen in this view are the FRONT face again (not 'seen from behind'); part 9's 'left / right inner temple' words were image sides: wearer's sides are the opposite"
+  }
+ ]
+}

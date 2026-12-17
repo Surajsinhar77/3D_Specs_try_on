@@ -1,0 +1,9 @@
+{
+ "WRONG": "2026-12-17 15:55, owner's second review: the two photo_pad boxes are on the clear demo LENS seen edge-on, NOT on the pads (the pads are black moulded plastic); kept unchanged as history, do not use them. Correct pad box: look-check/13603-photo-boxes.json.",
+ "what": "Bristol three-quarter photo pl5143_1 (2026-12-17): the two nose pads (red circles of the owner) and the arm print letters (yellow; bright 5 % of the box, 'p95').",
+ "boxes": [
+  {"name": "photo_pad_1", "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_1.jpg", "box": [584, 560, 590, 600], "amended": "2026-12-17: first box [596,595,608,635] sat on the white gap beside the pad (crop all (245,245,245)); moved onto the pad strip after a zoomed grid crop of x 520-800, y 520-700"},
+  {"name": "photo_pad_2", "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_1.jpg", "box": [722, 605, 734, 645]},
+  {"name": "photo_print", "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_1.jpg", "box": [505, 236, 700, 258], "stat": "p95"}
+ ]
+}

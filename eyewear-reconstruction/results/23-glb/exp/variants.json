@@ -1,0 +1,103 @@
+{
+ "frame": "Bristol",
+ "product_id": "13603",
+ "date": "2026-12-17",
+ "bend_mm": {
+  "guess": 88.76,
+  "photo": 97.96761815393579
+ },
+ "drop_deg": {
+  "guess": 29,
+  "photo": 32.770518885978575
+ },
+ "variants": [
+  {
+   "key": "bend-guess_drop-guess_second-75p5",
+   "bend_mm": 88.76,
+   "drop_deg": 29,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 75.5,
+   "planner_clash_free_second_deg": 75.5,
+   "pose_clash_free": true
+  },
+  {
+   "key": "bend-guess_drop-guess_second-70",
+   "bend_mm": 88.76,
+   "drop_deg": 29,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 70,
+   "planner_clash_free_second_deg": 75.5,
+   "pose_clash_free": true
+  },
+  {
+   "key": "bend-guess_drop-photo_second-75p5",
+   "bend_mm": 88.76,
+   "drop_deg": 32.77,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 75.5,
+   "planner_clash_free_second_deg": 75.5,
+   "pose_clash_free": true
+  },
+  {
+   "key": "bend-guess_drop-photo_second-70",
+   "bend_mm": 88.76,
+   "drop_deg": 32.77,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 70,
+   "planner_clash_free_second_deg": 75.5,
+   "pose_clash_free": true
+  },
+  {
+   "key": "bend-photo_drop-guess_second-75p5",
+   "bend_mm": 97.97,
+   "drop_deg": 29,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 75.5,
+   "planner_clash_free_second_deg": 69,
+   "pose_clash_free": false
+  },
+  {
+   "key": "bend-photo_drop-guess_second-70",
+   "bend_mm": 97.97,
+   "drop_deg": 29,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 70,
+   "planner_clash_free_second_deg": 69,
+   "pose_clash_free": false
+  },
+  {
+   "key": "bend-photo_drop-photo_second-75p5",
+   "bend_mm": 97.97,
+   "drop_deg": 32.77,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 75.5,
+   "planner_clash_free_second_deg": 70,
+   "pose_clash_free": false
+  },
+  {
+   "key": "bend-photo_drop-photo_second-70",
+   "bend_mm": 97.97,
+   "drop_deg": 32.77,
+   "first_arm": "left",
+   "first_deg": 87.5,
+   "second_arm": "right",
+   "second_deg": 70,
+   "planner_clash_free_second_deg": 70,
+   "pose_clash_free": true
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "note": "l1 fit variant (exp_l1_fit.mjs)",
+ "fold": {
+  "right_deg": 74,
+  "left_deg": 87.5,
+  "order": [
+   "left",
+   "right"
+  ],
+  "right_blocked_above_by": "other arm",
+  "left_blocked_above_by": "nose pad"
+ },
+ "print_embedded": {
+  "png": "results/23-glb/prints/13603.png",
+  "bytes": 8170,
+  "read_back_equal": true
+ },
+ "glb_bytes": 199180,
+ "logo_embedded": {
+  "png": "results/23-glb/prints/13603-logo.png",
+  "bytes": 4682,
+  "read_back_equal": true
+ }
+}

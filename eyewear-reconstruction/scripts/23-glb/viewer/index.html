@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!-- PRESENTATION layer (research/23-glb.md 8): shows a built model. Reads only the GLB file.
+     Free 360-degree rotation in EVERY direction (trackball: a drag turns the model about the axis across the drag),
+     wheel = zoom, buttons = front / back / left / right / top / bottom views, auto-spin. Uses the three.js r160 copy
+     already in scripts/frame3d/web/vendor. Open through the local server (start-viewer.ps1): ?model=<product_id> -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Frame 3D model viewer</title>
+<style>
+  body { margin: 0; font: 14px system-ui, sans-serif; background: #f2f2f2; display: flex; height: 100vh; }
+  #view { flex: 1; position: relative; }
+  #view canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  #bar { position: absolute; top: 10px; left: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+  #bar button { padding: 6px 10px; border: 1px solid #999; background: #fff; border-radius: 4px; cursor: pointer; }
+  #info { width: 380px; overflow: auto; background: #fff; border-left: 1px solid #ccc; padding: 10px 14px; }
+  #info h3 { margin: 12px 0 4px; font-size: 14px; }
+  #info .g { color: #b05000; } #info .s { color: #006000; } #info .r { color: #555; }
+  #note { position: absolute; bottom: 10px; left: 10px; color: #444; background: #fffc; padding: 4px 8px; border-radius: 4px; }
+</style>
+<script type="importmap">{ "imports": { "three": "/scripts/frame3d/web/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="view">
+  <div id="bar">
+    <button data-v="front">Front</button><button data-v="back">Back</button>
+    <button data-v="left">Left side</button><button data-v="right">Right side</button>
+    <button data-v="top">Top</button><button data-v="bottom">Bottom</button><button data-v="threequarter">3/4</button>
+    <button id="fold">Close arms</button><button id="spin">Auto-spin: off</button><button id="reset">Reset</button>
+    <select id="pick"></select>
+  </div>
+  <div id="note">Drag to turn the frame any way (full 360 degrees). Wheel to zoom.</div>
+</div>
+<div id="info"><b>Loading...</b></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from '/scripts/frame3d/web/vendor/GLTFLoader.js';
+
+// the model list comes from the build's index.json (no product id in this code); ?model=<id> picks one, else the first
+// test options (2026-12-17, bend experiment): ?models=<folder under results/23-glb/exp/> loads variant models; ?fov=<deg>
+// narrows the lens (camera moves back: near-flat projection); ?tilt=<deg> turns the view about the horizontal axis
+const Q0 = new URLSearchParams(location.search), EXP = Q0.get('models') || '';
+const MODELS = /^\/eyewear-reconstruction\/results\/23-glb\/exp\/[a-z0-9_\/-]+\/$/.test(EXP) ? EXP : '/eyewear-reconstruction/results/23-glb/models/';
+const list = await (await fetch(MODELS + 'index.json')).json();
+const pick = document.getElementById('pick');
+for (const m of list) pick.add(new Option(`${m.name} (${m.shop}, ${m.product_id})`, m.product_id));
+const id = new URLSearchParams(location.search).get('model') || (list[0] && list[0].product_id);
+pick.value = id;
+pick.onchange = () => { const q = new URLSearchParams(location.search); q.set('model', pick.value); location.search = q.toString(); };
+const view = document.getElementById('view'), info = document.getElementById('info');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio); view.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xf2f2f2);
+const camera = new THREE.PerspectiveCamera(35, 1, 0.001, 10);
+if (Number(Q0.get('fov')) > 0) { camera.fov = Number(Q0.get('fov')); camera.far = 100; camera.updateProjectionMatrix(); }
+// Hemisphere kept at 2.2. Tried 1.0 on 2026-12-17 (colour check) to darken the matte black arm, (70,70,70) against the
+// photo's (48,48,57): it gave only 67, so the light was not the main cause and the change was undone
+// (results/23-glb/evidence/colour/colour_check_render_5.json).
+scene.add(new THREE.HemisphereLight(0xffffff, 0x666666, 2.2));
+const key = new THREE.DirectionalLight(0xffffff, 2.0); key.position.set(0.3, 0.5, 0.6); scene.add(key);
+const rim = new THREE.DirectionalLight(0xffffff, 1.0); rim.position.set(-0.4, 0.2, -0.6); scene.add(rim);
+
+// Studio environment (added 2026-12-17 after the owner's colour check: metal reflects its surroundings; with none, the
+// silver hinge rendered (58,58,58) against the photo's (202,195,188)). A soft grey room with bright panels, made from
+// three.js core only, turned into a reflection map. This is a VIEWER setting (lighting), not a property of the frame.
+{
+  const room = new THREE.Scene();
+  room.add(new THREE.Mesh(new THREE.BoxGeometry(10, 10, 10), new THREE.MeshBasicMaterial({ color: 0x9a9a9a, side: THREE.BackSide })));
+  for (const [x, y, z, w, h] of [[0, 4.9, 0, 6, 6], [4.9, 1, 0, 4, 3], [-4.9, 1, 1, 4, 3], [0, 1, 4.9, 5, 3]]) {
+    const panel = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }));
+    panel.position.set(x, y, z); panel.lookAt(0, 0, 0); room.add(panel);
+  }
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(room, 0.04).texture;
+}
+const pivot = new THREE.Group(); scene.add(pivot);          // the model turns inside this group, about its centre
+let dist = 0.4;
+function resize() { const w = view.clientWidth, h = view.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+const VIEWS = { front: [0, 0, 0], back: [0, Math.PI, 0], left: [0, -Math.PI / 2, 0], right: [0, Math.PI / 2, 0],
+                top: [Math.PI / 2, 0, 0], bottom: [-Math.PI / 2, 0, 0], threequarter: [0.35, -0.7, 0] };
+function setView(v) { pivot.quaternion.setFromEuler(new THREE.Euler(...VIEWS[v], 'XYZ')); }
+
+new GLTFLoader().load(`${MODELS}${id}.glb`, (gltf) => {
+  const model = gltf.scene;
+  const box = new THREE.Box3().setFromObject(model), c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+  model.position.sub(c); pivot.add(model);
+  // fit the model's bounding SPHERE so it stays fully in view from every angle (free rotation)
+  const radius = s.length() / 2, vf = THREE.MathUtils.degToRad(camera.fov) / 2;
+  const hf = Math.atan(Math.tan(vf) * camera.aspect);
+  dist = 1.1 * radius / Math.sin(Math.min(vf, hf));
+  const q = new URLSearchParams(location.search), v0 = q.get('view'); setView(VIEWS[v0] ? v0 : 'front');
+  if (Number(q.get('tilt'))) pivot.quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), THREE.MathUtils.degToRad(Number(q.get('tilt')))));
+  // test options (2026-12-17, automatic look check, look_check.py): ?zoom=<factor> moves the camera closer;
+  // ?solo=<name prefix> shows only the meshes whose name starts with it (same camera: the fit above used the whole model)
+  if (Number(q.get('zoom')) > 0) dist /= Number(q.get('zoom'));
+  if (q.get('solo')) model.traverse((o) => { if (o.isMesh) o.visible = o.name.startsWith(q.get('solo')); });
+  if (/^[0-9a-f]{6}$/i.test(q.get('bg') || '')) scene.background = new THREE.Color(`#${q.get('bg')}`);   // ?bg=000000: light parts stand out
+  if (q.get('bare')) { document.getElementById('bar').style.display = 'none'; document.getElementById('note').style.display = 'none'; info.style.display = 'none'; resize(); }
+  let html = `<h2 style="margin:4px 0">Model ${id}</h2><div>Size: ${(s.x * 1000).toFixed(1)} x ${(s.y * 1000).toFixed(1)} x ${(s.z * 1000).toFixed(1)} mm (width x height x depth)</div>`;
+  const ud = model.userData?.identity || model.children[0]?.userData?.identity;
+  // closed arms (2026-12-17): the build stores the plan in the frame's extras (fold_planner.mjs); each listed part turns
+  // about its vertical hinge axis; the model file itself stays open
+  let frameNode = null; model.traverse((o) => { if (o.userData?.fold) frameNode = o; });
+  foldPlan = frameNode ? frameNode.userData.fold : null;
+  if (foldPlan) for (const [s, p] of Object.entries(foldPlan.sides)) for (const n of p.parts) { const m = model.getObjectByName(n); if (m) foldParts.push({ m, s }); }
+  document.getElementById('fold').disabled = !foldPlan;
+  if (q.get('fold') === '1' && foldPlan) { foldTarget = 1; foldNow = 1; applyFold(); document.getElementById('fold').textContent = 'Open arms'; }
+  model.traverse((o) => {
+    if (!o.isMesh) return;
+    html += `<h3>${o.name}</h3>`;
+    for (const l of (o.userData.labels || [])) {
+      const cls = /GUESS|RENDER|NOT MEAS|ASSUMED/.test(l.label) ? 'g' : /SELLER|LENS ANCHOR/.test(l.label) ? 's' : 'r';
+      const val = Array.isArray(l.value) ? (l.value.length > 4 ? `${l.value.length} points` : JSON.stringify(l.value)) : l.value;
+      html += `<div class="${cls}">${l.size}: <b>${val}</b> - ${l.label}</div>`;
+    }
+  });
+  info.innerHTML = html + '<p class="r">Green = seller data or seller-anchored; orange = guess / render choice / not measurable.</p>';
+}, undefined, (e) => { info.innerHTML = `<b>Could not load model ${id}</b><br>${e.message || e}`; });
+
+// trackball: free rotation about any axis (no limits, so the frame turns all the way round in every direction)
+let drag = null, spin = false;
+let foldPlan = null, foldParts = [], foldNow = 0, foldTarget = 0;
+function applyFold() {
+  for (const { m, s } of foldParts) {
+    const p = foldPlan.sides[s], P = new THREE.Vector3(...p.axis_point_m);
+    const qn = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), THREE.MathUtils.degToRad(p.signed_deg) * foldNow);
+    m.quaternion.copy(qn); m.position.copy(P).sub(P.clone().applyQuaternion(qn));
+  }
+}
+renderer.domElement.addEventListener('pointerdown', (e) => { drag = [e.clientX, e.clientY]; renderer.domElement.setPointerCapture(e.pointerId); });
+renderer.domElement.addEventListener('pointerup', () => { drag = null; });
+renderer.domElement.addEventListener('pointermove', (e) => {
+  if (!drag) return;
+  const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; drag = [e.clientX, e.clientY];
+  const len = Math.hypot(dx, dy); if (!len) return;
+  const q = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(dy / len, dx / len, 0), len * 0.01);
+  pivot.quaternion.premultiply(q);
+});
+renderer.domElement.addEventListener('wheel', (e) => { dist *= e.deltaY > 0 ? 1.1 : 0.9; e.preventDefault(); }, { passive: false });
+for (const b of document.querySelectorAll('#bar [data-v]')) b.onclick = () => setView(b.dataset.v);
+document.getElementById('spin').onclick = (e) => { spin = !spin; e.target.textContent = `Auto-spin: ${spin ? 'on' : 'off'}`; };
+document.getElementById('reset').onclick = () => { setView('front'); };
+document.getElementById('fold').onclick = (e) => { foldTarget = foldTarget ? 0 : 1; e.target.textContent = foldTarget ? 'Open arms' : 'Close arms'; };
+
+renderer.setAnimationLoop(() => {
+  if (foldPlan && foldNow !== foldTarget) { foldNow += Math.sign(foldTarget - foldNow) * Math.min(0.03, Math.abs(foldTarget - foldNow)); applyFold(); }
+  if (spin) pivot.quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.01));
+  camera.position.set(0, 0, dist); camera.lookAt(0, 0, 0);
+  renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+ "what": "Same sample boxes on the viewer screenshot WITH the studio environment (results/23-glb/evidence/viewer4-13603-left.png, 2026-12-17), plus a box on the near arm's first dot.",
+ "boxes": [
+  {"name": "render_env_hinge_housing", "picture": "results/23-glb/evidence/viewer4-13603-left.png", "box": [315, 351, 340, 357]},
+  {"name": "render_env_dot", "picture": "results/23-glb/evidence/viewer4-13603-left.png", "box": [249, 334, 253, 338]},
+  {"name": "render_env_arm_body", "picture": "results/23-glb/evidence/viewer4-13603-left.png", "box": [420, 327, 520, 335]}
+ ]
+}

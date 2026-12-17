@@ -1,0 +1,8 @@
+{
+ "what": "Rendered nose pads (back view) and arm print letters (three-quarter view, bright 5 %, 'p95') in the viewer screenshots WITH the studio environment (2026-12-17), to compare with boxes-photo-2.json.",
+ "boxes": [
+  {"name": "render_env_pad_1", "picture": "results/23-glb/evidence/viewer4-13603-back.png", "box": [455, 408, 462, 424]},
+  {"name": "render_env_pad_2", "picture": "results/23-glb/evidence/viewer4-13603-back.png", "box": [527, 408, 534, 424]},
+  {"name": "render_env_print", "picture": "results/23-glb/evidence/viewer4-13603-threequarter.png", "box": [237, 333, 275, 341], "stat": "p95", "amended": "2026-12-17: first box [232,330,312,346] took in the white background at its top-right (p95 = 242 = background); narrowed to the letters on the arm after a zoomed grid crop"}
+ ]
+}

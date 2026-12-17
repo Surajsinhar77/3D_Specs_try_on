@@ -1,0 +1,15 @@
+{
+ "what": "Per-frame values FITTED on the closed-arm (folded) shop photo, the only view with the arms flat to the camera. Read by the GLB builder (#skeleton) before the side-photo estimate. A fitted value is matched TO that photo, so the photo no longer checks it independently; the look check's shape step then guards it against later changes (regression), it does not validate it.",
+ "date": "2026-12-17",
+ "frames": {
+  "13603": {
+   "brand_word_layout_mm": {"word": 15.74, "gap": 1.78, "marks": {"CE": 2.18},
+     "method": "letter columns on pl5143_3 (text_measure.py, comparison scale = seller front width): 'EYEBUYDIRECT' 91.20-106.94, 'CE' 108.72-110.90 mm; the left arm lies flat to the camera (model 87.5 deg). The frame's brand word is a narrow logotype: the default font drew it 13.6 % wider (17.88 mm) and the CE mark 3.0 mm wide; the brand word's first letter was 2.3 mm off."},
+   "arm_length_to_bend_l1_mm": 95.0,
+   "method": "scripts/23-glb/exp_l1_fit.mjs + exp_l1_fit.py: variants l1 88.76 / 92 / 94 / 95 / 96 / 97.97 (drop angle = side photo 32.77 deg; print start 25.85 and housing 10.0 already applied), rendered closed, front, near-flat (fov 8, tilt 0), measured with text_measure.py (visible letter pixels, same definitions as on the photo); 95.0 gives first letter +0.41 mm and cut +0.32 mm vs pl5143_3 (94: +0.41 / +0.65; 96: +0.24 / -1.48; the jump 95 -> 96 is the cut crossing a gap between letters).",
+   "evidence": "results/23-glb/exp/l1-fit/fit.json; research/23-glb.md 16-17",
+   "compared": "side-photo estimate 97.97 mm (angled view): 3.0 mm (3 %) long; part 4 population GUESS 88.76 mm: 6.2 mm short",
+   "owner_word": "2026-12-17 'yes do it check all the dependency before making changes'"
+  }
+ }
+}

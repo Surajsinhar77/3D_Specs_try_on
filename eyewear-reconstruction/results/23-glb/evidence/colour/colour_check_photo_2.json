@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "note": "median sRGB 0-255 of each box; photos uncalibrated",
+ "boxes": [
+  {
+   "name": "photo_pad_1",
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_1.jpg",
+   "box": [
+    584,
+    560,
+    590,
+    600
+   ],
+   "amended": "2026-12-17: first box [596,595,608,635] sat on the white gap beside the pad (crop all (245,245,245)); moved onto the pad strip after a zoomed grid crop of x 520-800, y 520-700",
+   "median_rgb": [
+    191,
+    190,
+    202
+   ]
+  },
+  {
+   "name": "photo_pad_2",
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_1.jpg",
+   "box": [
+    722,
+    605,
+    734,
+    645
+   ],
+   "median_rgb": [
+    203,
+    202,
+    215
+   ]
+  },
+  {
+   "name": "photo_print",
+   "picture": "data/shop-frames/eyebuydirect/ebd-bristol-matte-black-13603/pl5143_1.jpg",
+   "box": [
+    505,
+    236,
+    700,
+    258
+   ],
+   "stat": "p95",
+   "median_rgb": [
+    190,
+    197,
+    212
+   ]
+  }
+ ]
+}

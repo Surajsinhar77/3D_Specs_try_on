@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-17",
+ "items": {
+  "front outer outline": {
+   "present": 29,
+   "forms": {
+    "list[162]": 1,
+    "list[125]": 1,
+    "list[140]": 1,
+    "list[142]": 2,
+    "list[126]": 2,
+    "list[215]": 1,
+    "list[156]": 1,
+    "list[204]": 1,
+    "list[223]": 1,
+    "list[154]": 2,
+    "list[186]": 1,
+    "list[153]": 1,
+    "list[77]": 1,
+    "list[151]": 1,
+    "list[159]": 2,
+    "list[143]": 1,
+    "list[139]": 1,
+    "list[158]": 1,
+    "list[83]": 1,
+    "list[86]": 1,
+    "list[94]": 1,
+    "list[100]": 1,
+    "list[175]": 1,
+    "list[88]": 1,
+    "list[101]": 1
+   },
+   "labels": {
+    "PHOTO SHAPE placed by LENS ANCHOR": 21,
+    "PHOTO SHAPE placed by LENS ANCHOR; cut sides: left,right,top": 4,
+    "PHOTO SHAPE placed by LENS ANCHOR; cut sides: top not measur": 4
+   }
+  },
+  "front rim_all_around": {
+   "present": 29,
+   "forms": {
+    "dict keys left_lens,note,right_lens": 29
+   },
+   "labels": {}
+  },
+  "front lens centres": {
+   "present": 29,
+   "forms": {
+    "dict keys left,right": 29
+   },
+   "labels": {}
+  },
+  "front depth": {
+   "present": 29,
+   "forms": {
+    "float": 29
+   },
+   "labels": {
+    "GUESS (no top view)": 29
+   }
+  },
+  "front curve and tilt": {
+   "present": 29,
+   "forms": {
+    "str": 29
+   },
+   "labels": {
+    "GUESS": 29
+   }
+  },
+  "lens width": {
+   "present": 29,
+   "forms": {
+    "float": 29
+   },
+   "labels": {
+    "SELLER": 29
+   }
+  },
+  "lens height": {
+   "present": 29,
+   "forms": {
+    "float": 29
+   },
+   "labels": {
+    "SELLER": 29
+   }
+  },
+  "lens shape": {
+   "present": 29,
+   "forms": {
+    "dict keys left_lens_outline_uv,note,right_lens_outline_uv": 27,
+    "dict keys left_lens_outline_uv,note,raw_right_lens_outline_uv_before_repair,right_lens_outline_uv": 1,
+    "dict keys left_lens_outline_uv,note,raw_left_lens_outline_uv_before_mirror,right_lens_outline_uv": 1
+   },
+   "labels": {}
+  },
+  "hinge right": {
+   "present": 29,
+   "forms": {
+    "dict keys hardware_size,opening_angle,pin_direction,pivot_x,pivot_y,pivot_z": 29
+   },
+   "labels": {}
+  },
+  "hinge left": {
+   "present": 29,
+   "forms": {
+    "dict keys hardware_size,opening_angle,pin_direction,pivot_x,pivot_y,pivot_z": 29
+   },
+   "labels": {}
+  },
+  "temple right": {
+   "present": 29,
+   "forms": {
+    "dict keys bend_point,bend_ratio_r,centre_line,cross_section_width,end_point,length_of_drop_l2,length_to_bend_l1,pose,root,side_til": 29
+   },
+   "labels": {}
+  },
+  "temple left": {
+   "present": 29,
+   "forms": {
+    "dict keys bend_point,bend_ratio_r,centre_line,cross_section_width,end_point,length_of_drop_l2,length_to_bend_l1,pose,root,side_til": 29
+   },
+   "labels": {}
+  },
+  "tip right": {
+   "present": 29,
+   "forms": {
+    "dict keys end_shape_3d,inward_curve,references_from_temple,side_to_side_thickness,tip_height": 29
+   },
+   "labels": {}
+  },
+  "tip single arm height": {
+   "present": 29,
+   "forms": {
+    "float": 29
+   },
+   "labels": {
+    "GUESS (median single-arm height of 7 measured specs, range [": 22,
+    "PHOTO-DERIVED ESTIMATE (temple-step height minus the far-tem": 7
+   }
+  },
+  "nose pad type": {
+   "present": 29,
+   "forms": {
+    "str": 29
+   },
+   "labels": {
+    "BY-EYE LOOK (look-29.json, not automatic); seller pad type n": 28,
+    "SELLER (stated) + BY-EYE LOOK (agrees)": 1
+   }
+  },
+  "nose pad position right": {
+   "present": 1,
+   "forms": {
+    "list[2]": 1
+   },
+   "labels": {
+    "FRONT-VIEW PROJECTED ESTIMATE (detector-v2 piece centroid, l": 1
+   }
+  },
+  "look render": {
+   "present": 29,
+   "forms": {
+    "dict keys front,label,lens,metal_parts,temples": 29
+   },
+   "labels": {}
+  },
+  "details front marks": {
+   "present": 29,
+   "forms": {
+    "dict": 9,
+    "str": 20
+   },
+   "labels": {
+    "BY EYE, full size (2026-12-17; details-observed.json)": 29
+   }
+  }
+ },
+ "examples": {
+  "rim_all_around": "{\"right_lens\": [{\"deg\": 0, \"rim_mm\": 3.69, \"kind\": \"rim\"}, {\"deg\": 10, \"rim_mm\": 4.51, \"kind\": \"rim\"}, {\"deg\": 20, \"rim_mm\": 11.4, \"kind\": \"rim + half bridge (stopped at bridge centre)\"}, {\"deg\": 30, \"rim_mm\": 6.45, \"kind\": \"rim\"}, {\"deg\": 40, \"rim_mm\": 3.43, \"kind\": \"rim\"}, {\"deg\": 50, \"rim_mm\": 2.92, \"kind\": \"rim\"}, {\"deg\": 60, \"rim_mm\": 2.7, \"kind\": \"rim\"}, {\"deg\": 70, \"rim_mm\": 2.51, \"kind\": \"rim\"}, {\"deg\": 80, \"rim_mm\": 2.45, \"kind\": \"rim\"}, {\"deg\": 90, \"rim_mm\": 2.41, \"kind\": \"rim\"}, {\"deg\": 100, \"rim_mm\": 2.57, \"kind\": \"rim\"}, {\"deg\": 110, \"rim_mm\": 2.73, \"kind\": \"rim\"}, {\"deg\": 120, \"r",
+  "lens_centres_mm": {
+   "right": [
+    -34.63,
+    -11.34
+   ],
+   "left": [
+    34.37,
+    -11.34
+   ]
+  },
+  "lens_shape_keys": {
+   "right_lens_outline_uv": [
+    "value",
+    "unit",
+    "source"
+   ],
+   "left_lens_outline_uv": [
+    "value",
+    "unit",
+    "source"
+   ],
+   "note": "str"
+  },
+  "hinge_right": "{\"pivot_x\": {\"value\": -63.21, \"unit\": \"mm\", \"source\": \"GUESS (cross-seller heuristic: front outer edge point minus 4.21 mm, the median inset of 4 Zenni frames; no evidence it transfers to EyeBuyDirect)\", \"zenni_sample_range_not_an_error_bound\": [-65.88, -61.04]}, \"pivot_y\": {\"value\": 4.48, \"unit\": \"mm\", \"source\": \"GUESS (= y of the front outer edge point; y could not be measured, 14-hinge.md 8.1)\"}, \"pivot_z\": {\"value\": 5.0, \"unit\": \"mm\", \"source\": \"GUESS (= front depth guess; hinge at the back ",
+  "temple_right_keys": [
+   "root",
+   "bend_ratio_r",
+   "length_to_bend_l1",
+   "length_of_drop_l2",
+   "tip_angle",
+   "temple_height",
+   "cross_section_width",
+   "spread_outward",
+   "side_tilt",
+   "pose",
+   "bend_point",
+   "end_point",
+   "centre_line"
+  ],
+  "tip_right_keys": [
+   "references_from_temple",
+   "tip_height",
+   "side_to_side_thickness",
+   "end_shape_3d",
+   "inward_curve"
+  ],
+  "look_render_keys": [
+   "label",
+   "front",
+   "temples",
+   "metal_parts",
+   "lens"
+  ]
+ }
+}

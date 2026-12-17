@@ -1,0 +1,8 @@
+{
+ "what": "By-eye checks of the arm-profile overlays (arm_profile.py draws the traced edges on the side photo: green = measured, orange = filled, red = reference line with front face, bend and tip end). A profile is used in a model only if its CURRENT overlay (same sha256) was looked at and found to follow the near arm (test B09). Rule from the owner's second review, 2026-12-17: identify parts on the full-size picture before using any number from it.",
+ "checks": {
+  "13603": {"date": "2026-12-17", "overlay": "results/23-glb/evidence/arm-profile-13603.png",
+            "overlay_sha256": "f77bbbe7928686db97bc1a8c03b1244c56818d2d8e946ed2e68268ff7ba5fcfc",
+            "verdict": "follows the near arm: green edges lie on the arm's top and bottom edges from x about 680 to the tip, including the wave of the lower edge (x about 950 to 1400) and the downward bend; the orange stretch x 276 to 680 (rim, pad and far frame touch the arm there) is held flat on the arm's straight edges, which matches the photo; red front-face, bend (x about 1645) and tip-end (x about 2112) points sit on the arm. Two earlier traces were rejected by eye: (1) reference window 10-30 % fell in the filled stretch (refused); (2) a stray far-rim value set the filled top 10 px too high (GAP rule added)."}
+ }
+}

@@ -347,3 +347,26 @@ N-F15. Jasmine (seller material "Acetate, Metal", tag absent) is moulded.
   - N-F9: 4444921-front-bridge.png: both detector centroids sit on the gold pads.
   No output changed. Seen on the same crops, not tested: the detector's pieces on the moulded Zenni frames sit on the
   grey shiny inner edge of the frame; this fits N-F7's hypothesis but does not decide it.
+
+## 11. Correction: the EyeBuyDirect "inside" photo is a front-top view with the arms folded (written after the clock read 15:27:26)
+
+Found 2026-12-17 while drawing the Bristol 3D model (research/23-glb.md 10): the photo labelled "inside (from behind,
+slightly above)" at collection is a FRONT-TOP view with the arms FOLDED (evidence in results/view-label-corrections.json:
+on all 21 the arm print is cut by the front's rim or the other folded arm; only this reading agrees with the
+non-mirrored side photo). So this part's "the back of the bridge is seen" (rear_of_bridge_seen true) on the 21
+EyeBuyDirect frames was wrong. Owner: "yes fix the issue".
+- look-29.json: views_looked_by_shop.EyeBuyDirect corrected by scripts/18-nose-pads/apply_view_correction.py (old value
+  kept in "amendments"): front view + folded-arm front-top view, the back of the bridge NOT seen, rear_of_bridge_seen
+  false.
+- The pad TYPE (integrated, moulded into the front) stays: the whole-frame side photos (results/21-small-details/
+  evidence/side-full/front-half-<n>.png, full size, 2026-12-17) show no metal pad arm on any of the 21 EyeBuyDirect
+  frames. The earlier evidence pictures named "inside-bridge" show the FRONT of the bridge from above.
+- #4444921: its "close-up from behind" (4444921d.jpg) looked at full size again: truly from behind (open arms toward
+  the camera, metal pad arms on the back of the rim, the arm print reads normally): rear_of_bridge_seen true stays.
+- build_nose.py: the stop rule no longer trusts a raw view label; a label overruled in view-label-corrections.json is
+  not a rear view (dated amendment in the code).
+- nose-29.json rebuilt: rear_of_bridge_seen false 28, true 1. Tests: N08 passes (views = the corrected data); S06
+  changed only in rear_seen (21 frames); cases.json S06 history. Re-saved 2026-12-17 15:27:21 at the owner's word; nose
+  and details CHANGED, the other 8 sections EQUAL (results/21-small-details/evidence/snapshot_compare-viewfix.json).
+- Register lines that relied on the rear view (section 10: the moulded look at "inside-bridge" crops) now rest on the
+  side photos for the pad type; nothing else of this part used the back of the bridge.

@@ -8,7 +8,7 @@ CODE = ["scripts/21-small-details/build_details.py", "scripts/21-small-details/z
         "scripts/21-small-details/zoom_side_print.py", "scripts/21-small-details/compare_print.py"]
 TOP = {"spec", "product_id", "shop", "use", "schema_note", "inspection", "temple_print", "temple_print_vs_seller", "brand_logo",
        "compliance_marking", "origin_marking", "temple_tip_print", "hinge_hardware_seen", "front_face_marks",
-       "front_marks_vs_part3", "edge_pieces", "side_strip_decoration", "seller_statement", "screws", "render", "note"}
+       "front_marks_vs_part3", "edge_pieces", "arm_outer_decoration", "seller_statement", "screws", "render", "note"}
 VALUED = TOP - {"spec", "product_id", "shop", "use", "schema_note", "inspection", "render", "note"}
 NOT_SEEN = {"not inspected", "no such view", "inspected, none seen", "not inspected for this field"}
 
@@ -33,7 +33,7 @@ def _():
             f.append(f"{x['spec']}: fields {sorted(set(x) ^ TOP)}"); continue
         if any(not ({"value", "unit", "source"} <= set(x[k])) for k in VALUED):
             f.append(f"{x['spec']}: a field without value/unit/source")
-        if set(x["inspection"]) != {"side_strip", "inside_view", "front_photo"}:
+        if set(x["inspection"]) != {"side_strip", "folded_top_view", "front_photo"}:
             f.append(f"{x['spec']}: inspection views")
     return f
 
@@ -60,8 +60,8 @@ def _():
 def _():
     f = []
     for x in recs():
-        if x["inspection"]["inside_view"] in ("no such view", "not inspected") and x["compliance_marking"]["value"] not in NOT_SEEN:
-            f.append(f"{x['spec']}: compliance value without an inside view")
+        if x["inspection"]["folded_top_view"] in ("no such view", "not inspected") and x["compliance_marking"]["value"] not in NOT_SEEN:
+            f.append(f"{x['spec']}: compliance value without a folded-arm front-top view")
         if x["inspection"]["front_photo"] == "not inspected" and x["front_face_marks"]["value"] != "not inspected":
             f.append(f"{x['spec']}: front marks without a front inspection")
         for k in VALUED:
@@ -78,7 +78,7 @@ def _():
     O = load("results/21-small-details/details-observed.json")["by_product_id"]; f = []
     for x in recs():
         o = O.get(x["product_id"]); shop = re.sub(r"[^a-z]", "", x["shop"].lower().split()[0])
-        if o and o.get("inside_view") not in ("no such view",) and x["brand_logo"]["value"] != o.get("brand_logo"):
+        if o and o.get("folded_top_view") not in ("no such view",) and x["brand_logo"]["value"] != o.get("brand_logo"):
             f.append(f"{x['spec']}: brand differs from the observation")
         if o and x["compliance_marking"]["value"] != o.get("compliance_marking"):
             f.append(f"{x['spec']}: compliance differs from the observation")
@@ -125,6 +125,20 @@ def _():
             f.append(f"{x['spec']}: render built")
         if any("ocr" in str(x[k]["source"]).lower() for k in VALUED):
             f.append(f"{x['spec']}: a value from OCR")
+    return f
+
+
+@test("G08", "details", "KNOWN", "2026-12-17", "the arm-outer record states the rows inspected, and they cover the whole frame in the side photo (a 'none seen' never comes from a crop narrower than the object)",
+      "owner's Bristol 3D comparison 2026-12-17: the 22 % strip missed Bristol's arm dots; docs/06-SCALE-LESSONS.md B 12; mistake 45")
+def _():
+    I = {i["product_id"]: i for i in load("results/21-small-details/evidence/side-full/index.json")}; f = []
+    for x in recs():
+        d = x["arm_outer_decoration"]; i = I.get(x["product_id"])
+        if d["value"] == "not inspected":
+            continue
+        rows = d.get("inspected_rows")
+        if not rows or not i or rows[0] > i["frame_rows"][0] or rows[1] < i["frame_rows"][1]:
+            f.append(f"{x['spec']}: inspected rows {rows} do not cover the frame rows {i and i['frame_rows']}")
     return f
 
 

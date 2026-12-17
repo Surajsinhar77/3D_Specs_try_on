@@ -2620,8 +2620,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -2999,7 +2999,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -3018,13 +3018,13 @@
       "value": "inspected, none seen",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": "inspected, none seen",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -3054,7 +3054,7 @@
       },
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "function": "passes through the front (same marks seen from behind); what it holds: not known"
+      "function": "not known (no view from behind)"
      },
      "front_marks_vs_part3": {
       "value": "agree",
@@ -3066,11 +3066,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "two silver dots on the near temple near the front",
+     "arm_outer_decoration": {
+      "value": "2 round silver dots near the front",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": "may be the front-face marks seen at an angle: not counted twice"
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       223,
+       996
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -3086,7 +3090,7 @@
      "render": {
       "label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"
      },
-     "note": "inside view: model text 'AURA 50□19-1...' on the left inner temple (partly hidden); the right inner temple shows no text"
+     "note": "folded-arm front-top view: model text 'AURA 50□19-1...' on the wearer's right inner temple (partly hidden); the wearer's left inner temple shows no text"
     }
    }
   },
@@ -5467,8 +5471,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -5780,7 +5784,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -5796,10 +5800,10 @@
       "source": "script: printed numbers vs seller size string 52□18-145 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -5807,7 +5811,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -5842,11 +5846,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       253,
+       965
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -8301,8 +8309,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -8623,7 +8631,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -8639,10 +8647,10 @@
       "source": "script: printed numbers vs seller size string 54□19-140 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "EYEBUYDIRECT (word only), right inner temple",
+      "value": "EYEBUYDIRECT (word only), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -8650,7 +8658,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -8685,11 +8693,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "inspected, none seen",
+     "arm_outer_decoration": {
+      "value": "2 round silver dots near the front",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       152,
+       918
+      ],
+      "correction": "the strip record said none: the dots are below the strip (about row 470; the strip ended at row 446)"
      },
      "seller_statement": {
       "value": "none",
@@ -11254,8 +11266,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -11648,7 +11660,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -11664,10 +11676,10 @@
       "source": "script: printed numbers vs seller size string 54□17-145 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -11676,7 +11688,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -11711,11 +11723,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       192,
+       1034
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -14126,8 +14142,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -14455,7 +14471,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -14471,10 +14487,10 @@
       "source": "script: printed numbers vs seller size string 52□17-140 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -14482,10 +14498,10 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
-      "value": "partly: '...in China' (left inner temple, inside view)",
+      "value": "partly: '...in China' (wearer's right inner temple, folded-arm front-top view)",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
@@ -14517,11 +14533,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       246,
+       941
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -17342,8 +17362,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -17704,7 +17724,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -17720,10 +17740,10 @@
       "source": "script: printed numbers vs seller size string 55□18-148 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -17731,7 +17751,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -17766,11 +17786,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       154,
+       921
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -20290,8 +20314,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -20624,7 +20648,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -20643,7 +20667,7 @@
       "value": "partly: hidden behind the crossing temple, not legible",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -20651,7 +20675,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -20686,11 +20710,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       250,
+       882
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -23431,8 +23459,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -23773,7 +23801,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -23789,10 +23817,10 @@
       "source": "script: printed numbers vs seller size string 55□18-145 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -23800,7 +23828,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -23835,11 +23863,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       151,
+       1035
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -26738,8 +26770,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -27152,7 +27184,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -27168,10 +27200,10 @@
       "source": "script: printed numbers vs seller size string 58□20-150 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -27179,7 +27211,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "partly: 'Made in China' (temple tip, front photo, small)",
@@ -27214,11 +27246,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       152,
+       999
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -29799,8 +29835,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -30167,7 +30203,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -30183,10 +30219,10 @@
       "source": "script: printed numbers vs seller size string 48□21-137 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -30194,7 +30230,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -30224,7 +30260,7 @@
       },
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "function": "passes through the front (same marks seen from behind); what it holds: not known"
+      "function": "not known (no view from behind)"
      },
      "front_marks_vs_part3": {
       "value": "agree",
@@ -30236,11 +30272,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       226,
+       1022
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -32872,8 +32912,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -33209,7 +33249,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -33225,10 +33265,10 @@
       "source": "script: printed numbers vs seller size string 47□15-135 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -33236,10 +33276,10 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
-      "value": "partly: '...ina' (left inner temple, inside view)",
+      "value": "partly: '...ina' (wearer's right inner temple, folded-arm front-top view)",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
@@ -33267,15 +33307,19 @@
       "source": "part 3 mounting_style = 'mounting style not determined' vs marks present now = False; neither value is changed"
      },
      "edge_pieces": {
-      "value": "gold round piece at each outer end of the front (on the edge, not the face), also seen from behind",
+      "value": "gold round piece at each outer end of the front (on the edge, not the face), also seen in the folded-arm front-top view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "inspected, none seen",
+     "arm_outer_decoration": {
+      "value": "inspected, none seen (the gold metal front section of the arm is part 8's visible metal)",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       152,
+       899
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -35836,8 +35880,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -36186,7 +36230,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -36202,10 +36246,10 @@
       "source": "script: printed numbers vs seller size string 54□20-148 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -36213,7 +36257,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "partly: 'Made in China' (temple tip, front photo, small)",
@@ -36248,11 +36292,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       150,
+       1007
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -38418,8 +38466,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -38717,7 +38765,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -38733,10 +38781,10 @@
       "source": "script: printed numbers vs seller size string 52□17-140 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -38744,7 +38792,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -38774,7 +38822,7 @@
       },
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "function": "passes through the front (same marks seen from behind); what it holds: not known"
+      "function": "not known (no view from behind)"
      },
      "front_marks_vs_part3": {
       "value": "agree",
@@ -38786,11 +38834,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       138,
+       489
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -41414,8 +41466,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -41828,7 +41880,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -41844,10 +41896,10 @@
       "source": "script: printed numbers vs seller size string 48□23-145 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -41855,7 +41907,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "partly: 'Made in China' (temple tip, front photo)",
@@ -41885,7 +41937,7 @@
       },
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "function": "passes through the front (same marks seen from behind); what it holds: not known"
+      "function": "not known (no view from behind)"
      },
      "front_marks_vs_part3": {
       "value": "agree",
@@ -41897,11 +41949,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       152,
+       872
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "week. Featuring chunky black acetate, strikingly round lenses, and three silver rivets for added detail. The distinct keyhole nose bridge should also be noted. Desig",
@@ -44391,8 +44447,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -44709,7 +44765,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -44725,10 +44781,10 @@
       "source": "script: printed numbers vs seller size string 50□17-140 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -44737,7 +44793,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -44772,11 +44828,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       153,
+       884
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -47352,8 +47412,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -47690,7 +47750,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -47706,10 +47766,10 @@
       "source": "script: printed numbers vs seller size string 53□18-145 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "partly: '...t.com' visible, right inner temple (rest hidden behind the crossing temple)",
+      "value": "partly: '...t.com' visible, wearer's left inner temple (rest hidden behind the crossing temple)",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -47717,7 +47777,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -47747,7 +47807,7 @@
       },
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "function": "passes through the front (same marks seen from behind); what it holds: not known"
+      "function": "not known (no view from behind)"
      },
      "front_marks_vs_part3": {
       "value": "agree",
@@ -47759,11 +47819,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "two silver dots on the near temple near the front",
+     "arm_outer_decoration": {
+      "value": "2 round silver dots near the front",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": "may be the front-face marks seen at an angle: not counted twice"
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       220,
+       1000
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -50398,8 +50462,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -50740,7 +50804,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -50756,10 +50820,10 @@
       "source": "script: printed numbers vs seller size string 49□22-150 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -50767,7 +50831,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -50797,7 +50861,7 @@
       },
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "function": "passes through the front (same marks seen from behind); what it holds: not known"
+      "function": "not known (no view from behind)"
      },
      "front_marks_vs_part3": {
       "value": "agree",
@@ -50809,11 +50873,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       152,
+       1009
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -53245,8 +53313,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -53552,7 +53620,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -53568,10 +53636,10 @@
       "source": "script: printed numbers vs seller size string 58□17-148 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -53580,10 +53648,10 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
-      "value": "Made in China (left inner temple, inside view)",
+      "value": "Made in China (wearer's right inner temple, folded-arm front-top view)",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
@@ -53615,11 +53683,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       154,
+       976
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -56182,8 +56254,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -56513,7 +56585,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -56529,10 +56601,10 @@
       "source": "script: printed numbers vs seller size string 54□17-140 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "EYEBUYDIRECT (word only), right inner temple",
+      "value": "EYEBUYDIRECT (word only), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -56540,7 +56612,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -56575,11 +56647,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "inspected, none seen",
+     "arm_outer_decoration": {
+      "value": "1 small silver pin head at the arm's front end",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       153,
+       851
+      ],
+      "correction": "not in the strip record (below the strip)"
      },
      "seller_statement": {
       "value": "none",
@@ -59127,8 +59203,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -59465,7 +59541,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -59481,10 +59557,10 @@
       "source": "script: printed numbers vs seller size string 53□19-145 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "eyebuydirect (icon + word), right inner temple",
+      "value": "eyebuydirect (icon + word), wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -59492,7 +59568,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -59527,11 +59603,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       202,
+       1000
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -62120,8 +62200,8 @@
       "source": "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)",
       "method": "manual_review",
       "automated": false,
-      "views_looked": "inside view (from behind, slightly above): the back of the bridge is seen",
-      "rear_of_bridge_seen": true,
+      "views_looked": "front view + folded-arm front-top view (the photo labelled 'inside (from behind, slightly above)' at collection is a front-top view with the arms folded: results/view-label-corrections.json): the FRONT of the bridge from above; the back of the bridge is NOT seen. Pad type evidence: the whole-frame side photos (front half, full size, 2026-12-17): no metal pad arm on any of the 21",
+      "rear_of_bridge_seen": false,
       "backlog": "automatic pad-arm detector passing a hold-out (pending, research/18-nose-pads.md 7)"
      },
      "photo_detection_diagnostic": {
@@ -62494,7 +62574,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "2026-12-17",
+      "folded_top_view": "2026-12-17",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -62510,10 +62590,10 @@
       "source": "script: printed numbers vs seller size string 53□20-148 (same shop: a consistency check, not an independent measurement)"
      },
      "brand_logo": {
-      "value": "partly: '...ebuydirect' visible, right inner temple",
+      "value": "partly: '...ebuydirect' visible, wearer's left inner temple",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "compliance_marking": {
       "value": [
@@ -62521,7 +62601,7 @@
       ],
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -62556,11 +62636,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       152,
+       872
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -65028,7 +65112,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -65047,13 +65131,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -65088,11 +65172,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       312
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -67550,7 +67638,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -67569,13 +67657,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "partly: 'Made in China' (temple tip, front photo, tiny)",
@@ -67610,11 +67698,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "inspected, none seen",
+     "arm_outer_decoration": {
+      "value": "a thin silver band around the arm at the hinge (the hinge piece)",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       333
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -70104,7 +70196,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -70123,13 +70215,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "Made in China (temple tip, front photo)",
@@ -70164,11 +70256,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       345
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -72710,7 +72806,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -72729,13 +72825,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -72777,11 +72873,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "inspected, none seen",
+     "arm_outer_decoration": {
+      "value": "2 five-point silver stars near the front",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       335
+      ],
+      "correction": "not in the strip record (below the strip); part 9 had only the front-face stars"
      },
      "seller_statement": {
       "value": "none",
@@ -76163,7 +76263,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -76182,13 +76282,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "partly: '...n China' (temple tip, front photo)",
@@ -76230,11 +76330,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "two silver dots on the near temple near the hinge",
+     "arm_outer_decoration": {
+      "value": "2 round gold dots near the hinge",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": "may be the front-face marks seen at an angle: not counted twice"
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       409
+      ],
+      "correction": "the strip record said silver: seen whole and at full size they are gold"
      },
      "seller_statement": {
       "value": "none",
@@ -78761,7 +78865,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -78780,13 +78884,13 @@
       "value": "ZENNI, far temple inner side",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "inspected, none seen",
@@ -78828,11 +78932,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
+     "arm_outer_decoration": {
       "value": "inspected, none seen",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       399
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -81396,7 +81504,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -81415,13 +81523,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "Made in China (temple tip, front photo)",
@@ -81456,11 +81564,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "silver arrow-shaped piece on the temple at the hinge",
+     "arm_outer_decoration": {
+      "value": "1 silver arrow-shaped piece at the hinge",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       435
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",
@@ -84121,7 +84233,7 @@
      "schema_note": "details-v1",
      "inspection": {
       "side_strip": "2026-12-17",
-      "inside_view": "no such view",
+      "folded_top_view": "no such view",
       "front_photo": "2026-12-17"
      },
      "temple_print": {
@@ -84140,13 +84252,13 @@
       "value": "inspected (side strip only), none legible",
       "unit": null,
       "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "view": "side strip (no inside view from this shop)"
+      "view": "side strip (no folded-arm front-top view from this shop)"
      },
      "compliance_marking": {
       "value": "no such view",
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)",
-      "view": "inside view"
+      "view": "folded-arm front-top view"
      },
      "origin_marking": {
       "value": "Made in China (temple tip, front photo)",
@@ -84181,11 +84293,15 @@
       "unit": null,
       "source": "BY EYE, full size (2026-12-17; details-observed.json)"
      },
-     "side_strip_decoration": {
-      "value": "inspected, none seen",
+     "arm_outer_decoration": {
+      "value": "inspected, none seen (a ribbed texture on the arm's front section: part 8's pattern)",
       "unit": null,
-      "source": "BY EYE READING, side photo strip at full size (2026-12-17; temple-print-observed.json)",
-      "note": null
+      "source": "BY EYE, whole frame in the side photo at full size (2026-12-17; side-full-observed.json)",
+      "inspected_rows": [
+       0,
+       395
+      ],
+      "correction": null
      },
      "seller_statement": {
       "value": "none",

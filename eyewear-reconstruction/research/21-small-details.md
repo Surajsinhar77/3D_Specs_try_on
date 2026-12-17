@@ -364,6 +364,8 @@ SD-F13. edge_pieces: Jasmine a gold round piece at each outer end of the front (
 - Check: G03 (no null).
 - Challenge: a new full-size look.
 
+[CORRECTED 2026-12-17, section 11: this field is replaced by arm_outer_decoration (whole-frame re-inspection); the note
+below is WITHDRAWN; the next lines are kept for the record]
 SD-F14. side_strip_decoration: dots on Aura, Pacific, #4444921 with the note "may be the front-face marks seen at an
 angle: not counted twice"; #2030321 a silver arrow-shaped piece on the temple at the hinge.
 - Reason: avoid double counting the same metal from two views; the arrow piece is decoration part 8 sent here.
@@ -448,3 +450,54 @@ decals; render of marks, dots, decoration; function of the front marks; EyeBuyDi
 - Planted errors (scenarios_details.py, one case added): 7 of 7 caught. The new case (the hinge words changed) is
   caught by S09 alone: no G test compares those words with the observation file, so before the save it would have
   passed. 87 of 87 pass after the save.
+
+## 11. Correction after the owner's 3D comparison (written after the clock read 15:11:18)
+
+What happened: the owner put the Bristol 3D model (research/23-glb.md) next to Bristol's shop photos and circled two
+silver dots on the arm that neither the model nor part 9 had. Checked: part 9's side strips (zoom_side_print.py) cut
+only the top 22 % of each side photo (Bristol rows 142-446) to read the far arm's print; the dots sit on the NEAR arm's
+outer side at about row 470. Part 9 then recorded "decoration: none" for Bristol: a claim about the whole side view
+from a crop that did not contain it. Recorded: mistake 45 (memory), docs/06-SCALE-LESSONS.md B 12 (the lesson for 3M+).
+Re-inspection (owner's "yes fix"): scripts/21-small-details/zoom_side_full.py -> evidence/side-full/ (the WHOLE frame
+in every side photo, rows written in index.json; the half with the front and the arm start looked at full size, 29 of
+29). Recorded in results/21-small-details/side-full-observed.json (BY EYE, 2026-12-17). Changes against the strip:
+- Bristol: 2 round silver dots near the front (strip: none).
+- #220421: 2 five-point silver stars near the front (strip: none; part 9 had only the front-face stars).
+- Surrey: 1 small silver pin head at the arm's front end (strip: none).
+- #4444921: the 2 dots are GOLD (strip: silver).
+- Unchanged: Aura, Pacific (2 silver dots), #2030321 (silver arrow piece), #2010621 (silver band at the hinge); none
+  seen on the other 21.
+- The old note "may be the front-face marks seen at an angle: not counted twice" is WITHDRAWN: the whole view shows
+  the dots on the arm, behind the joint line (Bristol has arm dots and no front marks at all).
+Build: build_details.py dated amendment: the field side_strip_decoration is replaced by arm_outer_decoration (value,
+source, inspected_rows, correction); temple-print-observed.json is unchanged as history. New test G08: the inspected
+rows must cover the frame's rows in the side photo (the lesson made a check). cases.json: G01 and S09 history, G08
+entry. part 10 (final-29.json) rebuilt: Q02 passes again; S10 unchanged (the ledger's own fields are equal).
+Saved: tests/snapshots/accepted.json at 2026-12-17 15:11:14 (owner's "yes fix the save"); against the 12:29 / 14:00
+file (kept as evidence/accepted-before-correction.json): details CHANGED, the other 9 sections EQUAL
+(evidence/snapshot_compare-correction.json). 104 of 104 pass.
+Other "none seen" claims of part 9 and their inspected areas (so the same mistake is not hidden elsewhere): front-face
+marks = the outer 22 % of the front box on each side, full height (the middle of the front was NOT inspected for marks:
+no claim is made about it; pending); inside-view logos = the upper 30 % band (the inner
+temples are inside it on all 21, checked on the pictures); arm print = the strip (it shows the far arm's print on 21
+of 21).
+
+## 12. Correction: the "inside" photo is a front-top view with the arms folded (written after the clock read 15:27:26)
+
+Found 2026-12-17 while drawing the Bristol print (research/23-glb.md 10); evidence in results/view-label-corrections.json
+(on all 21 the arm print is cut by the front's rim or the other folded arm; only this reading agrees with the
+non-mirrored side photo). Owner: "yes fix the issue". What was wrong in this part, and the fix:
+- SD-F11 "passes through the front (same marks seen from behind)" on 6 frames: UNSUPPORTED: the marks seen in this
+  view are the FRONT face seen again from above. Now: seen_from_behind "no such view", function "not known (no view
+  from behind)" (front marks themselves, counts, shapes, colours: unchanged).
+- brand / compliance / origin places "right / left inner temple" were IMAGE sides: now the wearer's sides (logo on the
+  wearer's LEFT inner arm, model text on the wearer's RIGHT inner arm). The per-frame key inside_view is renamed
+  folded_top_view (the view's exact name).
+- Done by scripts/21-small-details/apply_view_correction.py (every old value kept in "amendments"). Its first version
+  was NOT idempotent (a second run swapped the sides back: "wearer's left inner temple" contains "left inner temple");
+  caught by running it twice on a backup, the file restored, the script fixed (look-behind; refuses a second run).
+- build_details.py and tests G01 / G03 / G04 follow the new key and words; details_counts.py, scenarios_details.py
+  too. Rebuilt; part 10 rebuilt (Q02 passes; S10 equal). S09 changed (inspection key, function, side words); cases.json
+  S09 history. Re-saved 15:27:21 with part 6 (nose, details CHANGED; 8 sections EQUAL). 105 of 105.
+- The collection scripts (06b, 11, 17-study) still write the old label into new sizes.json files: raw data stays as
+  collected; parts read results/view-label-corrections.json (study-200's EyeBuyDirect photos carry the same label).

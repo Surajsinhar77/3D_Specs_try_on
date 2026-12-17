@@ -49,7 +49,7 @@ def snapshot_values(parts=("lens", "front", "hinge", "temple", "tip", "nose", "d
     if "details" in parts:   # added 2026-12-17 at the owner's word to save part 9 (21-small-details.md 10); no mm values: exact equality
         import test_details
         keys = ("temple_print", "temple_print_vs_seller", "brand_logo", "compliance_marking", "origin_marking", "temple_tip_print",
-                "hinge_hardware_seen", "front_face_marks", "front_marks_vs_part3", "edge_pieces", "side_strip_decoration",
+                "hinge_hardware_seen", "front_face_marks", "front_marks_vs_part3", "edge_pieces", "arm_outer_decoration",
                 "seller_statement", "screws")
         for x in test_details.recs():
             out["details"][x["spec"]] = {"inspection": x["inspection"], "values": [x[k]["value"] for k in keys],

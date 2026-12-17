@@ -130,6 +130,7 @@ def front_frame(gcl, A, DBL):
 
 
 LOOK = json.loads((ROOT / "results/18-nose-pads/look-29.json").read_text(encoding="utf-8"))
+VIEWFIX = json.loads((ROOT / "results/view-label-corrections.json").read_text(encoding="utf-8"))["corrections"]   # 2026-12-17
 recs = []
 for f in F:
     s = sizes_of(f["spec"]); ev = seller_evidence(s); pid = str(s["product_id"])
@@ -151,7 +152,11 @@ for f in F:
     # fix 2 (2026-12-16): a per-product view record (data) overrides the shop default; a rear claim must match a photo
     # whose own view label says it shows the back (sizes.json), else STOP
     vw = LOOK.get("views_looked_by_product", {}).get(pid) or LOOK["views_looked_by_shop"][f["shop"]]
-    rear_photos = [p for p in (s.get("photos") or s.get("images") or []) if "inside" in p.get("view", "") or "from behind" in p.get("view", "")]
+    # AMENDMENT 2026-12-17 (results/view-label-corrections.json): a collected view label is data that can be wrong; a
+    # label the corrections file overrules (EyeBuyDirect 'inside (from behind ...)' = front-top, arms folded) is not rear.
+    overruled = {(c["shop"], c["label_as_collected"]) for c in VIEWFIX if not c["rear_of_frame_seen"]}
+    rear_photos = [p for p in (s.get("photos") or s.get("images") or [])
+                   if ("inside" in p.get("view", "") or "from behind" in p.get("view", "")) and (f["shop"], p.get("view")) not in overruled]
     if vw["rear_of_bridge_seen"] and not rear_photos:
         raise SystemExit(f"STOP {f['spec']}: rear_of_bridge_seen true but no inside / from-behind photo in sizes.json")
     pl = V(look, None, "BY EYE (results/18-nose-pads/look-29.json, 2026-12-16; not automatic, does not scale)")

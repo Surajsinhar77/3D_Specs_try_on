@@ -1,0 +1,11 @@
+{
+ "what": "Same boxes on the viewer6 screenshots (2026-12-17: hemisphere light back to 2.2, pad colour [0.56,0.56,0.63]); same camera as viewer4.",
+ "boxes": [
+  {"name": "render6_hinge_housing", "picture": "results/23-glb/evidence/viewer6-13603-left.png", "box": [315, 351, 340, 357]},
+  {"name": "render6_dot", "picture": "results/23-glb/evidence/viewer6-13603-left.png", "box": [249, 334, 253, 338]},
+  {"name": "render6_arm_body", "picture": "results/23-glb/evidence/viewer6-13603-left.png", "box": [420, 327, 520, 335]},
+  {"name": "render6_pad_1", "picture": "results/23-glb/evidence/viewer6-13603-back.png", "box": [455, 408, 462, 424]},
+  {"name": "render6_pad_2", "picture": "results/23-glb/evidence/viewer6-13603-back.png", "box": [527, 408, 534, 424]},
+  {"name": "render6_print", "picture": "results/23-glb/evidence/viewer6-13603-threequarter.png", "box": [237, 333, 275, 341], "stat": "p95"}
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "note": "median sRGB 0-255 of each box; photos uncalibrated",
+ "boxes": [
+  {
+   "name": "render_env_hinge_housing",
+   "picture": "results/23-glb/evidence/viewer4-13603-left.png",
+   "box": [
+    315,
+    351,
+    340,
+    357
+   ],
+   "median_rgb": [
+    189,
+    189,
+    189
+   ]
+  },
+  {
+   "name": "render_env_dot",
+   "picture": "results/23-glb/evidence/viewer4-13603-left.png",
+   "box": [
+    249,
+    334,
+    253,
+    338
+   ],
+   "median_rgb": [
+    190,
+    190,
+    190
+   ]
+  },
+  {
+   "name": "render_env_arm_body",
+   "picture": "results/23-glb/evidence/viewer4-13603-left.png",
+   "box": [
+    420,
+    327,
+    520,
+    335
+   ],
+   "median_rgb": [
+    70,
+    70,
+    70
+   ]
+  }
+ ]
+}

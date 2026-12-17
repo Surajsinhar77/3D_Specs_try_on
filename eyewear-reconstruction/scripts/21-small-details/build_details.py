@@ -1,8 +1,10 @@
 """Part 9 small details, build v1 (2026-12-17; research/21-small-details.md section 8, after review 1). No names or hand
 lists in code: every observation comes from the dated data files.
 Inputs: results/13-front/front-29.json (the 29, order, shop), data/shop-frames*/.../sizes.json (seller size string),
+results/21-small-details/side-full-observed.json + evidence/side-full/index.json (arm outer side, whole frame; added
+2026-12-17 after the owner's Bristol 3D comparison),
 results/21-small-details/temple-print-observed.json (side strips, BY EYE), results/21-small-details/details-observed.json
-(inside views + front photos, BY EYE), results/21-small-details/page_context.json (seller page text: rivet sentences),
+(folded-arm front-top views, labelled "inside" at collection, + front photos, BY EYE), results/21-small-details/page_context.json (seller page text: rivet sentences),
 results/14-hinge/hinge-29.json (part 3: hinge_type, mounting_style; read only, cross-check).
 Output: results/21-small-details/details-29.json (schema details-v1).
 Rules:
@@ -32,6 +34,9 @@ for sz in (ROOT / "data").glob("shop-frames*/*/*/sizes.json"):
     j = rd(sz); SIZES[j["product_name"]] = j
 TP_SRC = f"BY EYE READING, side photo strip at full size ({TP['date']}; temple-print-observed.json)"
 DO_SRC = f"BY EYE, full size ({DO['date']}; details-observed.json)"
+SF = rd(D / "side-full-observed.json")
+SFI = {i["product_id"]: i["rows_inspected"] for i in rd(D / "evidence/side-full/index.json")}
+SF_SRC = f"BY EYE, whole frame in the side photo at full size ({SF['date']}; side-full-observed.json)"
 nums = lambda t: [int(x) for x in re.findall(r"\d+", t or "")]
 
 
@@ -46,7 +51,7 @@ for f in FRONT:
     side = next((p["file"] for p in s["photos"] if p["view"] == "side"), None)
     inside = next((p["file"] for p in s["photos"] if p["view"].startswith("inside")), None)
     insp = {"side_strip": TP["date"] if tp else "not inspected",
-            "inside_view": (do or {}).get("inside_view", "not inspected"),
+            "folded_top_view": (do or {}).get("folded_top_view", "not inspected"),   # renamed 2026-12-17 (view-label-corrections.json)
             "front_photo": (do or {}).get("front_photo", "not inspected")}
     # temple print
     if tp:
@@ -62,11 +67,11 @@ for f in FRONT:
     def mark(key):
         if do is None:
             return V("not inspected", "no record")
-        return V(do.get(key), DO_SRC, view="inside view" if key in ("brand_logo", "compliance_marking") else "inside view / front photo")
+        return V(do.get(key), DO_SRC, view="folded-arm front-top view" if key in ("brand_logo", "compliance_marking") else "folded-arm front-top view / front photo")
     brand, compliance = mark("brand_logo"), mark("compliance_marking")
-    if brand["value"] == "no such view" and tp:   # no inside view: the side strip is the inspected view for a logo
+    if brand["value"] == "no such view" and tp:   # no folded-arm front-top view: the side strip is the inspected view for a logo
         brand = V(f"{tp['logo']}, far temple inner side" if tp.get("logo") else "inspected (side strip only), none legible",
-                  TP_SRC, view="side strip (no inside view from this shop)")
+                  TP_SRC, view="side strip (no folded-arm front-top view from this shop)")
     origin = V((do or {}).get("origin_marking") or ("inspected, none seen" if do else "not inspected"), DO_SRC if do else "no record")
     tip = V((do["temple_tip_print"] or "inspected, none legible") if do and "temple_tip_print" in do else "not inspected for this field",
             DO_SRC + " (front photo, temple tips)" if do and "temple_tip_print" in do else "not looked for separately on this shop's front photos")
@@ -92,10 +97,14 @@ for f in FRONT:
                 "note: part 3 spring, no long housing seen in the side strip" if p3_spring else "agree (no long housing, part 3 not spring)")
     hardware = V(hw or "not inspected", TP_SRC if tp else "no record", cross_check_part3=hw_cross,
                  cross_check_note="not blind: the seller's spring list was printed before the strips were looked at")
-    # side-strip dots / decoration
-    dec = (tp or {}).get("decoration")
-    decoration = V(dec or ("inspected, none seen" if tp else "not inspected"), TP_SRC if tp else "no record",
-                   note=("may be the front-face marks seen at an angle: not counted twice" if dec and has_marks and "dot" in dec else None))
+    # arm outer side: AMENDMENT 2026-12-17 (owner's Bristol 3D comparison; mistake 45): the side strips covered only the
+    # top 22 % of the side photo, so the near arm's outer side was never looked at. The value now comes from the
+    # whole-frame re-inspection (side-full-observed.json) with the rows inspected; the strip's 'decoration' is history.
+    # The old note "may be the front-face marks seen at an angle" is withdrawn: the whole view shows them on the arm.
+    sf = SF["by_product_id"].get(pid)
+    rows = SFI.get(pid)
+    decoration = V(sf["arm_outer"] if sf else "not inspected", SF_SRC if sf else "no record",
+                   inspected_rows=rows, correction=(sf or {}).get("correction"))
     edge = V((do or {}).get("edge_pieces") or ("inspected, none seen" if do else "not inspected"), DO_SRC if do else "no record")
     # seller statement (page text): sentences with the word rivet
     sent = [x["context"].strip() for x in PAGE.get(f["spec"], []) if x["word"] == "rivet"]
@@ -106,7 +115,7 @@ for f in FRONT:
                  "inspection": insp, "temple_print": temple_print, "temple_print_vs_seller": vs,
                  "brand_logo": brand, "compliance_marking": compliance, "origin_marking": origin, "temple_tip_print": tip,
                  "hinge_hardware_seen": hardware, "front_face_marks": front_marks, "front_marks_vs_part3": cross3,
-                 "edge_pieces": edge, "side_strip_decoration": decoration, "seller_statement": seller_stmt, "screws": screws,
+                 "edge_pieces": edge, "arm_outer_decoration": decoration, "seller_statement": seller_stmt, "screws": screws,
                  "render": {"label": "NOT BUILT (owner's paste 2026-12-17: don't build the render yet; 21-small-details.md 8)"},
                  "note": (do or {}).get("note")})
 out = D / "details-29.json"
